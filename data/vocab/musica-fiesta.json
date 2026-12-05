@@ -20,20 +20,20 @@
       "ex_zh": "那首歌很有名。"
     },
     {
-      "es": "bailar",
-      "zh": "跳舞",
-      "en": "to dance",
-      "pos": "v",
-      "ex": "¿Quieres bailar conmigo?",
-      "ex_zh": "你想和我跳舞吗？"
+      "es": "la orquesta",
+      "zh": "乐队，管弦乐团",
+      "en": "orchestra, salsa band",
+      "pos": "n",
+      "ex": "La orquesta toca salsa en vivo.",
+      "ex_zh": "乐队现场演奏萨尔萨。"
     },
     {
-      "es": "cantar",
-      "zh": "唱歌",
-      "en": "to sing",
-      "pos": "v",
-      "ex": "Mi tío canta muy bien.",
-      "ex_zh": "我叔叔唱歌很好听。"
+      "es": "el carnaval",
+      "zh": "狂欢节",
+      "en": "carnival",
+      "pos": "n",
+      "ex": "El carnaval de Ponce es en febrero.",
+      "ex_zh": "庞塞狂欢节在二月。"
     },
     {
       "es": "la fiesta",
@@ -44,20 +44,20 @@
       "ex_zh": "路易斯家有个派对。"
     },
     {
-      "es": "escuchar",
-      "zh": "听",
-      "en": "to listen to",
-      "pos": "v",
-      "ex": "Siempre escucho salsa en el carro.",
-      "ex_zh": "我在车里总是听萨尔萨。"
+      "es": "el DJ",
+      "zh": "DJ，打碟的人",
+      "en": "DJ",
+      "pos": "n",
+      "ex": "El DJ puso puro reguetón.",
+      "ex_zh": "DJ放的全是雷鬼顿。"
     },
     {
-      "es": "tocar",
-      "zh": "演奏；触摸",
-      "en": "to play (an instrument); to touch",
-      "pos": "v",
-      "ex": "Mi hermano toca el piano.",
-      "ex_zh": "我哥哥弹钢琴。"
+      "es": "el micrófono",
+      "zh": "麦克风",
+      "en": "microphone",
+      "pos": "n",
+      "ex": "Pásame el micrófono.",
+      "ex_zh": "把麦克风递给我。"
     },
     {
       "es": "el ritmo",
@@ -218,12 +218,12 @@
       "ex_zh": "普莱纳是用手鼓演奏的。"
     },
     {
-      "es": "la pareja",
-      "zh": "舞伴；一对，伴侣",
-      "en": "partner; couple",
+      "es": "el volumen",
+      "zh": "音量",
+      "en": "volume",
       "pos": "n",
-      "ex": "Necesito una pareja para bailar.",
-      "ex_zh": "我需要一个舞伴。"
+      "ex": "Sube el volumen, que es mi canción.",
+      "ex_zh": "把音量调大，这是我的歌。"
     },
     {
       "es": "el paso",
@@ -284,45 +284,47 @@
       "ex_zh": "夜店十点开门。"
     },
     {
-      "es": "la barra",
-      "zh": "酒吧；吧台",
-      "en": "bar",
+      "es": "las congas",
+      "zh": "康加鼓",
+      "en": "conga drums",
+      "pos": "n",
+      "ex": "Mi tío toca las congas.",
+      "ex_zh": "我叔叔打康加鼓。"
+    },
+    {
+      "es": "el aguinaldo",
+      "zh": "波多黎各圣诞民歌",
+      "en": "Puerto Rican Christmas folk song",
       "pos": "n",
       "pr": true,
-      "ex": "Te espero en la barra.",
-      "ex_zh": "我在吧台等你。"
+      "ex": "En diciembre cantamos aguinaldos.",
+      "ex_zh": "十二月我们唱圣诞民歌。"
     },
     {
-      "es": "el trago",
-      "zh": "（一杯）酒",
-      "en": "drink (alcoholic)",
+      "es": "la trulla",
+      "zh": "（圣诞节）上门唱歌的队伍",
+      "en": "group of Christmas carolers",
       "pos": "n",
-      "ex": "Vamos a darnos un trago.",
-      "ex_zh": "我们去喝一杯吧。"
+      "pr": true,
+      "ex": "La trulla llegó a medianoche.",
+      "ex_zh": "唱歌的队伍半夜到了。"
     },
     {
-      "es": "brindar",
-      "zh": "干杯，祝酒",
-      "en": "to toast",
-      "pos": "v",
-      "ex": "Vamos a brindar por los novios.",
-      "ex_zh": "让我们为新人干杯。"
-    },
-    {
-      "es": "salud",
-      "zh": "干杯！；（别人打喷嚏时）保重",
-      "en": "cheers!; bless you",
-      "pos": "interj",
-      "ex": "¡Salud! ¡Por la amistad!",
-      "ex_zh": "干杯！为了友谊！"
-    },
-    {
-      "es": "el ron",
-      "zh": "朗姆酒",
-      "en": "rum",
+      "es": "la Navidad",
+      "zh": "圣诞节",
+      "en": "Christmas",
       "pos": "n",
-      "ex": "El ron de Puerto Rico es famoso.",
-      "ex_zh": "波多黎各的朗姆酒很有名。"
+      "ex": "La Navidad aquí dura hasta enero.",
+      "ex_zh": "这里的圣诞节一直过到一月。"
+    },
+    {
+      "es": "el bizcocho",
+      "zh": "蛋糕",
+      "en": "cake",
+      "pos": "n",
+      "pr": true,
+      "ex": "Vamos a picar el bizcocho.",
+      "ex_zh": "我们来切蛋糕吧。"
     },
     {
       "es": "la parranda",
@@ -383,12 +385,13 @@
       "ex_zh": "大家热烈鼓掌。"
     },
     {
-      "es": "divertirse",
-      "zh": "玩得开心",
-      "en": "to have fun",
+      "es": "amanecerse",
+      "zh": "玩通宵，熬到天亮",
+      "en": "to stay up until dawn",
       "pos": "v",
-      "ex": "Nos divertimos mucho en la fiesta.",
-      "ex_zh": "我们在派对上玩得很开心。"
+      "pr": true,
+      "ex": "Nos amanecimos bailando.",
+      "ex_zh": "我们跳舞跳到天亮。"
     },
     {
       "es": "celebrar",

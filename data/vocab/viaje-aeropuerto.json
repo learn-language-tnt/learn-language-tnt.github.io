@@ -366,20 +366,20 @@
       "ex_zh": "我们直飞圣胡安。"
     },
     {
-      "es": "llegar",
-      "zh": "到达",
-      "en": "to arrive",
-      "pos": "v",
-      "ex": "¿A qué hora llegamos?",
-      "ex_zh": "我们几点到？"
+      "es": "la visa",
+      "zh": "签证",
+      "en": "visa",
+      "pos": "n",
+      "ex": "¿Necesito visa para entrar?",
+      "ex_zh": "我入境需要签证吗？"
     },
     {
-      "es": "salir",
-      "zh": "出发；离开",
-      "en": "to leave, to depart",
-      "pos": "v",
-      "ex": "Salimos mañana temprano.",
-      "ex_zh": "我们明天一早出发。"
+      "es": "la sala de espera",
+      "zh": "候机室，等候室",
+      "en": "waiting room / lounge",
+      "pos": "n",
+      "ex": "Estamos en la sala de espera.",
+      "ex_zh": "我们在候机室。"
     },
     {
       "es": "el turista",

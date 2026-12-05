@@ -141,12 +141,12 @@
       "ex_zh": "我在街上摔倒了。"
     },
     {
-      "es": "parar",
-      "zh": "停；停下",
-      "en": "to stop",
+      "es": "echar",
+      "zh": "倒，放，加",
+      "en": "to pour, to put in",
       "pos": "v",
-      "ex": "Pare aquí, por favor.",
-      "ex_zh": "请在这儿停。"
+      "ex": "Échale gasolina al carro.",
+      "ex_zh": "给车加点油。"
     },
     {
       "es": "mover",
@@ -165,12 +165,13 @@
       "ex_zh": "现在轮到我了。"
     },
     {
-      "es": "probar",
-      "zh": "尝；试",
-      "en": "to try, to taste",
+      "es": "virar",
+      "zh": "掉头，转弯；翻面",
+      "en": "to turn around; to flip",
       "pos": "v",
-      "ex": "Prueba este jugo de parcha.",
-      "ex_zh": "尝尝这个百香果汁。"
+      "pr": true,
+      "ex": "Vira aquí, nos pasamos.",
+      "ex_zh": "在这儿掉头，我们开过了。"
     },
     {
       "es": "prestar",
@@ -181,20 +182,20 @@
       "ex_zh": "能把充电器借我用一下吗？"
     },
     {
-      "es": "devolver",
-      "zh": "归还；退货",
-      "en": "to return (something)",
+      "es": "halar",
+      "zh": "拉",
+      "en": "to pull",
       "pos": "v",
-      "ex": "Tengo que devolver el carro mañana.",
-      "ex_zh": "我明天得还车。"
+      "ex": "Hala la puerta, no empujes.",
+      "ex_zh": "门要拉，别推。"
     },
     {
-      "es": "cobrar",
-      "zh": "收费；收钱",
-      "en": "to charge",
+      "es": "empujar",
+      "zh": "推",
+      "en": "to push",
       "pos": "v",
-      "ex": "¿Cuánto cobran por la entrada?",
-      "ex_zh": "门票收多少钱？"
+      "ex": "Ayúdame a empujar el carro.",
+      "ex_zh": "帮我推一下车。"
     },
     {
       "es": "gastar",
@@ -205,20 +206,20 @@
       "ex_zh": "这趟旅行我花了很多钱。"
     },
     {
-      "es": "alquilar",
-      "zh": "租",
-      "en": "to rent",
+      "es": "cortar",
+      "zh": "切，剪",
+      "en": "to cut",
       "pos": "v",
-      "ex": "Vamos a alquilar un carro.",
-      "ex_zh": "我们要租一辆车。"
+      "ex": "Me voy a cortar el pelo.",
+      "ex_zh": "我要去剪头发。"
     },
     {
-      "es": "reservar",
-      "zh": "预订",
-      "en": "to book, to reserve",
+      "es": "llenar",
+      "zh": "装满，填",
+      "en": "to fill",
       "pos": "v",
-      "ex": "Reservé una mesa para cuatro.",
-      "ex_zh": "我订了一张四人桌。"
+      "ex": "Llena el tanque, por favor.",
+      "ex_zh": "请把油箱加满。"
     },
     {
       "es": "recoger",
@@ -229,29 +230,28 @@
       "ex_zh": "我去机场接你。"
     },
     {
-      "es": "doblar",
-      "zh": "转弯；折叠",
-      "en": "to turn, to fold",
+      "es": "soltar",
+      "zh": "松开，放开",
+      "en": "to let go, to release",
       "pos": "v",
-      "ex": "Dobla a la izquierda en el semáforo.",
-      "ex_zh": "在红绿灯处左转。"
+      "ex": "¡Suelta eso, que quema!",
+      "ex_zh": "快放下，烫手！"
     },
     {
-      "es": "cruzar",
-      "zh": "穿过；过（马路）",
-      "en": "to cross",
+      "es": "agarrar",
+      "zh": "抓住",
+      "en": "to grab, to hold on",
       "pos": "v",
-      "ex": "Cruza la calle con cuidado.",
-      "ex_zh": "过马路小心点。"
+      "ex": "Agárrate bien de la baranda.",
+      "ex_zh": "抓好栏杆。"
     },
     {
-      "es": "parquear",
-      "zh": "停车",
-      "en": "to park",
+      "es": "colgar",
+      "zh": "挂；挂电话",
+      "en": "to hang (up)",
       "pos": "v",
-      "pr": true,
-      "ex": "¿Dónde puedo parquear?",
-      "ex_zh": "我可以把车停在哪儿？"
+      "ex": "Me colgó el teléfono.",
+      "ex_zh": "他挂了我的电话。"
     },
     {
       "es": "apurarse",
@@ -286,12 +286,12 @@
       "ex_zh": "我受不了这么热。"
     },
     {
-      "es": "molestar",
-      "zh": "打扰；使烦恼",
-      "en": "to bother",
+      "es": "esconder",
+      "zh": "藏",
+      "en": "to hide",
       "pos": "v",
-      "ex": "¿Te molesta la música?",
-      "ex_zh": "音乐吵到你了吗？"
+      "ex": "Esconde la cartera en el bulto.",
+      "ex_zh": "把钱包藏在背包里。"
     },
     {
       "es": "importar",
@@ -302,12 +302,12 @@
       "ex_zh": "没关系，别紧张。"
     },
     {
-      "es": "doler",
-      "zh": "疼",
-      "en": "to hurt",
+      "es": "alcanzar",
+      "zh": "够得着；赶上",
+      "en": "to reach; to catch up",
       "pos": "v",
-      "ex": "Me duele la cabeza.",
-      "ex_zh": "我头疼。"
+      "ex": "No alcanzo la tablilla de arriba.",
+      "ex_zh": "我够不着上面的架子。"
     },
     {
       "es": "encantar",
@@ -334,21 +334,20 @@
       "ex_zh": "我去打听一下时间表。"
     },
     {
-      "es": "chequear",
-      "zh": "检查；查看",
-      "en": "to check",
+      "es": "evitar",
+      "zh": "避免",
+      "en": "to avoid",
       "pos": "v",
-      "ex": "Déjame chequear el mapa.",
-      "ex_zh": "让我看一下地图。"
+      "ex": "Sal temprano para evitar el tapón.",
+      "ex_zh": "早点出门，避开堵车。"
     },
     {
-      "es": "janguear",
-      "zh": "出去玩；闲逛（来自英语 hang out）",
-      "en": "to hang out",
+      "es": "lograr",
+      "zh": "做到，成功",
+      "en": "to manage, to achieve",
       "pos": "v",
-      "pr": true,
-      "ex": "Vamos a janguear esta noche.",
-      "ex_zh": "今晚我们出去玩吧。"
+      "ex": "Por fin logré dormir.",
+      "ex_zh": "我终于睡着了。"
     },
     {
       "es": "gozar",
@@ -367,12 +366,12 @@
       "ex_zh": "兄弟俩总是吵架。"
     },
     {
-      "es": "quejarse",
-      "zh": "抱怨；投诉",
-      "en": "to complain",
+      "es": "decidir",
+      "zh": "决定",
+      "en": "to decide",
       "pos": "v",
-      "ex": "El cliente se quejó del ruido.",
-      "ex_zh": "那位客人投诉太吵了。"
+      "ex": "Todavía no he decidido.",
+      "ex_zh": "我还没决定。"
     },
     {
       "es": "escoger",

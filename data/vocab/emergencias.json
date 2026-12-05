@@ -12,12 +12,12 @@
       "ex_zh": "我需要帮助，拜托。"
     },
     {
-      "es": "ayudar",
-      "zh": "帮助",
-      "en": "to help",
-      "pos": "v",
-      "ex": "¿Me puede ayudar?",
-      "ex_zh": "您能帮我吗？"
+      "es": "socorro",
+      "zh": "救命",
+      "en": "help!",
+      "pos": "interj",
+      "ex": "¡Socorro! ¡Me robaron!",
+      "ex_zh": "救命！我被抢了！"
     },
     {
       "es": "la emergencia",
@@ -36,12 +36,12 @@
       "ex_zh": "没有危险。"
     },
     {
-      "es": "peligroso",
-      "zh": "危险的",
-      "en": "dangerous",
+      "es": "inconsciente",
+      "zh": "昏迷的，不省人事的",
+      "en": "unconscious",
       "pos": "adj",
-      "ex": "Esa zona es peligrosa de noche.",
-      "ex_zh": "那个地区晚上很危险。"
+      "ex": "El hombre está inconsciente.",
+      "ex_zh": "那个男人昏过去了。"
     },
     {
       "es": "cuidado",
@@ -85,12 +85,12 @@
       "ex_zh": "一个小偷把我的背包拿走了。"
     },
     {
-      "es": "perder",
-      "zh": "丢失；错过",
-      "en": "to lose, to miss",
-      "pos": "v",
-      "ex": "Perdí mi pasaporte.",
-      "ex_zh": "我把护照弄丢了。"
+      "es": "el terremoto",
+      "zh": "地震",
+      "en": "earthquake",
+      "pos": "n",
+      "ex": "Hubo un terremoto en el sur.",
+      "ex_zh": "南部发生了地震。"
     },
     {
       "es": "perdido",
@@ -101,12 +101,12 @@
       "ex_zh": "我们迷路了。"
     },
     {
-      "es": "encontrar",
-      "zh": "找到",
-      "en": "to find",
-      "pos": "v",
-      "ex": "No encuentro mis llaves.",
-      "ex_zh": "我找不到我的钥匙。"
+      "es": "el temblor",
+      "zh": "小地震，震动",
+      "en": "tremor",
+      "pos": "n",
+      "ex": "¿Sentiste el temblor anoche?",
+      "ex_zh": "昨晚你感觉到地震了吗？"
     },
     {
       "es": "la denuncia",
@@ -126,36 +126,36 @@
       "ex_zh": "我去警察局报了案。"
     },
     {
-      "es": "el seguro",
-      "zh": "保险",
-      "en": "insurance",
+      "es": "la sala de emergencias",
+      "zh": "急诊室",
+      "en": "emergency room",
       "pos": "n",
-      "ex": "¿El seguro cubre esto?",
-      "ex_zh": "保险包这个吗？"
+      "ex": "Lo llevaron a la sala de emergencias.",
+      "ex_zh": "他被送到了急诊室。"
     },
     {
-      "es": "dañado",
-      "zh": "坏了的",
-      "en": "broken, out of order",
-      "pos": "adj",
-      "ex": "El ascensor está dañado.",
-      "ex_zh": "电梯坏了。"
+      "es": "el ladrón",
+      "zh": "小偷",
+      "en": "thief",
+      "pos": "n",
+      "ex": "El ladrón se llevó mi celular.",
+      "ex_zh": "小偷拿走了我的手机。"
     },
     {
-      "es": "dañarse",
-      "zh": "坏掉；（食物）变质",
-      "en": "to break down, to go bad",
+      "es": "la víctima",
+      "zh": "受害者",
+      "en": "victim",
+      "pos": "n",
+      "ex": "No hubo víctimas en el accidente.",
+      "ex_zh": "事故中没有人员伤亡。"
+    },
+    {
+      "es": "arrestar",
+      "zh": "逮捕",
+      "en": "to arrest",
       "pos": "v",
-      "ex": "Se dañó el carro en el expreso.",
-      "ex_zh": "车在高速上坏了。"
-    },
-    {
-      "es": "roto",
-      "zh": "破的；断的",
-      "en": "broken, torn",
-      "pos": "adj",
-      "ex": "La pantalla está rota.",
-      "ex_zh": "屏幕碎了。"
+      "ex": "La policía arrestó al pillo.",
+      "ex_zh": "警察逮捕了小偷。"
     },
     {
       "es": "el accidente",
@@ -206,12 +206,12 @@
       "ex_zh": "厨房着火了！"
     },
     {
-      "es": "llamar",
-      "zh": "打电话；叫",
-      "en": "to call",
-      "pos": "v",
-      "ex": "Llama al nueve-uno-uno.",
-      "ex_zh": "打911。"
+      "es": "el abogado",
+      "zh": "律师",
+      "en": "lawyer",
+      "pos": "n",
+      "ex": "Quiero hablar con un abogado.",
+      "ex_zh": "我想跟律师谈谈。"
     },
     {
       "es": "gritar",
@@ -246,12 +246,12 @@
       "ex_zh": "我们的车出了问题。"
     },
     {
-      "es": "pasar",
-      "zh": "发生；经过",
-      "en": "to happen; to pass",
-      "pos": "v",
-      "ex": "¿Qué pasó?",
-      "ex_zh": "发生什么事了？"
+      "es": "el derrumbe",
+      "zh": "山体滑坡，塌方",
+      "en": "landslide",
+      "pos": "n",
+      "ex": "Hay un derrumbe en la carretera.",
+      "ex_zh": "公路上有塌方。"
     },
     {
       "es": "la cartera",
@@ -262,12 +262,13 @@
       "ex_zh": "我把钱包落在出租车上了。"
     },
     {
-      "es": "el pasaporte",
-      "zh": "护照",
-      "en": "passport",
+      "es": "el desalojo",
+      "zh": "疏散，撤离",
+      "en": "evacuation",
       "pos": "n",
-      "ex": "Guarda el pasaporte en el hotel.",
-      "ex_zh": "把护照放在酒店里。"
+      "pr": true,
+      "ex": "Sigue la ruta de desalojo.",
+      "ex_zh": "请沿疏散路线走。"
     },
     {
       "es": "el consulado",
@@ -286,12 +287,12 @@
       "ex_zh": "事故有两个目击者。"
     },
     {
-      "es": "la multa",
-      "zh": "罚款",
-      "en": "fine",
+      "es": "la alarma",
+      "zh": "警报",
+      "en": "alarm",
       "pos": "n",
-      "ex": "Me dieron una multa por estacionarme ahí.",
-      "ex_zh": "我在那儿停车被罚款了。"
+      "ex": "Está sonando la alarma del carro.",
+      "ex_zh": "车的警报在响。"
     },
     {
       "es": "el boleto",
@@ -311,38 +312,36 @@
       "ex_zh": "拖车把车拖走了。"
     },
     {
-      "es": "la goma",
-      "zh": "轮胎（波多黎各用法）",
-      "en": "tire",
+      "es": "el humo",
+      "zh": "烟",
+      "en": "smoke",
       "pos": "n",
-      "pr": true,
-      "ex": "Tengo una goma vacía.",
-      "ex_zh": "我有一个轮胎瘪了。"
+      "ex": "Sale humo del motor.",
+      "ex_zh": "发动机在冒烟。"
     },
     {
-      "es": "el apagón",
-      "zh": "停电",
-      "en": "blackout",
+      "es": "la linterna",
+      "zh": "手电筒",
+      "en": "flashlight",
       "pos": "n",
-      "ex": "Anoche hubo un apagón.",
-      "ex_zh": "昨晚停电了。"
+      "ex": "Trae la linterna, se fue la luz.",
+      "ex_zh": "把手电筒拿来，停电了。"
     },
     {
-      "es": "la planta eléctrica",
-      "zh": "发电机（加勒比用法）",
-      "en": "generator",
-      "pos": "n",
-      "pr": true,
-      "ex": "El hotel tiene planta eléctrica.",
-      "ex_zh": "酒店有发电机。"
+      "es": "rescatar",
+      "zh": "营救",
+      "en": "to rescue",
+      "pos": "v",
+      "ex": "El salvavidas rescató al niño.",
+      "ex_zh": "救生员救起了那个孩子。"
     },
     {
-      "es": "la luz",
-      "zh": "电；灯；光",
-      "en": "electricity; light",
-      "pos": "n",
-      "ex": "Se fue la luz otra vez.",
-      "ex_zh": "又停电了。"
+      "es": "desmayarse",
+      "zh": "晕倒",
+      "en": "to faint",
+      "pos": "v",
+      "ex": "Se desmayó por el calor.",
+      "ex_zh": "他热得晕倒了。"
     },
     {
       "es": "el aviso",
@@ -361,12 +360,12 @@
       "ex_zh": "这里禁止停车。"
     },
     {
-      "es": "la seguridad",
-      "zh": "安全；保安",
-      "en": "safety, security",
-      "pos": "n",
-      "ex": "Es por su seguridad.",
-      "ex_zh": "这是为了您的安全。"
+      "es": "resbalar",
+      "zh": "滑倒，打滑",
+      "en": "to slip",
+      "pos": "v",
+      "ex": "Cuidado, el piso resbala.",
+      "ex_zh": "小心，地滑。"
     },
     {
       "es": "el refugio",
@@ -393,20 +392,21 @@
       "ex_zh": "救命！有人抢劫！"
     },
     {
-      "es": "cancelar",
-      "zh": "取消；挂失（卡）",
-      "en": "to cancel",
-      "pos": "v",
-      "ex": "Tengo que cancelar mi tarjeta.",
-      "ex_zh": "我得把卡挂失。"
+      "es": "el mecánico",
+      "zh": "修车师傅",
+      "en": "mechanic",
+      "pos": "n",
+      "ex": "El mecánico viene mañana.",
+      "ex_zh": "修车师傅明天来。"
     },
     {
-      "es": "tranquilo",
-      "zh": "冷静的；安静的",
-      "en": "calm",
-      "pos": "adj",
-      "ex": "Tranquilo, todo va a estar bien.",
-      "ex_zh": "别急，一切都会好的。"
+      "es": "la gomera",
+      "zh": "轮胎店",
+      "en": "tire shop",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hay una gomera en la esquina.",
+      "ex_zh": "拐角有一家轮胎店。"
     }
   ]
 }

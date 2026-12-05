@@ -411,12 +411,12 @@
       "ex_zh": "走人行道。"
     },
     {
-      "es": "caminar",
-      "zh": "走路",
-      "en": "to walk",
-      "pos": "v",
-      "ex": "Podemos ir caminando a la playa.",
-      "ex_zh": "我们可以走路去海滩。"
+      "es": "la dirección",
+      "zh": "地址；方向",
+      "en": "address; direction",
+      "pos": "n",
+      "ex": "¿Me das la dirección del hotel?",
+      "ex_zh": "你能给我酒店的地址吗？"
     }
   ]
 }

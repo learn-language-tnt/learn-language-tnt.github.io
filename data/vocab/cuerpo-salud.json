@@ -188,12 +188,12 @@
       "ex_zh": "你哪里疼？"
     },
     {
-      "es": "enfermo",
-      "zh": "生病的",
-      "en": "sick",
-      "pos": "adj",
-      "ex": "Mi hijo está enfermo.",
-      "ex_zh": "我儿子生病了。"
+      "es": "la cara",
+      "zh": "脸",
+      "en": "face",
+      "pos": "n",
+      "ex": "Ponte bloqueador en la cara.",
+      "ex_zh": "在脸上涂点防晒霜。"
     },
     {
       "es": "la fiebre",
@@ -220,13 +220,12 @@
       "ex_zh": "我在飞机上感冒了。"
     },
     {
-      "es": "la monga",
-      "zh": "流感；重感冒（波多黎各用法）",
-      "en": "flu, bad cold",
+      "es": "el pelo",
+      "zh": "头发",
+      "en": "hair",
       "pos": "n",
-      "pr": true,
-      "ex": "Tengo una monga terrible.",
-      "ex_zh": "我得了很重的感冒。"
+      "ex": "Tengo el pelo mojado.",
+      "ex_zh": "我头发是湿的。"
     },
     {
       "es": "mareado",
@@ -253,12 +252,12 @@
       "ex_zh": "我从昨天开始拉肚子。"
     },
     {
-      "es": "la alergia",
-      "zh": "过敏",
-      "en": "allergy",
+      "es": "el hombro",
+      "zh": "肩膀",
+      "en": "shoulder",
       "pos": "n",
-      "ex": "Tengo alergia a los mariscos.",
-      "ex_zh": "我对海鲜过敏。"
+      "ex": "Me quemé los hombros en la playa.",
+      "ex_zh": "我在海滩把肩膀晒伤了。"
     },
     {
       "es": "la quemadura",
@@ -383,28 +382,28 @@
       "ex_zh": "你们接受我的医保吗？"
     },
     {
-      "es": "descansar",
-      "zh": "休息",
-      "en": "to rest",
-      "pos": "v",
-      "ex": "Tienes que descansar y tomar agua.",
-      "ex_zh": "你得休息，多喝水。"
+      "es": "el pecho",
+      "zh": "胸口",
+      "en": "chest",
+      "pos": "n",
+      "ex": "Me duele el pecho al toser.",
+      "ex_zh": "我咳嗽时胸口疼。"
     },
     {
-      "es": "sentirse",
-      "zh": "感觉（身体、心情）",
-      "en": "to feel",
+      "es": "sudar",
+      "zh": "出汗",
+      "en": "to sweat",
       "pos": "v",
-      "ex": "No me siento bien.",
-      "ex_zh": "我觉得不舒服。"
+      "ex": "Con este calor uno suda mucho.",
+      "ex_zh": "这么热，人会出很多汗。"
     },
     {
-      "es": "cansado",
-      "zh": "累的",
-      "en": "tired",
-      "pos": "adj",
-      "ex": "Estoy cansado de tanto caminar.",
-      "ex_zh": "走了这么多路我累了。"
+      "es": "la vacuna",
+      "zh": "疫苗",
+      "en": "vaccine",
+      "pos": "n",
+      "ex": "¿Tiene la vacuna al día?",
+      "ex_zh": "您的疫苗都按时打了吗？"
     }
   ]
 }

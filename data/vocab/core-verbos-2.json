@@ -4,12 +4,12 @@
   "icon": "🤸",
   "words": [
     {
-      "es": "quedarse",
-      "zh": "留下；住（某处）",
-      "en": "to stay",
+      "es": "casarse",
+      "zh": "结婚",
+      "en": "to get married",
       "pos": "v",
-      "ex": "Me quedo en casa de un amigo.",
-      "ex_zh": "我住在朋友家。"
+      "ex": "Se casan en diciembre.",
+      "ex_zh": "他们十二月结婚。"
     },
     {
       "es": "irse",
@@ -140,20 +140,20 @@
       "ex_zh": "我忘带护照了。"
     },
     {
-      "es": "traer",
-      "zh": "带来",
-      "en": "to bring",
+      "es": "despedirse",
+      "zh": "告别",
+      "en": "to say goodbye",
       "pos": "v",
-      "ex": "¿Me trae la cuenta, por favor?",
-      "ex_zh": "请把账单拿给我好吗？"
+      "ex": "Me voy a despedir de todos.",
+      "ex_zh": "我要跟大家道别。"
     },
     {
-      "es": "seguir",
-      "zh": "继续；跟随",
-      "en": "to continue, to follow",
+      "es": "atreverse",
+      "zh": "敢，有胆量",
+      "en": "to dare",
       "pos": "v",
-      "ex": "Sigue derecho dos cuadras.",
-      "ex_zh": "一直往前走两个街区。"
+      "ex": "No me atrevo a brincar.",
+      "ex_zh": "我不敢跳。"
     },
     {
       "es": "usar",
@@ -228,12 +228,12 @@
       "ex_zh": "我不喜欢晚上开车。"
     },
     {
-      "es": "viajar",
-      "zh": "旅行",
-      "en": "to travel",
+      "es": "conseguir",
+      "zh": "弄到，找到",
+      "en": "to get, to obtain",
       "pos": "v",
-      "ex": "Viajamos por toda la isla.",
-      "ex_zh": "我们环岛旅行。"
+      "ex": "No consigo taxi a esta hora.",
+      "ex_zh": "这个时间我叫不到出租车。"
     },
     {
       "es": "entrar",
@@ -276,12 +276,12 @@
       "ex_zh": "谁赢了比赛？"
     },
     {
-      "es": "perder",
-      "zh": "丢失；输；错过",
-      "en": "to lose, to miss",
+      "es": "regresar",
+      "zh": "回来，返回",
+      "en": "to return, to come back",
       "pos": "v",
-      "ex": "Perdí mi celular.",
-      "ex_zh": "我的手机丢了。"
+      "ex": "Regresamos el domingo.",
+      "ex_zh": "我们周日回来。"
     },
     {
       "es": "recordar",
@@ -356,12 +356,12 @@
       "ex_zh": "我得洗衣服。"
     },
     {
-      "es": "limpiar",
-      "zh": "打扫；清洁",
-      "en": "to clean",
+      "es": "contestar",
+      "zh": "回答；接（电话）",
+      "en": "to answer",
       "pos": "v",
-      "ex": "Están limpiando la habitación.",
-      "ex_zh": "他们正在打扫房间。"
+      "ex": "No contesta el teléfono.",
+      "ex_zh": "他不接电话。"
     },
     {
       "es": "correr",

@@ -36,12 +36,12 @@
       "ex_zh": "服务员马上就来。"
     },
     {
-      "es": "pedir",
-      "zh": "点（菜）；请求",
-      "en": "to order, to ask for",
+      "es": "servir",
+      "zh": "上菜；供应",
+      "en": "to serve",
       "pos": "v",
-      "ex": "¿Ya saben qué van a pedir?",
-      "ex_zh": "你们想好点什么了吗？"
+      "ex": "¿Sirven desayuno todo el día?",
+      "ex_zh": "你们全天供应早餐吗？"
     },
     {
       "es": "ordenar",
@@ -68,12 +68,12 @@
       "ex_zh": "含小费了吗？"
     },
     {
-      "es": "pagar",
-      "zh": "付钱",
-      "en": "to pay",
-      "pos": "v",
-      "ex": "¿Puedo pagar con tarjeta?",
-      "ex_zh": "可以刷卡吗？"
+      "es": "el cocinero",
+      "zh": "厨师",
+      "en": "cook",
+      "pos": "n",
+      "ex": "El cocinero prepara un mofongo riquísimo.",
+      "ex_zh": "厨师做的蒙芬果特别好吃。"
     },
     {
       "es": "el plato",
@@ -359,12 +359,12 @@
       "ex_zh": "吃不下了，我撑着了。"
     },
     {
-      "es": "buen provecho",
-      "zh": "请慢用（路过别人吃饭时也会说）",
-      "en": "enjoy your meal",
-      "pos": "interj",
-      "ex": "¡Buen provecho!",
-      "ex_zh": "请慢用！"
+      "es": "la porción",
+      "zh": "份，分量",
+      "en": "portion, serving",
+      "pos": "n",
+      "ex": "Las porciones aquí son enormes.",
+      "ex_zh": "这里的分量很大。"
     },
     {
       "es": "la alergia",

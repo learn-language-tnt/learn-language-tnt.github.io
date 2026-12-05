@@ -94,22 +94,22 @@
       "ex_zh": "我是地地道道的波多黎各人。"
     },
     {
-      "es": "la guagua",
-      "zh": "公交车；面包车",
-      "en": "bus, van",
-      "pos": "n",
+      "es": "esmayao",
+      "zh": "饿坏了的",
+      "en": "starving",
+      "pos": "adj",
       "pr": true,
-      "ex": "La guagua pasa cada media hora.",
-      "ex_zh": "公交车每半小时一班。"
+      "ex": "Vamos a comer, estoy esmayao.",
+      "ex_zh": "去吃饭吧，我饿坏了。"
     },
     {
-      "es": "el tapón",
-      "zh": "堵车",
-      "en": "traffic jam",
-      "pos": "n",
+      "es": "guillao",
+      "zh": "装模作样的，自以为了不起的",
+      "en": "stuck-up, acting cool",
+      "pos": "adj",
       "pr": true,
-      "ex": "Llegué tarde por el tapón.",
-      "ex_zh": "因为堵车我迟到了。"
+      "ex": "Ese tipo anda bien guillao.",
+      "ex_zh": "那家伙特别爱装。"
     },
     {
       "es": "el embuste",
@@ -229,22 +229,22 @@
       "ex_zh": "别生气，我在开玩笑。"
     },
     {
-      "es": "parquear",
-      "zh": "停车（来自 park）",
-      "en": "to park",
-      "pos": "v",
+      "es": "chavao",
+      "zh": "倒霉的，完蛋了的",
+      "en": "screwed, in trouble",
+      "pos": "adj",
       "pr": true,
-      "ex": "¿Dónde puedo parquear el carro?",
-      "ex_zh": "我可以把车停在哪儿？"
+      "ex": "Se dañó el carro, estoy chavao.",
+      "ex_zh": "车坏了，我完蛋了。"
     },
     {
-      "es": "el pon",
-      "zh": "搭便车",
-      "en": "ride, lift",
-      "pos": "n",
+      "es": "tripear",
+      "zh": "开玩笑，逗着玩",
+      "en": "to joke around, to tease",
+      "pos": "v",
       "pr": true,
-      "ex": "¿Me das pon hasta Ponce?",
-      "ex_zh": "能顺路捎我到庞塞吗？"
+      "ex": "Tranquilo, estoy tripeando contigo.",
+      "ex_zh": "别紧张，我跟你开玩笑呢。"
     },
     {
       "es": "el mahón",
@@ -274,13 +274,13 @@
       "ex_zh": "去小杂货店买点面包。"
     },
     {
-      "es": "el chinchorro",
-      "zh": "路边小吃店兼小酒馆",
-      "en": "small roadside bar-eatery",
+      "es": "el fracatán",
+      "zh": "一大堆",
+      "en": "a ton, a whole lot",
       "pos": "n",
       "pr": true,
-      "ex": "Paramos en un chinchorro a comer alcapurrias.",
-      "ex_zh": "我们在一家路边小店停下来吃炸卷。"
+      "ex": "Había un fracatán de gente.",
+      "ex_zh": "那儿有一大堆人。"
     },
     {
       "es": "chinchorrear",

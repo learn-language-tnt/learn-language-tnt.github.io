@@ -108,12 +108,12 @@
       "ex_zh": "那边天气怎么样？"
     },
     {
-      "es": "húmedo",
-      "zh": "潮湿的",
-      "en": "humid",
-      "pos": "adj",
-      "ex": "El clima aquí es muy húmedo.",
-      "ex_zh": "这里的气候很潮湿。"
+      "es": "el arcoíris",
+      "zh": "彩虹",
+      "en": "rainbow",
+      "pos": "n",
+      "ex": "Después del aguacero salió un arcoíris.",
+      "ex_zh": "阵雨过后出了彩虹。"
     },
     {
       "es": "el trueno",
@@ -262,13 +262,13 @@
       "ex_zh": "洞里全是蝙蝠。"
     },
     {
-      "es": "el coquí",
-      "zh": "科奎蛙（波多黎各特有的小树蛙）",
-      "en": "coquí tree frog",
+      "es": "el flamboyán",
+      "zh": "凤凰木",
+      "en": "flamboyant tree",
       "pos": "n",
       "pr": true,
-      "ex": "El coquí canta toda la noche.",
-      "ex_zh": "科奎蛙整夜鸣叫。"
+      "ex": "El flamboyán florece en verano.",
+      "ex_zh": "凤凰木在夏天开花。"
     },
     {
       "es": "el mosquito",

@@ -156,13 +156,12 @@
       "ex_zh": "她男朋友是音乐人。"
     },
     {
-      "es": "el nene",
-      "zh": "小男孩；孩子（波多黎各用法）",
-      "en": "little boy, kid",
+      "es": "el compadre",
+      "zh": "干亲家；老兄",
+      "en": "child's godfather; buddy",
       "pos": "n",
-      "pr": true,
-      "ex": "El nene tiene sueño.",
-      "ex_zh": "小男孩困了。"
+      "ex": "Mi compadre vive en Ponce.",
+      "ex_zh": "我的干亲家住在庞塞。"
     },
     {
       "es": "la nena",
@@ -263,13 +262,12 @@
       "ex_zh": "他是我大学的朋友。"
     },
     {
-      "es": "el pana",
-      "zh": "哥们儿；好朋友（波多黎各用法）",
-      "en": "buddy",
+      "es": "el pariente",
+      "zh": "亲戚",
+      "en": "relative",
       "pos": "n",
-      "pr": true,
-      "ex": "Él es mi pana desde chiquito.",
-      "ex_zh": "他是我从小的哥们儿。"
+      "ex": "Tengo parientes en Nueva York.",
+      "ex_zh": "我在纽约有亲戚。"
     },
     {
       "es": "el vecino",
@@ -312,12 +310,12 @@
       "ex_zh": "我老爸出生在马亚圭斯。"
     },
     {
-      "es": "joven",
-      "zh": "年轻的",
-      "en": "young",
-      "pos": "adj",
-      "ex": "Ella es muy joven para manejar.",
-      "ex_zh": "她太年轻了，还不能开车。"
+      "es": "el adolescente",
+      "zh": "青少年",
+      "en": "teenager",
+      "pos": "n",
+      "ex": "Tiene dos hijos adolescentes.",
+      "ex_zh": "他有两个十几岁的孩子。"
     },
     {
       "es": "el suegro",
@@ -360,13 +358,12 @@
       "ex_zh": "我哥哥还单身。"
     },
     {
-      "es": "el corillo",
-      "zh": "一帮朋友（波多黎各用法）",
-      "en": "group of friends, crew",
-      "pos": "n",
-      "pr": true,
-      "ex": "Voy a la playa con el corillo.",
-      "ex_zh": "我和一帮朋友去海滩。"
+      "es": "divorciado",
+      "zh": "离了婚的",
+      "en": "divorced",
+      "pos": "adj",
+      "ex": "Mis padres están divorciados.",
+      "ex_zh": "我父母离婚了。"
     },
     {
       "es": "el boricua",
@@ -386,12 +383,12 @@
       "ex_zh": "冬天有很多美国人来这里。"
     },
     {
-      "es": "el turista",
-      "zh": "游客",
-      "en": "tourist",
+      "es": "el invitado",
+      "zh": "客人，来宾",
+      "en": "guest",
       "pos": "n",
-      "ex": "Somos turistas, no conocemos la zona.",
-      "ex_zh": "我们是游客，不熟悉这一带。"
+      "ex": "Hoy tenemos invitados en casa.",
+      "ex_zh": "今天家里有客人。"
     },
     {
       "es": "el extranjero",

@@ -12,12 +12,12 @@
       "ex_zh": "我把手机落在车里了。"
     },
     {
-      "es": "el cargador",
-      "zh": "充电器",
-      "en": "charger",
+      "es": "el teléfono",
+      "zh": "电话",
+      "en": "phone",
       "pos": "n",
-      "ex": "¿Me prestas tu cargador?",
-      "ex_zh": "能借我你的充电器吗？"
+      "ex": "¿Cuál es tu número de teléfono?",
+      "ex_zh": "你的电话号码是多少？"
     },
     {
       "es": "la batería",
@@ -52,12 +52,12 @@
       "ex_zh": "你们有免费无线网吗？"
     },
     {
-      "es": "la contraseña",
-      "zh": "密码",
-      "en": "password",
+      "es": "los datos",
+      "zh": "流量；数据",
+      "en": "mobile data",
       "pos": "n",
-      "ex": "¿Cuál es la contraseña del wifi?",
-      "ex_zh": "无线网的密码是什么？"
+      "ex": "Se me acabaron los datos.",
+      "ex_zh": "我的流量用完了。"
     },
     {
       "es": "el internet",
@@ -85,12 +85,12 @@
       "ex_zh": "你到了给我发短信。"
     },
     {
-      "es": "llamar",
-      "zh": "打电话；叫",
-      "en": "to call",
-      "pos": "v",
-      "ex": "Te llamo más tarde.",
-      "ex_zh": "我晚点打给你。"
+      "es": "la red",
+      "zh": "网络",
+      "en": "network",
+      "pos": "n",
+      "ex": "No encuentro la red del hotel.",
+      "ex_zh": "我找不到酒店的网络。"
     },
     {
       "es": "la llamada",
@@ -125,20 +125,20 @@
       "ex_zh": "你能给我们拍张照吗？"
     },
     {
-      "es": "bajar",
-      "zh": "下载；下来，下降",
-      "en": "to download; to go down",
-      "pos": "v",
-      "ex": "Voy a bajar el mapa al celular.",
-      "ex_zh": "我要把地图下载到手机上。"
+      "es": "la cobertura",
+      "zh": "信号覆盖",
+      "en": "coverage",
+      "pos": "n",
+      "ex": "En el monte no hay cobertura.",
+      "ex_zh": "山里没有信号。"
     },
     {
-      "es": "subir",
-      "zh": "上传；上去，上升",
-      "en": "to upload; to go up",
+      "es": "descargar",
+      "zh": "下载",
+      "en": "to download",
       "pos": "v",
-      "ex": "Subí las fotos a Instagram.",
-      "ex_zh": "我把照片传到了Instagram上。"
+      "ex": "Descarga el mapa antes de salir.",
+      "ex_zh": "出发前先把地图下载好。"
     },
     {
       "es": "enviar",
@@ -165,28 +165,28 @@
       "ex_zh": "我整天在电脑前工作。"
     },
     {
-      "es": "el enchufe",
-      "zh": "插座；插头",
-      "en": "outlet, plug",
+      "es": "instalar",
+      "zh": "安装",
+      "en": "to install",
+      "pos": "v",
+      "ex": "Tienes que instalar la aplicación.",
+      "ex_zh": "你得安装这个应用。"
+    },
+    {
+      "es": "actualizar",
+      "zh": "更新",
+      "en": "to update",
+      "pos": "v",
+      "ex": "Hay que actualizar el celular.",
+      "ex_zh": "手机需要更新了。"
+    },
+    {
+      "es": "el archivo",
+      "zh": "文件",
+      "en": "file",
       "pos": "n",
-      "ex": "¿Dónde hay un enchufe?",
-      "ex_zh": "哪里有插座？"
-    },
-    {
-      "es": "prender",
-      "zh": "打开（电器、灯）",
-      "en": "to turn on",
-      "pos": "v",
-      "ex": "Prende el aire, por favor.",
-      "ex_zh": "请把空调打开。"
-    },
-    {
-      "es": "apagar",
-      "zh": "关掉（电器、灯）",
-      "en": "to turn off",
-      "pos": "v",
-      "ex": "Apaga la luz antes de salir.",
-      "ex_zh": "出门前把灯关掉。"
+      "ex": "Te envié el archivo por correo.",
+      "ex_zh": "我把文件用邮件发给你了。"
     },
     {
       "es": "conectarse",
@@ -197,28 +197,28 @@
       "ex_zh": "我连不上无线网。"
     },
     {
-      "es": "funcionar",
-      "zh": "运转，起作用",
-      "en": "to work, to function",
-      "pos": "v",
-      "ex": "El ascensor no funciona.",
-      "ex_zh": "电梯坏了。"
-    },
-    {
-      "es": "dañado",
-      "zh": "坏了的",
-      "en": "broken, out of order",
-      "pos": "adj",
-      "ex": "El cajero automático está dañado.",
-      "ex_zh": "自动取款机坏了。"
-    },
-    {
-      "es": "la cuenta",
-      "zh": "账户；账单",
-      "en": "account; bill",
+      "es": "el teclado",
+      "zh": "键盘",
+      "en": "keyboard",
       "pos": "n",
-      "ex": "Tengo una cuenta en ese banco.",
-      "ex_zh": "我在那家银行有账户。"
+      "ex": "El teclado está en español.",
+      "ex_zh": "键盘是西班牙语的。"
+    },
+    {
+      "es": "la página web",
+      "zh": "网页，网站",
+      "en": "website",
+      "pos": "n",
+      "ex": "Reserva en la página web.",
+      "ex_zh": "在网站上预订吧。"
+    },
+    {
+      "es": "el código",
+      "zh": "代码，码",
+      "en": "code",
+      "pos": "n",
+      "ex": "Escanea el código para ver el menú.",
+      "ex_zh": "扫码看菜单。"
     },
     {
       "es": "el enlace",
@@ -229,12 +229,12 @@
       "ex_zh": "把酒店的链接发给我。"
     },
     {
-      "es": "buscar",
-      "zh": "搜索，找",
-      "en": "to search, to look for",
+      "es": "escanear",
+      "zh": "扫描",
+      "en": "to scan",
       "pos": "v",
-      "ex": "Busca el restaurante en el mapa.",
-      "ex_zh": "在地图上搜一下那家餐厅。"
+      "ex": "Tienes que escanear el pasaje.",
+      "ex_zh": "你得扫一下票。"
     },
     {
       "es": "las redes sociales",
@@ -261,12 +261,12 @@
       "ex_zh": "能给我你的电话号码吗？"
     },
     {
-      "es": "guardar",
-      "zh": "保存；收起来",
-      "en": "to save; to put away",
-      "pos": "v",
-      "ex": "Guarda mi número en tu celular.",
-      "ex_zh": "把我的号码存在你手机里。"
+      "es": "la ubicación",
+      "zh": "位置，定位",
+      "en": "location",
+      "pos": "n",
+      "ex": "Envíame tu ubicación.",
+      "ex_zh": "把你的位置发给我。"
     },
     {
       "es": "borrar",
@@ -285,12 +285,12 @@
       "ex_zh": "我五点下班。"
     },
     {
-      "es": "trabajar",
-      "zh": "工作",
-      "en": "to work",
-      "pos": "v",
-      "ex": "Trabajo en un hotel de Condado.",
-      "ex_zh": "我在孔达多的一家酒店工作。"
+      "es": "la videollamada",
+      "zh": "视频通话",
+      "en": "video call",
+      "pos": "n",
+      "ex": "Hacemos una videollamada esta noche.",
+      "ex_zh": "我们今晚视频通话。"
     },
     {
       "es": "la oficina",
@@ -301,12 +301,12 @@
       "ex_zh": "办公室四点关门。"
     },
     {
-      "es": "el jefe",
-      "zh": "老板，上司",
-      "en": "boss",
-      "pos": "n",
-      "ex": "Mi jefe es buena gente.",
-      "ex_zh": "我老板人很好。"
+      "es": "grabar",
+      "zh": "录，录制",
+      "en": "to record",
+      "pos": "v",
+      "ex": "Estoy grabando un video.",
+      "ex_zh": "我在录视频。"
     },
     {
       "es": "el empleado",
@@ -317,12 +317,12 @@
       "ex_zh": "那位员工帮了我很多。"
     },
     {
-      "es": "el compañero",
-      "zh": "同事；同伴",
-      "en": "coworker; companion",
+      "es": "el gerente",
+      "zh": "经理",
+      "en": "manager",
       "pos": "n",
-      "ex": "Almuerzo con mis compañeros de trabajo.",
-      "ex_zh": "我和同事们一起吃午饭。"
+      "ex": "Quiero hablar con el gerente.",
+      "ex_zh": "我想跟经理谈谈。"
     },
     {
       "es": "la reunión",
@@ -373,28 +373,28 @@
       "ex_zh": "有很多顾客在等。"
     },
     {
-      "es": "el dueño",
-      "zh": "老板，店主，主人",
-      "en": "owner",
+      "es": "la entrevista",
+      "zh": "面试，采访",
+      "en": "interview",
       "pos": "n",
-      "ex": "El dueño del restaurante cocina él mismo.",
-      "ex_zh": "餐厅老板亲自下厨。"
+      "ex": "Tengo una entrevista el lunes.",
+      "ex_zh": "我周一有个面试。"
     },
     {
-      "es": "ocupado",
-      "zh": "忙的；被占用的",
-      "en": "busy; occupied",
-      "pos": "adj",
-      "ex": "Ahora estoy ocupado, te llamo luego.",
-      "ex_zh": "我现在忙，过会儿打给你。"
+      "es": "contratar",
+      "zh": "雇用",
+      "en": "to hire",
+      "pos": "v",
+      "ex": "Están contratando gente nueva.",
+      "ex_zh": "他们正在招新人。"
     },
     {
-      "es": "la cita",
-      "zh": "预约；约会",
-      "en": "appointment; date",
-      "pos": "n",
-      "ex": "Tengo una cita con el médico.",
-      "ex_zh": "我约了医生。"
+      "es": "renunciar",
+      "zh": "辞职",
+      "en": "to quit, to resign",
+      "pos": "v",
+      "ex": "Renunció a su trabajo.",
+      "ex_zh": "他辞职了。"
     },
     {
       "es": "el turno",

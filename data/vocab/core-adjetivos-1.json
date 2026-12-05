@@ -116,20 +116,20 @@
       "ex_zh": "这里水果便宜。"
     },
     {
-      "es": "caliente",
-      "zh": "热的；烫的",
-      "en": "hot",
+      "es": "necesario",
+      "zh": "必要的",
+      "en": "necessary",
       "pos": "adj",
-      "ex": "Cuidado, el plato está caliente.",
-      "ex_zh": "小心，盘子很烫。"
+      "ex": "No es necesario reservar.",
+      "ex_zh": "不需要预订。"
     },
     {
-      "es": "frío",
-      "zh": "冷的；凉的",
-      "en": "cold",
+      "es": "famoso",
+      "zh": "有名的",
+      "en": "famous",
       "pos": "adj",
-      "ex": "Quiero una cerveza bien fría.",
-      "ex_zh": "我要一瓶冰凉的啤酒。"
+      "ex": "Esa playa es muy famosa.",
+      "ex_zh": "那个海滩很有名。"
     },
     {
       "es": "rápido",
@@ -316,12 +316,12 @@
       "ex_zh": "今天堵车更严重。"
     },
     {
-      "es": "rico",
-      "zh": "好吃的；富有的",
-      "en": "delicious; rich",
+      "es": "perfecto",
+      "zh": "完美的",
+      "en": "perfect",
       "pos": "adj",
-      "ex": "¡Qué rico está el arroz!",
-      "ex_zh": "米饭真好吃！"
+      "ex": "El clima está perfecto hoy.",
+      "ex_zh": "今天天气好极了。"
     },
     {
       "es": "fuerte",

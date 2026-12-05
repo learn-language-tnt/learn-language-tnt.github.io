@@ -101,22 +101,20 @@
       "ex_zh": "蒙凤果是用青大蕉做的。"
     },
     {
-      "es": "el guineo",
-      "zh": "香蕉（波多黎各用法）",
-      "en": "banana",
+      "es": "el chicharrón",
+      "zh": "炸猪皮",
+      "en": "fried pork rind",
       "pos": "n",
-      "pr": true,
-      "ex": "Me comí un guineo en el desayuno.",
-      "ex_zh": "我早饭吃了根香蕉。"
+      "ex": "Compramos chicharrón en Bayamón.",
+      "ex_zh": "我们在巴亚蒙买了炸猪皮。"
     },
     {
-      "es": "la china",
-      "zh": "橙子（波多黎各用法，= la naranja）",
-      "en": "orange",
+      "es": "la guayaba",
+      "zh": "番石榴",
+      "en": "guava",
       "pos": "n",
-      "pr": true,
-      "ex": "Un jugo de china, por favor.",
-      "ex_zh": "请来一杯橙汁。"
+      "ex": "Me encanta la pasta de guayaba.",
+      "ex_zh": "我特别喜欢番石榴糕。"
     },
     {
       "es": "la parcha",

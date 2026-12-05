@@ -4,28 +4,30 @@
   "icon": "🏰",
   "words": [
     {
-      "es": "la isla",
-      "zh": "岛",
-      "en": "island",
+      "es": "la garita",
+      "zh": "岗亭（古堡的哨塔）",
+      "en": "sentry box",
       "pos": "n",
-      "ex": "Puerto Rico es una isla del Caribe.",
-      "ex_zh": "波多黎各是加勒比海的一个岛。"
+      "pr": true,
+      "ex": "La garita es un símbolo de San Juan.",
+      "ex_zh": "岗亭是圣胡安的象征。"
     },
     {
-      "es": "el pueblo",
-      "zh": "镇子；人民",
-      "en": "town; people",
+      "es": "el vejigante",
+      "zh": "（狂欢节的）面具鬼怪角色",
+      "en": "masked carnival character",
       "pos": "n",
-      "ex": "Cada pueblo tiene su plaza.",
-      "ex_zh": "每个镇子都有自己的广场。"
+      "pr": true,
+      "ex": "Los vejigantes usan máscaras de colores.",
+      "ex_zh": "面具鬼怪戴着彩色面具。"
     },
     {
-      "es": "la gente",
-      "zh": "人们",
-      "en": "people",
+      "es": "el cacique",
+      "zh": "（泰诺人的）酋长",
+      "en": "Taíno chief",
       "pos": "n",
-      "ex": "La gente aquí es muy amable.",
-      "ex_zh": "这里的人很友善。"
+      "ex": "Agüeybaná fue un cacique taíno.",
+      "ex_zh": "阿圭巴纳是一位泰诺酋长。"
     },
     {
       "es": "el país",
@@ -60,12 +62,13 @@
       "ex_zh": "政府今天关闭了学校。"
     },
     {
-      "es": "la bandera",
-      "zh": "旗帜，国旗",
-      "en": "flag",
+      "es": "el batey",
+      "zh": "泰诺人的仪式广场；院子",
+      "en": "Taíno ceremonial plaza; yard",
       "pos": "n",
-      "ex": "La bandera tiene una estrella blanca.",
-      "ex_zh": "旗子上有一颗白色的星。"
+      "pr": true,
+      "ex": "Los taínos jugaban pelota en el batey.",
+      "ex_zh": "泰诺人在仪式广场上玩球。"
     },
     {
       "es": "el siglo",
@@ -100,12 +103,12 @@
       "ex_zh": "这是一个很古老的传统。"
     },
     {
-      "es": "el barrio",
-      "zh": "街区，社区",
-      "en": "neighborhood",
+      "es": "la conquista",
+      "zh": "征服",
+      "en": "conquest",
       "pos": "n",
-      "ex": "Vivo en un barrio tranquilo.",
-      "ex_zh": "我住在一个安静的街区。"
+      "ex": "La conquista empezó en 1508.",
+      "ex_zh": "征服始于1508年。"
     },
     {
       "es": "la capital",
@@ -261,20 +264,20 @@
       "ex_zh": "船只曾抵达这个港口。"
     },
     {
-      "es": "la muralla",
-      "zh": "城墙",
-      "en": "city wall",
+      "es": "el pirata",
+      "zh": "海盗",
+      "en": "pirate",
       "pos": "n",
-      "ex": "La muralla rodea el Viejo San Juan.",
-      "ex_zh": "城墙环绕着圣胡安老城。"
+      "ex": "Los piratas atacaban San Juan.",
+      "ex_zh": "海盗曾经袭击圣胡安。"
     },
     {
-      "es": "el fuerte",
-      "zh": "堡垒，要塞",
-      "en": "fort",
+      "es": "el soldado",
+      "zh": "士兵",
+      "en": "soldier",
       "pos": "n",
-      "ex": "El fuerte protegía la ciudad.",
-      "ex_zh": "这座堡垒曾保卫着城市。"
+      "ex": "Los soldados vivían en el castillo.",
+      "ex_zh": "士兵们住在城堡里。"
     },
     {
       "es": "el castillo",
@@ -285,36 +288,37 @@
       "ex_zh": "这座城堡叫圣费利佩·德尔莫罗。"
     },
     {
-      "es": "el adoquín",
-      "zh": "铺路石（圣胡安老城著名的蓝色石砖）",
-      "en": "cobblestone, paving stone",
+      "es": "el himno",
+      "zh": "国歌，颂歌",
+      "en": "anthem",
       "pos": "n",
-      "ex": "Las calles tienen adoquines azules.",
-      "ex_zh": "街道上铺着蓝色的石砖。"
+      "ex": "El himno se llama La Borinqueña.",
+      "ex_zh": "这首颂歌叫《博林肯之歌》。"
     },
     {
-      "es": "la iglesia",
-      "zh": "教堂",
-      "en": "church",
+      "es": "la estadidad",
+      "zh": "（波多黎各）成为美国一州",
+      "en": "statehood",
       "pos": "n",
-      "ex": "La iglesia está frente a la plaza.",
-      "ex_zh": "教堂在广场对面。"
+      "pr": true,
+      "ex": "Mucha gente apoya la estadidad.",
+      "ex_zh": "很多人支持成为美国的一个州。"
     },
     {
-      "es": "la plaza",
-      "zh": "广场",
-      "en": "square, plaza",
+      "es": "la política",
+      "zh": "政治",
+      "en": "politics",
       "pos": "n",
-      "ex": "Los domingos hay música en la plaza.",
-      "ex_zh": "星期天广场上有音乐。"
+      "ex": "Aquí todos hablan de política.",
+      "ex_zh": "这里人人都谈政治。"
     },
     {
-      "es": "el museo",
-      "zh": "博物馆",
-      "en": "museum",
+      "es": "los Reyes Magos",
+      "zh": "三王（东方三博士）",
+      "en": "the Three Kings",
       "pos": "n",
-      "ex": "El museo abre a las nueve.",
-      "ex_zh": "博物馆九点开门。"
+      "ex": "Los Reyes Magos llegan el seis de enero.",
+      "ex_zh": "三王在一月六日到来。"
     },
     {
       "es": "antiguo",
@@ -357,12 +361,12 @@
       "ex_zh": "以前这里种很多甘蔗。"
     },
     {
-      "es": "el huracán",
-      "zh": "飓风",
-      "en": "hurricane",
+      "es": "el mural",
+      "zh": "壁画",
+      "en": "mural",
       "pos": "n",
-      "ex": "El huracán María destruyó muchas casas.",
-      "ex_zh": "飓风玛丽亚摧毁了很多房屋。"
+      "ex": "Santurce está lleno de murales.",
+      "ex_zh": "圣图尔塞到处是壁画。"
     },
     {
       "es": "la noticia",

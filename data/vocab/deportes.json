@@ -12,12 +12,12 @@
       "ex_zh": "你最喜欢什么运动？"
     },
     {
-      "es": "jugar",
-      "zh": "玩；打（球）",
-      "en": "to play",
-      "pos": "v",
-      "ex": "Los nenes juegan en el parque.",
-      "ex_zh": "孩子们在公园里玩。"
+      "es": "el fútbol",
+      "zh": "足球",
+      "en": "soccer",
+      "pos": "n",
+      "ex": "Los nenes juegan fútbol en el parque.",
+      "ex_zh": "孩子们在公园踢足球。"
     },
     {
       "es": "el juego",
@@ -36,20 +36,20 @@
       "ex_zh": "你最喜欢哪支球队？"
     },
     {
-      "es": "ganar",
-      "zh": "赢；赚（钱）",
-      "en": "to win; to earn",
+      "es": "anotar",
+      "zh": "得分",
+      "en": "to score",
       "pos": "v",
-      "ex": "Anoche ganaron los Cangrejeros.",
-      "ex_zh": "昨晚桑图尔塞蟹队赢了。"
+      "ex": "Anotó tres puntos al final.",
+      "ex_zh": "他最后得了三分。"
     },
     {
-      "es": "perder",
-      "zh": "输；丢失",
-      "en": "to lose",
-      "pos": "v",
-      "ex": "Perdimos por un punto.",
-      "ex_zh": "我们输了一分。"
+      "es": "la derrota",
+      "zh": "失败，输",
+      "en": "defeat",
+      "pos": "n",
+      "ex": "Fue una derrota difícil.",
+      "ex_zh": "那是一场惨痛的失利。"
     },
     {
       "es": "el jugador",
@@ -197,12 +197,12 @@
       "ex_zh": "我们以五比三（得分）获胜。"
     },
     {
-      "es": "la entrada",
-      "zh": "（棒球）一局；门票；入口",
-      "en": "inning; ticket; entrance",
+      "es": "el rival",
+      "zh": "对手",
+      "en": "rival, opponent",
       "pos": "n",
-      "ex": "Estamos en la séptima entrada.",
-      "ex_zh": "现在是第七局。"
+      "ex": "El rival de hoy es Ponce.",
+      "ex_zh": "今天的对手是庞塞队。"
     },
     {
       "es": "el pelotero",
@@ -312,12 +312,13 @@
       "ex_zh": "他在冬季联赛打球。"
     },
     {
-      "es": "la temporada",
-      "zh": "赛季；季节",
-      "en": "season",
+      "es": "el ponche",
+      "zh": "三振出局",
+      "en": "strikeout",
       "pos": "n",
-      "ex": "La temporada empieza en noviembre.",
-      "ex_zh": "赛季十一月开始。"
+      "pr": true,
+      "ex": "El lanzador lleva diez ponches.",
+      "ex_zh": "投手已经投出十次三振。"
     },
     {
       "es": "el torneo",
@@ -352,28 +353,28 @@
       "ex_zh": "教练非常高兴。"
     },
     {
-      "es": "correr",
-      "zh": "跑步",
-      "en": "to run",
-      "pos": "v",
-      "ex": "Corro por la playa cada mañana.",
-      "ex_zh": "我每天早上沿着海滩跑步。"
+      "es": "el dominó",
+      "zh": "多米诺骨牌",
+      "en": "dominoes",
+      "pos": "n",
+      "ex": "Los viejos juegan dominó en la plaza.",
+      "ex_zh": "老人们在广场上玩多米诺。"
     },
     {
-      "es": "nadar",
-      "zh": "游泳",
-      "en": "to swim",
-      "pos": "v",
-      "ex": "¿Sabes nadar?",
-      "ex_zh": "你会游泳吗？"
+      "es": "la bicicleta",
+      "zh": "自行车",
+      "en": "bicycle",
+      "pos": "n",
+      "ex": "Alquilamos bicicletas en Piñones.",
+      "ex_zh": "我们在皮尼奥内斯租了自行车。"
     },
     {
-      "es": "surfear",
-      "zh": "冲浪",
-      "en": "to surf",
-      "pos": "v",
-      "ex": "En Rincón mucha gente surfea.",
-      "ex_zh": "在林孔很多人冲浪。"
+      "es": "el récord",
+      "zh": "纪录",
+      "en": "record",
+      "pos": "n",
+      "ex": "Rompió el récord de jonrones.",
+      "ex_zh": "他打破了全垒打纪录。"
     },
     {
       "es": "el gimnasio",

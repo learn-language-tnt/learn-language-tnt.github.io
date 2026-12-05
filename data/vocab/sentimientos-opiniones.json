@@ -4,12 +4,12 @@
   "icon": "❤️",
   "words": [
     {
-      "es": "gustar",
-      "zh": "使喜欢（me gusta = 我喜欢）",
-      "en": "to like (to be pleasing)",
+      "es": "amar",
+      "zh": "爱",
+      "en": "to love",
       "pos": "v",
-      "ex": "Me gusta mucho esta isla.",
-      "ex_zh": "我很喜欢这个岛。"
+      "ex": "Amo esta isla.",
+      "ex_zh": "我爱这座岛。"
     },
     {
       "es": "me encanta",
@@ -20,12 +20,12 @@
       "ex_zh": "我超爱这里的食物。"
     },
     {
-      "es": "querer",
-      "zh": "想要；爱",
-      "en": "to want; to love",
-      "pos": "v",
-      "ex": "Te quiero mucho, abuela.",
-      "ex_zh": "奶奶，我很爱你。"
+      "es": "deprimido",
+      "zh": "沮丧的，抑郁的",
+      "en": "depressed",
+      "pos": "adj",
+      "ex": "Anda deprimido desde ayer.",
+      "ex_zh": "他从昨天起就很沮丧。"
     },
     {
       "es": "sentirse",
@@ -36,76 +36,76 @@
       "ex_zh": "我今天感觉很好。"
     },
     {
-      "es": "contento",
-      "zh": "高兴的",
-      "en": "happy, glad",
+      "es": "estresado",
+      "zh": "压力大的",
+      "en": "stressed",
       "pos": "adj",
-      "ex": "Estoy contento de estar aquí.",
-      "ex_zh": "我很高兴来到这里。"
+      "ex": "Estoy estresado por el trabajo.",
+      "ex_zh": "我工作压力很大。"
     },
     {
-      "es": "feliz",
-      "zh": "幸福的，快乐的",
-      "en": "happy",
+      "es": "decepcionado",
+      "zh": "失望的",
+      "en": "disappointed",
       "pos": "adj",
-      "ex": "Los nenes están felices en la playa.",
-      "ex_zh": "孩子们在海滩上很开心。"
+      "ex": "Quedé decepcionado con el hotel.",
+      "ex_zh": "我对酒店很失望。"
     },
     {
-      "es": "triste",
-      "zh": "难过的，伤心的",
-      "en": "sad",
+      "es": "frustrado",
+      "zh": "沮丧的，受挫的",
+      "en": "frustrated",
       "pos": "adj",
-      "ex": "Estoy triste porque te vas.",
-      "ex_zh": "你要走了，我很难过。"
+      "ex": "Me siento frustrado con el tapón.",
+      "ex_zh": "堵车让我很烦躁。"
     },
     {
-      "es": "enojado",
-      "zh": "生气的",
-      "en": "angry",
+      "es": "satisfecho",
+      "zh": "满意的；吃饱了的",
+      "en": "satisfied; full",
       "pos": "adj",
-      "ex": "¿Estás enojado conmigo?",
-      "ex_zh": "你在生我的气吗？"
+      "ex": "No, gracias, estoy satisfecho.",
+      "ex_zh": "不用了，谢谢，我吃饱了。"
     },
     {
-      "es": "cansado",
-      "zh": "累的",
-      "en": "tired",
+      "es": "furioso",
+      "zh": "暴怒的",
+      "en": "furious",
       "pos": "adj",
-      "ex": "Estoy cansado de tanto caminar.",
-      "ex_zh": "走了这么多路我累了。"
+      "ex": "Mi mamá está furiosa conmigo.",
+      "ex_zh": "我妈妈对我气坏了。"
     },
     {
-      "es": "preocupado",
-      "zh": "担心的",
-      "en": "worried",
+      "es": "harto",
+      "zh": "受够了的",
+      "en": "fed up",
       "pos": "adj",
-      "ex": "Mi mamá está preocupada por mí.",
-      "ex_zh": "我妈妈在为我担心。"
+      "ex": "Estoy harto del ruido.",
+      "ex_zh": "我受够了噪音。"
     },
     {
-      "es": "nervioso",
-      "zh": "紧张的",
-      "en": "nervous",
-      "pos": "adj",
-      "ex": "Estoy nervioso por el vuelo.",
-      "ex_zh": "我因为坐飞机而紧张。"
+      "es": "la calma",
+      "zh": "平静，冷静",
+      "en": "calm",
+      "pos": "n",
+      "ex": "Con calma, no hay prisa.",
+      "ex_zh": "慢慢来，不着急。"
     },
     {
-      "es": "tranquilo",
-      "zh": "平静的，放松的",
-      "en": "calm, relaxed",
-      "pos": "adj",
-      "ex": "Tranquilo, todo va a salir bien.",
-      "ex_zh": "放心，一切都会顺利的。"
+      "es": "la paz",
+      "zh": "安宁，和平",
+      "en": "peace",
+      "pos": "n",
+      "ex": "Aquí se siente mucha paz.",
+      "ex_zh": "这里让人感到很安宁。"
     },
     {
-      "es": "aburrido",
-      "zh": "无聊的",
-      "en": "bored; boring",
-      "pos": "adj",
-      "ex": "Estoy aburrido en el hotel.",
-      "ex_zh": "我在酒店里很无聊。"
+      "es": "la envidia",
+      "zh": "羡慕，嫉妒",
+      "en": "envy",
+      "pos": "n",
+      "ex": "¡Qué envidia me da tu viaje!",
+      "ex_zh": "你的旅行真让我羡慕！"
     },
     {
       "es": "emocionado",
@@ -132,12 +132,12 @@
       "ex_zh": "小狗被雷声吓到了。"
     },
     {
-      "es": "orgulloso",
-      "zh": "骄傲的，自豪的",
-      "en": "proud",
-      "pos": "adj",
-      "ex": "Estoy orgulloso de ti.",
-      "ex_zh": "我为你骄傲。"
+      "es": "la lástima",
+      "zh": "可惜，遗憾",
+      "en": "pity, shame",
+      "pos": "n",
+      "ex": "¡Qué lástima que no vienes!",
+      "ex_zh": "你不来真可惜！"
     },
     {
       "es": "enamorado",
@@ -196,28 +196,28 @@
       "ex_zh": "我很想念我的家人。"
     },
     {
-      "es": "creer",
-      "zh": "认为；相信",
-      "en": "to believe, to think",
-      "pos": "v",
-      "ex": "Creo que va a llover.",
-      "ex_zh": "我觉得要下雨了。"
+      "es": "la rabia",
+      "zh": "愤怒，气愤",
+      "en": "rage, anger",
+      "pos": "n",
+      "ex": "Me da rabia perder el vuelo.",
+      "ex_zh": "误了航班让我很生气。"
     },
     {
-      "es": "pensar",
-      "zh": "想；认为",
-      "en": "to think",
-      "pos": "v",
-      "ex": "¿Qué piensas de este sitio?",
-      "ex_zh": "你觉得这个地方怎么样？"
+      "es": "la soledad",
+      "zh": "孤独",
+      "en": "loneliness, solitude",
+      "pos": "n",
+      "ex": "A veces disfruto la soledad.",
+      "ex_zh": "有时候我享受独处。"
     },
     {
-      "es": "parecer",
-      "zh": "看起来；（me parece）我觉得",
-      "en": "to seem",
+      "es": "arrepentirse",
+      "zh": "后悔",
+      "en": "to regret",
       "pos": "v",
-      "ex": "Me parece una buena idea.",
-      "ex_zh": "我觉得这是个好主意。"
+      "ex": "No te vas a arrepentir.",
+      "ex_zh": "你不会后悔的。"
     },
     {
       "es": "opinar",
@@ -252,12 +252,12 @@
       "ex_zh": "这只是我的看法。"
     },
     {
-      "es": "seguro",
-      "zh": "确定的；安全的",
-      "en": "sure; safe",
-      "pos": "adj",
-      "ex": "¿Estás seguro de que es por aquí?",
-      "ex_zh": "你确定是往这边走吗？"
+      "es": "soportar",
+      "zh": "忍受",
+      "en": "to stand, to bear",
+      "pos": "v",
+      "ex": "No soporto este calor.",
+      "ex_zh": "我受不了这么热。"
     },
     {
       "es": "la duda",
@@ -333,12 +333,12 @@
       "ex_zh": "小女孩哭了一整晚。"
     },
     {
-      "es": "reírse",
-      "zh": "笑",
-      "en": "to laugh",
-      "pos": "v",
-      "ex": "Nos reímos mucho con sus chistes.",
-      "ex_zh": "他的笑话让我们笑个不停。"
+      "es": "interesante",
+      "zh": "有趣的，有意思的",
+      "en": "interesting",
+      "pos": "adj",
+      "ex": "El museo es muy interesante.",
+      "ex_zh": "博物馆很有意思。"
     },
     {
       "es": "sonreír",
@@ -389,12 +389,12 @@
       "ex_zh": "我信任你。"
     },
     {
-      "es": "raro",
-      "zh": "奇怪的",
-      "en": "strange, weird",
+      "es": "horrible",
+      "zh": "糟糕的，可怕的",
+      "en": "horrible, awful",
       "pos": "adj",
-      "ex": "Ese ruido es muy raro.",
-      "ex_zh": "那个声音很奇怪。"
+      "ex": "El tapón estuvo horrible.",
+      "ex_zh": "刚才堵车堵得太可怕了。"
     },
     {
       "es": "increíble",

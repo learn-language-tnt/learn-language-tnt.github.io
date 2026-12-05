@@ -92,20 +92,20 @@
       "ex_zh": "今天下午也许会下雨。"
     },
     {
-      "es": "de repente",
-      "zh": "突然；（波多黎各口语）说不定",
-      "en": "suddenly; maybe (PR)",
-      "pos": "phrase",
-      "ex": "De repente empezó a llover.",
-      "ex_zh": "突然下起雨来了。"
+      "es": "y",
+      "zh": "和，而且",
+      "en": "and",
+      "pos": "conj",
+      "ex": "Quiero arroz y habichuelas.",
+      "ex_zh": "我要米饭和豆子。"
     },
     {
-      "es": "o sea",
-      "zh": "也就是说；我的意思是",
-      "en": "I mean, that is",
-      "pos": "phrase",
-      "ex": "Está cerrado, o sea, no podemos entrar.",
-      "ex_zh": "关门了，也就是说我们进不去。"
+      "es": "o",
+      "zh": "或者",
+      "en": "or",
+      "pos": "conj",
+      "ex": "¿Quieres café o jugo?",
+      "ex_zh": "你要咖啡还是果汁？"
     },
     {
       "es": "además",
@@ -172,36 +172,36 @@
       "ex_zh": "雨下得很大，所以我迟到了。"
     },
     {
-      "es": "por supuesto",
-      "zh": "当然",
-      "en": "of course",
-      "pos": "phrase",
-      "ex": "Por supuesto, pasa.",
-      "ex_zh": "当然可以，请进。"
+      "es": "cuando",
+      "zh": "当……的时候",
+      "en": "when",
+      "pos": "conj",
+      "ex": "Avísame cuando llegues.",
+      "ex_zh": "你到了告诉我。"
     },
     {
-      "es": "tal vez",
-      "zh": "也许；可能",
-      "en": "perhaps",
-      "pos": "phrase",
-      "ex": "Tal vez vamos el sábado.",
-      "ex_zh": "我们也许星期六去。"
+      "es": "donde",
+      "zh": "……的地方",
+      "en": "where",
+      "pos": "conj",
+      "ex": "Este es el bar donde nos conocimos.",
+      "ex_zh": "这就是我们认识的那家酒吧。"
     },
     {
-      "es": "a lo mejor",
-      "zh": "说不定；可能",
-      "en": "maybe, probably",
+      "es": "es decir",
+      "zh": "也就是说",
+      "en": "that is to say",
       "pos": "phrase",
-      "ex": "A lo mejor está en el carro.",
-      "ex_zh": "说不定在车里。"
+      "ex": "Llega el lunes, es decir, mañana.",
+      "ex_zh": "他周一到，也就是明天。"
     },
     {
-      "es": "de verdad",
-      "zh": "真的",
-      "en": "really, truly",
+      "es": "de todos modos",
+      "zh": "反正，无论如何",
+      "en": "anyway",
       "pos": "phrase",
-      "ex": "¿De verdad te gusta?",
-      "ex_zh": "你真的喜欢吗？"
+      "ex": "De todos modos, gracias por venir.",
+      "ex_zh": "不管怎样，谢谢你来。"
     },
     {
       "es": "en serio",
@@ -372,12 +372,12 @@
       "ex_zh": "我不舒服。"
     },
     {
-      "es": "despacio",
-      "zh": "慢慢地",
-      "en": "slowly",
-      "pos": "adv",
-      "ex": "Maneja despacio, hay hoyos.",
-      "ex_zh": "开慢点，路上有坑。"
+      "es": "en vez de",
+      "zh": "而不是，代替",
+      "en": "instead of",
+      "pos": "prep",
+      "ex": "Tomo agua en vez de refresco.",
+      "ex_zh": "我喝水，不喝汽水。"
     },
     {
       "es": "por cierto",
@@ -396,12 +396,12 @@
       "ex_zh": "她起得早，我呢，正相反。"
     },
     {
-      "es": "por fin",
-      "zh": "终于",
-      "en": "finally, at last",
-      "pos": "phrase",
-      "ex": "¡Por fin llegamos!",
-      "ex_zh": "我们终于到了！"
+      "es": "al final",
+      "zh": "最后，到头来",
+      "en": "in the end",
+      "pos": "adv",
+      "ex": "Al final nos quedamos en casa.",
+      "ex_zh": "最后我们留在了家里。"
     }
   ]
 }

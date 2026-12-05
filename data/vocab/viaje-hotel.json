@@ -254,13 +254,12 @@
       "ex_zh": "房间里有冰箱吗？"
     },
     {
-      "es": "el zafacón",
-      "zh": "垃圾桶（波多黎各用法）",
-      "en": "trash can",
-      "pos": "n",
-      "pr": true,
-      "ex": "Bota eso en el zafacón.",
-      "ex_zh": "把那个扔进垃圾桶。"
+      "es": "hospedarse",
+      "zh": "住宿，下榻",
+      "en": "to stay, to lodge",
+      "pos": "v",
+      "ex": "Nos hospedamos en un parador.",
+      "ex_zh": "我们住在一家乡村旅馆。"
     },
     {
       "es": "el inodoro",
@@ -402,13 +401,12 @@
       "ex_zh": "我们住在山里的一家乡村旅馆。"
     },
     {
-      "es": "el coquí",
-      "zh": "科奇蛙（波多黎各特有的小树蛙，夜里叫声“ko-kí”）",
-      "en": "coquí tree frog",
+      "es": "el secador de pelo",
+      "zh": "吹风机",
+      "en": "hair dryer",
       "pos": "n",
-      "pr": true,
-      "ex": "De noche se oye el coquí.",
-      "ex_zh": "夜里能听到科奇蛙叫。"
+      "ex": "¿El cuarto tiene secador de pelo?",
+      "ex_zh": "房间里有吹风机吗？"
     }
   ]
 }

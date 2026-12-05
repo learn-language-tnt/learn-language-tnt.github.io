@@ -4,12 +4,12 @@
   "icon": "🏖️",
   "words": [
     {
-      "es": "la playa",
-      "zh": "海滩",
-      "en": "beach",
+      "es": "el manatí",
+      "zh": "海牛",
+      "en": "manatee",
       "pos": "n",
-      "ex": "Vamos a la playa mañana.",
-      "ex_zh": "我们明天去海滩。"
+      "ex": "Vimos un manatí cerca del muelle.",
+      "ex_zh": "我们在码头附近看到一头海牛。"
     },
     {
       "es": "el mar",
@@ -44,12 +44,12 @@
       "ex_zh": "太阳很毒。"
     },
     {
-      "es": "nadar",
-      "zh": "游泳",
-      "en": "to swim",
-      "pos": "v",
-      "ex": "No sé nadar muy bien.",
-      "ex_zh": "我游泳游得不太好。"
+      "es": "el manglar",
+      "zh": "红树林",
+      "en": "mangrove forest",
+      "pos": "n",
+      "ex": "Cruzamos el manglar en kayak.",
+      "ex_zh": "我们划皮划艇穿过红树林。"
     },
     {
       "es": "el bloqueador",
@@ -92,12 +92,12 @@
       "ex_zh": "我忘带泳衣了。"
     },
     {
-      "es": "bañarse",
-      "zh": "下水游泳；洗澡",
-      "en": "to bathe, to go in the water",
+      "es": "remar",
+      "zh": "划船",
+      "en": "to row, to paddle",
       "pos": "v",
-      "ex": "¿Se puede bañar uno aquí?",
-      "ex_zh": "这里可以下水吗？"
+      "ex": "Hay que remar media hora.",
+      "ex_zh": "得划半个小时。"
     },
     {
       "es": "la orilla",
@@ -278,12 +278,12 @@
       "ex_zh": "船九点出发。"
     },
     {
-      "es": "la lancha",
-      "zh": "渡船；快艇",
-      "en": "ferry, motorboat",
+      "es": "el catamarán",
+      "zh": "双体船",
+      "en": "catamaran",
       "pos": "n",
-      "ex": "La lancha a Vieques está llena.",
-      "ex_zh": "去别克斯岛的渡船满了。"
+      "ex": "El catamarán sale de Fajardo.",
+      "ex_zh": "双体船从法哈多出发。"
     },
     {
       "es": "el muelle",

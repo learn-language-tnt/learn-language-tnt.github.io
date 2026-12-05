@@ -60,20 +60,20 @@
       "ex_zh": "请多加冰。"
     },
     {
-      "es": "tomar",
-      "zh": "喝；拿；乘坐",
-      "en": "to drink, to take",
-      "pos": "v",
-      "ex": "¿Qué quieren tomar?",
-      "ex_zh": "你们想喝点什么？"
+      "es": "el té",
+      "zh": "茶",
+      "en": "tea",
+      "pos": "n",
+      "ex": "Quiero un té frío con limón.",
+      "ex_zh": "我要一杯柠檬冰茶。"
     },
     {
-      "es": "beber",
-      "zh": "喝",
-      "en": "to drink",
-      "pos": "v",
-      "ex": "Si vas a guiar, no bebas.",
-      "ex_zh": "要开车就别喝酒。"
+      "es": "el cóctel",
+      "zh": "鸡尾酒",
+      "en": "cocktail",
+      "pos": "n",
+      "ex": "Este cóctel tiene ron y parcha.",
+      "ex_zh": "这杯鸡尾酒里有朗姆酒和百香果。"
     },
     {
       "es": "la bebida",
@@ -251,13 +251,12 @@
       "ex_zh": "麦芽汽水是甜的，不含酒精。"
     },
     {
-      "es": "la piragua",
-      "zh": "刨冰（堆成尖顶，浇果味糖浆）",
-      "en": "shaved ice with syrup",
+      "es": "la sangría",
+      "zh": "桑格利亚汽酒",
+      "en": "sangria",
       "pos": "n",
-      "pr": true,
-      "ex": "Quiero una piragua de frambuesa.",
-      "ex_zh": "我要一个覆盆子味的刨冰。"
+      "ex": "Pedimos una jarra de sangría.",
+      "ex_zh": "我们点了一扎桑格利亚。"
     },
     {
       "es": "el limber",
@@ -314,13 +313,13 @@
       "ex_zh": "咱们去喝一杯。"
     },
     {
-      "es": "janguear",
-      "zh": "出去玩，闲逛（来自英语 hang out）",
-      "en": "to hang out",
-      "pos": "v",
+      "es": "el frappé",
+      "zh": "冰沙饮料",
+      "en": "frappé, blended iced drink",
+      "pos": "n",
       "pr": true,
-      "ex": "Esta noche vamos a janguear en La Placita.",
-      "ex_zh": "今晚我们去小广场玩。"
+      "ex": "Dame un frappé de fresa.",
+      "ex_zh": "给我一杯草莓冰沙。"
     },
     {
       "es": "tener sed",
@@ -355,12 +354,12 @@
       "ex_zh": "那家伙喝醉了。"
     },
     {
-      "es": "la resaca",
-      "zh": "宿醉",
-      "en": "hangover",
+      "es": "la jarra",
+      "zh": "大壶，扎",
+      "en": "pitcher, jug",
       "pos": "n",
-      "ex": "Hoy tengo una resaca terrible.",
-      "ex_zh": "我今天宿醉得厉害。"
+      "ex": "Tráenos una jarra de agua.",
+      "ex_zh": "给我们拿一壶水。"
     },
     {
       "es": "la ronda",
@@ -395,21 +394,20 @@
       "ex_zh": "这咖啡很苦。"
     },
     {
-      "es": "fuerte",
-      "zh": "浓的；烈的；强的",
-      "en": "strong",
-      "pos": "adj",
-      "ex": "Me gusta el café bien fuerte.",
-      "ex_zh": "我喜欢很浓的咖啡。"
+      "es": "invitar",
+      "zh": "请客；邀请",
+      "en": "to treat; to invite",
+      "pos": "v",
+      "ex": "Yo invito esta ronda.",
+      "ex_zh": "这一轮我请。"
     },
     {
-      "es": "la neverita",
-      "zh": "保温箱，小冰箱（去海滩带的）",
-      "en": "cooler",
+      "es": "el chocolate caliente",
+      "zh": "热巧克力",
+      "en": "hot chocolate",
       "pos": "n",
-      "pr": true,
-      "ex": "Lleva la neverita para la playa.",
-      "ex_zh": "带上保温箱去海滩。"
+      "ex": "Un chocolate caliente con queso, por favor.",
+      "ex_zh": "请来一杯加奶酪的热巧克力。"
     },
     {
       "es": "la panadería",

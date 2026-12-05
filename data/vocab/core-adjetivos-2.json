@@ -20,13 +20,12 @@
       "ex_zh": "这里的人很友善。"
     },
     {
-      "es": "chévere",
-      "zh": "很棒的；很酷的",
-      "en": "cool, great",
+      "es": "agrio",
+      "zh": "酸的",
+      "en": "sour",
       "pos": "adj",
-      "pr": true,
-      "ex": "¡Qué chévere está este sitio!",
-      "ex_zh": "这地方真棒！"
+      "ex": "Esta china está agria.",
+      "ex_zh": "这个橙子很酸。"
     },
     {
       "es": "guapo",
@@ -93,12 +92,12 @@
       "ex_zh": "我老板是个严肃的人。"
     },
     {
-      "es": "tranquilo",
-      "zh": "安静的；平静的；放松的",
-      "en": "calm, quiet",
+      "es": "educado",
+      "zh": "有礼貌的",
+      "en": "polite, well-mannered",
       "pos": "adj",
-      "ex": "Es un barrio tranquilo.",
-      "ex_zh": "这是个安静的街区。"
+      "ex": "Es un muchacho muy educado.",
+      "ex_zh": "他是个很有礼貌的小伙子。"
     },
     {
       "es": "nervioso",
@@ -157,12 +156,12 @@
       "ex_zh": "我儿子病了。"
     },
     {
-      "es": "borracho",
-      "zh": "喝醉的",
-      "en": "drunk",
+      "es": "tacaño",
+      "zh": "小气的",
+      "en": "stingy",
       "pos": "adj",
-      "ex": "Ese tipo está borracho.",
-      "ex_zh": "那个家伙喝醉了。"
+      "ex": "No seas tacaño, deja propina.",
+      "ex_zh": "别小气，留点小费。"
     },
     {
       "es": "tímido",
@@ -189,36 +188,36 @@
       "ex_zh": "他们为自己的岛感到自豪。"
     },
     {
-      "es": "dulce",
-      "zh": "甜的",
-      "en": "sweet",
+      "es": "generoso",
+      "zh": "大方的",
+      "en": "generous",
       "pos": "adj",
-      "ex": "Este postre es muy dulce.",
-      "ex_zh": "这个甜点很甜。"
+      "ex": "La gente aquí es muy generosa.",
+      "ex_zh": "这里的人很大方。"
     },
     {
-      "es": "salado",
-      "zh": "咸的",
-      "en": "salty",
+      "es": "valiente",
+      "zh": "勇敢的",
+      "en": "brave",
       "pos": "adj",
-      "ex": "La sopa está salada.",
-      "ex_zh": "汤太咸了。"
+      "ex": "Fuiste muy valiente.",
+      "ex_zh": "你当时很勇敢。"
     },
     {
-      "es": "picante",
-      "zh": "辣的",
-      "en": "spicy",
+      "es": "tonto",
+      "zh": "傻的",
+      "en": "silly, dumb",
       "pos": "adj",
-      "ex": "La comida boricua no es picante.",
-      "ex_zh": "波多黎各菜不辣。"
+      "ex": "No seas tonto.",
+      "ex_zh": "别犯傻。"
     },
     {
-      "es": "amargo",
-      "zh": "苦的",
-      "en": "bitter",
+      "es": "humilde",
+      "zh": "谦虚的；朴实的",
+      "en": "humble",
       "pos": "adj",
-      "ex": "El café sin azúcar es amargo.",
-      "ex_zh": "不加糖的咖啡是苦的。"
+      "ex": "Es famoso pero muy humilde.",
+      "ex_zh": "他很有名，但很谦虚。"
     },
     {
       "es": "fresco",
@@ -237,20 +236,20 @@
       "ex_zh": "烤猪腿做得很香。"
     },
     {
-      "es": "crudo",
-      "zh": "生的",
-      "en": "raw",
+      "es": "trabajador",
+      "zh": "勤劳的",
+      "en": "hard-working",
       "pos": "adj",
-      "ex": "La carne está cruda.",
-      "ex_zh": "肉是生的。"
+      "ex": "Mi abuela es bien trabajadora.",
+      "ex_zh": "我奶奶非常勤劳。"
     },
     {
-      "es": "frito",
-      "zh": "油炸的",
-      "en": "fried",
+      "es": "débil",
+      "zh": "弱的，虚弱的",
+      "en": "weak",
       "pos": "adj",
-      "ex": "Quiero plátano frito.",
-      "ex_zh": "我要炸大蕉。"
+      "ex": "La señal está débil aquí.",
+      "ex_zh": "这里信号很弱。"
     },
     {
       "es": "maduro",
@@ -269,20 +268,20 @@
       "ex_zh": "海水是温的。"
     },
     {
-      "es": "seco",
-      "zh": "干的",
-      "en": "dry",
+      "es": "sano",
+      "zh": "健康的",
+      "en": "healthy",
       "pos": "adj",
-      "ex": "La ropa ya está seca.",
-      "ex_zh": "衣服已经干了。"
+      "ex": "Es una comida sana.",
+      "ex_zh": "这是健康的饭菜。"
     },
     {
-      "es": "mojado",
-      "zh": "湿的；淋湿的",
-      "en": "wet",
+      "es": "apretado",
+      "zh": "紧的；挤的",
+      "en": "tight",
       "pos": "adj",
-      "ex": "Tengo los zapatos mojados.",
-      "ex_zh": "我的鞋湿了。"
+      "ex": "Estos zapatos me quedan apretados.",
+      "ex_zh": "这双鞋我穿着太紧。"
     },
     {
       "es": "húmedo",
@@ -373,12 +372,12 @@
       "ex_zh": "在这里游泳很危险。"
     },
     {
-      "es": "cómodo",
-      "zh": "舒服的；方便的",
-      "en": "comfortable",
+      "es": "pegajoso",
+      "zh": "黏的；（歌）洗脑的",
+      "en": "sticky; catchy",
       "pos": "adj",
-      "ex": "La cama es muy cómoda.",
-      "ex_zh": "床很舒服。"
+      "ex": "Tengo las manos pegajosas.",
+      "ex_zh": "我的手黏糊糊的。"
     },
     {
       "es": "raro",
@@ -397,13 +396,13 @@
       "ex_zh": "空调坏了。"
     },
     {
-      "es": "brutal",
-      "zh": "太棒了；绝了（口语）",
-      "en": "awesome (slang)",
+      "es": "trigueño",
+      "zh": "肤色黝黑的，小麦色的",
+      "en": "brown-skinned, tan",
       "pos": "adj",
       "pr": true,
-      "ex": "¡El concierto estuvo brutal!",
-      "ex_zh": "演唱会太棒了！"
+      "ex": "Es alto y trigueño.",
+      "ex_zh": "他个子高，皮肤黝黑。"
     }
   ]
 }

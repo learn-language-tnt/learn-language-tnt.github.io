@@ -12,12 +12,12 @@
       "ex_zh": "我现在不行。"
     },
     {
-      "es": "ahora mismo",
-      "zh": "马上；此刻",
-      "en": "right now",
-      "pos": "phrase",
-      "ex": "Voy ahora mismo.",
-      "ex_zh": "我马上去。"
+      "es": "la vez",
+      "zh": "次，回",
+      "en": "time (occasion)",
+      "pos": "n",
+      "ex": "Es mi primera vez en Puerto Rico.",
+      "ex_zh": "这是我第一次来波多黎各。"
     },
     {
       "es": "ahorita",
@@ -85,12 +85,12 @@
       "ex_zh": "我们下午见。"
     },
     {
-      "es": "la noche",
-      "zh": "晚上；夜里",
-      "en": "night",
+      "es": "la fecha",
+      "zh": "日期",
+      "en": "date",
       "pos": "n",
-      "ex": "Esta noche hay música en vivo.",
-      "ex_zh": "今晚有现场音乐。"
+      "ex": "¿Qué fecha es hoy?",
+      "ex_zh": "今天几号？"
     },
     {
       "es": "la madrugada",
@@ -149,12 +149,12 @@
       "ex_zh": "我从来没去过别克斯岛。"
     },
     {
-      "es": "a veces",
-      "zh": "有时候",
-      "en": "sometimes",
-      "pos": "phrase",
-      "ex": "A veces se va la luz.",
-      "ex_zh": "有时候会停电。"
+      "es": "el momento",
+      "zh": "时刻，一会儿",
+      "en": "moment",
+      "pos": "n",
+      "ex": "Espera un momento, por favor.",
+      "ex_zh": "请等一下。"
     },
     {
       "es": "de vez en cuando",

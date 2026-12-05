@@ -12,30 +12,28 @@
       "ex_zh": "我带的钱不够。"
     },
     {
-      "es": "los chavos",
-      "zh": "钱（波多黎各口语）",
-      "en": "money (slang)",
+      "es": "el dólar",
+      "zh": "美元",
+      "en": "dollar",
       "pos": "n",
-      "pr": true,
-      "ex": "No tengo chavos ahora mismo.",
-      "ex_zh": "我现在没钱。"
+      "ex": "Cuesta veinte dólares.",
+      "ex_zh": "要二十美元。"
     },
     {
-      "es": "el peso",
-      "zh": "美元（波多黎各人把 dólar 叫 peso）",
-      "en": "dollar (PR usage)",
-      "pos": "n",
-      "pr": true,
-      "ex": "Son cinco pesos.",
-      "ex_zh": "五块钱。"
-    },
-    {
-      "es": "comprar",
-      "zh": "买",
-      "en": "to buy",
+      "es": "vender",
+      "zh": "卖",
+      "en": "to sell",
       "pos": "v",
-      "ex": "Quiero comprar unos recuerdos.",
-      "ex_zh": "我想买点纪念品。"
+      "ex": "¿Aquí venden bloqueador?",
+      "ex_zh": "这儿卖防晒霜吗？"
+    },
+    {
+      "es": "la moneda",
+      "zh": "硬币",
+      "en": "coin",
+      "pos": "n",
+      "ex": "Necesito monedas para el parquímetro.",
+      "ex_zh": "我需要硬币投停车计时器。"
     },
     {
       "es": "costar",
@@ -54,20 +52,20 @@
       "ex_zh": "价格不含税。"
     },
     {
-      "es": "caro",
-      "zh": "贵的",
-      "en": "expensive",
-      "pos": "adj",
-      "ex": "Está muy caro para mí.",
-      "ex_zh": "这对我来说太贵了。"
+      "es": "la oferta",
+      "zh": "优惠，特价",
+      "en": "sale, deal",
+      "pos": "n",
+      "ex": "Hay ofertas esta semana.",
+      "ex_zh": "这周有优惠。"
     },
     {
-      "es": "barato",
-      "zh": "便宜的",
-      "en": "cheap",
-      "pos": "adj",
-      "ex": "¿Tiene algo más barato?",
-      "ex_zh": "有便宜点的吗？"
+      "es": "la factura",
+      "zh": "发票，账单",
+      "en": "invoice, bill",
+      "pos": "n",
+      "ex": "¿Me puede dar una factura?",
+      "ex_zh": "能给我开张发票吗？"
     },
     {
       "es": "la tienda",
@@ -136,13 +134,12 @@
       "ex_zh": "你有零钱投停车表吗？"
     },
     {
-      "es": "la peseta",
-      "zh": "二十五美分硬币",
-      "en": "quarter (25¢)",
+      "es": "el impuesto",
+      "zh": "税",
+      "en": "tax",
       "pos": "n",
-      "pr": true,
-      "ex": "La máquina solo coge pesetas.",
-      "ex_zh": "这机器只收二十五美分的硬币。"
+      "ex": "El precio no incluye el impuesto.",
+      "ex_zh": "价格不含税。"
     },
     {
       "es": "el vellón",
@@ -221,13 +218,12 @@
       "ex_zh": "需要袋子吗？"
     },
     {
-      "es": "el colmado",
-      "zh": "街坊小杂货店",
-      "en": "small neighborhood grocery store",
+      "es": "el tamaño",
+      "zh": "大小，尺寸",
+      "en": "size",
       "pos": "n",
-      "pr": true,
-      "ex": "Voy al colmado a comprar hielo.",
-      "ex_zh": "我去小杂货店买冰。"
+      "ex": "¿Tiene un tamaño más grande?",
+      "ex_zh": "有大一点的吗？"
     },
     {
       "es": "el supermercado",
@@ -287,20 +283,20 @@
       "ex_zh": "这双鞋我穿着大。"
     },
     {
-      "es": "grande",
-      "zh": "大的",
-      "en": "big, large",
-      "pos": "adj",
-      "ex": "¿Lo tiene en talla grande?",
-      "ex_zh": "这个有大码吗？"
+      "es": "el probador",
+      "zh": "试衣间",
+      "en": "fitting room",
+      "pos": "n",
+      "ex": "El probador está al fondo.",
+      "ex_zh": "试衣间在最里面。"
     },
     {
-      "es": "pequeño",
-      "zh": "小的",
-      "en": "small",
-      "pos": "adj",
-      "ex": "Esta talla es muy pequeña.",
-      "ex_zh": "这个码太小了。"
+      "es": "los pantalones",
+      "zh": "裤子",
+      "en": "pants",
+      "pos": "n",
+      "ex": "Estos pantalones me quedan largos.",
+      "ex_zh": "这条裤子我穿太长了。"
     },
     {
       "es": "gratis",
@@ -335,21 +331,21 @@
       "ex_zh": "我想找双走路舒服的鞋。"
     },
     {
-      "es": "las chancletas",
-      "zh": "人字拖，拖鞋",
-      "en": "flip-flops",
+      "es": "las medias",
+      "zh": "袜子",
+      "en": "socks",
       "pos": "n",
-      "pr": true,
-      "ex": "Ponte las chancletas para ir a la playa.",
-      "ex_zh": "穿上人字拖去海滩。"
+      "ex": "Necesito comprar medias.",
+      "ex_zh": "我需要买袜子。"
     },
     {
-      "es": "el traje de baño",
-      "zh": "泳衣",
-      "en": "swimsuit",
+      "es": "el pulguero",
+      "zh": "跳蚤市场",
+      "en": "flea market",
       "pos": "n",
-      "ex": "Se me olvidó el traje de baño.",
-      "ex_zh": "我忘带泳衣了。"
+      "pr": true,
+      "ex": "Los domingos vamos al pulguero.",
+      "ex_zh": "我们周日去逛跳蚤市场。"
     },
     {
       "es": "las gafas",
@@ -400,20 +396,20 @@
       "ex_zh": "不合适的话可以退吗？"
     },
     {
-      "es": "abierto",
-      "zh": "开着的，营业中",
-      "en": "open",
-      "pos": "adj",
-      "ex": "¿Está abierto los domingos?",
-      "ex_zh": "星期天营业吗？"
+      "es": "la marca",
+      "zh": "品牌",
+      "en": "brand",
+      "pos": "n",
+      "ex": "¿Qué marca me recomiendas?",
+      "ex_zh": "你推荐什么牌子？"
     },
     {
-      "es": "cerrado",
-      "zh": "关着的，已打烊",
-      "en": "closed",
-      "pos": "adj",
-      "ex": "El banco ya está cerrado.",
-      "ex_zh": "银行已经关门了。"
+      "es": "ahorrar",
+      "zh": "省钱，存钱",
+      "en": "to save (money)",
+      "pos": "v",
+      "ex": "Con el especial ahorras cinco pesos.",
+      "ex_zh": "用特价能省五块钱。"
     }
   ]
 }
