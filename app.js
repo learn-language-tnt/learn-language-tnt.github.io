@@ -68,7 +68,7 @@ const meter = (a, b, total) => `<div class="meter" role="img" aria-label="掌握
 function audioLinks(es) {
   const w = encodeURIComponent(bare(es));
   const list = LISTEN.word_audio?.length ? LISTEN.word_audio : [{ name: 'Forvo', template: 'https://forvo.com/word/{w}/#es' }, { name: 'YouGlish', template: 'https://youglish.com/pronounce/{w}/spanish' }];
-  return list.map(a => `<a class="btn sm" target="_blank" rel="noopener" href="${esc(a.template.replace('{w}', w))}">${esc(a.name)} ↗</a>`).join('');
+  return list.slice(0, 3).map(a => `<a class="btn sm" target="_blank" rel="noopener" href="${esc(a.template.replace('{w}', w))}">${esc(a.name.replace(/（.*）/, ''))} ↗</a>`).join('');
 }
 function sheet(html) { const s = $('#sheet'); s.innerHTML = `<div class="panel">${html}</div>`; s.hidden = false; }
 function closeSheet() { $('#sheet').hidden = true; document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); }
@@ -348,7 +348,7 @@ function listen() {
   const list = items.filter(i => !listenTopic || i.topic === listenTopic).sort((a, b) => a.level - b.level);
   view.innerHTML = `<div class="head"><h1>听说</h1><span class="pill plain">听过 ${Object.keys(st.heard).length}/${items.length}</span></div>
   <div class="row" style="margin-bottom:12px"><a class="btn primary grow" href="#/listen">真人听力</a><a class="btn grow" href="#/talk">场景对话</a></div>
-  <p class="small muted" style="margin-bottom:10px">这里只有波多黎各人的真实录音，没有合成语音。先听大意，再回来查没听懂的词。</p>
+  <p class="small muted" style="margin-bottom:10px">这里只有波多黎各人的真实录音，没有合成语音。先听大意，再回来查没听懂的词。视频来自外部网站，偶尔会有下架的。</p>
   <div class="chips">${[['', '全部'], ...topics.map(t => [t, LISTEN_TOPICS[t] || t])].map(([k, v]) => `<button class="chip" data-act="lf" data-topic="${k}" aria-pressed="${listenTopic === k}">${v}</button>`).join('')}</div>
   <div class="stack" style="margin-top:14px">${list.map(it => `<div class="card stack">
     ${it.yt ? `<div class="yt"><button data-act="yt" data-id="${esc(it.yt)}" aria-label="播放 ${esc(it.title)}" style="background-image:url(https://i.ytimg.com/vi/${esc(it.yt)}/hqdefault.jpg)"></button></div>` : ''}
