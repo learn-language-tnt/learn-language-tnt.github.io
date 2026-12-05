@@ -1,0 +1,491 @@
+{
+  "id": "vida-01-saludos",
+  "topic": "vida",
+  "level": 1,
+  "type": "dialogue",
+  "title": "¿Qué es la que hay?",
+  "title_zh": "最近怎么样？",
+  "intro_zh": "在圣胡安的小酒吧里，一个本地人对你喊“Wepa!”——别慌，他只是在打招呼。",
+  "sentences": [
+    {
+      "sp": "Luis",
+      "es": "¡Wepa! ¿Qué es la que hay?",
+      "zh": "嘿！最近怎么样？",
+      "note": "Wepa 是波多黎各最有代表性的欢呼声，表示高兴、兴奋。¿Qué es la que hay? 是很地道的街头问候，相当于“怎么样啊？”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Hola... Perdón, ¿qué significa eso?",
+      "zh": "你好……不好意思，那是什么意思？",
+      "note": "significa 来自 significar（意思是）。听不懂时用 ¿Qué significa eso? 最实用。"
+    },
+    {
+      "sp": "Luis",
+      "es": "Significa \"¿cómo estás?\". Así saludamos aquí.",
+      "zh": "意思是“你好吗？”。我们这儿就这么打招呼。",
+      "note": "saludamos 是 saludar（打招呼）的现在时“我们”形式。así 是“这样”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¡Ah! Estoy bien, gracias. ¿Y tú?",
+      "zh": "啊！我很好，谢谢。你呢？",
+      "note": "estoy 是 estar 的“我”形式，表示状态。¿Y tú? 是最简单的反问。"
+    },
+    {
+      "sp": "Luis",
+      "es": "Aquí, en la lucha. Me llamo Luis. ¿Y tú, cómo te llamas?",
+      "zh": "还行，凑合过呗。我叫路易斯。你呢，你叫什么名字？",
+      "note": "en la lucha 字面是“在奋斗中”，波多黎各人常用它回答“你好吗”，意思是“还在努力过日子”。llamarse 是反身动词：me llamo / te llamas。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Me llamo Lin. Mucho gusto.",
+      "zh": "我叫林。很高兴认识你。",
+      "note": "Mucho gusto 字面是“很多愉快”，初次见面时的固定说法。"
+    },
+    {
+      "sp": "Luis",
+      "es": "El gusto es mío. ¿De dónde eres?",
+      "zh": "我也很高兴。你是哪里人？",
+      "note": "El gusto es mío 是对 Mucho gusto 的礼貌回答。问来自哪里用 ser：¿De dónde eres?"
+    },
+    {
+      "sp": "Lin",
+      "es": "Soy de China, pero vivo en Nueva York.",
+      "zh": "我是中国人，不过我住在纽约。",
+      "note": "soy de + 地方 表示“我来自…”；vivo 是 vivir（居住）的“我”形式。"
+    },
+    {
+      "sp": "Luis",
+      "es": "¡Qué chévere! Yo tengo un primo en Nueva York.",
+      "zh": "太棒了！我有个表哥在纽约。",
+      "note": "chévere 是加勒比地区的口语词，意思是“棒、酷”。很多波多黎各人都有亲戚在纽约。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Y tú eres de San Juan?",
+      "zh": "你是圣胡安人吗？",
+      "note": "eres 是 ser 的“你”形式。San Juan 是波多黎各的首府。"
+    },
+    {
+      "sp": "Luis",
+      "es": "No, soy de Ponce, pero trabajo aquí.",
+      "zh": "不是，我是庞塞人，但我在这儿工作。",
+      "note": "Ponce 是南部的大城市，庞塞人以自己的城市为傲。trabajo 是 trabajar 的“我”形式。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Me gusta mucho Puerto Rico. La gente es muy simpática.",
+      "zh": "我很喜欢波多黎各。这里的人很友善。",
+      "note": "me gusta + 单数名词 表示“我喜欢…”。gente 是阴性单数名词，所以用 es 和 simpática。"
+    },
+    {
+      "sp": "Luis",
+      "es": "¡Claro! Aquí todos somos familia. ¿Quieres una cerveza?",
+      "zh": "当然！在这儿我们都是一家人。你想来瓶啤酒吗？",
+      "note": "claro 是“当然”。quieres 是 querer（想要）的“你”形式，e 变成 ie。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Sí, gracias. Una Medalla bien fría, por favor.",
+      "zh": "好的，谢谢。请来一瓶冰镇的 Medalla。",
+      "note": "Medalla 是波多黎各本地啤酒品牌。bien 放在形容词前表示“很”：bien fría = 非常冰。"
+    }
+  ],
+  "phrases": {
+    "qué es la que hay": "最近怎么样？（波多黎各问候语）",
+    "en la lucha": "还行，凑合过（字面：在奋斗中）",
+    "mucho gusto": "很高兴认识你",
+    "el gusto es mío": "我也很高兴（回答 mucho gusto）",
+    "de dónde eres": "你是哪里人",
+    "qué chévere": "太棒了",
+    "por favor": "请"
+  },
+  "gloss": {
+    "wepa": [
+      "wepa",
+      "哇！好耶！（波多黎各欢呼声）",
+      "wepa! (PR cheer)"
+    ],
+    "qué": [
+      "qué",
+      "什么；(qué + 形容词) 多么",
+      "what; how"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，它）",
+      "is"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词",
+      "the"
+    ],
+    "que": [
+      "que",
+      "（关系代词）…的",
+      "that"
+    ],
+    "hay": [
+      "haber",
+      "有",
+      "there is"
+    ],
+    "hola": [
+      "hola",
+      "你好",
+      "hello"
+    ],
+    "perdón": [
+      "perdón",
+      "对不起，不好意思",
+      "sorry, excuse me"
+    ],
+    "significa": [
+      "significar",
+      "意思是（现在时，它）",
+      "means"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事（中性）",
+      "that"
+    ],
+    "cómo": [
+      "cómo",
+      "怎么，如何",
+      "how"
+    ],
+    "estás": [
+      "estar",
+      "处于（现在时，你）",
+      "you are"
+    ],
+    "así": [
+      "así",
+      "这样，如此",
+      "like this, so"
+    ],
+    "saludamos": [
+      "saludar",
+      "打招呼（现在时，我们）",
+      "we greet"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "ah": [
+      "ah",
+      "啊（感叹词）",
+      "ah"
+    ],
+    "estoy": [
+      "estar",
+      "处于（现在时，我）",
+      "I am"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 很",
+      "well; very"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thank you"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "tú": [
+      "tú",
+      "你",
+      "you"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "lucha": [
+      "la lucha",
+      "奋斗，斗争",
+      "struggle"
+    ],
+    "me": [
+      "me",
+      "我（宾语/反身代词）",
+      "me, myself"
+    ],
+    "llamo": [
+      "llamar(se)",
+      "(me llamo) 我叫…；(te llamo) 我给你打电话（现在时，我）",
+      "I call; my name is"
+    ],
+    "luis": [
+      "Luis",
+      "路易斯（人名）",
+      "Luis"
+    ],
+    "te": [
+      "te",
+      "你（宾语/反身代词）",
+      "you, yourself"
+    ],
+    "llamas": [
+      "llamarse",
+      "(te llamas) 你叫…（现在时，你）",
+      "you are called"
+    ],
+    "lin": [
+      "Lin",
+      "林（人名）",
+      "Lin"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "much, a lot"
+    ],
+    "gusto": [
+      "el gusto",
+      "愉快，荣幸",
+      "pleasure"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "mío": [
+      "mío",
+      "我的（重读形式）",
+      "mine"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "eres": [
+      "ser",
+      "是（现在时，你）",
+      "you are"
+    ],
+    "soy": [
+      "ser",
+      "是（现在时，我）",
+      "I am"
+    ],
+    "china": [
+      "China",
+      "中国",
+      "China"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "vivo": [
+      "vivir",
+      "住（现在时，我）",
+      "I live"
+    ],
+    "nueva": [
+      "Nueva York",
+      "(Nueva York) 纽约",
+      "New (York)"
+    ],
+    "york": [
+      "Nueva York",
+      "(Nueva York) 纽约",
+      "(New) York"
+    ],
+    "chévere": [
+      "chévere",
+      "棒的，酷的（加勒比口语）",
+      "cool, great"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "tengo": [
+      "tener",
+      "有（现在时，我）",
+      "I have"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "primo": [
+      "el primo",
+      "表/堂兄弟",
+      "cousin"
+    ],
+    "san": [
+      "San Juan",
+      "圣；(San Juan) 圣胡安",
+      "Saint; San (Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "(San Juan) 圣胡安",
+      "(San) Juan"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "ponce": [
+      "Ponce",
+      "庞塞（波多黎各南部城市）",
+      "Ponce"
+    ],
+    "trabajo": [
+      "trabajar",
+      "工作（现在时，我）",
+      "I work"
+    ],
+    "gusta": [
+      "gustar",
+      "使喜欢；(me/les gusta) 我/他们喜欢",
+      "to like"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "(Puerto) Rico"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "simpática": [
+      "simpático",
+      "友善的，讨人喜欢的（阴性）",
+      "nice, friendly"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "todos": [
+      "todo",
+      "所有人；所有的（阳性复数）",
+      "everyone; all"
+    ],
+    "somos": [
+      "ser",
+      "是（现在时，我们）",
+      "we are"
+    ],
+    "familia": [
+      "la familia",
+      "家庭，家人",
+      "family"
+    ],
+    "quieres": [
+      "querer",
+      "想要（现在时，你）",
+      "you want"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an"
+    ],
+    "cerveza": [
+      "la cerveza",
+      "啤酒",
+      "beer"
+    ],
+    "sí": [
+      "sí",
+      "是的；(claro que sí) 当然",
+      "yes"
+    ],
+    "medalla": [
+      "Medalla",
+      "Medalla（波多黎各啤酒品牌）",
+      "Medalla (PR beer)"
+    ],
+    "fría": [
+      "frío",
+      "冰的，冷的（阴性）",
+      "cold"
+    ],
+    "por": [
+      "por",
+      "在（时段）；通过，沿着；因为；每",
+      "for, by, through, per"
+    ],
+    "favor": [
+      "por favor",
+      "(por favor) 请",
+      "please"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué significa \"¿Qué es la que hay?\"?",
+      "options": [
+        "¿Dónde vives?",
+        "¿Cómo estás?",
+        "¿Qué hora es?",
+        "¿Cuánto cuesta?"
+      ],
+      "answer": 1,
+      "why": "路易斯解释说它的意思是“¿cómo estás?”（你好吗）。"
+    },
+    {
+      "q": "¿Dónde vive Lin?",
+      "options": [
+        "En San Juan",
+        "En Ponce",
+        "En China",
+        "En Nueva York"
+      ],
+      "answer": 3,
+      "why": "林说 Soy de China, pero vivo en Nueva York：她来自中国，但住在纽约。"
+    },
+    {
+      "q": "¿Qué pide Lin al final?",
+      "options": [
+        "Una cerveza fría",
+        "Un café",
+        "Agua",
+        "Un jugo"
+      ],
+      "answer": 0,
+      "why": "她说 Una Medalla bien fría，Medalla 是本地啤酒。"
+    }
+  ]
+}

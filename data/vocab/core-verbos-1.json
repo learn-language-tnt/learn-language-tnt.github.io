@@ -1,0 +1,407 @@
+{
+  "id": "core-verbos-1",
+  "title_zh": "核心动词 1",
+  "icon": "🏃",
+  "words": [
+    {
+      "es": "ser",
+      "zh": "是（本质、身份）",
+      "en": "to be (essence)",
+      "pos": "v",
+      "ex": "Soy de China.",
+      "ex_zh": "我来自中国。"
+    },
+    {
+      "es": "estar",
+      "zh": "是；在（状态、位置）",
+      "en": "to be (state, location)",
+      "pos": "v",
+      "ex": "Estoy en el hotel.",
+      "ex_zh": "我在酒店。"
+    },
+    {
+      "es": "tener",
+      "zh": "有",
+      "en": "to have",
+      "pos": "v",
+      "ex": "Tengo dos hijos.",
+      "ex_zh": "我有两个孩子。"
+    },
+    {
+      "es": "hacer",
+      "zh": "做；制作",
+      "en": "to do, to make",
+      "pos": "v",
+      "ex": "¿Qué haces mañana?",
+      "ex_zh": "你明天做什么？"
+    },
+    {
+      "es": "ir",
+      "zh": "去",
+      "en": "to go",
+      "pos": "v",
+      "ex": "Voy a la playa.",
+      "ex_zh": "我去海滩。"
+    },
+    {
+      "es": "poder",
+      "zh": "能；可以",
+      "en": "can, to be able to",
+      "pos": "v",
+      "ex": "¿Puedo pagar con tarjeta?",
+      "ex_zh": "我可以刷卡吗？"
+    },
+    {
+      "es": "querer",
+      "zh": "想要；爱",
+      "en": "to want, to love",
+      "pos": "v",
+      "ex": "Quiero un café, por favor.",
+      "ex_zh": "请给我一杯咖啡。"
+    },
+    {
+      "es": "decir",
+      "zh": "说；告诉",
+      "en": "to say, to tell",
+      "pos": "v",
+      "ex": "¿Qué dijiste?",
+      "ex_zh": "你说了什么？"
+    },
+    {
+      "es": "saber",
+      "zh": "知道；会",
+      "en": "to know (facts, how to)",
+      "pos": "v",
+      "ex": "No sé dónde está.",
+      "ex_zh": "我不知道它在哪儿。"
+    },
+    {
+      "es": "ver",
+      "zh": "看见；看",
+      "en": "to see",
+      "pos": "v",
+      "ex": "Nos vemos mañana.",
+      "ex_zh": "我们明天见。"
+    },
+    {
+      "es": "dar",
+      "zh": "给",
+      "en": "to give",
+      "pos": "v",
+      "ex": "¿Me das la cuenta?",
+      "ex_zh": "能把账单给我吗？"
+    },
+    {
+      "es": "venir",
+      "zh": "来",
+      "en": "to come",
+      "pos": "v",
+      "ex": "¿Vienes con nosotros?",
+      "ex_zh": "你跟我们一起来吗？"
+    },
+    {
+      "es": "hablar",
+      "zh": "说话；讲（语言）",
+      "en": "to speak, to talk",
+      "pos": "v",
+      "ex": "Hablo un poco de español.",
+      "ex_zh": "我会说一点西班牙语。"
+    },
+    {
+      "es": "comer",
+      "zh": "吃",
+      "en": "to eat",
+      "pos": "v",
+      "ex": "Vamos a comer mofongo.",
+      "ex_zh": "我们去吃蒙凤果吧。"
+    },
+    {
+      "es": "tomar",
+      "zh": "拿；喝；乘坐",
+      "en": "to take, to drink",
+      "pos": "v",
+      "ex": "Tomo la guagua todos los días.",
+      "ex_zh": "我每天坐公交车。"
+    },
+    {
+      "es": "necesitar",
+      "zh": "需要",
+      "en": "to need",
+      "pos": "v",
+      "ex": "Necesito ayuda.",
+      "ex_zh": "我需要帮助。"
+    },
+    {
+      "es": "gustar",
+      "zh": "使喜欢（me gusta = 我喜欢）",
+      "en": "to be pleasing, to like",
+      "pos": "v",
+      "ex": "Me gusta esta isla.",
+      "ex_zh": "我喜欢这座岛。"
+    },
+    {
+      "es": "vivir",
+      "zh": "住；生活",
+      "en": "to live",
+      "pos": "v",
+      "ex": "Vivo en San Juan.",
+      "ex_zh": "我住在圣胡安。"
+    },
+    {
+      "es": "trabajar",
+      "zh": "工作",
+      "en": "to work",
+      "pos": "v",
+      "ex": "Ella trabaja en un banco.",
+      "ex_zh": "她在银行工作。"
+    },
+    {
+      "es": "llegar",
+      "zh": "到达",
+      "en": "to arrive",
+      "pos": "v",
+      "ex": "Llegamos a las ocho.",
+      "ex_zh": "我们八点到。"
+    },
+    {
+      "es": "salir",
+      "zh": "出去；离开；出发",
+      "en": "to leave, to go out",
+      "pos": "v",
+      "ex": "El vuelo sale a las diez.",
+      "ex_zh": "航班十点起飞。"
+    },
+    {
+      "es": "poner",
+      "zh": "放；摆",
+      "en": "to put",
+      "pos": "v",
+      "ex": "Pon la maleta aquí.",
+      "ex_zh": "把行李箱放这儿。"
+    },
+    {
+      "es": "pasar",
+      "zh": "经过；发生；度过",
+      "en": "to pass, to happen",
+      "pos": "v",
+      "ex": "¿Qué pasó?",
+      "ex_zh": "发生什么事了？"
+    },
+    {
+      "es": "llevar",
+      "zh": "带；拿去；穿着",
+      "en": "to carry, to take, to wear",
+      "pos": "v",
+      "ex": "Llevo agua en la mochila.",
+      "ex_zh": "我背包里带着水。"
+    },
+    {
+      "es": "buscar",
+      "zh": "找；接（人）",
+      "en": "to look for",
+      "pos": "v",
+      "ex": "Busco una farmacia.",
+      "ex_zh": "我在找药店。"
+    },
+    {
+      "es": "comprar",
+      "zh": "买",
+      "en": "to buy",
+      "pos": "v",
+      "ex": "Quiero comprar un recuerdo.",
+      "ex_zh": "我想买个纪念品。"
+    },
+    {
+      "es": "pagar",
+      "zh": "付钱",
+      "en": "to pay",
+      "pos": "v",
+      "ex": "Pago en efectivo.",
+      "ex_zh": "我付现金。"
+    },
+    {
+      "es": "entender",
+      "zh": "明白；听懂",
+      "en": "to understand",
+      "pos": "v",
+      "ex": "No entiendo, lo siento.",
+      "ex_zh": "对不起，我听不懂。"
+    },
+    {
+      "es": "creer",
+      "zh": "相信；认为",
+      "en": "to believe, to think",
+      "pos": "v",
+      "ex": "Creo que sí.",
+      "ex_zh": "我想是的。"
+    },
+    {
+      "es": "pensar",
+      "zh": "想；思考；打算",
+      "en": "to think, to plan",
+      "pos": "v",
+      "ex": "Pienso ir a Ponce.",
+      "ex_zh": "我打算去庞塞。"
+    },
+    {
+      "es": "conocer",
+      "zh": "认识；去过；了解",
+      "en": "to know (people, places)",
+      "pos": "v",
+      "ex": "¿Conoces el Viejo San Juan?",
+      "ex_zh": "你去过老圣胡安吗？"
+    },
+    {
+      "es": "esperar",
+      "zh": "等；希望",
+      "en": "to wait, to hope",
+      "pos": "v",
+      "ex": "Espera un momento.",
+      "ex_zh": "等一下。"
+    },
+    {
+      "es": "llamar",
+      "zh": "打电话；叫",
+      "en": "to call",
+      "pos": "v",
+      "ex": "Te llamo más tarde.",
+      "ex_zh": "我晚点给你打电话。"
+    },
+    {
+      "es": "mirar",
+      "zh": "看；瞧",
+      "en": "to look at, to watch",
+      "pos": "v",
+      "ex": "¡Mira ese atardecer!",
+      "ex_zh": "看那日落！"
+    },
+    {
+      "es": "oír",
+      "zh": "听见",
+      "en": "to hear",
+      "pos": "v",
+      "ex": "No te oigo bien.",
+      "ex_zh": "我听不清你说话。"
+    },
+    {
+      "es": "sentir",
+      "zh": "感觉；感到抱歉",
+      "en": "to feel, to be sorry",
+      "pos": "v",
+      "ex": "Lo siento mucho.",
+      "ex_zh": "我很抱歉。"
+    },
+    {
+      "es": "volver",
+      "zh": "回来；回去",
+      "en": "to return",
+      "pos": "v",
+      "ex": "Vuelvo en cinco minutos.",
+      "ex_zh": "我五分钟后回来。"
+    },
+    {
+      "es": "encontrar",
+      "zh": "找到；遇见",
+      "en": "to find",
+      "pos": "v",
+      "ex": "No encuentro mis llaves.",
+      "ex_zh": "我找不到钥匙。"
+    },
+    {
+      "es": "pedir",
+      "zh": "请求；点（菜）",
+      "en": "to ask for, to order",
+      "pos": "v",
+      "ex": "Voy a pedir pollo.",
+      "ex_zh": "我要点鸡肉。"
+    },
+    {
+      "es": "preguntar",
+      "zh": "问",
+      "en": "to ask (a question)",
+      "pos": "v",
+      "ex": "Pregúntale al chofer.",
+      "ex_zh": "问问司机吧。"
+    },
+    {
+      "es": "empezar",
+      "zh": "开始",
+      "en": "to start",
+      "pos": "v",
+      "ex": "La fiesta empieza a las nueve.",
+      "ex_zh": "派对九点开始。"
+    },
+    {
+      "es": "terminar",
+      "zh": "结束；完成",
+      "en": "to finish",
+      "pos": "v",
+      "ex": "Ya terminé de comer.",
+      "ex_zh": "我吃完了。"
+    },
+    {
+      "es": "abrir",
+      "zh": "打开；开门营业",
+      "en": "to open",
+      "pos": "v",
+      "ex": "¿A qué hora abren?",
+      "ex_zh": "你们几点开门？"
+    },
+    {
+      "es": "cerrar",
+      "zh": "关；关门",
+      "en": "to close",
+      "pos": "v",
+      "ex": "Cierran a las seis.",
+      "ex_zh": "他们六点关门。"
+    },
+    {
+      "es": "dormir",
+      "zh": "睡觉",
+      "en": "to sleep",
+      "pos": "v",
+      "ex": "Dormí muy bien anoche.",
+      "ex_zh": "我昨晚睡得很好。"
+    },
+    {
+      "es": "caminar",
+      "zh": "走路；步行",
+      "en": "to walk",
+      "pos": "v",
+      "ex": "Caminamos por la playa.",
+      "ex_zh": "我们沿着海滩散步。"
+    },
+    {
+      "es": "ayudar",
+      "zh": "帮助",
+      "en": "to help",
+      "pos": "v",
+      "ex": "¿Me puedes ayudar?",
+      "ex_zh": "你能帮我一下吗？"
+    },
+    {
+      "es": "haber",
+      "zh": "有（hay）；助动词",
+      "en": "there is/are; auxiliary",
+      "pos": "v",
+      "ex": "Hay mucha gente hoy.",
+      "ex_zh": "今天人很多。"
+    },
+    {
+      "es": "deber",
+      "zh": "应该；欠",
+      "en": "should, must; to owe",
+      "pos": "v",
+      "ex": "Debes probar el lechón.",
+      "ex_zh": "你应该尝尝烤乳猪。"
+    },
+    {
+      "es": "parecer",
+      "zh": "看起来；似乎",
+      "en": "to seem",
+      "pos": "v",
+      "ex": "Me parece buena idea.",
+      "ex_zh": "我觉得是个好主意。"
+    }
+  ]
+}

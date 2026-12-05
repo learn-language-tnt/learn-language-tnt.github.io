@@ -1,0 +1,413 @@
+{
+  "id": "naturaleza-clima",
+  "title_zh": "自然、天气与动物",
+  "icon": "🌴",
+  "words": [
+    {
+      "es": "la lluvia",
+      "zh": "雨",
+      "en": "rain",
+      "pos": "n",
+      "ex": "La lluvia no para.",
+      "ex_zh": "雨下个不停。"
+    },
+    {
+      "es": "llover",
+      "zh": "下雨",
+      "en": "to rain",
+      "pos": "v",
+      "ex": "Aquí llueve casi todas las tardes.",
+      "ex_zh": "这里几乎每天下午都下雨。"
+    },
+    {
+      "es": "el calor",
+      "zh": "热",
+      "en": "heat",
+      "pos": "n",
+      "ex": "¡Qué calor hace hoy!",
+      "ex_zh": "今天真热！"
+    },
+    {
+      "es": "el aguacero",
+      "zh": "阵雨；大雨",
+      "en": "downpour",
+      "pos": "n",
+      "ex": "Cayó tremendo aguacero.",
+      "ex_zh": "下了一场好大的雨。"
+    },
+    {
+      "es": "el huracán",
+      "zh": "飓风",
+      "en": "hurricane",
+      "pos": "n",
+      "ex": "Viene un huracán la semana que viene.",
+      "ex_zh": "下周有飓风要来。"
+    },
+    {
+      "es": "la tormenta",
+      "zh": "风暴",
+      "en": "storm",
+      "pos": "n",
+      "ex": "Hay aviso de tormenta.",
+      "ex_zh": "有风暴预警。"
+    },
+    {
+      "es": "el viento",
+      "zh": "风",
+      "en": "wind",
+      "pos": "n",
+      "ex": "Hay mucho viento en la costa.",
+      "ex_zh": "海岸边风很大。"
+    },
+    {
+      "es": "la brisa",
+      "zh": "微风",
+      "en": "breeze",
+      "pos": "n",
+      "ex": "Qué rica está la brisa.",
+      "ex_zh": "这微风真舒服。"
+    },
+    {
+      "es": "la nube",
+      "zh": "云",
+      "en": "cloud",
+      "pos": "n",
+      "ex": "Esas nubes negras traen agua.",
+      "ex_zh": "那些乌云要下雨了。"
+    },
+    {
+      "es": "nublado",
+      "zh": "多云的；阴天的",
+      "en": "cloudy",
+      "pos": "adj",
+      "ex": "Está nublado, pero no llueve.",
+      "ex_zh": "天阴着，但没下雨。"
+    },
+    {
+      "es": "soleado",
+      "zh": "晴朗的",
+      "en": "sunny",
+      "pos": "adj",
+      "ex": "Mañana va a estar soleado.",
+      "ex_zh": "明天会是晴天。"
+    },
+    {
+      "es": "el cielo",
+      "zh": "天空",
+      "en": "sky",
+      "pos": "n",
+      "ex": "El cielo está despejado.",
+      "ex_zh": "天空万里无云。"
+    },
+    {
+      "es": "el tiempo",
+      "zh": "天气；时间",
+      "en": "weather; time",
+      "pos": "n",
+      "ex": "¿Cómo está el tiempo allá?",
+      "ex_zh": "那边天气怎么样？"
+    },
+    {
+      "es": "húmedo",
+      "zh": "潮湿的",
+      "en": "humid",
+      "pos": "adj",
+      "ex": "El clima aquí es muy húmedo.",
+      "ex_zh": "这里的气候很潮湿。"
+    },
+    {
+      "es": "el trueno",
+      "zh": "雷声",
+      "en": "thunder",
+      "pos": "n",
+      "ex": "Los truenos asustan al perro.",
+      "ex_zh": "雷声把狗吓着了。"
+    },
+    {
+      "es": "el rayo",
+      "zh": "闪电",
+      "en": "lightning bolt",
+      "pos": "n",
+      "ex": "Cayó un rayo cerca.",
+      "ex_zh": "附近打了一道闪电。"
+    },
+    {
+      "es": "la inundación",
+      "zh": "洪水；水淹",
+      "en": "flood",
+      "pos": "n",
+      "ex": "Hay inundaciones en la carretera.",
+      "ex_zh": "公路上有积水。"
+    },
+    {
+      "es": "mojarse",
+      "zh": "淋湿",
+      "en": "to get wet",
+      "pos": "v",
+      "ex": "Nos mojamos con el aguacero.",
+      "ex_zh": "我们被大雨淋湿了。"
+    },
+    {
+      "es": "el monte",
+      "zh": "山野；树林",
+      "en": "hills, the bush",
+      "pos": "n",
+      "ex": "El coquí vive en el monte.",
+      "ex_zh": "科奎蛙生活在山林里。"
+    },
+    {
+      "es": "la montaña",
+      "zh": "山",
+      "en": "mountain",
+      "pos": "n",
+      "ex": "En la montaña hace más fresco.",
+      "ex_zh": "山里更凉快。"
+    },
+    {
+      "es": "el río",
+      "zh": "河",
+      "en": "river",
+      "pos": "n",
+      "ex": "El río creció con la lluvia.",
+      "ex_zh": "下雨后河水涨了。"
+    },
+    {
+      "es": "el charco",
+      "zh": "天然水潭（波多黎各用法）；水坑",
+      "en": "natural swimming hole; puddle",
+      "pos": "n",
+      "pr": true,
+      "ex": "Nos bañamos en un charco del río.",
+      "ex_zh": "我们在河里的水潭游泳。"
+    },
+    {
+      "es": "la cascada",
+      "zh": "瀑布",
+      "en": "waterfall",
+      "pos": "n",
+      "ex": "La cascada está al final del camino.",
+      "ex_zh": "瀑布在路的尽头。"
+    },
+    {
+      "es": "el bosque",
+      "zh": "森林",
+      "en": "forest",
+      "pos": "n",
+      "ex": "El Yunque es un bosque lluvioso.",
+      "ex_zh": "云盖是一片雨林。"
+    },
+    {
+      "es": "el árbol",
+      "zh": "树",
+      "en": "tree",
+      "pos": "n",
+      "ex": "Ese árbol da mangós.",
+      "ex_zh": "那棵树结芒果。"
+    },
+    {
+      "es": "la palma",
+      "zh": "棕榈树；椰子树",
+      "en": "palm tree",
+      "pos": "n",
+      "ex": "Las palmas se mueven con el viento.",
+      "ex_zh": "棕榈树随风摇摆。"
+    },
+    {
+      "es": "la flor",
+      "zh": "花",
+      "en": "flower",
+      "pos": "n",
+      "ex": "La flor de maga es roja.",
+      "ex_zh": "马加花是红色的。"
+    },
+    {
+      "es": "la hoja",
+      "zh": "叶子",
+      "en": "leaf",
+      "pos": "n",
+      "ex": "Las hojas están mojadas.",
+      "ex_zh": "叶子是湿的。"
+    },
+    {
+      "es": "la vereda",
+      "zh": "小径；步道",
+      "en": "trail",
+      "pos": "n",
+      "ex": "Esta vereda llega al río.",
+      "ex_zh": "这条小路通到河边。"
+    },
+    {
+      "es": "el fango",
+      "zh": "泥巴（波多黎各常用）",
+      "en": "mud",
+      "pos": "n",
+      "pr": true,
+      "ex": "Tengo los tenis llenos de fango.",
+      "ex_zh": "我的运动鞋上全是泥。"
+    },
+    {
+      "es": "la piedra",
+      "zh": "石头",
+      "en": "stone, rock",
+      "pos": "n",
+      "ex": "Las piedras están resbalosas.",
+      "ex_zh": "石头很滑。"
+    },
+    {
+      "es": "la cueva",
+      "zh": "洞穴",
+      "en": "cave",
+      "pos": "n",
+      "ex": "La cueva está llena de murciélagos.",
+      "ex_zh": "洞里全是蝙蝠。"
+    },
+    {
+      "es": "el coquí",
+      "zh": "科奎蛙（波多黎各特有的小树蛙）",
+      "en": "coquí tree frog",
+      "pos": "n",
+      "pr": true,
+      "ex": "El coquí canta toda la noche.",
+      "ex_zh": "科奎蛙整夜鸣叫。"
+    },
+    {
+      "es": "el mosquito",
+      "zh": "蚊子",
+      "en": "mosquito",
+      "pos": "n",
+      "ex": "Los mosquitos me están comiendo.",
+      "ex_zh": "蚊子快把我咬死了。"
+    },
+    {
+      "es": "el pájaro",
+      "zh": "鸟",
+      "en": "bird",
+      "pos": "n",
+      "ex": "Los pájaros cantan temprano.",
+      "ex_zh": "鸟儿一大早就唱歌。"
+    },
+    {
+      "es": "la iguana",
+      "zh": "鬣蜥",
+      "en": "iguana",
+      "pos": "n",
+      "ex": "Hay una iguana en el patio.",
+      "ex_zh": "院子里有一只鬣蜥。"
+    },
+    {
+      "es": "el lagartijo",
+      "zh": "小蜥蜴（波多黎各用法）",
+      "en": "small lizard",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hay un lagartijo en la pared.",
+      "ex_zh": "墙上有一只小蜥蜴。"
+    },
+    {
+      "es": "el perro",
+      "zh": "狗",
+      "en": "dog",
+      "pos": "n",
+      "ex": "Ese perro no muerde.",
+      "ex_zh": "那条狗不咬人。"
+    },
+    {
+      "es": "el gato",
+      "zh": "猫",
+      "en": "cat",
+      "pos": "n",
+      "ex": "En el Viejo San Juan hay muchos gatos.",
+      "ex_zh": "老圣胡安有很多猫。"
+    },
+    {
+      "es": "el gallo",
+      "zh": "公鸡",
+      "en": "rooster",
+      "pos": "n",
+      "ex": "El gallo canta a las cinco.",
+      "ex_zh": "公鸡五点打鸣。"
+    },
+    {
+      "es": "el caballo",
+      "zh": "马",
+      "en": "horse",
+      "pos": "n",
+      "ex": "En Vieques hay caballos sueltos.",
+      "ex_zh": "别克斯岛上有散养的马。"
+    },
+    {
+      "es": "la cucaracha",
+      "zh": "蟑螂",
+      "en": "cockroach",
+      "pos": "n",
+      "ex": "¡Vi una cucaracha en el baño!",
+      "ex_zh": "我在浴室看到一只蟑螂！"
+    },
+    {
+      "es": "la hormiga",
+      "zh": "蚂蚁",
+      "en": "ant",
+      "pos": "n",
+      "ex": "Hay hormigas en la cocina.",
+      "ex_zh": "厨房里有蚂蚁。"
+    },
+    {
+      "es": "el mime",
+      "zh": "小飞虫；蠓（波多黎各用法）",
+      "en": "gnat",
+      "pos": "n",
+      "pr": true,
+      "ex": "En la playa hay mimes al atardecer.",
+      "ex_zh": "傍晚海滩上有小飞虫。"
+    },
+    {
+      "es": "el sato",
+      "zh": "土狗；流浪狗（波多黎各用法）",
+      "en": "mutt, stray dog",
+      "pos": "n",
+      "pr": true,
+      "ex": "Adoptamos un sato de la calle.",
+      "ex_zh": "我们收养了一只街上的土狗。"
+    },
+    {
+      "es": "la luna",
+      "zh": "月亮",
+      "en": "moon",
+      "pos": "n",
+      "ex": "Hoy hay luna llena.",
+      "ex_zh": "今天是满月。"
+    },
+    {
+      "es": "la estrella",
+      "zh": "星星",
+      "en": "star",
+      "pos": "n",
+      "ex": "En el campo se ven más estrellas.",
+      "ex_zh": "在乡下能看到更多星星。"
+    },
+    {
+      "es": "el campo",
+      "zh": "乡下；田野",
+      "en": "countryside",
+      "pos": "n",
+      "ex": "Mis abuelos viven en el campo.",
+      "ex_zh": "我的祖父母住在乡下。"
+    },
+    {
+      "es": "la finca",
+      "zh": "农场；庄园",
+      "en": "farm",
+      "pos": "n",
+      "ex": "Visitamos una finca de café.",
+      "ex_zh": "我们参观了一个咖啡庄园。"
+    },
+    {
+      "es": "la temporada",
+      "zh": "季节；时期",
+      "en": "season",
+      "pos": "n",
+      "ex": "La temporada de huracanes empieza en junio.",
+      "ex_zh": "飓风季从六月开始。"
+    }
+  ]
+}

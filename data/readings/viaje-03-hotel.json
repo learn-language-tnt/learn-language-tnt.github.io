@@ -1,0 +1,547 @@
+{
+  "id": "viaje-03-hotel",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "El aire no prende",
+  "title_zh": "空调开不了",
+  "intro_zh": "林到了民宿，房间又闷又热，空调怎么按都没反应。老板娘卡门太太有个出人意料的办法。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Buenas noches. Tengo una reservación a nombre de Lin.",
+      "zh": "晚上好。我有预订，名字是林。",
+      "note": "reservación 是拉美的说法（西班牙说 reserva）。a nombre de = 以…的名字。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "¡Bienvenido! Sí, aquí estás: tres noches, una cama grande.",
+      "zh": "欢迎！对，找到你了：三个晚上，一张大床。",
+      "note": "aquí estás 字面是“你在这儿”，指在预订名单上找到了。doña 是对年长女性的尊称，放在名字前面。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Tu cuarto es el número cuatro, en el segundo piso.",
+      "zh": "你的房间是四号，在二楼。",
+      "note": "cuarto 是拉美最常用的“房间”（也说 habitación）。注意 cuarto（房间）和 cuatro（四）长得很像！"
+    },
+    {
+      "sp": "Lin",
+      "es": "Gracias. ¿A qué hora es el desayuno?",
+      "zh": "谢谢。早餐是几点？",
+      "note": "¿A qué hora…? = “几点…？”，问时间的固定句型。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "De siete a diez. Hay café, pan y frutas frescas.",
+      "zh": "七点到十点。有咖啡、面包和新鲜水果。",
+      "note": "de… a… = 从…到…。hay = “有”，单复数都不变。波多黎各的咖啡很有名，值得一试。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Perdón, señora, hay un problema: el aire acondicionado no funciona.",
+      "zh": "不好意思，太太，有个问题：空调不工作。",
+      "note": "problema 以 -a 结尾却是阳性：un problema。no funciona = “坏了、不运转”，旅行中超级实用。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "¿Cómo que no funciona? ¿Usas el control?",
+      "zh": "什么叫不工作？你用遥控器了吗？",
+      "note": "¿Cómo que…? 表示惊讶或不相信：“什么叫…？”。el control 是 control remoto（遥控器）的简称。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Sí, pero no prende. El cuarto está muy caliente.",
+      "zh": "用了，可是开不了。房间特别热。",
+      "note": "prender 在拉美是“打开（电器、灯）”，no prende = 开不了。caliente 形容东西或地方热。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "A ver... ¡Ah! El control no tiene baterías.",
+      "zh": "我看看……啊！遥控器里没电池。",
+      "note": "a ver = “我看看”，口语里非常常用。波多黎各把电池叫 baterías（很多国家说 pilas）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Y ahora qué hacemos?",
+      "zh": "那现在怎么办？",
+      "note": "hacemos 是 hacer 的 nosotros 形式，“我们怎么办？”"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Te doy las baterías del control de mi televisor. Hoy no veo la novela.",
+      "zh": "我把我电视遥控器里的电池给你。今天我不看连续剧了。",
+      "note": "doy 是 dar（给）的 yo 形式，te doy = 我给你。novela 在拉美口语里指电视连续剧（telenovela）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¡Ya prende! Usted es muy amable.",
+      "zh": "开了！您真好。",
+      "note": "林对年长的老板娘用 usted 表示尊重，而老板娘对他用 tú。ya 在这里是“现在（终于）…了”。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "De nada, mijo. Si necesitas algo, estoy abajo.",
+      "zh": "不客气，孩子。需要什么的话，我在楼下。",
+      "note": "mijo = mi hijo 的缩合，长辈对年轻人的亲切称呼，并不是真的儿子。si = 如果（没有重音符号）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Buenas noches. ¡Y gracias por las baterías!",
+      "zh": "晚安。谢谢您的电池！",
+      "note": "gracias por + 名词 = “谢谢你的…”。buenas noches 见面和道别都可以说。"
+    }
+  ],
+  "phrases": {
+    "a nombre de": "以…的名字",
+    "a qué hora": "几点",
+    "aire acondicionado": "空调",
+    "cómo que": "什么叫…（表示惊讶）",
+    "a ver": "我看看",
+    "de nada": "不客气",
+    "gracias por": "谢谢（某事）",
+    "buenas noches": "晚上好；晚安"
+  },
+  "gloss": {
+    "buenas": [
+      "bueno",
+      "(buenas tardes/noches) 下午好/晚上好；你好",
+      "good (afternoon/evening), hi"
+    ],
+    "noches": [
+      "la noche",
+      "夜晚（复数）；(buenas noches) 晚上好",
+      "nights"
+    ],
+    "tengo": [
+      "tener",
+      "有；(tengo que) 必须（现在时，我）",
+      "I have"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "reservación": [
+      "la reservación",
+      "预订",
+      "reservation"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "nombre": [
+      "el nombre",
+      "名字",
+      "name"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "lin": [
+      "Lin",
+      "林（人名）",
+      "Lin (name)"
+    ],
+    "bienvenido": [
+      "bienvenido",
+      "欢迎（对男性）",
+      "welcome"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "estás": [
+      "estar",
+      "在；处于（现在时，你）",
+      "you are"
+    ],
+    "tres": [
+      "tres",
+      "三",
+      "three"
+    ],
+    "cama": [
+      "la cama",
+      "床",
+      "bed"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "cuarto": [
+      "el cuarto",
+      "房间",
+      "room"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "número": [
+      "el número",
+      "号码；…号",
+      "number"
+    ],
+    "cuatro": [
+      "cuatro",
+      "四",
+      "four"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "segundo": [
+      "segundo",
+      "第二",
+      "second"
+    ],
+    "piso": [
+      "el piso",
+      "楼层",
+      "floor, storey"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "hora": [
+      "la hora",
+      "小时；钟点",
+      "hour, time"
+    ],
+    "desayuno": [
+      "el desayuno",
+      "早餐",
+      "breakfast"
+    ],
+    "siete": [
+      "siete",
+      "七",
+      "seven"
+    ],
+    "diez": [
+      "diez",
+      "十",
+      "ten"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "café": [
+      "el café",
+      "咖啡",
+      "coffee"
+    ],
+    "pan": [
+      "el pan",
+      "面包",
+      "bread"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "frutas": [
+      "la fruta",
+      "水果（复数）",
+      "fruits"
+    ],
+    "frescas": [
+      "fresco",
+      "新鲜的（阴性复数）",
+      "fresh"
+    ],
+    "perdón": [
+      "perdón",
+      "对不起；请问",
+      "excuse me, sorry"
+    ],
+    "señora": [
+      "la señora",
+      "太太；女士",
+      "ma'am"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "problema": [
+      "el problema",
+      "问题",
+      "problem"
+    ],
+    "aire": [
+      "el aire",
+      "空调（aire acondicionado 的简称）；空气",
+      "air, A/C"
+    ],
+    "acondicionado": [
+      "acondicionado",
+      "（aire acondicionado）空调",
+      "(air) conditioning"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "funciona": [
+      "funcionar",
+      "运转、工作（现在时，它）",
+      "works"
+    ],
+    "cómo": [
+      "cómo",
+      "怎么；什么",
+      "how, what"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "usas": [
+      "usar",
+      "用（现在时，你）",
+      "you use"
+    ],
+    "control": [
+      "el control",
+      "遥控器（control remoto）",
+      "remote control"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "prende": [
+      "prender",
+      "启动、打开（现在时，它）",
+      "turns on"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "muy": [
+      "muy",
+      "很",
+      "very"
+    ],
+    "caliente": [
+      "caliente",
+      "热的",
+      "hot"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "ah": [
+      "ah",
+      "啊（感叹）",
+      "ah"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）",
+      "has"
+    ],
+    "baterías": [
+      "la batería",
+      "电池（波多黎各常用）",
+      "batteries"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "hacemos": [
+      "hacer",
+      "做（现在时，我们）",
+      "we do"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "doy": [
+      "dar",
+      "给（现在时，我）",
+      "I give"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的",
+      "of the"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "televisor": [
+      "el televisor",
+      "电视机",
+      "TV set"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "veo": [
+      "ver",
+      "看（现在时，我）",
+      "I watch"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "novela": [
+      "la novela",
+      "电视连续剧（telenovela）",
+      "soap opera"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在；(ya no) 不再",
+      "already, now"
+    ],
+    "usted": [
+      "usted",
+      "您",
+      "you (formal)"
+    ],
+    "amable": [
+      "amable",
+      "和气的；友好的",
+      "kind"
+    ],
+    "nada": [
+      "nada",
+      "什么也没有；(para nada) 白费",
+      "nothing"
+    ],
+    "mijo": [
+      "mijo",
+      "孩子（mi hijo 的缩合，亲切称呼）",
+      "sonny, dear"
+    ],
+    "si": [
+      "si",
+      "如果；是否",
+      "if, whether"
+    ],
+    "necesitas": [
+      "necesitar",
+      "需要（现在时，你）",
+      "you need"
+    ],
+    "algo": [
+      "algo",
+      "某物；什么东西",
+      "something"
+    ],
+    "estoy": [
+      "estar",
+      "在；处于（现在时，我）",
+      "I am"
+    ],
+    "abajo": [
+      "abajo",
+      "在楼下；在下面",
+      "downstairs, below"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué no prende el aire acondicionado?",
+      "options": [
+        "Porque es muy viejo",
+        "Porque no hay luz en el hotel",
+        "Porque Lin no usa el control",
+        "Porque el control no tiene baterías"
+      ],
+      "answer": 3,
+      "why": "卡门太太发现：El control no tiene baterías（遥控器没电池）。"
+    },
+    {
+      "q": "¿Dónde está el cuarto de Lin?",
+      "options": [
+        "En el primer piso",
+        "En el segundo piso",
+        "Al lado de la playa",
+        "Abajo, con doña Carmen"
+      ],
+      "answer": 1,
+      "why": "Tu cuarto es el número cuatro, en el segundo piso。"
+    },
+    {
+      "q": "¿Qué no va a hacer doña Carmen hoy?",
+      "options": [
+        "Ver la novela",
+        "Hacer el desayuno",
+        "Dormir",
+        "Tomar café"
+      ],
+      "answer": 0,
+      "why": "她把电视遥控器的电池给了林，所以说 Hoy no veo la novela。"
+    }
+  ]
+}

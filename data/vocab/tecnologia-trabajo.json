@@ -1,0 +1,408 @@
+{
+  "id": "tecnologia-trabajo",
+  "title_zh": "手机、网络与工作",
+  "icon": "📱",
+  "words": [
+    {
+      "es": "el celular",
+      "zh": "手机",
+      "en": "cell phone",
+      "pos": "n",
+      "ex": "Dejé el celular en el carro.",
+      "ex_zh": "我把手机落在车里了。"
+    },
+    {
+      "es": "el cargador",
+      "zh": "充电器",
+      "en": "charger",
+      "pos": "n",
+      "ex": "¿Me prestas tu cargador?",
+      "ex_zh": "能借我你的充电器吗？"
+    },
+    {
+      "es": "la batería",
+      "zh": "电池",
+      "en": "battery",
+      "pos": "n",
+      "ex": "Casi no tengo batería.",
+      "ex_zh": "我快没电了。"
+    },
+    {
+      "es": "cargar",
+      "zh": "充电；提，搬",
+      "en": "to charge; to carry",
+      "pos": "v",
+      "ex": "Necesito cargar el celular.",
+      "ex_zh": "我需要给手机充电。"
+    },
+    {
+      "es": "la señal",
+      "zh": "信号",
+      "en": "signal",
+      "pos": "n",
+      "ex": "Aquí en la montaña no hay señal.",
+      "ex_zh": "在这山里没有信号。"
+    },
+    {
+      "es": "el wifi",
+      "zh": "无线网络",
+      "en": "Wi-Fi",
+      "pos": "n",
+      "ex": "¿Tienen wifi gratis?",
+      "ex_zh": "你们有免费无线网吗？"
+    },
+    {
+      "es": "la contraseña",
+      "zh": "密码",
+      "en": "password",
+      "pos": "n",
+      "ex": "¿Cuál es la contraseña del wifi?",
+      "ex_zh": "无线网的密码是什么？"
+    },
+    {
+      "es": "el internet",
+      "zh": "互联网，网络",
+      "en": "internet",
+      "pos": "n",
+      "ex": "El internet está lento hoy.",
+      "ex_zh": "今天网速很慢。"
+    },
+    {
+      "es": "el mensaje",
+      "zh": "消息，短信",
+      "en": "message",
+      "pos": "n",
+      "ex": "Te mandé un mensaje anoche.",
+      "ex_zh": "我昨晚给你发了消息。"
+    },
+    {
+      "es": "textear",
+      "zh": "发短信（来自 text）",
+      "en": "to text",
+      "pos": "v",
+      "pr": true,
+      "ex": "Textéame cuando llegues.",
+      "ex_zh": "你到了给我发短信。"
+    },
+    {
+      "es": "llamar",
+      "zh": "打电话；叫",
+      "en": "to call",
+      "pos": "v",
+      "ex": "Te llamo más tarde.",
+      "ex_zh": "我晚点打给你。"
+    },
+    {
+      "es": "la llamada",
+      "zh": "电话，通话",
+      "en": "phone call",
+      "pos": "n",
+      "ex": "Tengo una llamada perdida.",
+      "ex_zh": "我有一个未接来电。"
+    },
+    {
+      "es": "la pantalla",
+      "zh": "屏幕",
+      "en": "screen",
+      "pos": "n",
+      "ex": "Se me rompió la pantalla.",
+      "ex_zh": "我的屏幕碎了。"
+    },
+    {
+      "es": "la aplicación",
+      "zh": "应用程序，App",
+      "en": "app",
+      "pos": "n",
+      "ex": "Pedí la comida por la aplicación.",
+      "ex_zh": "我用App点了餐。"
+    },
+    {
+      "es": "la foto",
+      "zh": "照片",
+      "en": "photo",
+      "pos": "n",
+      "ex": "¿Nos tomas una foto?",
+      "ex_zh": "你能给我们拍张照吗？"
+    },
+    {
+      "es": "bajar",
+      "zh": "下载；下来，下降",
+      "en": "to download; to go down",
+      "pos": "v",
+      "ex": "Voy a bajar el mapa al celular.",
+      "ex_zh": "我要把地图下载到手机上。"
+    },
+    {
+      "es": "subir",
+      "zh": "上传；上去，上升",
+      "en": "to upload; to go up",
+      "pos": "v",
+      "ex": "Subí las fotos a Instagram.",
+      "ex_zh": "我把照片传到了Instagram上。"
+    },
+    {
+      "es": "enviar",
+      "zh": "发送，寄",
+      "en": "to send",
+      "pos": "v",
+      "ex": "Envíame la dirección, por favor.",
+      "ex_zh": "请把地址发给我。"
+    },
+    {
+      "es": "el correo electrónico",
+      "zh": "电子邮件",
+      "en": "email",
+      "pos": "n",
+      "ex": "¿Cuál es tu correo electrónico?",
+      "ex_zh": "你的电子邮箱是什么？"
+    },
+    {
+      "es": "la computadora",
+      "zh": "电脑",
+      "en": "computer",
+      "pos": "n",
+      "ex": "Trabajo todo el día en la computadora.",
+      "ex_zh": "我整天在电脑前工作。"
+    },
+    {
+      "es": "el enchufe",
+      "zh": "插座；插头",
+      "en": "outlet, plug",
+      "pos": "n",
+      "ex": "¿Dónde hay un enchufe?",
+      "ex_zh": "哪里有插座？"
+    },
+    {
+      "es": "prender",
+      "zh": "打开（电器、灯）",
+      "en": "to turn on",
+      "pos": "v",
+      "ex": "Prende el aire, por favor.",
+      "ex_zh": "请把空调打开。"
+    },
+    {
+      "es": "apagar",
+      "zh": "关掉（电器、灯）",
+      "en": "to turn off",
+      "pos": "v",
+      "ex": "Apaga la luz antes de salir.",
+      "ex_zh": "出门前把灯关掉。"
+    },
+    {
+      "es": "conectarse",
+      "zh": "连接，上网",
+      "en": "to connect, to get online",
+      "pos": "v",
+      "ex": "No puedo conectarme al wifi.",
+      "ex_zh": "我连不上无线网。"
+    },
+    {
+      "es": "funcionar",
+      "zh": "运转，起作用",
+      "en": "to work, to function",
+      "pos": "v",
+      "ex": "El ascensor no funciona.",
+      "ex_zh": "电梯坏了。"
+    },
+    {
+      "es": "dañado",
+      "zh": "坏了的",
+      "en": "broken, out of order",
+      "pos": "adj",
+      "ex": "El cajero automático está dañado.",
+      "ex_zh": "自动取款机坏了。"
+    },
+    {
+      "es": "la cuenta",
+      "zh": "账户；账单",
+      "en": "account; bill",
+      "pos": "n",
+      "ex": "Tengo una cuenta en ese banco.",
+      "ex_zh": "我在那家银行有账户。"
+    },
+    {
+      "es": "el enlace",
+      "zh": "链接",
+      "en": "link",
+      "pos": "n",
+      "ex": "Mándame el enlace del hotel.",
+      "ex_zh": "把酒店的链接发给我。"
+    },
+    {
+      "es": "buscar",
+      "zh": "搜索，找",
+      "en": "to search, to look for",
+      "pos": "v",
+      "ex": "Busca el restaurante en el mapa.",
+      "ex_zh": "在地图上搜一下那家餐厅。"
+    },
+    {
+      "es": "las redes sociales",
+      "zh": "社交网络",
+      "en": "social media",
+      "pos": "n",
+      "ex": "Lo vi en las redes sociales.",
+      "ex_zh": "我在社交网络上看到的。"
+    },
+    {
+      "es": "los audífonos",
+      "zh": "耳机",
+      "en": "headphones",
+      "pos": "n",
+      "ex": "Se me quedaron los audífonos en casa.",
+      "ex_zh": "我把耳机落在家里了。"
+    },
+    {
+      "es": "el número",
+      "zh": "号码；数字",
+      "en": "number",
+      "pos": "n",
+      "ex": "¿Me das tu número de teléfono?",
+      "ex_zh": "能给我你的电话号码吗？"
+    },
+    {
+      "es": "guardar",
+      "zh": "保存；收起来",
+      "en": "to save; to put away",
+      "pos": "v",
+      "ex": "Guarda mi número en tu celular.",
+      "ex_zh": "把我的号码存在你手机里。"
+    },
+    {
+      "es": "borrar",
+      "zh": "删除；擦掉",
+      "en": "to delete, to erase",
+      "pos": "v",
+      "ex": "Borré la foto sin querer.",
+      "ex_zh": "我不小心把照片删了。"
+    },
+    {
+      "es": "el trabajo",
+      "zh": "工作",
+      "en": "work, job",
+      "pos": "n",
+      "ex": "Salgo del trabajo a las cinco.",
+      "ex_zh": "我五点下班。"
+    },
+    {
+      "es": "trabajar",
+      "zh": "工作",
+      "en": "to work",
+      "pos": "v",
+      "ex": "Trabajo en un hotel de Condado.",
+      "ex_zh": "我在孔达多的一家酒店工作。"
+    },
+    {
+      "es": "la oficina",
+      "zh": "办公室",
+      "en": "office",
+      "pos": "n",
+      "ex": "La oficina cierra a las cuatro.",
+      "ex_zh": "办公室四点关门。"
+    },
+    {
+      "es": "el jefe",
+      "zh": "老板，上司",
+      "en": "boss",
+      "pos": "n",
+      "ex": "Mi jefe es buena gente.",
+      "ex_zh": "我老板人很好。"
+    },
+    {
+      "es": "el empleado",
+      "zh": "员工，职员",
+      "en": "employee",
+      "pos": "n",
+      "ex": "El empleado me ayudó mucho.",
+      "ex_zh": "那位员工帮了我很多。"
+    },
+    {
+      "es": "el compañero",
+      "zh": "同事；同伴",
+      "en": "coworker; companion",
+      "pos": "n",
+      "ex": "Almuerzo con mis compañeros de trabajo.",
+      "ex_zh": "我和同事们一起吃午饭。"
+    },
+    {
+      "es": "la reunión",
+      "zh": "会议",
+      "en": "meeting",
+      "pos": "n",
+      "ex": "Tengo una reunión a las diez.",
+      "ex_zh": "我十点有个会。"
+    },
+    {
+      "es": "el horario",
+      "zh": "时间表；营业时间",
+      "en": "schedule, opening hours",
+      "pos": "n",
+      "ex": "¿Cuál es el horario de la tienda?",
+      "ex_zh": "这家店的营业时间是什么？"
+    },
+    {
+      "es": "el sueldo",
+      "zh": "工资",
+      "en": "salary",
+      "pos": "n",
+      "ex": "El sueldo no es muy alto.",
+      "ex_zh": "工资不太高。"
+    },
+    {
+      "es": "el negocio",
+      "zh": "生意；店铺",
+      "en": "business",
+      "pos": "n",
+      "ex": "Mi tío tiene un negocio en Ponce.",
+      "ex_zh": "我叔叔在庞塞有个生意。"
+    },
+    {
+      "es": "la empresa",
+      "zh": "公司，企业",
+      "en": "company",
+      "pos": "n",
+      "ex": "Trabaja para una empresa grande.",
+      "ex_zh": "他在一家大公司工作。"
+    },
+    {
+      "es": "el cliente",
+      "zh": "顾客，客户",
+      "en": "customer, client",
+      "pos": "n",
+      "ex": "Hay muchos clientes esperando.",
+      "ex_zh": "有很多顾客在等。"
+    },
+    {
+      "es": "el dueño",
+      "zh": "老板，店主，主人",
+      "en": "owner",
+      "pos": "n",
+      "ex": "El dueño del restaurante cocina él mismo.",
+      "ex_zh": "餐厅老板亲自下厨。"
+    },
+    {
+      "es": "ocupado",
+      "zh": "忙的；被占用的",
+      "en": "busy; occupied",
+      "pos": "adj",
+      "ex": "Ahora estoy ocupado, te llamo luego.",
+      "ex_zh": "我现在忙，过会儿打给你。"
+    },
+    {
+      "es": "la cita",
+      "zh": "预约；约会",
+      "en": "appointment; date",
+      "pos": "n",
+      "ex": "Tengo una cita con el médico.",
+      "ex_zh": "我约了医生。"
+    },
+    {
+      "es": "el turno",
+      "zh": "班次；（排队的）号",
+      "en": "shift; turn",
+      "pos": "n",
+      "ex": "Trabajo el turno de la noche.",
+      "ex_zh": "我上夜班。"
+    }
+  ]
+}

@@ -1,0 +1,409 @@
+{
+  "id": "viaje-aeropuerto",
+  "title_zh": "机场与航班",
+  "icon": "✈️",
+  "words": [
+    {
+      "es": "el aeropuerto",
+      "zh": "机场",
+      "en": "airport",
+      "pos": "n",
+      "ex": "¿Cómo llego al aeropuerto?",
+      "ex_zh": "我怎么去机场？"
+    },
+    {
+      "es": "el vuelo",
+      "zh": "航班",
+      "en": "flight",
+      "pos": "n",
+      "ex": "Mi vuelo sale a las ocho.",
+      "ex_zh": "我的航班八点起飞。"
+    },
+    {
+      "es": "la maleta",
+      "zh": "行李箱",
+      "en": "suitcase",
+      "pos": "n",
+      "ex": "Mi maleta no llegó.",
+      "ex_zh": "我的行李箱没到。"
+    },
+    {
+      "es": "el pasaporte",
+      "zh": "护照",
+      "en": "passport",
+      "pos": "n",
+      "ex": "Aquí tiene mi pasaporte.",
+      "ex_zh": "这是我的护照。"
+    },
+    {
+      "es": "el equipaje",
+      "zh": "行李",
+      "en": "luggage",
+      "pos": "n",
+      "ex": "¿Dónde recojo el equipaje?",
+      "ex_zh": "我在哪里取行李？"
+    },
+    {
+      "es": "el pasaje",
+      "zh": "机票（波多黎各常用，= el boleto）",
+      "en": "plane ticket",
+      "pos": "n",
+      "pr": true,
+      "ex": "Compré el pasaje por internet.",
+      "ex_zh": "我在网上买了机票。"
+    },
+    {
+      "es": "la puerta",
+      "zh": "登机口；门",
+      "en": "gate, door",
+      "pos": "n",
+      "ex": "El vuelo sale por la puerta cinco.",
+      "ex_zh": "航班从五号登机口出发。"
+    },
+    {
+      "es": "la salida",
+      "zh": "出发；出口",
+      "en": "departure, exit",
+      "pos": "n",
+      "ex": "La salida está al fondo.",
+      "ex_zh": "出口在最里面。"
+    },
+    {
+      "es": "la llegada",
+      "zh": "到达",
+      "en": "arrival",
+      "pos": "n",
+      "ex": "La llegada es a las tres.",
+      "ex_zh": "到达时间是三点。"
+    },
+    {
+      "es": "abordar",
+      "zh": "登机",
+      "en": "to board",
+      "pos": "v",
+      "ex": "Ya podemos abordar el avión.",
+      "ex_zh": "我们可以登机了。"
+    },
+    {
+      "es": "el pase de abordar",
+      "zh": "登机牌",
+      "en": "boarding pass",
+      "pos": "n",
+      "ex": "Necesito imprimir el pase de abordar.",
+      "ex_zh": "我需要打印登机牌。"
+    },
+    {
+      "es": "el asiento",
+      "zh": "座位",
+      "en": "seat",
+      "pos": "n",
+      "ex": "Mi asiento es el doce A.",
+      "ex_zh": "我的座位是12A。"
+    },
+    {
+      "es": "la ventanilla",
+      "zh": "靠窗座位；小窗",
+      "en": "window seat, window",
+      "pos": "n",
+      "ex": "Prefiero un asiento de ventanilla.",
+      "ex_zh": "我更想要靠窗的座位。"
+    },
+    {
+      "es": "el pasillo",
+      "zh": "过道；靠过道座位",
+      "en": "aisle",
+      "pos": "n",
+      "ex": "¿Quiere ventanilla o pasillo?",
+      "ex_zh": "您要靠窗还是靠过道？"
+    },
+    {
+      "es": "chequear",
+      "zh": "托运；检查（来自英语 check）",
+      "en": "to check (bags), to check",
+      "pos": "v",
+      "pr": true,
+      "ex": "Voy a chequear una maleta.",
+      "ex_zh": "我要托运一个箱子。"
+    },
+    {
+      "es": "el retraso",
+      "zh": "延误",
+      "en": "delay",
+      "pos": "n",
+      "ex": "El vuelo tiene una hora de retraso.",
+      "ex_zh": "航班延误一小时。"
+    },
+    {
+      "es": "atrasado",
+      "zh": "晚点的",
+      "en": "delayed, late",
+      "pos": "adj",
+      "ex": "El avión está atrasado.",
+      "ex_zh": "飞机晚点了。"
+    },
+    {
+      "es": "cancelar",
+      "zh": "取消",
+      "en": "to cancel",
+      "pos": "v",
+      "ex": "Cancelaron el vuelo por la tormenta.",
+      "ex_zh": "因为暴风雨航班取消了。"
+    },
+    {
+      "es": "la seguridad",
+      "zh": "安检；安全",
+      "en": "security",
+      "pos": "n",
+      "ex": "Hay mucha fila en seguridad.",
+      "ex_zh": "安检那里排了很长的队。"
+    },
+    {
+      "es": "la aduana",
+      "zh": "海关",
+      "en": "customs",
+      "pos": "n",
+      "ex": "Tenemos que pasar por la aduana.",
+      "ex_zh": "我们得过海关。"
+    },
+    {
+      "es": "el equipaje de mano",
+      "zh": "手提行李",
+      "en": "carry-on luggage",
+      "pos": "n",
+      "ex": "Solo llevo equipaje de mano.",
+      "ex_zh": "我只带手提行李。"
+    },
+    {
+      "es": "el reclamo de equipaje",
+      "zh": "行李提取处",
+      "en": "baggage claim",
+      "pos": "n",
+      "ex": "El reclamo de equipaje está abajo.",
+      "ex_zh": "行李提取处在楼下。"
+    },
+    {
+      "es": "la aerolínea",
+      "zh": "航空公司",
+      "en": "airline",
+      "pos": "n",
+      "ex": "¿Con qué aerolínea viajas?",
+      "ex_zh": "你坐哪家航空公司？"
+    },
+    {
+      "es": "el avión",
+      "zh": "飞机",
+      "en": "airplane",
+      "pos": "n",
+      "ex": "El avión ya aterrizó.",
+      "ex_zh": "飞机已经降落了。"
+    },
+    {
+      "es": "despegar",
+      "zh": "起飞",
+      "en": "to take off",
+      "pos": "v",
+      "ex": "El avión despega en diez minutos.",
+      "ex_zh": "飞机十分钟后起飞。"
+    },
+    {
+      "es": "aterrizar",
+      "zh": "降落",
+      "en": "to land",
+      "pos": "v",
+      "ex": "Aterrizamos en San Juan a las dos.",
+      "ex_zh": "我们两点在圣胡安降落。"
+    },
+    {
+      "es": "la escala",
+      "zh": "中转，经停",
+      "en": "layover, stopover",
+      "pos": "n",
+      "ex": "Hago escala en Miami.",
+      "ex_zh": "我在迈阿密中转。"
+    },
+    {
+      "es": "el destino",
+      "zh": "目的地",
+      "en": "destination",
+      "pos": "n",
+      "ex": "¿Cuál es su destino final?",
+      "ex_zh": "您的最终目的地是哪里？"
+    },
+    {
+      "es": "la fila",
+      "zh": "队伍；排",
+      "en": "line, row",
+      "pos": "n",
+      "ex": "Hay que hacer fila aquí.",
+      "ex_zh": "要在这里排队。"
+    },
+    {
+      "es": "el mostrador",
+      "zh": "柜台",
+      "en": "counter",
+      "pos": "n",
+      "ex": "Pregunte en el mostrador.",
+      "ex_zh": "请到柜台问。"
+    },
+    {
+      "es": "el cinturón",
+      "zh": "安全带；腰带",
+      "en": "seat belt, belt",
+      "pos": "n",
+      "ex": "Póngase el cinturón, por favor.",
+      "ex_zh": "请系好安全带。"
+    },
+    {
+      "es": "abrocharse",
+      "zh": "系上，扣上",
+      "en": "to fasten",
+      "pos": "v",
+      "ex": "Favor de abrocharse el cinturón.",
+      "ex_zh": "请系好安全带。"
+    },
+    {
+      "es": "el pasajero",
+      "zh": "乘客",
+      "en": "passenger",
+      "pos": "n",
+      "ex": "Los pasajeros ya están abordando.",
+      "ex_zh": "乘客们已经在登机了。"
+    },
+    {
+      "es": "el asistente de vuelo",
+      "zh": "空乘人员",
+      "en": "flight attendant",
+      "pos": "n",
+      "ex": "El asistente de vuelo trae agua.",
+      "ex_zh": "空乘送水来了。"
+    },
+    {
+      "es": "la terminal",
+      "zh": "航站楼",
+      "en": "terminal",
+      "pos": "n",
+      "ex": "¿En qué terminal está la aerolínea?",
+      "ex_zh": "这家航空公司在哪个航站楼？"
+    },
+    {
+      "es": "viajar",
+      "zh": "旅行",
+      "en": "to travel",
+      "pos": "v",
+      "ex": "Me encanta viajar al Caribe.",
+      "ex_zh": "我很喜欢去加勒比旅行。"
+    },
+    {
+      "es": "el viaje",
+      "zh": "旅程，旅行",
+      "en": "trip",
+      "pos": "n",
+      "ex": "¿Cómo estuvo el viaje?",
+      "ex_zh": "旅途怎么样？"
+    },
+    {
+      "es": "ida y vuelta",
+      "zh": "往返",
+      "en": "round trip",
+      "pos": "phrase",
+      "ex": "Quiero un pasaje de ida y vuelta.",
+      "ex_zh": "我要一张往返机票。"
+    },
+    {
+      "es": "perder",
+      "zh": "错过；丢失",
+      "en": "to miss, to lose",
+      "pos": "v",
+      "ex": "No quiero perder el vuelo.",
+      "ex_zh": "我不想错过航班。"
+    },
+    {
+      "es": "a tiempo",
+      "zh": "准时",
+      "en": "on time",
+      "pos": "adv",
+      "ex": "El vuelo llega a tiempo.",
+      "ex_zh": "航班准时到达。"
+    },
+    {
+      "es": "la identificación",
+      "zh": "身份证件",
+      "en": "ID",
+      "pos": "n",
+      "ex": "Necesito ver una identificación.",
+      "ex_zh": "我需要看一下证件。"
+    },
+    {
+      "es": "declarar",
+      "zh": "申报",
+      "en": "to declare",
+      "pos": "v",
+      "ex": "¿Tiene algo que declarar?",
+      "ex_zh": "您有东西要申报吗？"
+    },
+    {
+      "es": "pesar",
+      "zh": "称重；重",
+      "en": "to weigh",
+      "pos": "v",
+      "ex": "La maleta pesa demasiado.",
+      "ex_zh": "这个箱子太重了。"
+    },
+    {
+      "es": "la mochila",
+      "zh": "背包",
+      "en": "backpack",
+      "pos": "n",
+      "ex": "Llevo la computadora en la mochila.",
+      "ex_zh": "我把电脑放在背包里。"
+    },
+    {
+      "es": "volar",
+      "zh": "飞；坐飞机",
+      "en": "to fly",
+      "pos": "v",
+      "ex": "Volamos directo a San Juan.",
+      "ex_zh": "我们直飞圣胡安。"
+    },
+    {
+      "es": "llegar",
+      "zh": "到达",
+      "en": "to arrive",
+      "pos": "v",
+      "ex": "¿A qué hora llegamos?",
+      "ex_zh": "我们几点到？"
+    },
+    {
+      "es": "salir",
+      "zh": "出发；离开",
+      "en": "to leave, to depart",
+      "pos": "v",
+      "ex": "Salimos mañana temprano.",
+      "ex_zh": "我们明天一早出发。"
+    },
+    {
+      "es": "el turista",
+      "zh": "游客",
+      "en": "tourist",
+      "pos": "n",
+      "ex": "Hay muchos turistas en diciembre.",
+      "ex_zh": "十二月游客很多。"
+    },
+    {
+      "es": "las vacaciones",
+      "zh": "假期",
+      "en": "vacation",
+      "pos": "n",
+      "ex": "Estoy aquí de vacaciones.",
+      "ex_zh": "我是来这儿度假的。"
+    },
+    {
+      "es": "la conexión",
+      "zh": "转机航班；连接",
+      "en": "connection",
+      "pos": "n",
+      "ex": "Perdí mi conexión a Nueva York.",
+      "ex_zh": "我错过了去纽约的转机航班。"
+    }
+  ]
+}

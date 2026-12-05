@@ -1,0 +1,567 @@
+{
+  "id": "viaje-01-aeropuerto",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "La maleta que no llega",
+  "title_zh": "迟迟不到的行李箱",
+  "intro_zh": "林刚落地圣胡安机场，所有人都拿到行李了，只有他的红色大箱子不见踪影……",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Buenas tardes. Perdón, ¿dónde está el reclamo de equipaje?",
+      "zh": "下午好。请问，行李提取处在哪里？",
+      "note": "reclamo de equipaje 是“行李提取处”，机场指示牌上也常见英文 Baggage Claim。问地点用 ¿dónde está…?"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Buenas. Está abajo, al lado de la salida.",
+      "zh": "你好。在楼下，出口旁边。",
+      "note": "波多黎各人打招呼常常只说 Buenas，上午下午晚上都能用。al lado de = 在…旁边。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Gracias. Mi vuelo es el de Nueva York.",
+      "zh": "谢谢。我的航班是从纽约来的那一班。",
+      "note": "el de Nueva York 省略了 vuelo，意思是“纽约的那一班”。飞波多黎各的航班很多从纽约、迈阿密出发。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Entonces tus maletas salen por la correa número tres.",
+      "zh": "那你的行李从三号转盘出来。",
+      "note": "salen 是 salir（出来）的现在时。la correa 本义是“带子”，这里指行李传送带。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Espero y espero, pero mi maleta no llega.",
+      "zh": "我等啊等，可是我的箱子就是不来。",
+      "note": "重复动词 espero y espero 表示“等了又等”。llega 来自 llegar（到达）。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "¡Ay, bendito! ¿De qué color es?",
+      "zh": "哎呀，真可怜！是什么颜色的？",
+      "note": "¡Ay, bendito! 是最典型的波多黎各感叹语，表示同情、心疼，类似“哎呀，可怜见的”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Es roja y grande. Tiene toda mi ropa y mi traje de baño.",
+      "zh": "红色的，很大。里面有我所有的衣服和我的泳衣。",
+      "note": "roja 用阴性，因为 la maleta 是阴性名词。traje de baño 是“泳衣”，字面意思是“洗澡的套装”。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Déjame ver el sistema... Tu maleta todavía está en Nueva York.",
+      "zh": "让我看看系统……你的箱子还在纽约。",
+      "note": "déjame ver = “让我看看”，是 dejar 的命令式加 me。todavía = 还、仍然。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿En serio? ¿Y cuándo llega?",
+      "zh": "真的假的？那什么时候到？",
+      "note": "¿En serio? 表示惊讶，相当于“真的吗？”。西班牙语常用现在时表示很近的将来：¿cuándo llega?"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Llega mañana por la mañana. La llevamos a tu hotel, gratis.",
+      "zh": "明天上午到。我们免费送到你的酒店。",
+      "note": "第一个 mañana 是“明天”，por la mañana 是“在上午”。la llevamos 里的 la 指代 la maleta。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Bueno. ¿Qué necesito hacer ahora?",
+      "zh": "好吧。我现在需要做什么？",
+      "note": "necesito + 动词原形 = “我需要做…”。bueno 放在句首表示“好吧、那行”。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Llena este papel con tu nombre, tu teléfono y la dirección del hotel.",
+      "zh": "把这张表填上你的名字、电话和酒店地址。",
+      "note": "llena 是 llenar（填写）对 tú 的命令式。del = de + el。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Listo. Pero hoy no tengo ropa para la playa.",
+      "zh": "好了。可是我今天没有去海滩穿的衣服。",
+      "note": "listo 在这里是“弄好了、搞定”。para la playa 表示用途：“去海滩用的”。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Tranquilo, aquí en Puerto Rico venden trajes de baño en todas partes. ¡Bienvenido a la isla!",
+      "zh": "别担心，在波多黎各到处都卖泳衣。欢迎来到岛上！",
+      "note": "tranquilo 对男性说，意思是“别急、放心”。venden 没有主语，表示“人们卖/有卖的”。当地人常把波多黎各叫作 la isla。"
+    }
+  ],
+  "phrases": {
+    "reclamo de equipaje": "行李提取处",
+    "al lado de": "在…旁边",
+    "ay, bendito": "哎呀，真可怜（波多黎各常用感叹）",
+    "traje de baño": "泳衣",
+    "déjame ver": "让我看看",
+    "en serio": "真的吗；说真的",
+    "por la mañana": "在上午",
+    "en todas partes": "到处"
+  },
+  "gloss": {
+    "buenas": [
+      "bueno",
+      "(buenas tardes/noches) 下午好/晚上好；你好",
+      "good (afternoon/evening), hi"
+    ],
+    "tardes": [
+      "la tarde",
+      "(buenas tardes) 下午好",
+      "afternoon(s)"
+    ],
+    "perdón": [
+      "perdón",
+      "对不起；请问",
+      "excuse me, sorry"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "reclamo": [
+      "el reclamo",
+      "(reclamo de equipaje) 行李提取",
+      "(baggage) claim"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "equipaje": [
+      "el equipaje",
+      "行李",
+      "luggage"
+    ],
+    "abajo": [
+      "abajo",
+      "在楼下；在下面",
+      "downstairs, below"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "lado": [
+      "el lado",
+      "边；(al lado de) 在…旁边",
+      "side"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "salida": [
+      "la salida",
+      "出口",
+      "exit"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "vuelo": [
+      "el vuelo",
+      "航班",
+      "flight"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "nueva": [
+      "Nueva York",
+      "纽约（Nueva = 新）",
+      "New (York)"
+    ],
+    "york": [
+      "Nueva York",
+      "纽约",
+      "(New) York"
+    ],
+    "entonces": [
+      "entonces",
+      "那么；那样的话",
+      "then, so"
+    ],
+    "tus": [
+      "tu",
+      "你的（复数）",
+      "your"
+    ],
+    "maletas": [
+      "la maleta",
+      "行李箱（复数）",
+      "suitcases"
+    ],
+    "salen": [
+      "salir",
+      "出来（现在时，它们）",
+      "they come out"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "correa": [
+      "la correa",
+      "（行李）传送带；带子",
+      "belt, carousel"
+    ],
+    "número": [
+      "el número",
+      "号码；…号",
+      "number"
+    ],
+    "tres": [
+      "tres",
+      "三",
+      "three"
+    ],
+    "espero": [
+      "esperar",
+      "等（现在时，我）",
+      "I wait"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "maleta": [
+      "la maleta",
+      "行李箱",
+      "suitcase"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "llega": [
+      "llegar",
+      "到达（现在时，它）",
+      "arrives"
+    ],
+    "ay": [
+      "ay",
+      "哎呀（感叹）",
+      "oh"
+    ],
+    "bendito": [
+      "bendito",
+      "(¡Ay, bendito!) 哎呀，真可怜",
+      "(oh dear!) blessed"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "color": [
+      "el color",
+      "颜色",
+      "color"
+    ],
+    "roja": [
+      "rojo",
+      "红色的（阴性）",
+      "red"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）",
+      "has"
+    ],
+    "toda": [
+      "todo",
+      "全部的（阴性）",
+      "all"
+    ],
+    "ropa": [
+      "la ropa",
+      "衣服",
+      "clothes"
+    ],
+    "traje": [
+      "el traje",
+      "(traje de baño) 泳衣；套装",
+      "suit"
+    ],
+    "baño": [
+      "el baño",
+      "洗澡；(traje de baño) 泳衣",
+      "bath, (swimsuit)"
+    ],
+    "déjame": [
+      "dejar",
+      "让我（命令式，你 + me）",
+      "let me"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "sistema": [
+      "el sistema",
+      "系统",
+      "system"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "todavía": [
+      "todavía",
+      "还；仍然",
+      "still"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "serio": [
+      "serio",
+      "(en serio) 真的；认真的",
+      "(seriously) serious"
+    ],
+    "cuándo": [
+      "cuándo",
+      "什么时候",
+      "when"
+    ],
+    "mañana": [
+      "mañana / la mañana",
+      "明天；(por la mañana) 上午",
+      "tomorrow; morning"
+    ],
+    "llevamos": [
+      "llevar",
+      "送、带（现在时，我们）",
+      "we take, deliver"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "hotel": [
+      "el hotel",
+      "酒店",
+      "hotel"
+    ],
+    "gratis": [
+      "gratis",
+      "免费",
+      "free"
+    ],
+    "bueno": [
+      "bueno",
+      "好的；好吧（语气词）",
+      "good; well, OK"
+    ],
+    "necesito": [
+      "necesitar",
+      "需要（现在时，我）",
+      "I need"
+    ],
+    "hacer": [
+      "hacer",
+      "做",
+      "to do, make"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "llena": [
+      "llenar",
+      "填写（命令式，你）",
+      "fill out"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）",
+      "this"
+    ],
+    "papel": [
+      "el papel",
+      "纸；表格",
+      "paper, form"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "nombre": [
+      "el nombre",
+      "名字",
+      "name"
+    ],
+    "teléfono": [
+      "el teléfono",
+      "电话；手机",
+      "phone"
+    ],
+    "dirección": [
+      "la dirección",
+      "地址",
+      "address"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的",
+      "of the"
+    ],
+    "listo": [
+      "listo",
+      "好了；准备好了",
+      "ready, done"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "tengo": [
+      "tener",
+      "有；(tengo que) 必须（现在时，我）",
+      "I have"
+    ],
+    "para": [
+      "para",
+      "为了；给；去往",
+      "for, to"
+    ],
+    "playa": [
+      "la playa",
+      "海滩",
+      "beach"
+    ],
+    "tranquilo": [
+      "tranquilo",
+      "别急；放心",
+      "relax, calm"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto = 港口）",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（rico = 富饶的）",
+      "(Puerto) Rico"
+    ],
+    "venden": [
+      "vender",
+      "卖（现在时，他们）",
+      "they sell"
+    ],
+    "trajes": [
+      "el traje",
+      "(trajes de baño) 泳衣（复数）",
+      "suits"
+    ],
+    "todas": [
+      "todo",
+      "所有的（阴性复数）",
+      "all, every"
+    ],
+    "partes": [
+      "la parte",
+      "(en todas partes) 到处；部分",
+      "(everywhere) parts"
+    ],
+    "bienvenido": [
+      "bienvenido",
+      "欢迎（对男性）",
+      "welcome"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde está la maleta de Lin?",
+      "options": [
+        "En el hotel",
+        "En la playa",
+        "En Nueva York",
+        "En la correa número tres"
+      ],
+      "answer": 2,
+      "why": "工作人员查系统后说：Tu maleta todavía está en Nueva York（你的箱子还在纽约）。"
+    },
+    {
+      "q": "¿De qué color es la maleta?",
+      "options": [
+        "Roja",
+        "Azul",
+        "Negra",
+        "Verde"
+      ],
+      "answer": 0,
+      "why": "林说：Es roja y grande（红色的，很大）。"
+    },
+    {
+      "q": "¿Cuándo llega la maleta?",
+      "options": [
+        "Hoy por la noche",
+        "En una semana",
+        "Nunca",
+        "Mañana por la mañana"
+      ],
+      "answer": 3,
+      "why": "Llega mañana por la mañana，而且会免费送到酒店。"
+    }
+  ]
+}

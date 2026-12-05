@@ -1,0 +1,820 @@
+{
+  "id": "viaje-04-direcciones",
+  "topic": "viaje",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Perdido en el Viejo San Juan",
+  "title_zh": "在老圣胡安迷路了",
+  "intro_zh": "手机地图把林带进了一条死胡同。幸好遇到在这里土生土长的拉法先生，还学到了“风筝”的波多黎各说法。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Disculpe, señor, ¿me puede ayudar? Creo que estoy perdido.",
+      "zh": "打扰一下，先生，您能帮帮我吗？我好像迷路了。",
+      "note": "disculpe 是 disculpar 对 usted 的命令式，向陌生人搭话的礼貌说法。estar perdido = 迷路。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Claro que sí, joven. ¿A dónde quieres ir?",
+      "zh": "当然可以，小伙子。你想去哪儿？",
+      "note": "claro que sí = “当然”。joven 是对年轻人的常见称呼。老先生对林用 tú，林对他用 usted。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Quiero ir a El Morro, pero el mapa del celular me mandó a una calle sin salida.",
+      "zh": "我想去莫罗城堡，可是手机地图把我带到了一条死胡同。",
+      "note": "mandó 是 mandar（派、送）的简单过去时。calle sin salida = 死胡同。拉美把手机叫 celular。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Ese teléfono no conoce el Viejo San Juan. Yo nací aquí.",
+      "zh": "那个手机不了解老圣胡安。我可是在这儿出生的。",
+      "note": "nací 是 nacer（出生）的简单过去时第一人称。conocer 表示“熟悉、了解（某地、某人）”。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Mira, sigue derecho por la calle del Cristo, cuesta arriba, y al final dobla a la izquierda.",
+      "zh": "你看，沿着克里斯托街一直往上坡走，到头向左拐。",
+      "note": "sigue derecho = 一直往前走（seguir 的命令式）；dobla a la izquierda = 向左转。这两句是问路时最常听到的。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Está lejos? Ya caminé como media hora.",
+      "zh": "远吗？我已经走了半个小时左右了。",
+      "note": "caminé 是 caminar 的简单过去时。como + 数量 = “大约”。media hora = 半小时。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "No, está a diez minutos a pie. Pero ten cuidado con los adoquines.",
+      "zh": "不远，走路十分钟。不过要当心那些石砖。",
+      "note": "estar a + 时间/距离 表示“离…有多远”。ten cuidado 是 tener cuidado（小心）的命令式，ten 是不规则形式。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Los adoquines? ¿Esas piedras azules del piso?",
+      "zh": "石砖？就是地上那些蓝色的石头？",
+      "note": "老圣胡安的街道铺着泛蓝色的石砖 adoquines，是这座老城的标志。piso 在拉美是“地面、地板”。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Esas mismas. Cuando llueve se ponen resbalosas, y ayer llovió.",
+      "zh": "就是那些。一下雨就变得很滑，而昨天刚下过雨。",
+      "note": "ponerse + 形容词 = “变得…”。llueve 是现在时（表示规律），llovió 是简单过去时（昨天下了）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Ya me di cuenta. Esta mañana casi me caí frente a la catedral.",
+      "zh": "我已经发现了。今天早上我差点在大教堂前面摔倒。",
+      "note": "darse cuenta = 意识到、发现，me di 是 dar 的过去时。caerse = 摔倒，me caí 是过去时。casi = 差点。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Eso nos pasa a todos. Yo me caía mucho cuando era nene.",
+      "zh": "我们谁都摔过。我小时候经常摔。",
+      "note": "me caía 和 era 是过去未完成时，表示过去反复发生的事和过去的状态。nene 是波多黎各说“小孩”的词。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Y cómo sé que llegué?",
+      "zh": "那我怎么知道自己到了呢？",
+      "note": "sé 是 saber 的 yo 形式（有重音，区别于代词 se）。llegué 是 llegar 的过去时，拼写上 g 变 gu。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Vas a ver un campo verde bien grande y mucha gente volando chiringas.",
+      "zh": "你会看到一片很大的绿草地，还有很多人在放风筝。",
+      "note": "vas a ver = “你会看到”（ir a + 原形）。volando 是 volar 的副动词，“正在放（飞）”。莫罗城堡前的草地是放风筝的胜地。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Chiringas? No conozco esa palabra.",
+      "zh": "Chiringas？我不认识这个词。",
+      "note": "conozco 是 conocer 的 yo 形式，不规则（-zco）。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "Son cometas, pero aquí les decimos chiringas. Cómprate una y vuélala.",
+      "zh": "就是风筝，不过我们这儿叫 chiringas。你买一个去放吧。",
+      "note": "les decimos = “我们管它们叫…”。cómprate 和 vuélala 是命令式加代词，连写时要加重音符号。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Buena idea. Muchas gracias, usted me salvó el día.",
+      "zh": "好主意。太感谢了，您救了我这一天。",
+      "note": "salvar el día = “救了场、帮了大忙”。salvó 是简单过去时第三人称（usted）。"
+    },
+    {
+      "sp": "Don Rafa",
+      "es": "No hay de qué. Y lleva agua, que allá arriba no hay sombra.",
+      "zh": "不客气。还有，带上水，上面那儿可没有阴凉。",
+      "note": "no hay de qué 是比 de nada 更客气的“不用谢”。这里的 que 表示原因，相当于“因为”。"
+    }
+  ],
+  "phrases": {
+    "claro que sí": "当然可以",
+    "calle sin salida": "死胡同",
+    "sigue derecho": "一直往前走",
+    "cuesta arriba": "上坡",
+    "al final": "到尽头；最后",
+    "dobla a la izquierda": "向左转",
+    "media hora": "半小时",
+    "a pie": "步行",
+    "ten cuidado con": "当心…",
+    "me di cuenta": "我发现了、意识到了",
+    "frente a": "在…前面",
+    "no hay de qué": "不客气",
+    "vas a ver": "你会看到"
+  },
+  "gloss": {
+    "disculpe": [
+      "disculpar",
+      "打扰一下、对不起（命令式，您）",
+      "excuse me"
+    ],
+    "señor": [
+      "el señor",
+      "先生",
+      "sir, mister"
+    ],
+    "me": [
+      "me",
+      "我（宾语/自反代词）",
+      "me, myself"
+    ],
+    "puede": [
+      "poder",
+      "能（现在时，您/它）",
+      "can"
+    ],
+    "ayudar": [
+      "ayudar",
+      "帮助",
+      "to help"
+    ],
+    "creo": [
+      "creer",
+      "认为；相信（现在时，我）",
+      "I think, believe"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "estoy": [
+      "estar",
+      "在；处于（现在时，我）",
+      "I am"
+    ],
+    "perdido": [
+      "perdido",
+      "迷路的",
+      "lost"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "joven": [
+      "el joven",
+      "年轻人；小伙子",
+      "young man"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "quieres": [
+      "querer",
+      "想要（现在时，你）",
+      "you want"
+    ],
+    "ir": [
+      "ir",
+      "去",
+      "to go"
+    ],
+    "quiero": [
+      "querer",
+      "想要（现在时，我）",
+      "I want"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "morro": [
+      "El Morro",
+      "莫罗城堡（老圣胡安的古堡垒）",
+      "El Morro fortress"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "mapa": [
+      "el mapa",
+      "地图",
+      "map"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的",
+      "of the"
+    ],
+    "celular": [
+      "el celular",
+      "手机（拉美用法）",
+      "cell phone"
+    ],
+    "mandó": [
+      "mandar",
+      "派、送（过去时，它）",
+      "sent"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "calle": [
+      "la calle",
+      "街道",
+      "street"
+    ],
+    "sin": [
+      "sin",
+      "没有；不带",
+      "without"
+    ],
+    "salida": [
+      "la salida",
+      "出口",
+      "exit"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "teléfono": [
+      "el teléfono",
+      "电话；手机",
+      "phone"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "conoce": [
+      "conocer",
+      "了解、熟悉（现在时，它）",
+      "knows"
+    ],
+    "viejo": [
+      "Viejo San Juan",
+      "老（Viejo San Juan 老圣胡安）",
+      "Old (San Juan)"
+    ],
+    "san": [
+      "San Juan",
+      "圣（San Juan 圣胡安）",
+      "San (Juan), Saint"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "nací": [
+      "nacer",
+      "出生（过去时，我）",
+      "I was born"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "mira": [
+      "mirar",
+      "看；你看（命令式，你）",
+      "look"
+    ],
+    "sigue": [
+      "seguir",
+      "继续走（命令式，你）",
+      "keep going"
+    ],
+    "derecho": [
+      "derecho",
+      "笔直地；(seguir derecho) 直走",
+      "straight ahead"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "cristo": [
+      "la calle del Cristo",
+      "克里斯托街（老圣胡安的著名街道）",
+      "Calle del Cristo"
+    ],
+    "cuesta": [
+      "la cuesta",
+      "坡；(cuesta arriba) 上坡",
+      "slope, (uphill)"
+    ],
+    "arriba": [
+      "arriba",
+      "在上面；往上",
+      "up, above"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "final": [
+      "el final",
+      "尽头",
+      "end"
+    ],
+    "dobla": [
+      "doblar",
+      "转弯（命令式，你）",
+      "turn"
+    ],
+    "izquierda": [
+      "la izquierda",
+      "左边",
+      "left"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "lejos": [
+      "lejos",
+      "远",
+      "far"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在；(ya no) 不再",
+      "already, now"
+    ],
+    "caminé": [
+      "caminar",
+      "走路（过去时，我）",
+      "I walked"
+    ],
+    "como": [
+      "como",
+      "像；大约；(como si) 好像",
+      "like, about, as (if)"
+    ],
+    "media": [
+      "medio",
+      "半；(media hora) 半小时；(y media) …点半",
+      "half"
+    ],
+    "hora": [
+      "la hora",
+      "小时；钟点",
+      "hour, time"
+    ],
+    "diez": [
+      "diez",
+      "十",
+      "ten"
+    ],
+    "minutos": [
+      "el minuto",
+      "分钟（复数）",
+      "minutes"
+    ],
+    "pie": [
+      "el pie",
+      "脚；(a pie) 步行",
+      "foot, (on foot)"
+    ],
+    "ten": [
+      "tener",
+      "(ten cuidado) 要（小心）（命令式，你）",
+      "have, (be careful)"
+    ],
+    "cuidado": [
+      "el cuidado",
+      "小心；(ten cuidado) 当心",
+      "care, (be careful)"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "los": [
+      "los",
+      "定冠词（阳性复数）",
+      "the"
+    ],
+    "adoquines": [
+      "el adoquín",
+      "铺路石砖（老圣胡安的蓝色石砖）",
+      "cobblestones"
+    ],
+    "esas": [
+      "ese",
+      "那些（阴性）",
+      "those"
+    ],
+    "piedras": [
+      "la piedra",
+      "石头（复数）",
+      "stones"
+    ],
+    "azules": [
+      "azul",
+      "蓝色的（复数）",
+      "blue"
+    ],
+    "piso": [
+      "el piso",
+      "地面",
+      "ground"
+    ],
+    "mismas": [
+      "mismo",
+      "同样的；就是那些（阴性复数）",
+      "same, those very ones"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "llueve": [
+      "llover",
+      "下雨（现在时）",
+      "it rains"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "ponen": [
+      "ponerse",
+      "变得（现在时，它们）",
+      "they become"
+    ],
+    "resbalosas": [
+      "resbaloso",
+      "滑的（阴性复数）",
+      "slippery"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "llovió": [
+      "llover",
+      "下雨（过去时）",
+      "it rained"
+    ],
+    "di": [
+      "dar",
+      "(me di cuenta) 给（过去时，我）",
+      "I gave; (I realized)"
+    ],
+    "cuenta": [
+      "darse cuenta",
+      "(me di cuenta) 我意识到、发现了",
+      "(I) realized"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "mañana": [
+      "la mañana",
+      "早上；上午",
+      "morning"
+    ],
+    "casi": [
+      "casi",
+      "几乎；差点",
+      "almost"
+    ],
+    "caí": [
+      "caerse",
+      "摔倒（过去时，我）",
+      "I fell"
+    ],
+    "frente": [
+      "frente",
+      "(frente a) 在…前面",
+      "in front (of)"
+    ],
+    "catedral": [
+      "la catedral",
+      "大教堂",
+      "cathedral"
+    ],
+    "eso": [
+      "eso",
+      "那个；那件事（中性）",
+      "that"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾语）",
+      "us"
+    ],
+    "pasa": [
+      "pasar",
+      "发生（现在时，它）",
+      "happens"
+    ],
+    "todos": [
+      "todo",
+      "所有人；大家",
+      "everyone, all"
+    ],
+    "caía": [
+      "caerse",
+      "摔倒（未完成过去时，我）",
+      "I used to fall"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot"
+    ],
+    "era": [
+      "ser",
+      "是（未完成过去时，我）",
+      "I was"
+    ],
+    "nene": [
+      "el nene",
+      "小男孩；小孩（波多黎各常用）",
+      "little boy, kid"
+    ],
+    "cómo": [
+      "cómo",
+      "怎么；什么",
+      "how, what"
+    ],
+    "sé": [
+      "saber",
+      "知道（现在时，我）",
+      "I know"
+    ],
+    "llegué": [
+      "llegar",
+      "到达（过去时，我）",
+      "I arrived"
+    ],
+    "vas": [
+      "ir",
+      "去；(vas a) 将要（现在时，你）",
+      "you go, are going to"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "campo": [
+      "el campo",
+      "田野；草地",
+      "field"
+    ],
+    "verde": [
+      "verde",
+      "绿色的",
+      "green"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 非常",
+      "well, very"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "much, a lot of"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "volando": [
+      "volar",
+      "放飞（副动词）",
+      "flying"
+    ],
+    "chiringas": [
+      "la chiringa",
+      "风筝（波多黎各用法）",
+      "kites"
+    ],
+    "conozco": [
+      "conocer",
+      "认识（现在时，我）",
+      "I know"
+    ],
+    "esa": [
+      "ese",
+      "那个（阴性）",
+      "that"
+    ],
+    "palabra": [
+      "la palabra",
+      "词；单词",
+      "word"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，它们）；（价钱）一共",
+      "are"
+    ],
+    "cometas": [
+      "la cometa",
+      "风筝（复数）",
+      "kites"
+    ],
+    "les": [
+      "les",
+      "给它们/他们（间接宾语）",
+      "to them"
+    ],
+    "decimos": [
+      "decir",
+      "说；称作（现在时，我们）",
+      "we say, call"
+    ],
+    "cómprate": [
+      "comprarse",
+      "给自己买（命令式，你）",
+      "buy yourself"
+    ],
+    "vuélala": [
+      "volar",
+      "放飞它（命令式，你）",
+      "fly it"
+    ],
+    "buena": [
+      "bueno",
+      "好的（阴性）",
+      "good"
+    ],
+    "idea": [
+      "la idea",
+      "主意",
+      "idea"
+    ],
+    "muchas": [
+      "mucho",
+      "很多（阴性复数）",
+      "many"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "usted": [
+      "usted",
+      "您",
+      "you (formal)"
+    ],
+    "salvó": [
+      "salvar",
+      "救（过去时，您）",
+      "you saved"
+    ],
+    "día": [
+      "el día",
+      "天；日子",
+      "day"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "lleva": [
+      "llevar",
+      "带上（命令式，你）",
+      "bring, take"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "allá": [
+      "allá",
+      "那边；那儿",
+      "over there"
+    ],
+    "sombra": [
+      "la sombra",
+      "阴凉；树荫",
+      "shade"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué son peligrosos los adoquines?",
+      "options": [
+        "Porque son muy viejos",
+        "Porque son azules",
+        "Porque se ponen resbalosos cuando llueve",
+        "Porque no hay sombra"
+      ],
+      "answer": 2,
+      "why": "拉法先生说：Cuando llueve se ponen resbalosas（下雨时变得很滑）。"
+    },
+    {
+      "q": "¿Qué es una chiringa?",
+      "options": [
+        "Una cometa",
+        "Una piedra azul",
+        "Una calle sin salida",
+        "Una bebida fría"
+      ],
+      "answer": 0,
+      "why": "Son cometas, pero aquí les decimos chiringas —— chiringa 就是波多黎各说的风筝。"
+    },
+    {
+      "q": "¿Qué le recomienda don Rafa al final?",
+      "options": [
+        "Tomar un taxi",
+        "Llevar agua",
+        "Usar el mapa del celular",
+        "Volver al hotel"
+      ],
+      "answer": 1,
+      "why": "最后他说：lleva agua, que allá arriba no hay sombra（带上水，上面没有阴凉）。"
+    }
+  ]
+}

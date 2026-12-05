@@ -1,0 +1,410 @@
+{
+  "id": "cuerpo-salud",
+  "title_zh": "身体与健康",
+  "icon": "🩺",
+  "words": [
+    {
+      "es": "la cabeza",
+      "zh": "头",
+      "en": "head",
+      "pos": "n",
+      "ex": "Me duele la cabeza.",
+      "ex_zh": "我头疼。"
+    },
+    {
+      "es": "la barriga",
+      "zh": "肚子",
+      "en": "belly",
+      "pos": "n",
+      "ex": "Tengo dolor de barriga.",
+      "ex_zh": "我肚子疼。"
+    },
+    {
+      "es": "el estómago",
+      "zh": "胃",
+      "en": "stomach",
+      "pos": "n",
+      "ex": "Tengo el estómago revuelto.",
+      "ex_zh": "我的胃不舒服。"
+    },
+    {
+      "es": "la mano",
+      "zh": "手",
+      "en": "hand",
+      "pos": "n",
+      "ex": "Lávate las manos.",
+      "ex_zh": "去洗手。"
+    },
+    {
+      "es": "el pie",
+      "zh": "脚",
+      "en": "foot",
+      "pos": "n",
+      "ex": "Tengo los pies cansados.",
+      "ex_zh": "我的脚很累。"
+    },
+    {
+      "es": "la pierna",
+      "zh": "腿",
+      "en": "leg",
+      "pos": "n",
+      "ex": "Me duele la pierna derecha.",
+      "ex_zh": "我右腿疼。"
+    },
+    {
+      "es": "el brazo",
+      "zh": "手臂",
+      "en": "arm",
+      "pos": "n",
+      "ex": "Se rompió el brazo.",
+      "ex_zh": "他把胳膊摔断了。"
+    },
+    {
+      "es": "la espalda",
+      "zh": "背",
+      "en": "back",
+      "pos": "n",
+      "ex": "Tengo la espalda quemada.",
+      "ex_zh": "我的背晒伤了。"
+    },
+    {
+      "es": "el ojo",
+      "zh": "眼睛",
+      "en": "eye",
+      "pos": "n",
+      "ex": "Me entró arena en el ojo.",
+      "ex_zh": "沙子进我眼睛了。"
+    },
+    {
+      "es": "la boca",
+      "zh": "嘴",
+      "en": "mouth",
+      "pos": "n",
+      "ex": "Abre la boca, por favor.",
+      "ex_zh": "请张嘴。"
+    },
+    {
+      "es": "la muela",
+      "zh": "臼齿；牙",
+      "en": "molar, tooth",
+      "pos": "n",
+      "ex": "Tengo dolor de muela.",
+      "ex_zh": "我牙疼。"
+    },
+    {
+      "es": "la garganta",
+      "zh": "喉咙",
+      "en": "throat",
+      "pos": "n",
+      "ex": "Me duele la garganta.",
+      "ex_zh": "我喉咙疼。"
+    },
+    {
+      "es": "la nariz",
+      "zh": "鼻子",
+      "en": "nose",
+      "pos": "n",
+      "ex": "Tengo la nariz tapada.",
+      "ex_zh": "我鼻子堵了。"
+    },
+    {
+      "es": "el oído",
+      "zh": "耳朵（内耳）；听觉",
+      "en": "ear (inner)",
+      "pos": "n",
+      "ex": "Me entró agua en el oído.",
+      "ex_zh": "我耳朵进水了。"
+    },
+    {
+      "es": "la piel",
+      "zh": "皮肤",
+      "en": "skin",
+      "pos": "n",
+      "ex": "Tengo la piel muy sensible.",
+      "ex_zh": "我的皮肤很敏感。"
+    },
+    {
+      "es": "el cuello",
+      "zh": "脖子",
+      "en": "neck",
+      "pos": "n",
+      "ex": "Me duele el cuello.",
+      "ex_zh": "我脖子疼。"
+    },
+    {
+      "es": "la rodilla",
+      "zh": "膝盖",
+      "en": "knee",
+      "pos": "n",
+      "ex": "Me di un golpe en la rodilla.",
+      "ex_zh": "我撞到了膝盖。"
+    },
+    {
+      "es": "el tobillo",
+      "zh": "脚踝",
+      "en": "ankle",
+      "pos": "n",
+      "ex": "Me torcí el tobillo.",
+      "ex_zh": "我扭到了脚踝。"
+    },
+    {
+      "es": "el dedo",
+      "zh": "手指；脚趾",
+      "en": "finger, toe",
+      "pos": "n",
+      "ex": "Me corté el dedo.",
+      "ex_zh": "我割到了手指。"
+    },
+    {
+      "es": "el corazón",
+      "zh": "心脏；心",
+      "en": "heart",
+      "pos": "n",
+      "ex": "Mi abuela padece del corazón.",
+      "ex_zh": "我奶奶有心脏病。"
+    },
+    {
+      "es": "la sangre",
+      "zh": "血",
+      "en": "blood",
+      "pos": "n",
+      "ex": "Te está saliendo sangre.",
+      "ex_zh": "你在流血。"
+    },
+    {
+      "es": "el dolor",
+      "zh": "疼痛",
+      "en": "pain",
+      "pos": "n",
+      "ex": "¿Tiene algo para el dolor?",
+      "ex_zh": "您有止痛的东西吗？"
+    },
+    {
+      "es": "doler",
+      "zh": "疼",
+      "en": "to hurt",
+      "pos": "v",
+      "ex": "¿Dónde te duele?",
+      "ex_zh": "你哪里疼？"
+    },
+    {
+      "es": "enfermo",
+      "zh": "生病的",
+      "en": "sick",
+      "pos": "adj",
+      "ex": "Mi hijo está enfermo.",
+      "ex_zh": "我儿子生病了。"
+    },
+    {
+      "es": "la fiebre",
+      "zh": "发烧",
+      "en": "fever",
+      "pos": "n",
+      "ex": "La nena tiene fiebre.",
+      "ex_zh": "小女孩发烧了。"
+    },
+    {
+      "es": "la tos",
+      "zh": "咳嗽",
+      "en": "cough",
+      "pos": "n",
+      "ex": "Tengo mucha tos de noche.",
+      "ex_zh": "我晚上咳得厉害。"
+    },
+    {
+      "es": "el catarro",
+      "zh": "感冒",
+      "en": "cold",
+      "pos": "n",
+      "ex": "Cogí un catarro en el avión.",
+      "ex_zh": "我在飞机上感冒了。"
+    },
+    {
+      "es": "la monga",
+      "zh": "流感；重感冒（波多黎各用法）",
+      "en": "flu, bad cold",
+      "pos": "n",
+      "pr": true,
+      "ex": "Tengo una monga terrible.",
+      "ex_zh": "我得了很重的感冒。"
+    },
+    {
+      "es": "mareado",
+      "zh": "头晕的；晕（车、船）的",
+      "en": "dizzy, seasick",
+      "pos": "adj",
+      "ex": "Estoy mareado por el bote.",
+      "ex_zh": "我晕船了。"
+    },
+    {
+      "es": "vomitar",
+      "zh": "呕吐",
+      "en": "to vomit",
+      "pos": "v",
+      "ex": "Vomitó dos veces anoche.",
+      "ex_zh": "他昨晚吐了两次。"
+    },
+    {
+      "es": "la diarrea",
+      "zh": "腹泻",
+      "en": "diarrhea",
+      "pos": "n",
+      "ex": "Tengo diarrea desde ayer.",
+      "ex_zh": "我从昨天开始拉肚子。"
+    },
+    {
+      "es": "la alergia",
+      "zh": "过敏",
+      "en": "allergy",
+      "pos": "n",
+      "ex": "Tengo alergia a los mariscos.",
+      "ex_zh": "我对海鲜过敏。"
+    },
+    {
+      "es": "la quemadura",
+      "zh": "晒伤；烧伤",
+      "en": "burn, sunburn",
+      "pos": "n",
+      "ex": "Esta crema es para las quemaduras.",
+      "ex_zh": "这个药膏是治晒伤的。"
+    },
+    {
+      "es": "la picada",
+      "zh": "（蚊虫）叮咬（波多黎各常用）",
+      "en": "insect bite",
+      "pos": "n",
+      "pr": true,
+      "ex": "Tengo picadas de mosquito por todos lados.",
+      "ex_zh": "我浑身都是蚊子包。"
+    },
+    {
+      "es": "la herida",
+      "zh": "伤口",
+      "en": "wound",
+      "pos": "n",
+      "ex": "Hay que limpiar la herida.",
+      "ex_zh": "得把伤口清洗一下。"
+    },
+    {
+      "es": "hinchado",
+      "zh": "肿的",
+      "en": "swollen",
+      "pos": "adj",
+      "ex": "Tengo el tobillo hinchado.",
+      "ex_zh": "我的脚踝肿了。"
+    },
+    {
+      "es": "la pastilla",
+      "zh": "药片",
+      "en": "pill",
+      "pos": "n",
+      "ex": "Tómate una pastilla cada ocho horas.",
+      "ex_zh": "每八小时吃一片药。"
+    },
+    {
+      "es": "la medicina",
+      "zh": "药",
+      "en": "medicine",
+      "pos": "n",
+      "ex": "¿Ya te tomaste la medicina?",
+      "ex_zh": "你吃药了吗？"
+    },
+    {
+      "es": "la receta",
+      "zh": "处方；食谱",
+      "en": "prescription; recipe",
+      "pos": "n",
+      "ex": "Necesita receta para este antibiótico.",
+      "ex_zh": "这种抗生素需要处方。"
+    },
+    {
+      "es": "la curita",
+      "zh": "创可贴",
+      "en": "band-aid",
+      "pos": "n",
+      "ex": "¿Tienes una curita?",
+      "ex_zh": "你有创可贴吗？"
+    },
+    {
+      "es": "la crema",
+      "zh": "药膏；乳霜",
+      "en": "cream",
+      "pos": "n",
+      "ex": "Ponte esta crema dos veces al día.",
+      "ex_zh": "这个药膏每天涂两次。"
+    },
+    {
+      "es": "el repelente",
+      "zh": "驱蚊液",
+      "en": "insect repellent",
+      "pos": "n",
+      "ex": "Échate repelente antes de salir.",
+      "ex_zh": "出门前喷点驱蚊液。"
+    },
+    {
+      "es": "el médico",
+      "zh": "医生",
+      "en": "doctor",
+      "pos": "n",
+      "ex": "Tienes que ir al médico.",
+      "ex_zh": "你得去看医生。"
+    },
+    {
+      "es": "la enfermera",
+      "zh": "护士",
+      "en": "nurse",
+      "pos": "n",
+      "ex": "La enfermera me tomó la presión.",
+      "ex_zh": "护士给我量了血压。"
+    },
+    {
+      "es": "el hospital",
+      "zh": "医院",
+      "en": "hospital",
+      "pos": "n",
+      "ex": "El hospital más cercano está en Fajardo.",
+      "ex_zh": "最近的医院在法哈多。"
+    },
+    {
+      "es": "la cita",
+      "zh": "预约；约会",
+      "en": "appointment",
+      "pos": "n",
+      "ex": "Tengo cita con el dentista.",
+      "ex_zh": "我约了牙医。"
+    },
+    {
+      "es": "el plan médico",
+      "zh": "医疗保险（波多黎各用法）",
+      "en": "health insurance",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Aceptan mi plan médico?",
+      "ex_zh": "你们接受我的医保吗？"
+    },
+    {
+      "es": "descansar",
+      "zh": "休息",
+      "en": "to rest",
+      "pos": "v",
+      "ex": "Tienes que descansar y tomar agua.",
+      "ex_zh": "你得休息，多喝水。"
+    },
+    {
+      "es": "sentirse",
+      "zh": "感觉（身体、心情）",
+      "en": "to feel",
+      "pos": "v",
+      "ex": "No me siento bien.",
+      "ex_zh": "我觉得不舒服。"
+    },
+    {
+      "es": "cansado",
+      "zh": "累的",
+      "en": "tired",
+      "pos": "adj",
+      "ex": "Estoy cansado de tanto caminar.",
+      "ex_zh": "走了这么多路我累了。"
+    }
+  ]
+}

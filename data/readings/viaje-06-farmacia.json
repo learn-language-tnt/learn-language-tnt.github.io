@@ -1,0 +1,823 @@
+{
+  "id": "viaje-06-farmacia",
+  "topic": "viaje",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Rojo como un camarón",
+  "title_zh": "红得像只虾",
+  "intro_zh": "在海滩玩了一整天，林的后背晒伤了，腿上全是蚊子包。药剂师给他开了三样“救命”的东西。",
+  "sentences": [
+    {
+      "sp": "Farmacéutica",
+      "es": "Buenas tardes. ¿En qué te puedo ayudar?",
+      "zh": "下午好。有什么可以帮你的？",
+      "note": "¿En qué te puedo ayudar? 是店员的标准开场白。te 是“你”的宾语代词，放在变位动词前。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Buenas. Ayer pasé todo el día en la playa y me quemé la espalda.",
+      "zh": "你好。昨天我在海滩待了一整天，把后背晒伤了。",
+      "note": "pasar el día = 度过一天。quemarse = 晒伤/烧伤，身体部位前用定冠词：me quemé la espalda，不说 mi espalda。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "¡Ay, Dios mío, estás rojo como un camarón! ¿No te pusiste bloqueador?",
+      "zh": "哎呀我的天，你红得像只虾！你没涂防晒霜吗？",
+      "note": "rojo como un camarón 是形容晒伤的常用比喻。pusiste 是 poner 的过去时（不规则）。防晒霜也叫 protector solar。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Me puse por la mañana, pero después me metí al agua y se me olvidó ponerme más.",
+      "zh": "早上涂了，可是后来我下了水，就忘了再涂。",
+      "note": "meterse al agua = 下水。se me olvidó = “我忘了”，这种结构把忘记说成“事情自己从我这儿溜走了”，非常地道。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "Eso le pasa a mucha gente. El sol de aquí es bien fuerte, hasta cuando está nublado.",
+      "zh": "很多人都这样。这里的太阳特别毒，连阴天的时候也一样。",
+      "note": "hasta 在这里是“甚至、连”。nublado = 多云的、阴的。加勒比的紫外线很强，阴天也会晒伤。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Qué me recomienda? Anoche no pude dormir porque me dolía mucho.",
+      "zh": "您推荐什么？昨晚我疼得没睡着。",
+      "note": "pude 是 poder 的过去时：没能做成。me dolía 是 doler 的过去未完成时，描述持续的状态。anoche = 昨晚。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "Llévate este gel de sábila. Póntelo tres o cuatro veces al día y toma mucha agua.",
+      "zh": "拿这个芦荟胶吧。每天涂三四次，还要多喝水。",
+      "note": "llévate 和 póntelo 是命令式加代词：póntelo = pon + te + lo（给你自己涂上它）。veces 是 vez（次）的复数。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Sábila? ¿Qué es eso?",
+      "zh": "Sábila？那是什么？",
+      "note": "¿Qué es eso? = “那是什么？”，eso 是中性指示代词，指不知道名字的东西。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "En otros países le dicen áloe. Es una planta que refresca la piel.",
+      "zh": "在别的国家叫 áloe。是一种让皮肤清凉的植物。",
+      "note": "le dicen = “人们管它叫…”。sábila 是加勒比和墨西哥等地对芦荟的叫法。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Perfecto. Y también tengo las piernas llenas de picadas de mosquito.",
+      "zh": "太好了。还有，我腿上全是蚊子包。",
+      "note": "lleno de = 满是…。picada 是加勒比的说法，别的地方常说 picadura。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "¿Dónde te picaron tanto?",
+      "zh": "你在哪儿被叮了这么多？",
+      "note": "picaron 是 picar（叮、咬）的过去时第三人称复数，主语是没说出来的“蚊子们”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Anoche cené en una terraza cerca del agua y los mosquitos cenaron conmigo.",
+      "zh": "昨晚我在水边的露台吃晚饭，蚊子们也跟我一起吃了一顿。",
+      "note": "cené / cenaron 都是 cenar（吃晚饭）的过去时。conmigo = 和我一起（不说 con mí）。这里是在开玩笑：蚊子吃的是他。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "Esta crema te quita la picazón. Y no te rasques, que es peor.",
+      "zh": "这个药膏能止痒。还有别挠，越挠越糟。",
+      "note": "quitar = 去掉。picazón = 痒。no te rasques 是 rascarse 的否定命令式，c 变成 qu。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Es difícil no rascarse. ¿Tiene también repelente?",
+      "zh": "不挠太难了。您这儿也有驱蚊液吗？",
+      "note": "林对药剂师用 usted：¿Tiene…? 自反动词原形 rascarse 把 se 连在词尾。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "Sí, este es bueno. Échatelo al atardecer, que es cuando salen más mosquitos.",
+      "zh": "有，这个不错。傍晚的时候喷上，那是蚊子出来最多的时候。",
+      "note": "echarse 在这里是“往身上喷/抹”。échatelo = echa + te + lo。al atardecer = 傍晚时分。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Me llevo las tres cosas. ¿Cuánto es?",
+      "zh": "这三样我都要了。多少钱？",
+      "note": "买东西时说 me lo llevo / me llevo… 表示“我要了”。¿Cuánto es? 是问总价最简单的说法。"
+    },
+    {
+      "sp": "Farmacéutica",
+      "es": "Son veintiocho dólares con el IVU. ¿Efectivo o tarjeta?",
+      "zh": "含税一共二十八美元。现金还是刷卡？",
+      "note": "IVU 是波多黎各的销售税（Impuesto sobre Ventas y Uso），读作“伊务”，小票上都会看到。波多黎各使用美元。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Tarjeta. Gracias; mañana me quedo en la sombra.",
+      "zh": "刷卡。谢谢；明天我就待在阴凉里了。",
+      "note": "quedarse = 待在、留在。这里用现在时 me quedo 表示已经决定好的将来计划。"
+    }
+  ],
+  "phrases": {
+    "en qué te puedo ayudar": "有什么可以帮你的",
+    "todo el día": "一整天",
+    "dios mío": "我的天",
+    "rojo como un camarón": "红得像只虾（晒伤）",
+    "por la mañana": "在上午",
+    "se me olvidó": "我忘了",
+    "gel de sábila": "芦荟胶",
+    "veces al día": "一天…次",
+    "le dicen": "人们管它叫…",
+    "llenas de": "满是…",
+    "cerca del agua": "靠近水边",
+    "no te rasques": "别挠",
+    "al atardecer": "傍晚时",
+    "cuánto es": "多少钱",
+    "me llevo": "我要了（买下）"
+  },
+  "gloss": {
+    "buenas": [
+      "bueno",
+      "(buenas tardes/noches) 下午好/晚上好；你好",
+      "good (afternoon/evening), hi"
+    ],
+    "tardes": [
+      "la tarde",
+      "(buenas tardes) 下午好",
+      "afternoon(s)"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "puedo": [
+      "poder",
+      "能（现在时，我）",
+      "I can"
+    ],
+    "ayudar": [
+      "ayudar",
+      "帮助",
+      "to help"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "pasé": [
+      "pasar",
+      "度过（过去时，我）",
+      "I spent"
+    ],
+    "todo": [
+      "todo",
+      "一切；全部；整个",
+      "everything, all"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "día": [
+      "el día",
+      "天；日子",
+      "day"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "playa": [
+      "la playa",
+      "海滩",
+      "beach"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "me": [
+      "me",
+      "我（宾语/自反代词）",
+      "me, myself"
+    ],
+    "quemé": [
+      "quemarse",
+      "晒伤（过去时，我）",
+      "I got burned"
+    ],
+    "espalda": [
+      "la espalda",
+      "后背",
+      "back"
+    ],
+    "ay": [
+      "ay",
+      "哎呀（感叹）",
+      "oh"
+    ],
+    "dios": [
+      "Dios",
+      "上帝；(Dios mío) 我的天",
+      "God"
+    ],
+    "mío": [
+      "mío",
+      "我的（那个）",
+      "mine"
+    ],
+    "estás": [
+      "estar",
+      "在；处于（现在时，你）",
+      "you are"
+    ],
+    "rojo": [
+      "rojo",
+      "红色的",
+      "red"
+    ],
+    "como": [
+      "como",
+      "像；大约；(como si) 好像",
+      "like, about, as (if)"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "camarón": [
+      "el camarón",
+      "虾",
+      "shrimp"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "pusiste": [
+      "ponerse",
+      "涂、抹（过去时，你）",
+      "you put on"
+    ],
+    "bloqueador": [
+      "el bloqueador",
+      "防晒霜",
+      "sunscreen"
+    ],
+    "puse": [
+      "ponerse",
+      "涂、抹（过去时，我）",
+      "I put on"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "mañana": [
+      "mañana / la mañana",
+      "明天；上午",
+      "tomorrow; morning"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "afterwards, later"
+    ],
+    "metí": [
+      "meterse",
+      "进入、下（水）（过去时，我）",
+      "I got in"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "olvidó": [
+      "olvidarse",
+      "(se me olvidó) 我忘了（过去时）",
+      "(I) forgot"
+    ],
+    "ponerme": [
+      "ponerse",
+      "给自己涂上（原形+me）",
+      "to put on (myself)"
+    ],
+    "más": [
+      "más",
+      "更；更多",
+      "more"
+    ],
+    "eso": [
+      "eso",
+      "那个；那件事（中性）",
+      "that"
+    ],
+    "le": [
+      "le",
+      "给他/她/您；对它（间接宾语）",
+      "to him/her/you/it"
+    ],
+    "pasa": [
+      "pasar",
+      "发生（现在时，它）",
+      "happens"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "much, a lot of"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "sol": [
+      "el sol",
+      "太阳",
+      "sun"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 非常",
+      "well, very"
+    ],
+    "fuerte": [
+      "fuerte",
+      "强烈的；厉害的",
+      "strong"
+    ],
+    "hasta": [
+      "hasta",
+      "直到；甚至",
+      "until, even"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "nublado": [
+      "nublado",
+      "多云的；阴天的",
+      "cloudy"
+    ],
+    "recomienda": [
+      "recomendar",
+      "推荐（现在时，您）",
+      "you recommend"
+    ],
+    "anoche": [
+      "anoche",
+      "昨晚",
+      "last night"
+    ],
+    "pude": [
+      "poder",
+      "能（过去时，我）",
+      "I could"
+    ],
+    "dormir": [
+      "dormir",
+      "睡觉",
+      "to sleep"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "dolía": [
+      "doler",
+      "疼（未完成过去时，它）",
+      "it hurt"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot"
+    ],
+    "llévate": [
+      "llevarse",
+      "拿去、带走（命令式，你）",
+      "take (with you)"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）",
+      "this"
+    ],
+    "gel": [
+      "el gel",
+      "凝胶",
+      "gel"
+    ],
+    "sábila": [
+      "la sábila",
+      "芦荟",
+      "aloe vera"
+    ],
+    "póntelo": [
+      "ponerse",
+      "给自己涂上它（命令式，你）",
+      "put it on"
+    ],
+    "tres": [
+      "tres",
+      "三",
+      "three"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "cuatro": [
+      "cuatro",
+      "四",
+      "four"
+    ],
+    "veces": [
+      "la vez",
+      "次（复数）；(a veces) 有时",
+      "times"
+    ],
+    "toma": [
+      "tomar",
+      "喝（命令式，你）",
+      "drink"
+    ],
+    "otros": [
+      "otro",
+      "其他的（阳性复数）",
+      "other"
+    ],
+    "países": [
+      "el país",
+      "国家（复数）",
+      "countries"
+    ],
+    "dicen": [
+      "decir",
+      "称作（现在时，人们）",
+      "they call"
+    ],
+    "áloe": [
+      "el áloe",
+      "芦荟",
+      "aloe"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "planta": [
+      "la planta",
+      "植物",
+      "plant"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "refresca": [
+      "refrescar",
+      "使清凉（现在时，它）",
+      "cools, refreshes"
+    ],
+    "piel": [
+      "la piel",
+      "皮肤",
+      "skin"
+    ],
+    "perfecto": [
+      "perfecto",
+      "太好了；完美",
+      "perfect"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "tengo": [
+      "tener",
+      "有；(tengo que) 必须（现在时，我）",
+      "I have"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "piernas": [
+      "la pierna",
+      "腿（复数）",
+      "legs"
+    ],
+    "llenas": [
+      "lleno",
+      "满的；(llenas de) 满是…",
+      "full (of)"
+    ],
+    "picadas": [
+      "la picada",
+      "（蚊虫）叮咬的包（加勒比用法）",
+      "bites"
+    ],
+    "mosquito": [
+      "el mosquito",
+      "蚊子",
+      "mosquito"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "picaron": [
+      "picar",
+      "叮、咬（过去时，它们）",
+      "they bit"
+    ],
+    "tanto": [
+      "tanto",
+      "这么多",
+      "so much"
+    ],
+    "cené": [
+      "cenar",
+      "吃晚饭（过去时，我）",
+      "I had dinner"
+    ],
+    "terraza": [
+      "la terraza",
+      "露台",
+      "terrace"
+    ],
+    "cerca": [
+      "cerca",
+      "近；(cerca de) 在…附近",
+      "near"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的",
+      "of the"
+    ],
+    "los": [
+      "los",
+      "定冠词（阳性复数）",
+      "the"
+    ],
+    "mosquitos": [
+      "el mosquito",
+      "蚊子（复数）",
+      "mosquitoes"
+    ],
+    "cenaron": [
+      "cenar",
+      "吃晚饭（过去时，他们）",
+      "they had dinner"
+    ],
+    "conmigo": [
+      "conmigo",
+      "和我一起",
+      "with me"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "crema": [
+      "la crema",
+      "药膏；乳霜",
+      "cream"
+    ],
+    "quita": [
+      "quitar",
+      "去掉、消除（现在时，它）",
+      "takes away"
+    ],
+    "picazón": [
+      "la picazón",
+      "痒",
+      "itch"
+    ],
+    "rasques": [
+      "rascarse",
+      "挠（否定命令式，你）",
+      "(don't) scratch"
+    ],
+    "peor": [
+      "peor",
+      "更糟",
+      "worse"
+    ],
+    "difícil": [
+      "difícil",
+      "难的",
+      "difficult"
+    ],
+    "rascarse": [
+      "rascarse",
+      "挠（自己）",
+      "to scratch oneself"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）",
+      "has"
+    ],
+    "repelente": [
+      "el repelente",
+      "驱蚊液",
+      "repellent"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "bueno": [
+      "bueno",
+      "好的；好吧（语气词）",
+      "good; well, OK"
+    ],
+    "échatelo": [
+      "echarse",
+      "给自己喷上/抹上它（命令式，你）",
+      "put it on yourself"
+    ],
+    "atardecer": [
+      "el atardecer",
+      "傍晚；黄昏",
+      "dusk, late afternoon"
+    ],
+    "salen": [
+      "salir",
+      "出来（现在时，它们）",
+      "they come out"
+    ],
+    "llevo": [
+      "llevarse",
+      "(me llevo) 我买下、带走（现在时，我）",
+      "I'll take"
+    ],
+    "cosas": [
+      "la cosa",
+      "东西（复数）",
+      "things"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，它们）；（价钱）一共",
+      "are"
+    ],
+    "veintiocho": [
+      "veintiocho",
+      "二十八",
+      "twenty-eight"
+    ],
+    "dólares": [
+      "el dólar",
+      "美元（复数）",
+      "dollars"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "ivu": [
+      "el IVU",
+      "波多黎各销售税",
+      "PR sales tax"
+    ],
+    "efectivo": [
+      "el efectivo",
+      "现金",
+      "cash"
+    ],
+    "tarjeta": [
+      "la tarjeta",
+      "卡；(tarjeta de crédito) 信用卡",
+      "card"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "quedo": [
+      "quedarse",
+      "待着（现在时，我）",
+      "I stay"
+    ],
+    "sombra": [
+      "la sombra",
+      "阴凉；树荫",
+      "shade"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué se quemó Lin?",
+      "options": [
+        "Porque no tenía bloqueador",
+        "Porque estaba nublado",
+        "Porque se le olvidó ponerse más bloqueador después de nadar",
+        "Porque durmió en la playa"
+      ],
+      "answer": 2,
+      "why": "他早上涂了，但是 después me metí al agua y se me olvidó ponerme más。"
+    },
+    {
+      "q": "¿Qué es la sábila?",
+      "options": [
+        "Una crema para la picazón",
+        "Una planta que refresca la piel",
+        "Un repelente de mosquitos",
+        "Una comida con camarones"
+      ],
+      "answer": 1,
+      "why": "药剂师说：Es una planta que refresca la piel，也就是芦荟。"
+    },
+    {
+      "q": "¿Cuándo salen más mosquitos?",
+      "options": [
+        "Al atardecer",
+        "Por la mañana",
+        "Al mediodía",
+        "Cuando llueve"
+      ],
+      "answer": 0,
+      "why": "Échatelo al atardecer, que es cuando salen más mosquitos（傍晚蚊子最多）。"
+    }
+  ]
+}

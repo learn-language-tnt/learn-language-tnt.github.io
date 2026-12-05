@@ -1,0 +1,407 @@
+{
+  "id": "core-adjetivos-1",
+  "title_zh": "常用形容词 1",
+  "icon": "🎨",
+  "words": [
+    {
+      "es": "bueno",
+      "zh": "好的",
+      "en": "good",
+      "pos": "adj",
+      "ex": "Es un buen restaurante.",
+      "ex_zh": "这是一家好餐厅。"
+    },
+    {
+      "es": "malo",
+      "zh": "坏的；不好的",
+      "en": "bad",
+      "pos": "adj",
+      "ex": "Hoy hace mal tiempo.",
+      "ex_zh": "今天天气不好。"
+    },
+    {
+      "es": "grande",
+      "zh": "大的",
+      "en": "big",
+      "pos": "adj",
+      "ex": "La piscina es muy grande.",
+      "ex_zh": "游泳池很大。"
+    },
+    {
+      "es": "pequeño",
+      "zh": "小的",
+      "en": "small",
+      "pos": "adj",
+      "ex": "Quiero un café pequeño.",
+      "ex_zh": "我要一杯小杯咖啡。"
+    },
+    {
+      "es": "nuevo",
+      "zh": "新的",
+      "en": "new",
+      "pos": "adj",
+      "ex": "Tengo un teléfono nuevo.",
+      "ex_zh": "我有一部新手机。"
+    },
+    {
+      "es": "viejo",
+      "zh": "旧的；老的",
+      "en": "old",
+      "pos": "adj",
+      "ex": "Me encanta el Viejo San Juan.",
+      "ex_zh": "我特别喜欢老圣胡安。"
+    },
+    {
+      "es": "mucho",
+      "zh": "很多的",
+      "en": "much, a lot of",
+      "pos": "adj",
+      "ex": "Hace mucho calor.",
+      "ex_zh": "天气很热。"
+    },
+    {
+      "es": "poco",
+      "zh": "很少的",
+      "en": "little, few",
+      "pos": "adj",
+      "ex": "Tengo poco tiempo.",
+      "ex_zh": "我时间不多。"
+    },
+    {
+      "es": "bonito",
+      "zh": "漂亮的；好看的",
+      "en": "pretty, nice",
+      "pos": "adj",
+      "ex": "¡Qué playa tan bonita!",
+      "ex_zh": "多漂亮的海滩啊！"
+    },
+    {
+      "es": "feo",
+      "zh": "难看的；丑的",
+      "en": "ugly",
+      "pos": "adj",
+      "ex": "El día está feo.",
+      "ex_zh": "今天天气很糟。"
+    },
+    {
+      "es": "fácil",
+      "zh": "容易的",
+      "en": "easy",
+      "pos": "adj",
+      "ex": "Es fácil llegar en carro.",
+      "ex_zh": "开车去很方便。"
+    },
+    {
+      "es": "difícil",
+      "zh": "难的",
+      "en": "difficult",
+      "pos": "adj",
+      "ex": "Es difícil encontrar parking.",
+      "ex_zh": "很难找到停车位。"
+    },
+    {
+      "es": "caro",
+      "zh": "贵的",
+      "en": "expensive",
+      "pos": "adj",
+      "ex": "Ese hotel es muy caro.",
+      "ex_zh": "那家酒店很贵。"
+    },
+    {
+      "es": "barato",
+      "zh": "便宜的",
+      "en": "cheap",
+      "pos": "adj",
+      "ex": "Aquí la fruta es barata.",
+      "ex_zh": "这里水果便宜。"
+    },
+    {
+      "es": "caliente",
+      "zh": "热的；烫的",
+      "en": "hot",
+      "pos": "adj",
+      "ex": "Cuidado, el plato está caliente.",
+      "ex_zh": "小心，盘子很烫。"
+    },
+    {
+      "es": "frío",
+      "zh": "冷的；凉的",
+      "en": "cold",
+      "pos": "adj",
+      "ex": "Quiero una cerveza bien fría.",
+      "ex_zh": "我要一瓶冰凉的啤酒。"
+    },
+    {
+      "es": "rápido",
+      "zh": "快的",
+      "en": "fast",
+      "pos": "adj",
+      "ex": "El servicio es rápido.",
+      "ex_zh": "上菜很快。"
+    },
+    {
+      "es": "lento",
+      "zh": "慢的",
+      "en": "slow",
+      "pos": "adj",
+      "ex": "El internet está lento.",
+      "ex_zh": "网很慢。"
+    },
+    {
+      "es": "largo",
+      "zh": "长的",
+      "en": "long",
+      "pos": "adj",
+      "ex": "Es un viaje largo.",
+      "ex_zh": "这是一趟长途旅行。"
+    },
+    {
+      "es": "corto",
+      "zh": "短的",
+      "en": "short (length)",
+      "pos": "adj",
+      "ex": "El camino es corto.",
+      "ex_zh": "这条路很短。"
+    },
+    {
+      "es": "alto",
+      "zh": "高的",
+      "en": "tall, high",
+      "pos": "adj",
+      "ex": "Los precios están altos.",
+      "ex_zh": "物价很高。"
+    },
+    {
+      "es": "bajo",
+      "zh": "矮的；低的",
+      "en": "short (height), low",
+      "pos": "adj",
+      "ex": "La marea está baja.",
+      "ex_zh": "现在是低潮。"
+    },
+    {
+      "es": "lleno",
+      "zh": "满的；吃饱的",
+      "en": "full",
+      "pos": "adj",
+      "ex": "Estoy lleno, gracias.",
+      "ex_zh": "我吃饱了，谢谢。"
+    },
+    {
+      "es": "vacío",
+      "zh": "空的",
+      "en": "empty",
+      "pos": "adj",
+      "ex": "La playa está vacía.",
+      "ex_zh": "海滩上空无一人。"
+    },
+    {
+      "es": "abierto",
+      "zh": "开着的；营业中",
+      "en": "open",
+      "pos": "adj",
+      "ex": "¿Está abierto el museo?",
+      "ex_zh": "博物馆开着吗？"
+    },
+    {
+      "es": "cerrado",
+      "zh": "关着的；不营业",
+      "en": "closed",
+      "pos": "adj",
+      "ex": "El banco está cerrado hoy.",
+      "ex_zh": "银行今天不开门。"
+    },
+    {
+      "es": "limpio",
+      "zh": "干净的",
+      "en": "clean",
+      "pos": "adj",
+      "ex": "El baño está limpio.",
+      "ex_zh": "洗手间很干净。"
+    },
+    {
+      "es": "sucio",
+      "zh": "脏的",
+      "en": "dirty",
+      "pos": "adj",
+      "ex": "Esta toalla está sucia.",
+      "ex_zh": "这条毛巾是脏的。"
+    },
+    {
+      "es": "feliz",
+      "zh": "幸福的；开心的",
+      "en": "happy",
+      "pos": "adj",
+      "ex": "Estoy feliz de estar aquí.",
+      "ex_zh": "能来这里我很开心。"
+    },
+    {
+      "es": "triste",
+      "zh": "难过的；悲伤的",
+      "en": "sad",
+      "pos": "adj",
+      "ex": "¿Por qué estás triste?",
+      "ex_zh": "你为什么难过？"
+    },
+    {
+      "es": "cansado",
+      "zh": "累的",
+      "en": "tired",
+      "pos": "adj",
+      "ex": "Estoy cansada de caminar.",
+      "ex_zh": "我走累了。"
+    },
+    {
+      "es": "listo",
+      "zh": "准备好的；聪明的",
+      "en": "ready; clever",
+      "pos": "adj",
+      "ex": "¿Estás listo para salir?",
+      "ex_zh": "你准备好出门了吗？"
+    },
+    {
+      "es": "importante",
+      "zh": "重要的",
+      "en": "important",
+      "pos": "adj",
+      "ex": "Es importante llevar agua.",
+      "ex_zh": "带水很重要。"
+    },
+    {
+      "es": "mismo",
+      "zh": "同一个的；自己",
+      "en": "same; -self",
+      "pos": "adj",
+      "ex": "Somos del mismo pueblo.",
+      "ex_zh": "我们是同一个镇的。"
+    },
+    {
+      "es": "otro",
+      "zh": "另一个；别的",
+      "en": "other, another",
+      "pos": "adj",
+      "ex": "Otra cerveza, por favor.",
+      "ex_zh": "请再来一瓶啤酒。"
+    },
+    {
+      "es": "todo",
+      "zh": "全部的；所有的",
+      "en": "all, every",
+      "pos": "adj",
+      "ex": "Llovió todo el día.",
+      "ex_zh": "下了一整天雨。"
+    },
+    {
+      "es": "solo",
+      "zh": "独自的；单独的",
+      "en": "alone",
+      "pos": "adj",
+      "ex": "Viajo solo.",
+      "ex_zh": "我一个人旅行。"
+    },
+    {
+      "es": "mejor",
+      "zh": "更好的",
+      "en": "better",
+      "pos": "adj",
+      "ex": "Este sitio es mejor.",
+      "ex_zh": "这个地方更好。"
+    },
+    {
+      "es": "peor",
+      "zh": "更差的",
+      "en": "worse",
+      "pos": "adj",
+      "ex": "El tapón está peor hoy.",
+      "ex_zh": "今天堵车更严重。"
+    },
+    {
+      "es": "rico",
+      "zh": "好吃的；富有的",
+      "en": "delicious; rich",
+      "pos": "adj",
+      "ex": "¡Qué rico está el arroz!",
+      "ex_zh": "米饭真好吃！"
+    },
+    {
+      "es": "fuerte",
+      "zh": "强壮的；浓的；猛烈的",
+      "en": "strong",
+      "pos": "adj",
+      "ex": "El café de aquí es fuerte.",
+      "ex_zh": "这里的咖啡很浓。"
+    },
+    {
+      "es": "joven",
+      "zh": "年轻的",
+      "en": "young",
+      "pos": "adj",
+      "ex": "Es una pareja joven.",
+      "ex_zh": "那是一对年轻夫妇。"
+    },
+    {
+      "es": "libre",
+      "zh": "空闲的；自由的；空着的",
+      "en": "free (available)",
+      "pos": "adj",
+      "ex": "¿Está libre esta silla?",
+      "ex_zh": "这把椅子有人坐吗？"
+    },
+    {
+      "es": "ocupado",
+      "zh": "忙的；有人的",
+      "en": "busy, occupied",
+      "pos": "adj",
+      "ex": "El baño está ocupado.",
+      "ex_zh": "洗手间有人。"
+    },
+    {
+      "es": "seguro",
+      "zh": "安全的；确定的",
+      "en": "safe; sure",
+      "pos": "adj",
+      "ex": "¿Estás seguro?",
+      "ex_zh": "你确定吗？"
+    },
+    {
+      "es": "posible",
+      "zh": "可能的",
+      "en": "possible",
+      "pos": "adj",
+      "ex": "¿Es posible cambiar la fecha?",
+      "ex_zh": "可以改日期吗？"
+    },
+    {
+      "es": "igual",
+      "zh": "一样的",
+      "en": "same, equal",
+      "pos": "adj",
+      "ex": "Los dos platos son iguales.",
+      "ex_zh": "这两道菜是一样的。"
+    },
+    {
+      "es": "diferente",
+      "zh": "不同的",
+      "en": "different",
+      "pos": "adj",
+      "ex": "Quiero probar algo diferente.",
+      "ex_zh": "我想尝点不一样的。"
+    },
+    {
+      "es": "último",
+      "zh": "最后的；最新的",
+      "en": "last",
+      "pos": "adj",
+      "ex": "Es el último ferry del día.",
+      "ex_zh": "这是今天最后一班渡轮。"
+    },
+    {
+      "es": "próximo",
+      "zh": "下一个的",
+      "en": "next",
+      "pos": "adj",
+      "ex": "Nos bajamos en la próxima parada.",
+      "ex_zh": "我们下一站下车。"
+    }
+  ]
+}

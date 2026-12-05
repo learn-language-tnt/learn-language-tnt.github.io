@@ -1,0 +1,416 @@
+{
+  "id": "casa-objetos",
+  "title_zh": "家与日常物品",
+  "icon": "🏠",
+  "words": [
+    {
+      "es": "la casa",
+      "zh": "房子；家",
+      "en": "house, home",
+      "pos": "n",
+      "ex": "Estoy en casa.",
+      "ex_zh": "我在家。"
+    },
+    {
+      "es": "el cuarto",
+      "zh": "房间；卧室",
+      "en": "room, bedroom",
+      "pos": "n",
+      "ex": "Mi cuarto tiene vista al mar.",
+      "ex_zh": "我的房间能看到海。"
+    },
+    {
+      "es": "el baño",
+      "zh": "浴室；厕所",
+      "en": "bathroom",
+      "pos": "n",
+      "ex": "¿Dónde está el baño?",
+      "ex_zh": "厕所在哪里？"
+    },
+    {
+      "es": "la cocina",
+      "zh": "厨房",
+      "en": "kitchen",
+      "pos": "n",
+      "ex": "La cocina es pequeña pero cómoda.",
+      "ex_zh": "厨房不大但很舒适。"
+    },
+    {
+      "es": "la sala",
+      "zh": "客厅",
+      "en": "living room",
+      "pos": "n",
+      "ex": "Estamos viendo televisión en la sala.",
+      "ex_zh": "我们在客厅看电视。"
+    },
+    {
+      "es": "la puerta",
+      "zh": "门",
+      "en": "door",
+      "pos": "n",
+      "ex": "Cierra la puerta, por favor.",
+      "ex_zh": "请把门关上。"
+    },
+    {
+      "es": "la ventana",
+      "zh": "窗户",
+      "en": "window",
+      "pos": "n",
+      "ex": "Abre la ventana, hace calor.",
+      "ex_zh": "把窗户打开，太热了。"
+    },
+    {
+      "es": "la llave",
+      "zh": "钥匙；水龙头",
+      "en": "key; faucet",
+      "pos": "n",
+      "ex": "Dejé la llave adentro.",
+      "ex_zh": "我把钥匙落在里面了。"
+    },
+    {
+      "es": "la cama",
+      "zh": "床",
+      "en": "bed",
+      "pos": "n",
+      "ex": "La cama es muy cómoda.",
+      "ex_zh": "床很舒服。"
+    },
+    {
+      "es": "la mesa",
+      "zh": "桌子",
+      "en": "table",
+      "pos": "n",
+      "ex": "Pon las llaves en la mesa.",
+      "ex_zh": "把钥匙放在桌子上。"
+    },
+    {
+      "es": "la silla",
+      "zh": "椅子",
+      "en": "chair",
+      "pos": "n",
+      "ex": "Falta una silla.",
+      "ex_zh": "少一把椅子。"
+    },
+    {
+      "es": "el zafacón",
+      "zh": "垃圾桶（波多黎各用法）",
+      "en": "trash can",
+      "pos": "n",
+      "pr": true,
+      "ex": "Bota eso en el zafacón.",
+      "ex_zh": "把那个扔进垃圾桶。"
+    },
+    {
+      "es": "la nevera",
+      "zh": "冰箱",
+      "en": "refrigerator",
+      "pos": "n",
+      "ex": "Hay cervezas en la nevera.",
+      "ex_zh": "冰箱里有啤酒。"
+    },
+    {
+      "es": "el abanico",
+      "zh": "电风扇（波多黎各用法）；扇子",
+      "en": "fan",
+      "pos": "n",
+      "pr": true,
+      "ex": "Prende el abanico, por favor.",
+      "ex_zh": "请把电风扇打开。"
+    },
+    {
+      "es": "el aire acondicionado",
+      "zh": "空调",
+      "en": "air conditioning",
+      "pos": "n",
+      "ex": "El aire acondicionado no enfría.",
+      "ex_zh": "空调不制冷。"
+    },
+    {
+      "es": "la toalla",
+      "zh": "毛巾",
+      "en": "towel",
+      "pos": "n",
+      "ex": "¿Me puede traer otra toalla?",
+      "ex_zh": "能再给我拿一条毛巾吗？"
+    },
+    {
+      "es": "la sábana",
+      "zh": "床单",
+      "en": "bed sheet",
+      "pos": "n",
+      "ex": "Necesitamos sábanas limpias.",
+      "ex_zh": "我们需要干净的床单。"
+    },
+    {
+      "es": "la almohada",
+      "zh": "枕头",
+      "en": "pillow",
+      "pos": "n",
+      "ex": "Esta almohada está muy dura.",
+      "ex_zh": "这个枕头太硬了。"
+    },
+    {
+      "es": "la ducha",
+      "zh": "淋浴",
+      "en": "shower",
+      "pos": "n",
+      "ex": "La ducha no tiene agua caliente.",
+      "ex_zh": "淋浴没有热水。"
+    },
+    {
+      "es": "el inodoro",
+      "zh": "马桶",
+      "en": "toilet",
+      "pos": "n",
+      "ex": "El inodoro está tapado.",
+      "ex_zh": "马桶堵了。"
+    },
+    {
+      "es": "el papel de baño",
+      "zh": "卫生纸",
+      "en": "toilet paper",
+      "pos": "n",
+      "ex": "Se acabó el papel de baño.",
+      "ex_zh": "卫生纸用完了。"
+    },
+    {
+      "es": "el jabón",
+      "zh": "肥皂",
+      "en": "soap",
+      "pos": "n",
+      "ex": "No hay jabón en el baño.",
+      "ex_zh": "浴室里没有肥皂。"
+    },
+    {
+      "es": "la estufa",
+      "zh": "炉灶",
+      "en": "stove",
+      "pos": "n",
+      "ex": "Apaga la estufa.",
+      "ex_zh": "把炉子关了。"
+    },
+    {
+      "es": "el vaso",
+      "zh": "杯子",
+      "en": "glass",
+      "pos": "n",
+      "ex": "Dame un vaso de agua.",
+      "ex_zh": "给我一杯水。"
+    },
+    {
+      "es": "el plato",
+      "zh": "盘子；一道菜",
+      "en": "plate; dish",
+      "pos": "n",
+      "ex": "Yo lavo los platos.",
+      "ex_zh": "我来洗盘子。"
+    },
+    {
+      "es": "la basura",
+      "zh": "垃圾",
+      "en": "trash",
+      "pos": "n",
+      "ex": "Hay que sacar la basura.",
+      "ex_zh": "得把垃圾拿出去。"
+    },
+    {
+      "es": "la bombilla",
+      "zh": "灯泡",
+      "en": "light bulb",
+      "pos": "n",
+      "ex": "Se fundió la bombilla del baño.",
+      "ex_zh": "浴室的灯泡烧了。"
+    },
+    {
+      "es": "el enchufe",
+      "zh": "插座；插头",
+      "en": "outlet, plug",
+      "pos": "n",
+      "ex": "¿Hay un enchufe cerca de la cama?",
+      "ex_zh": "床边有插座吗？"
+    },
+    {
+      "es": "el cargador",
+      "zh": "充电器",
+      "en": "charger",
+      "pos": "n",
+      "ex": "Se me quedó el cargador en casa.",
+      "ex_zh": "我把充电器落在家里了。"
+    },
+    {
+      "es": "el balcón",
+      "zh": "阳台",
+      "en": "balcony",
+      "pos": "n",
+      "ex": "Tomamos café en el balcón.",
+      "ex_zh": "我们在阳台上喝咖啡。"
+    },
+    {
+      "es": "la marquesina",
+      "zh": "（房屋旁的）车棚（波多黎各用法）",
+      "en": "carport",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hicimos la fiesta en la marquesina.",
+      "ex_zh": "我们在车棚里办了派对。"
+    },
+    {
+      "es": "las escaleras",
+      "zh": "楼梯",
+      "en": "stairs",
+      "pos": "n",
+      "ex": "Sube por las escaleras.",
+      "ex_zh": "走楼梯上去。"
+    },
+    {
+      "es": "el piso",
+      "zh": "地板；楼层",
+      "en": "floor",
+      "pos": "n",
+      "ex": "El piso está mojado.",
+      "ex_zh": "地板是湿的。"
+    },
+    {
+      "es": "la ropa",
+      "zh": "衣服",
+      "en": "clothes",
+      "pos": "n",
+      "ex": "Tengo que lavar ropa.",
+      "ex_zh": "我得洗衣服。"
+    },
+    {
+      "es": "la camisa",
+      "zh": "衬衫",
+      "en": "shirt",
+      "pos": "n",
+      "ex": "Me gusta esa camisa.",
+      "ex_zh": "我喜欢那件衬衫。"
+    },
+    {
+      "es": "los mahones",
+      "zh": "牛仔裤（波多黎各用法）",
+      "en": "jeans",
+      "pos": "n",
+      "pr": true,
+      "ex": "Estos mahones me quedan apretados.",
+      "ex_zh": "这条牛仔裤我穿着紧。"
+    },
+    {
+      "es": "el traje",
+      "zh": "连衣裙（波多黎各用法）；西装",
+      "en": "dress; suit",
+      "pos": "n",
+      "pr": true,
+      "ex": "Ella se puso un traje rojo.",
+      "ex_zh": "她穿了一条红裙子。"
+    },
+    {
+      "es": "los zapatos",
+      "zh": "鞋子",
+      "en": "shoes",
+      "pos": "n",
+      "ex": "Quítate los zapatos antes de entrar.",
+      "ex_zh": "进门前把鞋脱了。"
+    },
+    {
+      "es": "las chancletas",
+      "zh": "人字拖；拖鞋",
+      "en": "flip-flops",
+      "pos": "n",
+      "pr": true,
+      "ex": "Siempre ando en chancletas.",
+      "ex_zh": "我总是穿着人字拖。"
+    },
+    {
+      "es": "los tenis",
+      "zh": "运动鞋",
+      "en": "sneakers",
+      "pos": "n",
+      "ex": "Ponte tenis para caminar en El Yunque.",
+      "ex_zh": "去云盖雨林徒步要穿运动鞋。"
+    },
+    {
+      "es": "la gorra",
+      "zh": "棒球帽",
+      "en": "cap",
+      "pos": "n",
+      "ex": "Llévate una gorra para el sol.",
+      "ex_zh": "带顶帽子遮太阳。"
+    },
+    {
+      "es": "las gafas",
+      "zh": "太阳镜（波多黎各指墨镜）",
+      "en": "sunglasses",
+      "pos": "n",
+      "pr": true,
+      "ex": "Se me perdieron las gafas en la playa.",
+      "ex_zh": "我的墨镜在海滩上丢了。"
+    },
+    {
+      "es": "los espejuelos",
+      "zh": "眼镜（波多黎各用法）",
+      "en": "eyeglasses",
+      "pos": "n",
+      "pr": true,
+      "ex": "No veo nada sin los espejuelos.",
+      "ex_zh": "不戴眼镜我什么都看不见。"
+    },
+    {
+      "es": "la sombrilla",
+      "zh": "雨伞；遮阳伞",
+      "en": "umbrella",
+      "pos": "n",
+      "ex": "Llévate la sombrilla, que va a llover.",
+      "ex_zh": "带上伞，要下雨了。"
+    },
+    {
+      "es": "el bulto",
+      "zh": "背包；包（波多黎各用法）",
+      "en": "backpack, bag",
+      "pos": "n",
+      "pr": true,
+      "ex": "Mete el agua en el bulto.",
+      "ex_zh": "把水放进背包里。"
+    },
+    {
+      "es": "la hamaca",
+      "zh": "吊床",
+      "en": "hammock",
+      "pos": "n",
+      "ex": "Me dormí en la hamaca.",
+      "ex_zh": "我在吊床上睡着了。"
+    },
+    {
+      "es": "lavar",
+      "zh": "洗",
+      "en": "to wash",
+      "pos": "v",
+      "ex": "Voy a lavar los trajes de baño.",
+      "ex_zh": "我去洗泳衣。"
+    },
+    {
+      "es": "limpiar",
+      "zh": "打扫；清洁",
+      "en": "to clean",
+      "pos": "v",
+      "ex": "Limpian el cuarto todos los días.",
+      "ex_zh": "房间每天都有人打扫。"
+    },
+    {
+      "es": "la lavadora",
+      "zh": "洗衣机",
+      "en": "washing machine",
+      "pos": "n",
+      "ex": "El apartamento tiene lavadora.",
+      "ex_zh": "公寓里有洗衣机。"
+    },
+    {
+      "es": "el mueble",
+      "zh": "沙发；家具",
+      "en": "couch; piece of furniture",
+      "pos": "n",
+      "ex": "Siéntate en el mueble.",
+      "ex_zh": "坐沙发上吧。"
+    }
+  ]
+}

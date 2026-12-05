@@ -1,0 +1,412 @@
+{
+  "id": "emergencias",
+  "title_zh": "紧急情况与麻烦",
+  "icon": "🚨",
+  "words": [
+    {
+      "es": "la ayuda",
+      "zh": "帮助",
+      "en": "help",
+      "pos": "n",
+      "ex": "Necesito ayuda, por favor.",
+      "ex_zh": "我需要帮助，拜托。"
+    },
+    {
+      "es": "ayudar",
+      "zh": "帮助",
+      "en": "to help",
+      "pos": "v",
+      "ex": "¿Me puede ayudar?",
+      "ex_zh": "您能帮我吗？"
+    },
+    {
+      "es": "la emergencia",
+      "zh": "紧急情况",
+      "en": "emergency",
+      "pos": "n",
+      "ex": "Es una emergencia.",
+      "ex_zh": "这是紧急情况。"
+    },
+    {
+      "es": "el peligro",
+      "zh": "危险",
+      "en": "danger",
+      "pos": "n",
+      "ex": "No hay peligro.",
+      "ex_zh": "没有危险。"
+    },
+    {
+      "es": "peligroso",
+      "zh": "危险的",
+      "en": "dangerous",
+      "pos": "adj",
+      "ex": "Esa zona es peligrosa de noche.",
+      "ex_zh": "那个地区晚上很危险。"
+    },
+    {
+      "es": "cuidado",
+      "zh": "小心",
+      "en": "careful, watch out",
+      "pos": "interj",
+      "ex": "¡Cuidado con el carro!",
+      "ex_zh": "小心车！"
+    },
+    {
+      "es": "la policía",
+      "zh": "警察；警方",
+      "en": "police",
+      "pos": "n",
+      "ex": "Voy a llamar a la policía.",
+      "ex_zh": "我要报警了。"
+    },
+    {
+      "es": "robar",
+      "zh": "偷；抢",
+      "en": "to steal, to rob",
+      "pos": "v",
+      "ex": "Me robaron el celular.",
+      "ex_zh": "我的手机被偷了。"
+    },
+    {
+      "es": "el robo",
+      "zh": "盗窃；抢劫",
+      "en": "theft, robbery",
+      "pos": "n",
+      "ex": "Quiero reportar un robo.",
+      "ex_zh": "我想报一起盗窃案。"
+    },
+    {
+      "es": "el pillo",
+      "zh": "小偷；坏蛋（波多黎各用法）",
+      "en": "thief, crook",
+      "pos": "n",
+      "pr": true,
+      "ex": "Un pillo se llevó mi bulto.",
+      "ex_zh": "一个小偷把我的背包拿走了。"
+    },
+    {
+      "es": "perder",
+      "zh": "丢失；错过",
+      "en": "to lose, to miss",
+      "pos": "v",
+      "ex": "Perdí mi pasaporte.",
+      "ex_zh": "我把护照弄丢了。"
+    },
+    {
+      "es": "perdido",
+      "zh": "迷路的；丢失的",
+      "en": "lost",
+      "pos": "adj",
+      "ex": "Estamos perdidos.",
+      "ex_zh": "我们迷路了。"
+    },
+    {
+      "es": "encontrar",
+      "zh": "找到",
+      "en": "to find",
+      "pos": "v",
+      "ex": "No encuentro mis llaves.",
+      "ex_zh": "我找不到我的钥匙。"
+    },
+    {
+      "es": "la denuncia",
+      "zh": "报案；举报",
+      "en": "police report",
+      "pos": "n",
+      "ex": "Tengo que hacer una denuncia.",
+      "ex_zh": "我得去报案。"
+    },
+    {
+      "es": "la querella",
+      "zh": "报案；投诉（波多黎各用法）",
+      "en": "police complaint",
+      "pos": "n",
+      "pr": true,
+      "ex": "Fui al cuartel a poner una querella.",
+      "ex_zh": "我去警察局报了案。"
+    },
+    {
+      "es": "el seguro",
+      "zh": "保险",
+      "en": "insurance",
+      "pos": "n",
+      "ex": "¿El seguro cubre esto?",
+      "ex_zh": "保险包这个吗？"
+    },
+    {
+      "es": "dañado",
+      "zh": "坏了的",
+      "en": "broken, out of order",
+      "pos": "adj",
+      "ex": "El ascensor está dañado.",
+      "ex_zh": "电梯坏了。"
+    },
+    {
+      "es": "dañarse",
+      "zh": "坏掉；（食物）变质",
+      "en": "to break down, to go bad",
+      "pos": "v",
+      "ex": "Se dañó el carro en el expreso.",
+      "ex_zh": "车在高速上坏了。"
+    },
+    {
+      "es": "roto",
+      "zh": "破的；断的",
+      "en": "broken, torn",
+      "pos": "adj",
+      "ex": "La pantalla está rota.",
+      "ex_zh": "屏幕碎了。"
+    },
+    {
+      "es": "el accidente",
+      "zh": "事故",
+      "en": "accident",
+      "pos": "n",
+      "ex": "Hubo un accidente en la carretera.",
+      "ex_zh": "公路上出了事故。"
+    },
+    {
+      "es": "el choque",
+      "zh": "撞车",
+      "en": "car crash",
+      "pos": "n",
+      "ex": "Hay tapón por un choque.",
+      "ex_zh": "因为撞车而堵车了。"
+    },
+    {
+      "es": "chocar",
+      "zh": "撞（车）",
+      "en": "to crash",
+      "pos": "v",
+      "ex": "Me chocaron por detrás.",
+      "ex_zh": "我被人追尾了。"
+    },
+    {
+      "es": "la ambulancia",
+      "zh": "救护车",
+      "en": "ambulance",
+      "pos": "n",
+      "ex": "¡Llamen una ambulancia!",
+      "ex_zh": "快叫救护车！"
+    },
+    {
+      "es": "los bomberos",
+      "zh": "消防队",
+      "en": "firefighters",
+      "pos": "n",
+      "ex": "Los bomberos llegaron rápido.",
+      "ex_zh": "消防队很快就到了。"
+    },
+    {
+      "es": "el fuego",
+      "zh": "火；火灾",
+      "en": "fire",
+      "pos": "n",
+      "ex": "¡Hay fuego en la cocina!",
+      "ex_zh": "厨房着火了！"
+    },
+    {
+      "es": "llamar",
+      "zh": "打电话；叫",
+      "en": "to call",
+      "pos": "v",
+      "ex": "Llama al nueve-uno-uno.",
+      "ex_zh": "打911。"
+    },
+    {
+      "es": "gritar",
+      "zh": "喊叫",
+      "en": "to shout",
+      "pos": "v",
+      "ex": "Alguien está gritando afuera.",
+      "ex_zh": "外面有人在喊。"
+    },
+    {
+      "es": "urgente",
+      "zh": "紧急的",
+      "en": "urgent",
+      "pos": "adj",
+      "ex": "Es urgente, no puedo esperar.",
+      "ex_zh": "很紧急，我不能等。"
+    },
+    {
+      "es": "grave",
+      "zh": "严重的",
+      "en": "serious",
+      "pos": "adj",
+      "ex": "No es nada grave.",
+      "ex_zh": "没什么大碍。"
+    },
+    {
+      "es": "el problema",
+      "zh": "问题；麻烦",
+      "en": "problem",
+      "pos": "n",
+      "ex": "Tenemos un problema con el carro.",
+      "ex_zh": "我们的车出了问题。"
+    },
+    {
+      "es": "pasar",
+      "zh": "发生；经过",
+      "en": "to happen; to pass",
+      "pos": "v",
+      "ex": "¿Qué pasó?",
+      "ex_zh": "发生什么事了？"
+    },
+    {
+      "es": "la cartera",
+      "zh": "钱包；女式手提包",
+      "en": "wallet, purse",
+      "pos": "n",
+      "ex": "Dejé la cartera en el taxi.",
+      "ex_zh": "我把钱包落在出租车上了。"
+    },
+    {
+      "es": "el pasaporte",
+      "zh": "护照",
+      "en": "passport",
+      "pos": "n",
+      "ex": "Guarda el pasaporte en el hotel.",
+      "ex_zh": "把护照放在酒店里。"
+    },
+    {
+      "es": "el consulado",
+      "zh": "领事馆",
+      "en": "consulate",
+      "pos": "n",
+      "ex": "Tengo que llamar al consulado.",
+      "ex_zh": "我得给领事馆打电话。"
+    },
+    {
+      "es": "el testigo",
+      "zh": "目击者；证人",
+      "en": "witness",
+      "pos": "n",
+      "ex": "Hay dos testigos del accidente.",
+      "ex_zh": "事故有两个目击者。"
+    },
+    {
+      "es": "la multa",
+      "zh": "罚款",
+      "en": "fine",
+      "pos": "n",
+      "ex": "Me dieron una multa por estacionarme ahí.",
+      "ex_zh": "我在那儿停车被罚款了。"
+    },
+    {
+      "es": "el boleto",
+      "zh": "交通罚单（波多黎各用法）；票",
+      "en": "traffic ticket; ticket",
+      "pos": "n",
+      "pr": true,
+      "ex": "El policía me dio un boleto.",
+      "ex_zh": "警察给我开了一张罚单。"
+    },
+    {
+      "es": "la grúa",
+      "zh": "拖车；吊车",
+      "en": "tow truck",
+      "pos": "n",
+      "ex": "La grúa se llevó el carro.",
+      "ex_zh": "拖车把车拖走了。"
+    },
+    {
+      "es": "la goma",
+      "zh": "轮胎（波多黎各用法）",
+      "en": "tire",
+      "pos": "n",
+      "pr": true,
+      "ex": "Tengo una goma vacía.",
+      "ex_zh": "我有一个轮胎瘪了。"
+    },
+    {
+      "es": "el apagón",
+      "zh": "停电",
+      "en": "blackout",
+      "pos": "n",
+      "ex": "Anoche hubo un apagón.",
+      "ex_zh": "昨晚停电了。"
+    },
+    {
+      "es": "la planta eléctrica",
+      "zh": "发电机（加勒比用法）",
+      "en": "generator",
+      "pos": "n",
+      "pr": true,
+      "ex": "El hotel tiene planta eléctrica.",
+      "ex_zh": "酒店有发电机。"
+    },
+    {
+      "es": "la luz",
+      "zh": "电；灯；光",
+      "en": "electricity; light",
+      "pos": "n",
+      "ex": "Se fue la luz otra vez.",
+      "ex_zh": "又停电了。"
+    },
+    {
+      "es": "el aviso",
+      "zh": "警报；通知",
+      "en": "warning, notice",
+      "pos": "n",
+      "ex": "Hay aviso de inundaciones.",
+      "ex_zh": "有洪水预警。"
+    },
+    {
+      "es": "prohibido",
+      "zh": "禁止的",
+      "en": "forbidden",
+      "pos": "adj",
+      "ex": "Está prohibido estacionar aquí.",
+      "ex_zh": "这里禁止停车。"
+    },
+    {
+      "es": "la seguridad",
+      "zh": "安全；保安",
+      "en": "safety, security",
+      "pos": "n",
+      "ex": "Es por su seguridad.",
+      "ex_zh": "这是为了您的安全。"
+    },
+    {
+      "es": "el refugio",
+      "zh": "避难所",
+      "en": "shelter",
+      "pos": "n",
+      "ex": "La escuela sirve de refugio.",
+      "ex_zh": "学校被用作避难所。"
+    },
+    {
+      "es": "evacuar",
+      "zh": "疏散；撤离",
+      "en": "to evacuate",
+      "pos": "v",
+      "ex": "Tenemos que evacuar el edificio.",
+      "ex_zh": "我们必须撤离大楼。"
+    },
+    {
+      "es": "auxilio",
+      "zh": "救命",
+      "en": "help!",
+      "pos": "interj",
+      "ex": "¡Auxilio! ¡Me están robando!",
+      "ex_zh": "救命！有人抢劫！"
+    },
+    {
+      "es": "cancelar",
+      "zh": "取消；挂失（卡）",
+      "en": "to cancel",
+      "pos": "v",
+      "ex": "Tengo que cancelar mi tarjeta.",
+      "ex_zh": "我得把卡挂失。"
+    },
+    {
+      "es": "tranquilo",
+      "zh": "冷静的；安静的",
+      "en": "calm",
+      "pos": "adj",
+      "ex": "Tranquilo, todo va a estar bien.",
+      "ex_zh": "别急，一切都会好的。"
+    }
+  ]
+}

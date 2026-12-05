@@ -1,0 +1,412 @@
+{
+  "id": "playa-mar",
+  "title_zh": "海滩与大海",
+  "icon": "🏖️",
+  "words": [
+    {
+      "es": "la playa",
+      "zh": "海滩",
+      "en": "beach",
+      "pos": "n",
+      "ex": "Vamos a la playa mañana.",
+      "ex_zh": "我们明天去海滩。"
+    },
+    {
+      "es": "el mar",
+      "zh": "大海",
+      "en": "sea",
+      "pos": "n",
+      "ex": "El mar está tranquilo hoy.",
+      "ex_zh": "今天海很平静。"
+    },
+    {
+      "es": "la arena",
+      "zh": "沙子",
+      "en": "sand",
+      "pos": "n",
+      "ex": "La arena está caliente.",
+      "ex_zh": "沙子很烫。"
+    },
+    {
+      "es": "la ola",
+      "zh": "海浪",
+      "en": "wave",
+      "pos": "n",
+      "ex": "Hoy hay olas grandes.",
+      "ex_zh": "今天浪很大。"
+    },
+    {
+      "es": "el sol",
+      "zh": "太阳；阳光",
+      "en": "sun",
+      "pos": "n",
+      "ex": "El sol está fuerte.",
+      "ex_zh": "太阳很毒。"
+    },
+    {
+      "es": "nadar",
+      "zh": "游泳",
+      "en": "to swim",
+      "pos": "v",
+      "ex": "No sé nadar muy bien.",
+      "ex_zh": "我游泳游得不太好。"
+    },
+    {
+      "es": "el bloqueador",
+      "zh": "防晒霜",
+      "en": "sunscreen",
+      "pos": "n",
+      "ex": "Ponte bloqueador en la cara.",
+      "ex_zh": "往脸上涂点防晒霜。"
+    },
+    {
+      "es": "el salvavidas",
+      "zh": "救生员",
+      "en": "lifeguard",
+      "pos": "n",
+      "ex": "En esta playa no hay salvavidas.",
+      "ex_zh": "这个海滩没有救生员。"
+    },
+    {
+      "es": "la corriente",
+      "zh": "水流；暗流",
+      "en": "current",
+      "pos": "n",
+      "ex": "Cuidado, hay mucha corriente.",
+      "ex_zh": "小心，水流很急。"
+    },
+    {
+      "es": "la marea",
+      "zh": "潮汐",
+      "en": "tide",
+      "pos": "n",
+      "ex": "La marea está subiendo.",
+      "ex_zh": "正在涨潮。"
+    },
+    {
+      "es": "el traje de baño",
+      "zh": "泳衣",
+      "en": "swimsuit",
+      "pos": "n",
+      "ex": "Se me olvidó el traje de baño.",
+      "ex_zh": "我忘带泳衣了。"
+    },
+    {
+      "es": "bañarse",
+      "zh": "下水游泳；洗澡",
+      "en": "to bathe, to go in the water",
+      "pos": "v",
+      "ex": "¿Se puede bañar uno aquí?",
+      "ex_zh": "这里可以下水吗？"
+    },
+    {
+      "es": "la orilla",
+      "zh": "岸边",
+      "en": "shore",
+      "pos": "n",
+      "ex": "Los nenes juegan en la orilla.",
+      "ex_zh": "孩子们在岸边玩。"
+    },
+    {
+      "es": "la bandera",
+      "zh": "旗子（海滩警示旗）",
+      "en": "flag",
+      "pos": "n",
+      "ex": "La bandera roja significa peligro.",
+      "ex_zh": "红旗表示危险。"
+    },
+    {
+      "es": "hondo",
+      "zh": "深的",
+      "en": "deep",
+      "pos": "adj",
+      "ex": "Aquí el agua está honda.",
+      "ex_zh": "这里水很深。"
+    },
+    {
+      "es": "llano",
+      "zh": "浅的（水）；平的",
+      "en": "shallow, flat",
+      "pos": "adj",
+      "ex": "Quédate en la parte llana.",
+      "ex_zh": "待在水浅的地方。"
+    },
+    {
+      "es": "mojado",
+      "zh": "湿的",
+      "en": "wet",
+      "pos": "adj",
+      "ex": "Tengo la ropa mojada.",
+      "ex_zh": "我的衣服湿了。"
+    },
+    {
+      "es": "seco",
+      "zh": "干的",
+      "en": "dry",
+      "pos": "adj",
+      "ex": "La toalla ya está seca.",
+      "ex_zh": "毛巾已经干了。"
+    },
+    {
+      "es": "la sombra",
+      "zh": "阴凉处",
+      "en": "shade",
+      "pos": "n",
+      "ex": "Vamos a sentarnos en la sombra.",
+      "ex_zh": "我们去阴凉处坐吧。"
+    },
+    {
+      "es": "broncearse",
+      "zh": "晒黑；晒日光浴",
+      "en": "to tan",
+      "pos": "v",
+      "ex": "Ella quiere broncearse un poco.",
+      "ex_zh": "她想晒黑一点。"
+    },
+    {
+      "es": "quemarse",
+      "zh": "晒伤；烧伤",
+      "en": "to get burned",
+      "pos": "v",
+      "ex": "Me quemé la espalda ayer.",
+      "ex_zh": "我昨天把背晒伤了。"
+    },
+    {
+      "es": "bucear",
+      "zh": "潜水",
+      "en": "to dive",
+      "pos": "v",
+      "ex": "Quiero bucear en Culebra.",
+      "ex_zh": "我想在库莱布拉岛潜水。"
+    },
+    {
+      "es": "las chapaletas",
+      "zh": "脚蹼（波多黎各用法）",
+      "en": "swim fins",
+      "pos": "n",
+      "pr": true,
+      "ex": "Alquilamos careta y chapaletas.",
+      "ex_zh": "我们租了面镜和脚蹼。"
+    },
+    {
+      "es": "la careta",
+      "zh": "潜水面镜（波多黎各用法）；面具",
+      "en": "snorkel mask",
+      "pos": "n",
+      "pr": true,
+      "ex": "Con la careta se ven los peces.",
+      "ex_zh": "戴上面镜能看到鱼。"
+    },
+    {
+      "es": "el caracol",
+      "zh": "海螺；蜗牛",
+      "en": "sea snail, conch shell",
+      "pos": "n",
+      "ex": "Encontré un caracol en la arena.",
+      "ex_zh": "我在沙子里发现了一个海螺。"
+    },
+    {
+      "es": "la concha",
+      "zh": "贝壳",
+      "en": "shell",
+      "pos": "n",
+      "ex": "La nena recoge conchas.",
+      "ex_zh": "小女孩在捡贝壳。"
+    },
+    {
+      "es": "el pez",
+      "zh": "鱼（活的）",
+      "en": "fish (live)",
+      "pos": "n",
+      "ex": "Vi un pez azul.",
+      "ex_zh": "我看到一条蓝色的鱼。"
+    },
+    {
+      "es": "el arrecife",
+      "zh": "礁石；珊瑚礁",
+      "en": "reef",
+      "pos": "n",
+      "ex": "No pises el arrecife.",
+      "ex_zh": "别踩珊瑚礁。"
+    },
+    {
+      "es": "la resaca",
+      "zh": "回流；离岸流",
+      "en": "undertow",
+      "pos": "n",
+      "ex": "Aquí la resaca es fuerte.",
+      "ex_zh": "这里的回流很强。"
+    },
+    {
+      "es": "la isla",
+      "zh": "岛",
+      "en": "island",
+      "pos": "n",
+      "ex": "Puerto Rico es una isla.",
+      "ex_zh": "波多黎各是一个岛。"
+    },
+    {
+      "es": "el cayo",
+      "zh": "小礁岛",
+      "en": "cay, small island",
+      "pos": "n",
+      "ex": "Fuimos en bote a un cayo.",
+      "ex_zh": "我们坐船去了一个小岛。"
+    },
+    {
+      "es": "la costa",
+      "zh": "海岸",
+      "en": "coast",
+      "pos": "n",
+      "ex": "La costa norte tiene más olas.",
+      "ex_zh": "北海岸的浪更大。"
+    },
+    {
+      "es": "la bahía",
+      "zh": "海湾",
+      "en": "bay",
+      "pos": "n",
+      "ex": "La bahía brilla de noche.",
+      "ex_zh": "海湾在夜里会发光。"
+    },
+    {
+      "es": "el bote",
+      "zh": "小船",
+      "en": "boat",
+      "pos": "n",
+      "ex": "El bote sale a las nueve.",
+      "ex_zh": "船九点出发。"
+    },
+    {
+      "es": "la lancha",
+      "zh": "渡船；快艇",
+      "en": "ferry, motorboat",
+      "pos": "n",
+      "ex": "La lancha a Vieques está llena.",
+      "ex_zh": "去别克斯岛的渡船满了。"
+    },
+    {
+      "es": "el muelle",
+      "zh": "码头",
+      "en": "dock, pier",
+      "pos": "n",
+      "ex": "Nos vemos en el muelle.",
+      "ex_zh": "我们码头见。"
+    },
+    {
+      "es": "el chaleco salvavidas",
+      "zh": "救生衣",
+      "en": "life jacket",
+      "pos": "n",
+      "ex": "Ponte el chaleco salvavidas.",
+      "ex_zh": "把救生衣穿上。"
+    },
+    {
+      "es": "la tabla de surf",
+      "zh": "冲浪板",
+      "en": "surfboard",
+      "pos": "n",
+      "ex": "Aquí alquilan tablas de surf.",
+      "ex_zh": "这里出租冲浪板。"
+    },
+    {
+      "es": "surfear",
+      "zh": "冲浪",
+      "en": "to surf",
+      "pos": "v",
+      "ex": "En Rincón todo el mundo surfea.",
+      "ex_zh": "在林孔人人都冲浪。"
+    },
+    {
+      "es": "el kayak",
+      "zh": "皮划艇",
+      "en": "kayak",
+      "pos": "n",
+      "ex": "Hicimos el tour en kayak.",
+      "ex_zh": "我们参加了皮划艇之旅。"
+    },
+    {
+      "es": "pescar",
+      "zh": "钓鱼；捕鱼",
+      "en": "to fish",
+      "pos": "v",
+      "ex": "Mi tío pesca los domingos.",
+      "ex_zh": "我叔叔星期天钓鱼。"
+    },
+    {
+      "es": "el pescador",
+      "zh": "渔民",
+      "en": "fisherman",
+      "pos": "n",
+      "ex": "El pescador vende pescado fresco.",
+      "ex_zh": "渔民卖新鲜的鱼。"
+    },
+    {
+      "es": "la aguaviva",
+      "zh": "水母（波多黎各用法）",
+      "en": "jellyfish",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me picó una aguaviva.",
+      "ex_zh": "我被水母蜇了。"
+    },
+    {
+      "es": "el erizo",
+      "zh": "海胆",
+      "en": "sea urchin",
+      "pos": "n",
+      "ex": "Pisé un erizo.",
+      "ex_zh": "我踩到了海胆。"
+    },
+    {
+      "es": "el tiburón",
+      "zh": "鲨鱼",
+      "en": "shark",
+      "pos": "n",
+      "ex": "Aquí casi nunca hay tiburones.",
+      "ex_zh": "这里几乎没有鲨鱼。"
+    },
+    {
+      "es": "la tortuga",
+      "zh": "海龟；乌龟",
+      "en": "turtle",
+      "pos": "n",
+      "ex": "Las tortugas ponen huevos en la playa.",
+      "ex_zh": "海龟在海滩上产卵。"
+    },
+    {
+      "es": "el balneario",
+      "zh": "公共海水浴场（有设施的海滩）",
+      "en": "public beach with facilities",
+      "pos": "n",
+      "pr": true,
+      "ex": "El balneario tiene duchas y baños.",
+      "ex_zh": "公共浴场有淋浴和厕所。"
+    },
+    {
+      "es": "la neverita",
+      "zh": "便携冰箱（波多黎各用法）",
+      "en": "cooler",
+      "pos": "n",
+      "pr": true,
+      "ex": "Trae la neverita con hielo.",
+      "ex_zh": "把装了冰的冰箱带来。"
+    },
+    {
+      "es": "flotar",
+      "zh": "漂浮",
+      "en": "to float",
+      "pos": "v",
+      "ex": "Me gusta flotar boca arriba.",
+      "ex_zh": "我喜欢仰面漂着。"
+    },
+    {
+      "es": "ahogarse",
+      "zh": "溺水",
+      "en": "to drown",
+      "pos": "v",
+      "ex": "Un muchacho casi se ahoga.",
+      "ex_zh": "一个小伙子差点溺水。"
+    }
+  ]
+}

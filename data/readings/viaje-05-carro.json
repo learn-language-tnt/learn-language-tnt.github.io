@@ -1,0 +1,840 @@
+{
+  "id": "viaje-05-carro",
+  "topic": "viaje",
+  "level": 2,
+  "type": "dialogue",
+  "title": "Millas, kilómetros y litros",
+  "title_zh": "英里、公里和升",
+  "intro_zh": "林去取租的车。过路费怎么付？路上要注意什么？还有，为什么限速用英里、距离却用公里？",
+  "sentences": [
+    {
+      "sp": "Agente",
+      "es": "Buenos días. ¿Vienes a recoger un carro?",
+      "zh": "早上好。你是来取车的吗？",
+      "note": "venir a + 动词原形 = “来做某事”。recoger = 取、领。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Sí, reservé un carro pequeño por internet la semana pasada.",
+      "zh": "对，我上星期在网上订了一辆小车。",
+      "note": "reservé 是 reservar 的简单过去时。la semana pasada（上星期）是过去时的典型时间词。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Aquí está tu reservación. ¿Me das tu licencia y una tarjeta de crédito?",
+      "zh": "这是你的预订。把驾照和一张信用卡给我好吗？",
+      "note": "¿Me das…? 用现在时问句来礼貌地要东西，比命令式柔和。licencia 是“驾照”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Aquí las tiene. ¿El seguro está incluido?",
+      "zh": "给您。保险包含在内吗？",
+      "note": "aquí las tiene = “给您”（las 指驾照和信用卡）。seguro 作名词是“保险”，作形容词是“确定的、安全的”。"
+    },
+    {
+      "sp": "Agente",
+      "es": "El básico sí. El completo cuesta un poco más al día, pero te cubre todo.",
+      "zh": "基本险包含。全险每天贵一点，但是什么都保。",
+      "note": "cuesta 来自 costar（o→ue）。al día = 每天。te cubre = “保障你”，cubrir 是“覆盖”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Mi tarjeta de crédito ya tiene seguro para carros alquilados, así que no lo necesito.",
+      "zh": "我的信用卡已经带租车保险了，所以我不需要。",
+      "note": "así que = 所以。lo 指代 el seguro。alquilado 是 alquilar（租）的过去分词作形容词。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Está bien. ¿Vas a salir del área metropolitana?",
+      "zh": "好的。你要开出都会区吗？",
+      "note": "área metropolitana 指圣胡安及周边市镇。área 是阴性，但因为以重读的 a 开头，单数用 el。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Sí, mañana voy a guiar hasta Ceiba y después quiero conocer la costa oeste.",
+      "zh": "对，明天我要开车到塞瓦，之后想去西海岸看看。",
+      "note": "guiar 在波多黎各就是“开车”（别处多说 manejar 或 conducir）。conocer 一个地方 = 去那里看看、游览。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Entonces vas a pasar por peajes. El carro ya tiene el sello de AutoExpreso.",
+      "zh": "那你会经过收费站。车上已经贴了 AutoExpreso 的标签。",
+      "note": "peaje = 过路费/收费站。AutoExpreso 是波多黎各的电子收费系统，el sello 是贴在挡风玻璃上的感应标签。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Tengo que parar a pagar en efectivo?",
+      "zh": "我得停下来付现金吗？",
+      "note": "tener que + 动词原形 = “必须”。en efectivo = 用现金。"
+    },
+    {
+      "sp": "Agente",
+      "es": "No, no tienes que parar. El sistema lee el sello y nosotros te lo cobramos después.",
+      "zh": "不用，你不用停车。系统会读取标签，之后我们再向你收这笔钱。",
+      "note": "te lo cobramos：两个宾语代词连用，te（向你）在前，lo（它，指过路费）在后。lee 来自 leer。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Qué fácil. ¿Algún consejo para guiar aquí?",
+      "zh": "真方便。在这儿开车有什么建议吗？",
+      "note": "qué + 形容词 表示感叹：“真…！”。algún 是 alguno 在阳性单数名词前的短尾形式。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Sí: ten cuidado con los hoyos en la carretera, sobre todo cuando llueve.",
+      "zh": "有：小心公路上的坑，尤其是下雨的时候。",
+      "note": "hoyo 是路上的坑洞，波多黎各的路况是当地人常吐槽的话题。sobre todo = 尤其。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Y la gente casi nunca usa las señales para cambiar de carril. No lo tomes personal.",
+      "zh": "而且大家变道几乎从来不打转向灯。别往心里去。",
+      "note": "cambiar de carril = 变道。no lo tomes 是 tomar 的否定命令式（用虚拟式形式），“别把它当成针对你”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Una pregunta: ayer vi que los letreros dicen millas por hora, pero las distancias están en kilómetros.",
+      "zh": "有个问题：昨天我看到路牌上写的是每小时英里，可是距离却用公里。",
+      "note": "vi 是 ver 的简单过去时（不规则，没有重音符号）。这是真事：波多黎各限速用英里，路程牌用公里。"
+    },
+    {
+      "sp": "Agente",
+      "es": "Así mismo es. Y la gasolina se vende por litros. Nosotros tampoco lo entendemos.",
+      "zh": "就是这样。而且汽油是按升卖的。我们自己也搞不懂。",
+      "note": "así mismo es = “正是如此”，波多黎各人很爱说。se vende 是被动的 se：“（被）出售”。tampoco = 也不。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Voy a necesitar suerte. ¿Dónde está el carro?",
+      "zh": "看来我需要点运气。车在哪儿？",
+      "note": "voy a necesitar = “我将需要”。suerte = 运气，祝人好运说 ¡Buena suerte!"
+    },
+    {
+      "sp": "Agente",
+      "es": "Es el blanquito que está afuera. Devuélvelo con el tanque lleno, ¿okay?",
+      "zh": "就是外面那辆小白车。还车的时候油箱要加满，好吗？",
+      "note": "blanquito 是 blanco 加指小词尾 -ito，显得亲切。devuélvelo = devolver 的命令式 + lo。波多黎各人说话常夹英语 okay。"
+    }
+  ],
+  "phrases": {
+    "por internet": "在网上",
+    "la semana pasada": "上星期",
+    "tarjeta de crédito": "信用卡",
+    "al día": "每天",
+    "así que": "所以",
+    "está bien": "好的",
+    "área metropolitana": "都会区（圣胡安一带）",
+    "voy a guiar": "我要开车",
+    "tengo que": "我必须",
+    "en efectivo": "用现金",
+    "ten cuidado con": "当心…",
+    "sobre todo": "尤其",
+    "cambiar de carril": "变道",
+    "no lo tomes personal": "别往心里去",
+    "millas por hora": "每小时英里数",
+    "así mismo es": "正是如此",
+    "tanque lleno": "满箱油"
+  },
+  "gloss": {
+    "buenos": [
+      "bueno",
+      "(buenos días) 早上好",
+      "good (morning)"
+    ],
+    "días": [
+      "el día",
+      "(buenos días) 早上好；天（复数）",
+      "days, (good morning)"
+    ],
+    "vienes": [
+      "venir",
+      "来（现在时，你）",
+      "you come"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "recoger": [
+      "recoger",
+      "取；领",
+      "to pick up"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "carro": [
+      "el carro",
+      "汽车（拉美/波多黎各用法）",
+      "car"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "reservé": [
+      "reservar",
+      "预订（过去时，我）",
+      "I reserved"
+    ],
+    "pequeño": [
+      "pequeño",
+      "小的",
+      "small"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "internet": [
+      "el internet",
+      "互联网",
+      "internet"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "semana": [
+      "la semana",
+      "星期；周",
+      "week"
+    ],
+    "pasada": [
+      "pasado",
+      "上一个；过去的（阴性）",
+      "last, past"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "reservación": [
+      "la reservación",
+      "预订",
+      "reservation"
+    ],
+    "me": [
+      "me",
+      "我（宾语/自反代词）",
+      "me, myself"
+    ],
+    "das": [
+      "dar",
+      "给（现在时，你）",
+      "you give"
+    ],
+    "licencia": [
+      "la licencia",
+      "驾照",
+      "driver's license"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "tarjeta": [
+      "la tarjeta",
+      "卡；(tarjeta de crédito) 信用卡",
+      "card"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "crédito": [
+      "el crédito",
+      "信用；(tarjeta de crédito) 信用卡",
+      "credit"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）",
+      "has"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "seguro": [
+      "el seguro",
+      "保险",
+      "insurance"
+    ],
+    "incluido": [
+      "incluir",
+      "包含在内的（过去分词）",
+      "included"
+    ],
+    "básico": [
+      "básico",
+      "基本的；基本险",
+      "basic"
+    ],
+    "completo": [
+      "completo",
+      "完全的；全险",
+      "full, complete"
+    ],
+    "cuesta": [
+      "costar",
+      "花费、值（现在时，它）",
+      "costs"
+    ],
+    "poco": [
+      "poco",
+      "(un poco) 一点儿",
+      "(a) little"
+    ],
+    "más": [
+      "más",
+      "更；更多",
+      "more"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "día": [
+      "el día",
+      "天；日子",
+      "day"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "cubre": [
+      "cubrir",
+      "覆盖；保障（现在时，它）",
+      "covers"
+    ],
+    "todo": [
+      "todo",
+      "一切；全部；整个",
+      "everything, all"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在；(ya no) 不再",
+      "already, now"
+    ],
+    "para": [
+      "para",
+      "为了；给；去往",
+      "for, to"
+    ],
+    "carros": [
+      "el carro",
+      "汽车（复数）",
+      "cars"
+    ],
+    "alquilados": [
+      "alquilado",
+      "租来的（阳性复数）",
+      "rented"
+    ],
+    "así": [
+      "así",
+      "这样；(así que) 所以",
+      "like this, so"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "lo": [
+      "lo",
+      "它；他；您（直接宾语）；(lo que) …的事",
+      "it, him, you"
+    ],
+    "necesito": [
+      "necesitar",
+      "需要（现在时，我）",
+      "I need"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 非常",
+      "well, very"
+    ],
+    "vas": [
+      "ir",
+      "去；(vas a) 将要（现在时，你）",
+      "you go, are going to"
+    ],
+    "salir": [
+      "salir",
+      "离开；出去",
+      "to leave, go out"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的",
+      "of the"
+    ],
+    "área": [
+      "el área",
+      "区域",
+      "area"
+    ],
+    "metropolitana": [
+      "metropolitano",
+      "都会的（阴性）",
+      "metropolitan"
+    ],
+    "mañana": [
+      "mañana",
+      "明天",
+      "tomorrow"
+    ],
+    "voy": [
+      "ir",
+      "去；(voy a) 将要（现在时，我）",
+      "I go, am going to"
+    ],
+    "guiar": [
+      "guiar",
+      "开车（波多黎各用法）",
+      "to drive"
+    ],
+    "hasta": [
+      "hasta",
+      "直到；甚至",
+      "until, even"
+    ],
+    "ceiba": [
+      "Ceiba",
+      "塞瓦（波多黎各东部城镇，渡轮码头所在地）",
+      "Ceiba (town)"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "afterwards, later"
+    ],
+    "quiero": [
+      "querer",
+      "想要（现在时，我）",
+      "I want"
+    ],
+    "conocer": [
+      "conocer",
+      "认识；去（某地）看看",
+      "to know, to get to know"
+    ],
+    "costa": [
+      "la costa",
+      "海岸",
+      "coast"
+    ],
+    "oeste": [
+      "el oeste",
+      "西；西部",
+      "west"
+    ],
+    "entonces": [
+      "entonces",
+      "那么；那样的话",
+      "then, so"
+    ],
+    "pasar": [
+      "pasar",
+      "经过",
+      "to pass, go through"
+    ],
+    "peajes": [
+      "el peaje",
+      "收费站；过路费（复数）",
+      "tolls"
+    ],
+    "sello": [
+      "el sello",
+      "（电子收费）感应标签",
+      "toll tag"
+    ],
+    "autoexpreso": [
+      "AutoExpreso",
+      "波多黎各高速公路电子收费系统",
+      "AutoExpreso (toll system)"
+    ],
+    "tengo": [
+      "tener",
+      "有；(tengo que) 必须（现在时，我）",
+      "I have"
+    ],
+    "parar": [
+      "parar",
+      "停下",
+      "to stop"
+    ],
+    "pagar": [
+      "pagar",
+      "付款",
+      "to pay"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "efectivo": [
+      "el efectivo",
+      "现金",
+      "cash"
+    ],
+    "tienes": [
+      "tener",
+      "有；(tienes que) 必须（现在时，你）",
+      "you have"
+    ],
+    "sistema": [
+      "el sistema",
+      "系统",
+      "system"
+    ],
+    "lee": [
+      "leer",
+      "读取（现在时，它）",
+      "reads"
+    ],
+    "nosotros": [
+      "nosotros",
+      "我们",
+      "we"
+    ],
+    "cobramos": [
+      "cobrar",
+      "收费（现在时，我们）",
+      "we charge"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "fácil": [
+      "fácil",
+      "容易的",
+      "easy"
+    ],
+    "algún": [
+      "alguno",
+      "某个；任何一个（阳性单数名词前）",
+      "some, any"
+    ],
+    "consejo": [
+      "el consejo",
+      "建议",
+      "advice, tip"
+    ],
+    "ten": [
+      "tener",
+      "(ten cuidado) 要（小心）（命令式，你）",
+      "have, (be careful)"
+    ],
+    "cuidado": [
+      "el cuidado",
+      "小心；(ten cuidado) 当心",
+      "care, (be careful)"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "los": [
+      "los",
+      "定冠词（阳性复数）",
+      "the"
+    ],
+    "hoyos": [
+      "el hoyo",
+      "坑洞（复数）",
+      "potholes"
+    ],
+    "carretera": [
+      "la carretera",
+      "公路",
+      "road, highway"
+    ],
+    "sobre": [
+      "sobre",
+      "(sobre todo) 尤其",
+      "(above all) on"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "llueve": [
+      "llover",
+      "下雨（现在时）",
+      "it rains"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "casi": [
+      "casi",
+      "几乎；差点",
+      "almost"
+    ],
+    "nunca": [
+      "nunca",
+      "从不",
+      "never"
+    ],
+    "usa": [
+      "usar",
+      "用（现在时，人们）",
+      "uses"
+    ],
+    "señales": [
+      "la señal",
+      "转向灯；信号（复数）",
+      "turn signals"
+    ],
+    "cambiar": [
+      "cambiar",
+      "改变；(cambiar de carril) 变道",
+      "to change"
+    ],
+    "carril": [
+      "el carril",
+      "车道",
+      "lane"
+    ],
+    "tomes": [
+      "tomar",
+      "当作、看待（否定命令式，你）",
+      "(don't) take"
+    ],
+    "personal": [
+      "personal",
+      "针对个人的",
+      "personal(ly)"
+    ],
+    "pregunta": [
+      "la pregunta",
+      "问题",
+      "question"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "vi": [
+      "ver",
+      "看见（过去时，我）",
+      "I saw"
+    ],
+    "letreros": [
+      "el letrero",
+      "路牌；招牌（复数）",
+      "signs"
+    ],
+    "dicen": [
+      "decir",
+      "写着、显示（现在时，它们）",
+      "they say"
+    ],
+    "millas": [
+      "la milla",
+      "英里（复数）",
+      "miles"
+    ],
+    "hora": [
+      "la hora",
+      "小时；钟点",
+      "hour, time"
+    ],
+    "distancias": [
+      "la distancia",
+      "距离（复数）",
+      "distances"
+    ],
+    "están": [
+      "estar",
+      "在；处于（现在时，它们）",
+      "are"
+    ],
+    "kilómetros": [
+      "el kilómetro",
+      "公里（复数）",
+      "kilometers"
+    ],
+    "mismo": [
+      "mismo",
+      "(así mismo) 正是；(ahora mismo) 马上",
+      "same, very, right (now)"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "gasolina": [
+      "la gasolina",
+      "汽油",
+      "gasoline"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "vende": [
+      "vender",
+      "(se vende) 出售（现在时，它）",
+      "is sold"
+    ],
+    "litros": [
+      "el litro",
+      "升（复数）",
+      "liters"
+    ],
+    "tampoco": [
+      "tampoco",
+      "也不",
+      "neither"
+    ],
+    "entendemos": [
+      "entender",
+      "明白（现在时，我们）",
+      "we understand"
+    ],
+    "necesitar": [
+      "necesitar",
+      "需要",
+      "to need"
+    ],
+    "suerte": [
+      "la suerte",
+      "运气",
+      "luck"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "blanquito": [
+      "blanco",
+      "小白（色）的（blanco 的指小词）",
+      "little white one"
+    ],
+    "afuera": [
+      "afuera",
+      "在外面",
+      "outside"
+    ],
+    "devuélvelo": [
+      "devolver",
+      "把它还回来（命令式，你）",
+      "return it"
+    ],
+    "tanque": [
+      "el tanque",
+      "油箱",
+      "tank"
+    ],
+    "lleno": [
+      "lleno",
+      "满的",
+      "full"
+    ],
+    "okay": [
+      "okay",
+      "好吗；好的（来自英语）",
+      "okay"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cómo se pagan los peajes con el carro alquilado?",
+      "options": [
+        "En efectivo, en cada peaje",
+        "Con monedas",
+        "No hay peajes en Puerto Rico",
+        "El sistema lee el sello y la compañía cobra después"
+      ],
+      "answer": 3,
+      "why": "El sistema lee el sello y nosotros te lo cobramos después —— 不用停车，租车公司事后收费。"
+    },
+    {
+      "q": "¿Por qué Lin no compra el seguro completo?",
+      "options": [
+        "Porque es muy caro",
+        "Porque su tarjeta de crédito ya tiene seguro",
+        "Porque no va a salir de San Juan",
+        "Porque no tiene licencia"
+      ],
+      "answer": 1,
+      "why": "林说：Mi tarjeta de crédito ya tiene seguro para carros alquilados。"
+    },
+    {
+      "q": "¿Cómo se vende la gasolina en Puerto Rico?",
+      "options": [
+        "Por litros",
+        "Por galones",
+        "Por millas",
+        "Por kilómetros"
+      ],
+      "answer": 0,
+      "why": "La gasolina se vende por litros（按升卖），虽然限速用的是英里。"
+    }
+  ]
+}

@@ -1,0 +1,1093 @@
+{
+  "id": "vida-08-diaspora",
+  "topic": "vida",
+  "level": 3,
+  "type": "story",
+  "title": "La guagua aérea",
+  "title_zh": "空中巴士",
+  "intro_zh": "住在美国本土的波多黎各人比岛上还多。他们往返于两个世界之间——坐的是一辆会飞的“公交车”。",
+  "sentences": [
+    {
+      "es": "Hay más puertorriqueños viviendo en Estados Unidos que en la propia isla.",
+      "zh": "住在美国本土的波多黎各人比住在岛上的还多。",
+      "note": "más... que 是比较结构。viviendo 是 vivir 的副动词。propia 在这里表示强调：“岛本身”。"
+    },
+    {
+      "es": "Como son ciudadanos estadounidenses, no necesitan pasaporte ni visa para mudarse.",
+      "zh": "因为他们是美国公民，搬过去不需要护照，也不需要签证。",
+      "note": "句首的 como 表示原因，“由于”。mudarse 是“搬家”。ni 是“也不”。"
+    },
+    {
+      "es": "A mediados del siglo veinte, cientos de miles de boricuas se fueron a Nueva York en busca de trabajo.",
+      "zh": "二十世纪中叶，数十万波多黎各人去了纽约找工作。",
+      "note": "a mediados de 是“在…中期”。se fueron 是 irse 的过去时。en busca de 是“为了寻找”。"
+    },
+    {
+      "es": "Muchos se establecieron en barrios como East Harlem, al que llamaron simplemente \"El Barrio\".",
+      "zh": "许多人在东哈莱姆这样的街区定居下来，他们干脆把那里叫作“El Barrio”（街区）。",
+      "note": "establecerse 是“定居”。al que 是关系代词结构，指 East Harlem：“他们把它叫作…”。"
+    },
+    {
+      "es": "Trabajaban en fábricas y hoteles, y pasaban frío por primera vez en su vida.",
+      "zh": "他们在工厂和旅馆工作，平生第一次挨冻。",
+      "note": "pasar frío 是“挨冻”。por primera vez 是“第一次”。未完成时描写当时的生活状况。"
+    },
+    {
+      "es": "Sus hijos crecieron entre dos mundos: hablaban español en casa e inglés en la escuela.",
+      "zh": "他们的孩子在两个世界之间长大：在家说西班牙语，在学校说英语。",
+      "note": "crecieron 来自 crecer（成长）。y 在以 i- 音开头的词前要变成 e：e inglés。"
+    },
+    {
+      "es": "A esos hijos de la diáspora se les llama \"nuyoricans\" o, en español, \"nuyorriqueños\".",
+      "zh": "这些离散族群的孩子被称作“nuyoricans”，西班牙语叫“nuyorriqueños”。",
+      "note": "se les llama 是无人称结构：“人们把他们叫作”。这个词由 Nueva York 和 puertorriqueño 合成。"
+    },
+    {
+      "es": "De esa mezcla nacieron cosas maravillosas, como buena parte de la salsa y una poesía que salta de un idioma al otro.",
+      "zh": "从这种混合中诞生了美妙的东西，比如萨尔萨音乐的很大一部分，还有在两种语言之间跳来跳去的诗歌。",
+      "note": "nacieron 是 nacer 的过去时。buena parte de 是“很大一部分”。萨尔萨正是在纽约的拉丁社区发展起来的。"
+    },
+    {
+      "es": "Sin embargo, la identidad no siempre es sencilla.",
+      "zh": "然而，身份认同并不总是简单的。",
+      "note": "sin embargo 是书面语常用的“然而”。sencilla 是“简单的”，和 simple 意思相近。"
+    },
+    {
+      "es": "En Nueva York les decían que no eran de allí, y en la isla a veces les decían que no eran de aquí.",
+      "zh": "在纽约，人们说他们不是那里人；在岛上，有时人们又说他们不是这里人。",
+      "note": "les decían 用第三人称复数表示泛指的“人们”。eran 是 ser 的未完成时。a veces 是“有时”。"
+    },
+    {
+      "es": "Mi amiga Yolanda nació en el Bronx y lo explica así: «No soy mitad y mitad; soy las dos cosas completas».",
+      "zh": "我的朋友约兰达出生在布朗克斯，她这样解释：“我不是一半一半；我是完整的两样。”",
+      "note": "lo explica：lo 指前面说的身份问题。mitad 是“一半”。completas 修饰 cosas，所以是阴性复数。"
+    },
+    {
+      "es": "Cada Navidad su familia vuela a San Juan con las maletas llenas de regalos.",
+      "zh": "每年圣诞节，她一家人都带着装满礼物的行李箱飞往圣胡安。",
+      "note": "vuela 来自 volar（飞），o 变 ue。llenas de 是“装满…的”。波多黎各的圣诞季特别长。"
+    },
+    {
+      "es": "El escritor Luis Rafael Sánchez llamó a ese vuelo \"la guagua aérea\", porque la gente lo toma como si fuera un autobús.",
+      "zh": "作家路易斯·拉斐尔·桑切斯把这趟航班叫作“空中巴士”，因为人们坐它就像坐公交车一样。",
+      "note": "como si + 过去虚拟式（fuera，来自 ser）表示“就好像”。guagua 是波多黎各的“公交车”。"
+    },
+    {
+      "es": "En su cuento, los pasajeros hablan a gritos, comparten comida y se cuentan la vida como si se conocieran desde siempre.",
+      "zh": "在他的故事里，乘客们大声说话、分享食物、互相讲述自己的生活，仿佛早就认识。",
+      "note": "a gritos 是“大喊着”。se cuentan 的 se 表示“互相”。conocieran 是 conocer 的过去虚拟式。"
+    },
+    {
+      "es": "Hasta se escapan unos jueyes vivos por el pasillo del avión, para horror de la tripulación.",
+      "zh": "甚至有几只活螃蟹在飞机过道里逃窜，把机组人员吓坏了。",
+      "note": "句首的 hasta 是“甚至”。juey（复数 jueyes）是波多黎各的陆地蟹，是当地美食。tripulación 是机组人员。"
+    },
+    {
+      "es": "Cuando el avión aterriza en San Juan, es costumbre que todos los pasajeros aplaudan.",
+      "zh": "飞机在圣胡安降落时，按惯例所有乘客都会鼓掌。",
+      "note": "es costumbre que + 虚拟式（aplaudan）。落地鼓掌是飞波多黎各航班上有名的传统。"
+    },
+    {
+      "es": "La abuela de Yolanda siempre le pide que no se olvide de dónde viene.",
+      "zh": "约兰达的奶奶总是要她别忘了自己从哪里来。",
+      "note": "pedir que + 虚拟式（olvide）：请求别人做某事。olvidarse de 是“忘记”。"
+    },
+    {
+      "es": "Yolanda le contesta que, aunque viva lejos, lleva la isla por dentro.",
+      "zh": "约兰达回答她说，即使住得远，岛也一直在她心里。",
+      "note": "aunque + 虚拟式（viva）表示“即使”。llevar por dentro 是“装在心里”。"
+    },
+    {
+      "es": "Tal vez por eso dicen que Puerto Rico es más grande que su mapa: llega hasta donde haya un boricua.",
+      "zh": "也许正因如此，人们说波多黎各比它的地图更大：哪里有波多黎各人，它就延伸到哪里。",
+      "note": "tal vez 是“也许”。donde haya：haya 是 haber 的虚拟式，表示“凡是有…的地方”。"
+    }
+  ],
+  "phrases": {
+    "estados unidos": "美国",
+    "a mediados del": "在…中期",
+    "cientos de miles": "数十万",
+    "en busca de": "为了寻找",
+    "por primera vez": "第一次",
+    "se les llama": "人们把他们叫作",
+    "buena parte de": "很大一部分",
+    "sin embargo": "然而",
+    "a veces": "有时",
+    "como si": "就好像",
+    "a gritos": "大喊着",
+    "desde siempre": "一直以来，从来",
+    "es costumbre que": "按惯例…",
+    "se olvide de": "忘记",
+    "por dentro": "在内心",
+    "tal vez": "也许",
+    "por eso": "因此",
+    "la guagua aérea": "空中巴士（指往返纽约和圣胡安的航班）"
+  },
+  "gloss": {
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "más": [
+      "más",
+      "更；更多",
+      "more"
+    ],
+    "puertorriqueños": [
+      "el puertorriqueño",
+      "波多黎各人（复数）",
+      "Puerto Ricans"
+    ],
+    "viviendo": [
+      "vivir",
+      "住着（副动词）",
+      "living"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "estados": [
+      "Estados Unidos",
+      "(Estados Unidos) 美国",
+      "States"
+    ],
+    "unidos": [
+      "Estados Unidos",
+      "(Estados Unidos) 美国",
+      "United"
+    ],
+    "que": [
+      "que",
+      "比；（连词）；…的（关系代词）",
+      "than; that"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词",
+      "the"
+    ],
+    "propia": [
+      "propio",
+      "本身的，自己的（阴性）",
+      "own, itself"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "como": [
+      "como",
+      "由于；像，比如；(como si) 就好像",
+      "since; like; as if"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们/它们）",
+      "they are"
+    ],
+    "ciudadanos": [
+      "el ciudadano",
+      "公民（复数）",
+      "citizens"
+    ],
+    "estadounidenses": [
+      "estadounidense",
+      "美国的（复数）",
+      "American (US)"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "necesitan": [
+      "necesitar",
+      "需要（现在时，他们）",
+      "they need"
+    ],
+    "pasaporte": [
+      "el pasaporte",
+      "护照",
+      "passport"
+    ],
+    "ni": [
+      "ni",
+      "也不",
+      "nor"
+    ],
+    "visa": [
+      "la visa",
+      "签证",
+      "visa"
+    ],
+    "para": [
+      "para",
+      "为了；给；往",
+      "for, to, in order to"
+    ],
+    "mudarse": [
+      "mudarse",
+      "搬家",
+      "to move (house)"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间）；(人前的宾语标记)",
+      "to, at"
+    ],
+    "mediados": [
+      "a mediados de",
+      "(a mediados de) 在…中期",
+      "mid-"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "siglo": [
+      "el siglo",
+      "世纪",
+      "century"
+    ],
+    "veinte": [
+      "veinte",
+      "二十",
+      "twenty"
+    ],
+    "cientos": [
+      "ciento",
+      "几百，数百",
+      "hundreds"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "miles": [
+      "mil",
+      "成千上万；(cientos de miles) 数十万",
+      "thousands"
+    ],
+    "boricuas": [
+      "el/la boricua",
+      "波多黎各人（复数）",
+      "Puerto Ricans"
+    ],
+    "se": [
+      "se",
+      "自己（反身代词）；互相；(无人称/被动)",
+      "oneself; each other"
+    ],
+    "fueron": [
+      "ir(se)",
+      "(se fueron) 去了，离开了（过去时，他们）",
+      "they went"
+    ],
+    "nueva": [
+      "Nueva York",
+      "(Nueva York) 纽约",
+      "New (York)"
+    ],
+    "york": [
+      "Nueva York",
+      "(Nueva York) 纽约",
+      "(New) York"
+    ],
+    "busca": [
+      "la busca",
+      "寻找；(en busca de) 为了寻找",
+      "search"
+    ],
+    "trabajo": [
+      "el trabajo",
+      "工作（名词）",
+      "job, work"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（阳性复数）",
+      "many"
+    ],
+    "establecieron": [
+      "establecer(se)",
+      "(se establecieron) 定居（过去时，他们）",
+      "they settled"
+    ],
+    "barrios": [
+      "el barrio",
+      "街区（复数）",
+      "neighbourhoods"
+    ],
+    "east": [
+      "East Harlem",
+      "（英语）东；East Harlem 东哈莱姆",
+      "East"
+    ],
+    "harlem": [
+      "East Harlem",
+      "东哈莱姆（纽约的街区）",
+      "Harlem"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合；(al que) 那个…（关系代词）",
+      "to the; which"
+    ],
+    "llamaron": [
+      "llamar",
+      "把…叫作（过去时，他们）",
+      "they called"
+    ],
+    "simplemente": [
+      "simplemente",
+      "简单地，干脆",
+      "simply"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "barrio": [
+      "el barrio",
+      "街区，社区",
+      "neighbourhood"
+    ],
+    "trabajaban": [
+      "trabajar",
+      "工作（未完成时，他们）",
+      "they worked"
+    ],
+    "fábricas": [
+      "la fábrica",
+      "工厂（复数）",
+      "factories"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "hoteles": [
+      "el hotel",
+      "酒店，旅馆（复数）",
+      "hotels"
+    ],
+    "pasaban": [
+      "pasar",
+      "经历；(pasaban frío) 挨冻（未完成时，他们）",
+      "they went through"
+    ],
+    "frío": [
+      "el frío",
+      "寒冷；(pasar frío) 挨冻",
+      "cold"
+    ],
+    "por": [
+      "por",
+      "沿着；(por primera vez) 第一次；(por dentro) 在内心；(por eso) 因此",
+      "through; for"
+    ],
+    "primera": [
+      "primero",
+      "第一（阴性）；(por primera vez) 第一次",
+      "first"
+    ],
+    "vez": [
+      "la vez",
+      "次；(otra vez) 再一次；(tal vez) 也许",
+      "time"
+    ],
+    "su": [
+      "su",
+      "他/她/他们的",
+      "his, her, their"
+    ],
+    "vida": [
+      "la vida",
+      "生活，一生",
+      "life"
+    ],
+    "sus": [
+      "su",
+      "他/她/他们的（复数）",
+      "his, her, their"
+    ],
+    "hijos": [
+      "el hijo",
+      "孩子，子女（复数）",
+      "children"
+    ],
+    "crecieron": [
+      "crecer",
+      "长大（过去时，他们）",
+      "they grew up"
+    ],
+    "entre": [
+      "entre",
+      "在…之间",
+      "between"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "mundos": [
+      "el mundo",
+      "世界（复数）",
+      "worlds"
+    ],
+    "hablaban": [
+      "hablar",
+      "说（未完成时，他们）",
+      "they spoke"
+    ],
+    "español": [
+      "el español",
+      "西班牙语",
+      "Spanish"
+    ],
+    "casa": [
+      "la casa",
+      "家，房子",
+      "house, home"
+    ],
+    "e": [
+      "e",
+      "和（y 在 i- 音前的形式）",
+      "and"
+    ],
+    "inglés": [
+      "el inglés",
+      "英语",
+      "English"
+    ],
+    "escuela": [
+      "la escuela",
+      "学校",
+      "school"
+    ],
+    "esos": [
+      "ese",
+      "那些（阳性）",
+      "those"
+    ],
+    "diáspora": [
+      "la diáspora",
+      "离散族群，海外侨民",
+      "diaspora"
+    ],
+    "les": [
+      "les",
+      "（对）他们/你们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "llama": [
+      "llamar",
+      "(se les llama) 人们把他们叫作",
+      "is called"
+    ],
+    "nuyoricans": [
+      "el/la nuyorican",
+      "纽约的波多黎各裔（复数）",
+      "Nuyoricans"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "nuyorriqueños": [
+      "el nuyorriqueño",
+      "纽约的波多黎各裔（复数，西语说法）",
+      "Nuyoricans"
+    ],
+    "esa": [
+      "ese",
+      "那个（阴性）",
+      "that"
+    ],
+    "mezcla": [
+      "la mezcla",
+      "混合",
+      "mixture"
+    ],
+    "nacieron": [
+      "nacer",
+      "诞生（过去时，它们）",
+      "were born"
+    ],
+    "cosas": [
+      "la cosa",
+      "东西，事情（复数）",
+      "things"
+    ],
+    "maravillosas": [
+      "maravilloso",
+      "美妙的（阴性复数）",
+      "wonderful"
+    ],
+    "buena": [
+      "bueno",
+      "好的；(buena parte) 很大一部分",
+      "good"
+    ],
+    "parte": [
+      "la parte",
+      "部分",
+      "part"
+    ],
+    "salsa": [
+      "la salsa",
+      "萨尔萨（音乐/舞蹈）",
+      "salsa"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an"
+    ],
+    "poesía": [
+      "la poesía",
+      "诗歌",
+      "poetry"
+    ],
+    "salta": [
+      "saltar",
+      "跳（现在时，它）",
+      "jumps"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "idioma": [
+      "el idioma",
+      "语言",
+      "language"
+    ],
+    "otro": [
+      "otro",
+      "另一个（阳性）",
+      "another"
+    ],
+    "sin": [
+      "sin",
+      "没有",
+      "without"
+    ],
+    "embargo": [
+      "sin embargo",
+      "(sin embargo) 然而",
+      "however"
+    ],
+    "identidad": [
+      "la identidad",
+      "身份，身份认同",
+      "identity"
+    ],
+    "siempre": [
+      "siempre",
+      "总是；(desde siempre) 一直以来",
+      "always"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "sencilla": [
+      "sencillo",
+      "简单的（阴性）",
+      "simple"
+    ],
+    "decían": [
+      "decir",
+      "说（未完成时，他们/人们）",
+      "they used to say"
+    ],
+    "eran": [
+      "ser",
+      "是（未完成时，他们）",
+      "they were"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "veces": [
+      "la vez",
+      "次（复数）；(muchas veces) 常常；(a veces) 有时",
+      "times"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amiga": [
+      "la amiga",
+      "女性朋友",
+      "friend (female)"
+    ],
+    "yolanda": [
+      "Yolanda",
+      "约兰达（人名）",
+      "Yolanda"
+    ],
+    "nació": [
+      "nacer",
+      "出生（过去时，他/她）",
+      "was born"
+    ],
+    "bronx": [
+      "el Bronx",
+      "布朗克斯（纽约的一个区）",
+      "the Bronx"
+    ],
+    "lo": [
+      "lo",
+      "它（直接宾语代词）",
+      "it"
+    ],
+    "explica": [
+      "explicar",
+      "解释（现在时，她）",
+      "explains"
+    ],
+    "así": [
+      "así",
+      "这样，如此",
+      "like this, so"
+    ],
+    "soy": [
+      "ser",
+      "是（现在时，我）",
+      "I am"
+    ],
+    "mitad": [
+      "la mitad",
+      "一半",
+      "half"
+    ],
+    "las": [
+      "las",
+      "阴性复数定冠词",
+      "the"
+    ],
+    "completas": [
+      "completo",
+      "完整的（阴性复数）",
+      "complete"
+    ],
+    "cada": [
+      "cada",
+      "每个",
+      "each, every"
+    ],
+    "navidad": [
+      "la Navidad",
+      "圣诞节",
+      "Christmas"
+    ],
+    "familia": [
+      "la familia",
+      "家庭，家人",
+      "family"
+    ],
+    "vuela": [
+      "volar",
+      "飞（现在时，它）",
+      "flies"
+    ],
+    "san": [
+      "San Juan",
+      "圣；(San Juan) 圣胡安",
+      "Saint; San (Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "(San Juan) 圣胡安",
+      "(San) Juan"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "maletas": [
+      "la maleta",
+      "行李箱（复数）",
+      "suitcases"
+    ],
+    "llenas": [
+      "lleno",
+      "满的（阴性复数）",
+      "full"
+    ],
+    "regalos": [
+      "el regalo",
+      "礼物（复数）",
+      "presents"
+    ],
+    "escritor": [
+      "el escritor",
+      "作家",
+      "writer"
+    ],
+    "luis": [
+      "Luis",
+      "路易斯（人名）",
+      "Luis"
+    ],
+    "rafael": [
+      "Luis Rafael Sánchez",
+      "拉斐尔（人名）",
+      "Rafael"
+    ],
+    "sánchez": [
+      "Luis Rafael Sánchez",
+      "桑切斯（波多黎各作家的姓）",
+      "Sánchez"
+    ],
+    "llamó": [
+      "llamar",
+      "把…叫作（过去时，他）",
+      "he called"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "vuelo": [
+      "el vuelo",
+      "航班",
+      "flight"
+    ],
+    "guagua": [
+      "la guagua",
+      "公交车（波多黎各用法）",
+      "bus (PR)"
+    ],
+    "aérea": [
+      "aéreo",
+      "空中的，航空的（阴性）",
+      "aerial, air"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "toma": [
+      "tomar",
+      "乘坐（现在时，它/人们）",
+      "takes"
+    ],
+    "si": [
+      "si",
+      "如果；(pero si) 可是明明；(como si) 就好像",
+      "if"
+    ],
+    "fuera": [
+      "ser",
+      "是（过去虚拟式，它）",
+      "(as if) it were"
+    ],
+    "autobús": [
+      "el autobús",
+      "公共汽车",
+      "bus"
+    ],
+    "cuento": [
+      "el cuento",
+      "短篇故事",
+      "short story"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "pasajeros": [
+      "el pasajero",
+      "乘客（复数）",
+      "passengers"
+    ],
+    "hablan": [
+      "hablar",
+      "说话（现在时，他们）",
+      "they speak"
+    ],
+    "gritos": [
+      "el grito",
+      "喊叫；(a gritos) 大喊着",
+      "shouts"
+    ],
+    "comparten": [
+      "compartir",
+      "分享（现在时，他们）",
+      "they share"
+    ],
+    "comida": [
+      "la comida",
+      "食物，饭菜",
+      "food"
+    ],
+    "cuentan": [
+      "contar(se)",
+      "讲述；(se cuentan) 互相讲（现在时，他们）",
+      "they tell"
+    ],
+    "conocieran": [
+      "conocer(se)",
+      "认识（过去虚拟式，他们）",
+      "(as if) they knew each other"
+    ],
+    "desde": [
+      "desde",
+      "从…起，自从",
+      "since, from"
+    ],
+    "hasta": [
+      "hasta",
+      "甚至；到",
+      "even; as far as"
+    ],
+    "escapan": [
+      "escapar(se)",
+      "(se escapan) 逃跑（现在时，它们）",
+      "they escape"
+    ],
+    "unos": [
+      "unos",
+      "几个，一些（阳性）",
+      "some"
+    ],
+    "jueyes": [
+      "el juey",
+      "陆地蟹（波多黎各用法，复数）",
+      "land crabs (PR)"
+    ],
+    "vivos": [
+      "vivo",
+      "活的（阳性复数）",
+      "live, alive"
+    ],
+    "pasillo": [
+      "el pasillo",
+      "过道，走廊",
+      "aisle"
+    ],
+    "avión": [
+      "el avión",
+      "飞机",
+      "plane"
+    ],
+    "horror": [
+      "el horror",
+      "惊恐",
+      "horror"
+    ],
+    "tripulación": [
+      "la tripulación",
+      "机组人员",
+      "crew"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "aterriza": [
+      "aterrizar",
+      "降落（现在时，它）",
+      "lands"
+    ],
+    "costumbre": [
+      "la costumbre",
+      "习惯，风俗",
+      "custom"
+    ],
+    "todos": [
+      "todo",
+      "所有人；所有的（阳性复数）",
+      "everyone; all"
+    ],
+    "aplaudan": [
+      "aplaudir",
+      "鼓掌（虚拟式，他们）",
+      "(that) they applaud"
+    ],
+    "abuela": [
+      "la abuela",
+      "奶奶，外婆",
+      "grandmother"
+    ],
+    "le": [
+      "le",
+      "（对）他/她/您（间接宾语代词）",
+      "to him/her/it"
+    ],
+    "pide": [
+      "pedir",
+      "请求，要求（现在时，她）",
+      "asks"
+    ],
+    "olvide": [
+      "olvidar(se)",
+      "忘记（虚拟式，她）",
+      "(that) she forget"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "viene": [
+      "venir",
+      "来（现在时，她）",
+      "comes from"
+    ],
+    "contesta": [
+      "contestar",
+      "回答（现在时，他/她）",
+      "answers"
+    ],
+    "aunque": [
+      "aunque",
+      "即使，虽然",
+      "even if, although"
+    ],
+    "viva": [
+      "vivir",
+      "住（虚拟式，她）",
+      "(even if) she lives"
+    ],
+    "lejos": [
+      "lejos",
+      "远",
+      "far"
+    ],
+    "lleva": [
+      "llevar",
+      "怀着，带着（现在时，她）",
+      "carries"
+    ],
+    "dentro": [
+      "dentro",
+      "里面；(por dentro) 在内心",
+      "inside"
+    ],
+    "tal": [
+      "tal vez",
+      "(tal vez) 也许",
+      "maybe"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事（中性）",
+      "that"
+    ],
+    "dicen": [
+      "decir",
+      "说（现在时，他们/人们）",
+      "they say"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "(Puerto) Rico"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "mapa": [
+      "el mapa",
+      "地图",
+      "map"
+    ],
+    "llega": [
+      "llegar",
+      "到达，延伸到（现在时，它）",
+      "reaches"
+    ],
+    "donde": [
+      "donde",
+      "在…的地方",
+      "where"
+    ],
+    "haya": [
+      "haber",
+      "有（虚拟式）",
+      "(wherever) there is"
+    ],
+    "boricua": [
+      "el/la boricua",
+      "波多黎各人（自称）",
+      "Puerto Rican"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué los puertorriqueños no necesitan visa para vivir en Estados Unidos?",
+      "options": [
+        "Porque hablan inglés",
+        "Porque son ciudadanos estadounidenses",
+        "Porque viajan en guagua",
+        "Porque tienen familia allí"
+      ],
+      "answer": 1,
+      "why": "文中说 Como son ciudadanos estadounidenses, no necesitan pasaporte ni visa。"
+    },
+    {
+      "q": "¿Qué es \"la guagua aérea\"?",
+      "options": [
+        "Un autobús de San Juan",
+        "Un barrio de Nueva York",
+        "Un tipo de música",
+        "El vuelo entre Nueva York y San Juan"
+      ],
+      "answer": 3,
+      "why": "作家 Luis Rafael Sánchez 这样称呼这趟航班，因为人们坐它就像坐公交车。"
+    },
+    {
+      "q": "¿Qué hacen los pasajeros cuando el avión aterriza en San Juan?",
+      "options": [
+        "Aplauden",
+        "Duermen",
+        "Lloran",
+        "Gritan de miedo"
+      ],
+      "answer": 0,
+      "why": "es costumbre que todos los pasajeros aplaudan：落地时大家按惯例鼓掌。"
+    }
+  ]
+}

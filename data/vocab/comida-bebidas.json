@@ -1,0 +1,423 @@
+{
+  "id": "comida-bebidas",
+  "title_zh": "饮料、咖啡与酒吧",
+  "icon": "🍹",
+  "words": [
+    {
+      "es": "el agua",
+      "zh": "水",
+      "en": "water",
+      "pos": "n",
+      "ex": "Un agua sin hielo, por favor.",
+      "ex_zh": "一杯水，不加冰，谢谢。"
+    },
+    {
+      "es": "el café",
+      "zh": "咖啡",
+      "en": "coffee",
+      "pos": "n",
+      "ex": "El café de Puerto Rico es excelente.",
+      "ex_zh": "波多黎各的咖啡非常好。"
+    },
+    {
+      "es": "el jugo",
+      "zh": "果汁",
+      "en": "juice",
+      "pos": "n",
+      "ex": "¿Qué jugos naturales tienen?",
+      "ex_zh": "有什么鲜榨果汁？"
+    },
+    {
+      "es": "la cerveza",
+      "zh": "啤酒",
+      "en": "beer",
+      "pos": "n",
+      "ex": "Dos cervezas bien frías.",
+      "ex_zh": "两瓶冰啤酒。"
+    },
+    {
+      "es": "el refresco",
+      "zh": "汽水",
+      "en": "soda, soft drink",
+      "pos": "n",
+      "ex": "¿Qué refrescos tiene?",
+      "ex_zh": "有什么汽水？"
+    },
+    {
+      "es": "la leche",
+      "zh": "牛奶",
+      "en": "milk",
+      "pos": "n",
+      "ex": "¿Tienen leche de almendra?",
+      "ex_zh": "有杏仁奶吗？"
+    },
+    {
+      "es": "el hielo",
+      "zh": "冰",
+      "en": "ice",
+      "pos": "n",
+      "ex": "Con mucho hielo, por favor.",
+      "ex_zh": "请多加冰。"
+    },
+    {
+      "es": "tomar",
+      "zh": "喝；拿；乘坐",
+      "en": "to drink, to take",
+      "pos": "v",
+      "ex": "¿Qué quieren tomar?",
+      "ex_zh": "你们想喝点什么？"
+    },
+    {
+      "es": "beber",
+      "zh": "喝",
+      "en": "to drink",
+      "pos": "v",
+      "ex": "Si vas a guiar, no bebas.",
+      "ex_zh": "要开车就别喝酒。"
+    },
+    {
+      "es": "la bebida",
+      "zh": "饮料",
+      "en": "drink, beverage",
+      "pos": "n",
+      "ex": "Las bebidas no están incluidas.",
+      "ex_zh": "饮料不包含在内。"
+    },
+    {
+      "es": "el ron",
+      "zh": "朗姆酒",
+      "en": "rum",
+      "pos": "n",
+      "ex": "Puerto Rico es famoso por su ron.",
+      "ex_zh": "波多黎各以朗姆酒闻名。"
+    },
+    {
+      "es": "el vino",
+      "zh": "葡萄酒",
+      "en": "wine",
+      "pos": "n",
+      "ex": "Una copa de vino tinto.",
+      "ex_zh": "一杯红葡萄酒。"
+    },
+    {
+      "es": "el trago",
+      "zh": "（一杯）酒",
+      "en": "drink (alcoholic)",
+      "pos": "n",
+      "ex": "Vamos a darnos un trago.",
+      "ex_zh": "咱们去喝一杯。"
+    },
+    {
+      "es": "la piña colada",
+      "zh": "椰林飘香（诞生于波多黎各的鸡尾酒）",
+      "en": "piña colada",
+      "pos": "n",
+      "pr": true,
+      "ex": "La piña colada nació en San Juan.",
+      "ex_zh": "椰林飘香诞生在圣胡安。"
+    },
+    {
+      "es": "el café con leche",
+      "zh": "牛奶咖啡",
+      "en": "coffee with milk",
+      "pos": "n",
+      "ex": "Un café con leche grande.",
+      "ex_zh": "一大杯牛奶咖啡。"
+    },
+    {
+      "es": "el cortadito",
+      "zh": "小杯浓咖啡加少量奶",
+      "en": "espresso with a little milk",
+      "pos": "n",
+      "pr": true,
+      "ex": "Dame un cortadito para despertar.",
+      "ex_zh": "给我来杯小奶咖提提神。"
+    },
+    {
+      "es": "el pocillo",
+      "zh": "小杯浓缩咖啡；小咖啡杯",
+      "en": "small cup of black coffee",
+      "pos": "n",
+      "pr": true,
+      "ex": "Después del almuerzo, un pocillo.",
+      "ex_zh": "午饭后来一小杯浓咖啡。"
+    },
+    {
+      "es": "puya",
+      "zh": "（咖啡）不加糖不加奶的",
+      "en": "black and unsweetened (coffee)",
+      "pos": "adj",
+      "pr": true,
+      "ex": "Yo tomo el café puya.",
+      "ex_zh": "我喝咖啡不加糖不加奶。"
+    },
+    {
+      "es": "negro",
+      "zh": "黑的；（咖啡）不加奶的",
+      "en": "black",
+      "pos": "adj",
+      "ex": "Un café negro, por favor.",
+      "ex_zh": "一杯黑咖啡，谢谢。"
+    },
+    {
+      "es": "la taza",
+      "zh": "（带把的）杯子",
+      "en": "cup, mug",
+      "pos": "n",
+      "ex": "Otra taza de café, por favor.",
+      "ex_zh": "请再来一杯咖啡。"
+    },
+    {
+      "es": "la botella",
+      "zh": "瓶子",
+      "en": "bottle",
+      "pos": "n",
+      "ex": "Una botella de agua, por favor.",
+      "ex_zh": "请给我一瓶水。"
+    },
+    {
+      "es": "la lata",
+      "zh": "罐，易拉罐",
+      "en": "can",
+      "pos": "n",
+      "ex": "La cerveza viene en lata.",
+      "ex_zh": "啤酒是罐装的。"
+    },
+    {
+      "es": "la copa",
+      "zh": "高脚杯；一杯酒",
+      "en": "wine glass, drink",
+      "pos": "n",
+      "ex": "¿Me trae otra copa?",
+      "ex_zh": "能再给我一杯吗？"
+    },
+    {
+      "es": "la barra",
+      "zh": "吧台；酒吧",
+      "en": "bar (counter)",
+      "pos": "n",
+      "ex": "Nos sentamos en la barra.",
+      "ex_zh": "我们坐在吧台。"
+    },
+    {
+      "es": "el cantinero",
+      "zh": "调酒师",
+      "en": "bartender",
+      "pos": "n",
+      "ex": "El cantinero hace buenos mojitos.",
+      "ex_zh": "调酒师的莫吉托调得不错。"
+    },
+    {
+      "es": "el sorbeto",
+      "zh": "吸管（波多黎各用法）",
+      "en": "drinking straw",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Me da un sorbeto?",
+      "ex_zh": "能给我一根吸管吗？"
+    },
+    {
+      "es": "la batida",
+      "zh": "奶昔，水果冰沙",
+      "en": "milkshake, smoothie",
+      "pos": "n",
+      "pr": true,
+      "ex": "Una batida de guineo con leche.",
+      "ex_zh": "一杯香蕉牛奶奶昔。"
+    },
+    {
+      "es": "la limonada",
+      "zh": "柠檬水",
+      "en": "lemonade",
+      "pos": "n",
+      "ex": "La limonada es hecha en casa.",
+      "ex_zh": "柠檬水是自制的。"
+    },
+    {
+      "es": "el agua de coco",
+      "zh": "椰子水",
+      "en": "coconut water",
+      "pos": "n",
+      "ex": "El agua de coco quita la sed.",
+      "ex_zh": "椰子水很解渴。"
+    },
+    {
+      "es": "la malta",
+      "zh": "麦芽汽水（甜的，不含酒精）",
+      "en": "malt soda (non-alcoholic)",
+      "pos": "n",
+      "pr": true,
+      "ex": "La malta es dulce y no tiene alcohol.",
+      "ex_zh": "麦芽汽水是甜的，不含酒精。"
+    },
+    {
+      "es": "la piragua",
+      "zh": "刨冰（堆成尖顶，浇果味糖浆）",
+      "en": "shaved ice with syrup",
+      "pos": "n",
+      "pr": true,
+      "ex": "Quiero una piragua de frambuesa.",
+      "ex_zh": "我要一个覆盆子味的刨冰。"
+    },
+    {
+      "es": "el limber",
+      "zh": "杯装冰棒（自家做的冻果汁）",
+      "en": "frozen fruit treat in a cup",
+      "pos": "n",
+      "pr": true,
+      "ex": "Los limbers de coco cuestan un dólar.",
+      "ex_zh": "椰子味的杯装冰棒一美元一个。"
+    },
+    {
+      "es": "el mabí",
+      "zh": "马比（用树皮发酵的传统饮料）",
+      "en": "mabí (fermented bark drink)",
+      "pos": "n",
+      "pr": true,
+      "ex": "El mabí tiene un sabor raro.",
+      "ex_zh": "马比的味道很特别。"
+    },
+    {
+      "es": "el coquito",
+      "zh": "椰奶朗姆酒（圣诞节饮品）",
+      "en": "coconut rum Christmas drink",
+      "pos": "n",
+      "pr": true,
+      "ex": "En Navidad todo el mundo hace coquito.",
+      "ex_zh": "圣诞节家家都做椰奶朗姆酒。"
+    },
+    {
+      "es": "el pitorro",
+      "zh": "私酿朗姆酒（度数很高）",
+      "en": "moonshine rum",
+      "pos": "n",
+      "pr": true,
+      "ex": "Cuidado, que el pitorro es fuerte.",
+      "ex_zh": "小心，私酿朗姆很烈。"
+    },
+    {
+      "es": "el chichaíto",
+      "zh": "茴香朗姆小杯酒",
+      "en": "shot of anise liqueur and rum",
+      "pos": "n",
+      "pr": true,
+      "ex": "Pidieron una ronda de chichaítos.",
+      "ex_zh": "他们点了一轮茴香朗姆小杯酒。"
+    },
+    {
+      "es": "el palo",
+      "zh": "一杯酒（波多黎各口语）",
+      "en": "a drink, a shot (slang)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Vamos a darnos un palo.",
+      "ex_zh": "咱们去喝一杯。"
+    },
+    {
+      "es": "janguear",
+      "zh": "出去玩，闲逛（来自英语 hang out）",
+      "en": "to hang out",
+      "pos": "v",
+      "pr": true,
+      "ex": "Esta noche vamos a janguear en La Placita.",
+      "ex_zh": "今晚我们去小广场玩。"
+    },
+    {
+      "es": "tener sed",
+      "zh": "口渴",
+      "en": "to be thirsty",
+      "pos": "phrase",
+      "ex": "Tengo sed con este calor.",
+      "ex_zh": "天这么热，我渴了。"
+    },
+    {
+      "es": "salud",
+      "zh": "干杯；（打喷嚏时）保重",
+      "en": "cheers; bless you",
+      "pos": "interj",
+      "ex": "¡Salud! Por las vacaciones.",
+      "ex_zh": "干杯！为了假期。"
+    },
+    {
+      "es": "brindar",
+      "zh": "祝酒，碰杯",
+      "en": "to toast",
+      "pos": "v",
+      "ex": "Vamos a brindar por los novios.",
+      "ex_zh": "我们为新人干一杯。"
+    },
+    {
+      "es": "borracho",
+      "zh": "喝醉的",
+      "en": "drunk",
+      "pos": "adj",
+      "ex": "Ese tipo está borracho.",
+      "ex_zh": "那家伙喝醉了。"
+    },
+    {
+      "es": "la resaca",
+      "zh": "宿醉",
+      "en": "hangover",
+      "pos": "n",
+      "ex": "Hoy tengo una resaca terrible.",
+      "ex_zh": "我今天宿醉得厉害。"
+    },
+    {
+      "es": "la ronda",
+      "zh": "（酒的）一轮",
+      "en": "round (of drinks)",
+      "pos": "n",
+      "ex": "Yo pago esta ronda.",
+      "ex_zh": "这一轮我请。"
+    },
+    {
+      "es": "sin alcohol",
+      "zh": "不含酒精",
+      "en": "non-alcoholic",
+      "pos": "phrase",
+      "ex": "¿Tienen cerveza sin alcohol?",
+      "ex_zh": "有无酒精啤酒吗？"
+    },
+    {
+      "es": "descafeinado",
+      "zh": "无咖啡因的",
+      "en": "decaffeinated",
+      "pos": "adj",
+      "ex": "¿Tiene café descafeinado?",
+      "ex_zh": "有无咖啡因的咖啡吗？"
+    },
+    {
+      "es": "amargo",
+      "zh": "苦的",
+      "en": "bitter",
+      "pos": "adj",
+      "ex": "Este café está muy amargo.",
+      "ex_zh": "这咖啡很苦。"
+    },
+    {
+      "es": "fuerte",
+      "zh": "浓的；烈的；强的",
+      "en": "strong",
+      "pos": "adj",
+      "ex": "Me gusta el café bien fuerte.",
+      "ex_zh": "我喜欢很浓的咖啡。"
+    },
+    {
+      "es": "la neverita",
+      "zh": "保温箱，小冰箱（去海滩带的）",
+      "en": "cooler",
+      "pos": "n",
+      "pr": true,
+      "ex": "Lleva la neverita para la playa.",
+      "ex_zh": "带上保温箱去海滩。"
+    },
+    {
+      "es": "la panadería",
+      "zh": "面包店（在波多黎各也是喝咖啡吃早饭的地方）",
+      "en": "bakery (also a café/deli)",
+      "pos": "n",
+      "ex": "Desayunamos en la panadería de la esquina.",
+      "ex_zh": "我们在街角的面包店吃早饭。"
+    }
+  ]
+}

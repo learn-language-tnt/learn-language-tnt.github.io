@@ -1,0 +1,768 @@
+{
+  "id": "historia-01-tainos",
+  "topic": "historia",
+  "level": 2,
+  "type": "story",
+  "title": "Los taínos y sus palabras",
+  "title_zh": "泰诺人和他们留下的词",
+  "intro_zh": "你说 hammock、barbecue、hurricane 的时候，其实在说加勒比原住民泰诺人的语言。",
+  "sentences": [
+    {
+      "es": "Antes de la llegada de los españoles, en Puerto Rico vivían los taínos.",
+      "zh": "在西班牙人到来之前，波多黎各生活着泰诺人。",
+      "note": "vivían 是 vivir 的过去未完成时，用来描述过去长期的状态。la llegada（到来）是 llegar 的名词。"
+    },
+    {
+      "es": "Ellos llamaban a la isla Borikén.",
+      "zh": "他们把这座岛叫作“波里肯”。",
+      "note": "llamar a X Y = 把 X 叫作 Y。Borikén 也写作 Borinquen；波多黎各的岛歌就叫《La Borinqueña》。"
+    },
+    {
+      "es": "Por eso hoy los puertorriqueños se llaman a sí mismos «boricuas».",
+      "zh": "所以今天波多黎各人自称“波里库阿”。",
+      "note": "a sí mismos = 他们自己，用来强调自复。boricua 阴阳性同形：un boricua, una boricua。"
+    },
+    {
+      "es": "Los taínos vivían en aldeas llamadas yucayeques, y su jefe era el cacique.",
+      "zh": "泰诺人住在叫作“尤卡耶克”的村落里，他们的首领是酋长。",
+      "note": "llamadas 是 llamar 的过去分词，作形容词修饰 aldeas。cacique 本身就是泰诺语词，如今也指地方上的“土皇帝”。"
+    },
+    {
+      "es": "Sembraban yuca, pescaban y jugaban un juego de pelota en una plaza llamada batey.",
+      "zh": "他们种木薯、捕鱼，还在一种叫“巴泰”的广场上玩球赛。",
+      "note": "三个动词都是过去未完成时，表示过去的习惯。yuca（木薯）今天仍是岛上的常见食物；batey 现在还可以指屋前的院子。"
+    },
+    {
+      "es": "Dormían en hamacas y viajaban por el mar en canoas.",
+      "zh": "他们睡在吊床上，乘独木舟在海上航行。",
+      "note": "hamaca 的 h 不发音。viajar por el mar =“在海上旅行”，por 表示经过的空间。"
+    },
+    {
+      "es": "Cocinaban carne y pescado sobre una barbacoa, una parrilla de palos.",
+      "zh": "他们在“巴尔巴科阿”上烤肉和鱼，那是一种用木棍搭成的烤架。",
+      "note": "barbacoa 最初指的是这种木架，后来才变成“烧烤”的意思。el palo = 木棍。"
+    },
+    {
+      "es": "Para ellos, las grandes tormentas tenían un nombre: juracán.",
+      "zh": "对他们来说，大风暴有一个名字：胡拉坎。",
+      "note": "西班牙语的 huracán 就来自这个泰诺语词。grande 的复数 grandes 放在名词前，强调“巨大、厉害”。"
+    },
+    {
+      "es": "En 1493 llegó Cristóbal Colón, y poco después los españoles ocuparon la isla.",
+      "zh": "1493年克里斯托弗·哥伦布来了，不久之后西班牙人占领了这座岛。",
+      "note": "Cristóbal Colón 就是哥伦布的西班牙语名字。ocuparon 是 ocupar 的简单过去时（ellos）。poco después = 不久之后。"
+    },
+    {
+      "es": "Muchos taínos murieron por las enfermedades, el trabajo forzado y la guerra.",
+      "zh": "很多泰诺人死于疾病、强迫劳动和战争。",
+      "note": "murieron 是 morir 的简单过去时，第三人称词干 o→u（murió, murieron）。por 表示原因。"
+    },
+    {
+      "es": "Pero su idioma no desapareció del todo.",
+      "zh": "但他们的语言并没有完全消失。",
+      "note": "del todo = 完全地；no… del todo = 没有完全…。el idioma 以 -a 结尾却是阳性名词。"
+    },
+    {
+      "es": "Hamaca, canoa, barbacoa y huracán son palabras taínas que pasaron al español.",
+      "zh": "Hamaca、canoa、barbacoa 和 huracán 都是进入了西班牙语的泰诺语词。",
+      "note": "pasar a = 进入、转入。taínas 是形容词，与 palabras 保持阴性复数一致。"
+    },
+    {
+      "es": "Después pasaron también al inglés: hammock, canoe, barbecue, hurricane.",
+      "zh": "后来它们又进入了英语：hammock、canoe、barbecue、hurricane。",
+      "note": "西班牙语里语言的名称不大写：el español, el inglés。你早就会说几个泰诺语词了！"
+    },
+    {
+      "es": "Muchos pueblos de la isla conservan nombres taínos, como Caguas, Humacao y Utuado.",
+      "zh": "岛上很多城镇还保留着泰诺语名字，比如卡瓜斯、乌马考和乌图阿多。",
+      "note": "conservar = 保留。Humacao 和 Utuado 的重音都在倒数第二个音节，H 不发音。"
+    },
+    {
+      "es": "En Utuado todavía puedes visitar el parque ceremonial de Caguana, con sus bateyes y piedras talladas.",
+      "zh": "在乌图阿多，你今天还可以参观卡瓜纳祭祀公园，那里有球场和刻着图案的石头。",
+      "note": "puedes 来自 poder（o→ue）。tallado = 雕刻过的；这些石刻叫 petroglifos（岩画）。"
+    },
+    {
+      "es": "Así que, cuando descansas en una hamaca, estás usando una palabra con más de quinientos años de historia.",
+      "zh": "所以，当你躺在吊床上休息时，你正在用一个有五百多年历史的词。",
+      "note": "así que = 所以。estás usando 是现在进行时（estar + 副动词）。más de + 数字 = 超过…。"
+    }
+  ],
+  "phrases": {
+    "antes de": "在…之前",
+    "por eso": "所以",
+    "a sí mismos": "他们自己",
+    "poco después": "不久之后",
+    "del todo": "完全地",
+    "pasaron al": "进入了（某种语言）",
+    "así que": "所以",
+    "más de": "超过"
+  },
+  "gloss": {
+    "antes": [
+      "antes",
+      "以前；之前",
+      "before"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "llegada": [
+      "la llegada",
+      "到来",
+      "arrival"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "españoles": [
+      "el español",
+      "西班牙人",
+      "Spaniards"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "vivían": [
+      "vivir",
+      "生活（过去未完成时，他们）",
+      "they lived"
+    ],
+    "taínos": [
+      "el taíno",
+      "泰诺人（加勒比原住民）；泰诺的",
+      "Taíno people; Taíno"
+    ],
+    "ellos": [
+      "ellos",
+      "他们",
+      "they"
+    ],
+    "llamaban": [
+      "llamar",
+      "称呼（过去未完成时，他们）",
+      "they called"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "borikén": [
+      "Borikén",
+      "波里肯（泰诺人对波多黎各岛的称呼）",
+      "Borikén (Taíno name of the island)"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "eso": [
+      "eso",
+      "那个（中性）",
+      "that"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "puertorriqueños": [
+      "el puertorriqueño",
+      "波多黎各人",
+      "Puerto Ricans"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "llaman": [
+      "llamarse",
+      "称呼自己（现在时，他们）",
+      "they call themselves"
+    ],
+    "sí": [
+      "sí",
+      "自己（a sí mismos 他们自己）",
+      "themselves"
+    ],
+    "mismos": [
+      "mismo",
+      "自己；本身",
+      "selves"
+    ],
+    "boricuas": [
+      "el boricua",
+      "波多黎各人（自称）",
+      "Boricuas, Puerto Ricans"
+    ],
+    "aldeas": [
+      "la aldea",
+      "村庄",
+      "villages"
+    ],
+    "llamadas": [
+      "llamado",
+      "被称作…的（阴性复数）",
+      "called"
+    ],
+    "yucayeques": [
+      "el yucayeque",
+      "尤卡耶克（泰诺人的村落）",
+      "Taíno villages"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "su": [
+      "su",
+      "他/她/它/他们的",
+      "his, her, its, their"
+    ],
+    "jefe": [
+      "el jefe",
+      "首领",
+      "chief"
+    ],
+    "era": [
+      "ser",
+      "是（过去未完成时，他/它）",
+      "was"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "cacique": [
+      "el cacique",
+      "酋长（泰诺语词）",
+      "chief"
+    ],
+    "sembraban": [
+      "sembrar",
+      "种植（过去未完成时，他们）",
+      "they planted"
+    ],
+    "yuca": [
+      "la yuca",
+      "木薯",
+      "cassava"
+    ],
+    "pescaban": [
+      "pescar",
+      "捕鱼（过去未完成时，他们）",
+      "they fished"
+    ],
+    "jugaban": [
+      "jugar",
+      "玩（过去未完成时，他们）",
+      "they played"
+    ],
+    "un": [
+      "un",
+      "一个（阳性）",
+      "a, one"
+    ],
+    "juego": [
+      "el juego",
+      "游戏；比赛",
+      "game"
+    ],
+    "pelota": [
+      "la pelota",
+      "球",
+      "ball"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "plaza": [
+      "la plaza",
+      "广场",
+      "plaza, court"
+    ],
+    "llamada": [
+      "llamado",
+      "被称作…的（阴性）",
+      "called"
+    ],
+    "batey": [
+      "el batey",
+      "巴泰（泰诺人的球场、广场）",
+      "Taíno ball court"
+    ],
+    "dormían": [
+      "dormir",
+      "睡觉（过去未完成时，他们）",
+      "they slept"
+    ],
+    "hamacas": [
+      "la hamaca",
+      "吊床",
+      "hammocks"
+    ],
+    "viajaban": [
+      "viajar",
+      "旅行；航行（过去未完成时，他们）",
+      "they travelled"
+    ],
+    "mar": [
+      "el mar",
+      "海",
+      "sea"
+    ],
+    "canoas": [
+      "la canoa",
+      "独木舟",
+      "canoes"
+    ],
+    "cocinaban": [
+      "cocinar",
+      "烹饪（过去未完成时，他们）",
+      "they cooked"
+    ],
+    "carne": [
+      "la carne",
+      "肉",
+      "meat"
+    ],
+    "pescado": [
+      "el pescado",
+      "鱼（食物）",
+      "fish"
+    ],
+    "sobre": [
+      "sobre",
+      "在…上面；关于",
+      "on, over, about"
+    ],
+    "barbacoa": [
+      "la barbacoa",
+      "烤架；烧烤",
+      "barbecue"
+    ],
+    "parrilla": [
+      "la parrilla",
+      "烤架",
+      "grill"
+    ],
+    "palos": [
+      "el palo",
+      "木棍",
+      "sticks"
+    ],
+    "para": [
+      "para",
+      "为了；给",
+      "for, in order to"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "grandes": [
+      "grande",
+      "巨大的（复数）",
+      "great, big"
+    ],
+    "tormentas": [
+      "la tormenta",
+      "风暴",
+      "storms"
+    ],
+    "tenían": [
+      "tener",
+      "有（过去未完成时，它们）",
+      "they had"
+    ],
+    "nombre": [
+      "el nombre",
+      "名字",
+      "name"
+    ],
+    "juracán": [
+      "juracán",
+      "胡拉坎（泰诺语“风暴”，huracán 的词源）",
+      "Taíno word for storm"
+    ],
+    "llegó": [
+      "llegar",
+      "到达（简单过去时，他/它）",
+      "arrived"
+    ],
+    "cristóbal": [
+      "Cristóbal Colón",
+      "克里斯托弗（哥伦布的名）",
+      "Christopher"
+    ],
+    "colón": [
+      "Cristóbal Colón",
+      "哥伦布",
+      "Columbus"
+    ],
+    "poco": [
+      "poco",
+      "一点；(poco después) 不久之后",
+      "a little; shortly"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "after, later"
+    ],
+    "ocuparon": [
+      "ocupar",
+      "占领（简单过去时，他们）",
+      "they occupied"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（复数）",
+      "many"
+    ],
+    "murieron": [
+      "morir",
+      "死（简单过去时，他们）",
+      "they died"
+    ],
+    "enfermedades": [
+      "la enfermedad",
+      "疾病",
+      "diseases"
+    ],
+    "trabajo": [
+      "el trabajo",
+      "劳动；工作",
+      "work"
+    ],
+    "forzado": [
+      "forzado",
+      "被强迫的",
+      "forced"
+    ],
+    "guerra": [
+      "la guerra",
+      "战争",
+      "war"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "idioma": [
+      "el idioma",
+      "语言",
+      "language"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "desapareció": [
+      "desaparecer",
+      "消失（简单过去时，它）",
+      "disappeared"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "todo": [
+      "todo",
+      "一切；整个",
+      "all, everything"
+    ],
+    "hamaca": [
+      "la hamaca",
+      "吊床",
+      "hammock"
+    ],
+    "canoa": [
+      "la canoa",
+      "独木舟",
+      "canoe"
+    ],
+    "huracán": [
+      "el huracán",
+      "飓风",
+      "hurricane"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们）",
+      "are"
+    ],
+    "palabras": [
+      "la palabra",
+      "词",
+      "words"
+    ],
+    "taínas": [
+      "taíno",
+      "泰诺的（阴性复数）",
+      "Taíno"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "pasaron": [
+      "pasar",
+      "进入；传到（简单过去时，它们）",
+      "they passed"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "español": [
+      "el español",
+      "西班牙语",
+      "Spanish"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "inglés": [
+      "el inglés",
+      "英语",
+      "English"
+    ],
+    "hammock": [
+      "hammock",
+      "（英语）吊床",
+      "hammock (English)"
+    ],
+    "canoe": [
+      "canoe",
+      "（英语）独木舟",
+      "canoe (English)"
+    ],
+    "barbecue": [
+      "barbecue",
+      "（英语）烧烤",
+      "barbecue (English)"
+    ],
+    "hurricane": [
+      "hurricane",
+      "（英语）飓风",
+      "hurricane (English)"
+    ],
+    "pueblos": [
+      "el pueblo",
+      "城镇",
+      "towns"
+    ],
+    "conservan": [
+      "conservar",
+      "保留（现在时，它们）",
+      "they keep"
+    ],
+    "nombres": [
+      "el nombre",
+      "名字",
+      "names"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "caguas": [
+      "Caguas",
+      "卡瓜斯（波多黎各城市）",
+      "Caguas"
+    ],
+    "humacao": [
+      "Humacao",
+      "乌马考（波多黎各东部城镇）",
+      "Humacao"
+    ],
+    "utuado": [
+      "Utuado",
+      "乌图阿多（中部山区城镇）",
+      "Utuado"
+    ],
+    "todavía": [
+      "todavía",
+      "还；仍然",
+      "still"
+    ],
+    "puedes": [
+      "poder",
+      "能（现在时，你）",
+      "you can"
+    ],
+    "visitar": [
+      "visitar",
+      "参观",
+      "to visit"
+    ],
+    "parque": [
+      "el parque",
+      "公园",
+      "park"
+    ],
+    "ceremonial": [
+      "ceremonial",
+      "祭祀的；仪式的",
+      "ceremonial"
+    ],
+    "caguana": [
+      "Caguana",
+      "卡瓜纳（乌图阿多的泰诺祭祀遗址）",
+      "Caguana"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "sus": [
+      "su",
+      "他/她/它/他们的（复数）",
+      "his, her, its, their"
+    ],
+    "bateyes": [
+      "el batey",
+      "巴泰（泰诺人的球场），复数",
+      "Taíno ball courts"
+    ],
+    "piedras": [
+      "la piedra",
+      "石头",
+      "stones"
+    ],
+    "talladas": [
+      "tallado",
+      "雕刻的",
+      "carved"
+    ],
+    "así": [
+      "así",
+      "这样",
+      "like this, so"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "descansas": [
+      "descansar",
+      "休息（现在时，你）",
+      "you rest"
+    ],
+    "estás": [
+      "estar",
+      "正在（现在时，你）",
+      "you are"
+    ],
+    "usando": [
+      "usar",
+      "使用（副动词）",
+      "using"
+    ],
+    "palabra": [
+      "la palabra",
+      "词",
+      "word"
+    ],
+    "más": [
+      "más",
+      "更；最；更多",
+      "more, most"
+    ],
+    "quinientos": [
+      "quinientos",
+      "五百",
+      "five hundred"
+    ],
+    "años": [
+      "el año",
+      "年",
+      "years"
+    ],
+    "historia": [
+      "la historia",
+      "历史",
+      "history"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cómo llamaban los taínos a la isla?",
+      "options": [
+        "Borikén",
+        "Caguana",
+        "Batey",
+        "Puerto Rico"
+      ],
+      "answer": 0,
+      "why": "Ellos llamaban a la isla Borikén——所以波多黎各人今天自称 boricuas。"
+    },
+    {
+      "q": "¿Qué era una barbacoa para los taínos?",
+      "options": [
+        "Una cama para dormir",
+        "Un barco pequeño",
+        "Una parrilla de palos para cocinar",
+        "Una tormenta grande"
+      ],
+      "answer": 2,
+      "why": "文中解释 barbacoa 是 una parrilla de palos（用木棍搭的烤架），用来烤肉和鱼。"
+    },
+    {
+      "q": "¿Qué pasó con el idioma de los taínos?",
+      "options": [
+        "Todos lo hablan hoy en la isla",
+        "Desapareció completamente",
+        "Solo existe en inglés",
+        "Algunas palabras pasaron al español y al inglés"
+      ],
+      "answer": 3,
+      "why": "他们的语言 no desapareció del todo（没有完全消失）：hamaca、canoa 等词进入了西班牙语和英语。"
+    }
+  ]
+}

@@ -1,0 +1,865 @@
+{
+  "id": "vida-04-clemente",
+  "topic": "vida",
+  "level": 2,
+  "type": "story",
+  "title": "Roberto Clemente, el héroe de la 21",
+  "title_zh": "21号英雄：罗伯托·克莱门特",
+  "intro_zh": "他是棒球场上的传奇，却在给地震灾民送物资的路上离开了世界。波多黎各人至今提起他都满怀骄傲。",
+  "sentences": [
+    {
+      "es": "Roberto Clemente nació en Carolina, un pueblo cerca de San Juan.",
+      "zh": "罗伯托·克莱门特出生在卡罗利纳，圣胡安附近的一个城镇。",
+      "note": "nació 是 nacer（出生）的简单过去时“他”形式。Carolina 就是今天圣胡安国际机场所在的市。"
+    },
+    {
+      "es": "Su familia no tenía mucho dinero, y su padre trabajaba en los campos de caña.",
+      "zh": "他家里没什么钱，父亲在甘蔗田里工作。",
+      "note": "tenía、trabajaba 是过去未完成时，描述过去的状态和习惯。caña 是甘蔗，曾是岛上最重要的产业。"
+    },
+    {
+      "es": "De niño, Roberto jugaba pelota todos los días con sus amigos del barrio.",
+      "zh": "小时候，罗伯托每天和街区的朋友们打棒球。",
+      "note": "de niño 是“小时候”。jugaba 是 jugar 的未完成时，表示过去经常做的事。"
+    },
+    {
+      "es": "En Puerto Rico, al béisbol le dicen simplemente \"la pelota\".",
+      "zh": "在波多黎各，人们干脆把棒球叫作“la pelota”（球）。",
+      "note": "le dicen 是“人们把它叫作…”；le 重复指 al béisbol。棒球是波多黎各最受欢迎的运动之一。"
+    },
+    {
+      "es": "Cuando era joven, se fue a Estados Unidos para jugar con los Piratas de Pittsburgh.",
+      "zh": "年轻时，他去了美国，为匹兹堡海盗队打球。",
+      "note": "era 是 ser 的未完成时。se fue 是 irse（离开、前往）的简单过去时。"
+    },
+    {
+      "es": "Al principio no fue fácil: hablaba poco inglés y sufrió mucho racismo.",
+      "zh": "一开始并不容易：他英语说得不多，还遭受了很多种族歧视。",
+      "note": "al principio 是“起初”。fue 在这里是 ser 的过去时；sufrió 来自 sufrir（遭受）。"
+    },
+    {
+      "es": "Algunos periodistas lo llamaban \"Bob\", pero él siempre decía: «Me llamo Roberto».",
+      "zh": "有些记者叫他“鲍勃”，但他总是说：“我叫罗伯托。”",
+      "note": "lo 是直接宾语代词“他”。llamaban、decía 用未完成时，表示反复发生。他坚持用自己的西班牙语名字。"
+    },
+    {
+      "es": "En el terreno era increíble: bateaba muy bien, corría rápido y tenía un brazo fortísimo.",
+      "zh": "在球场上他令人难以置信：击球很好，跑得很快，手臂力量极强。",
+      "note": "terreno 指球场。bateaba 来自 batear（击球），是从英语 bat 来的。fortísimo 是 fuerte 的最高级。"
+    },
+    {
+      "es": "Jugó dieciocho temporadas con el mismo equipo y siempre usó el número veintiuno.",
+      "zh": "他在同一支球队打了十八个赛季，一直穿21号。",
+      "note": "jugó、usó 是简单过去时，表示已完成的事。今天在波多黎各，21号就代表克莱门特。"
+    },
+    {
+      "es": "Ganó dos Series Mundiales y conectó exactamente tres mil hits.",
+      "zh": "他赢得了两次世界大赛，并且正好打出了三千支安打。",
+      "note": "conectar un hit 是棒球用语“打出安打”。hit 直接借自英语，复数 hits。"
+    },
+    {
+      "es": "Pero Clemente no solo pensaba en el béisbol; también quería ayudar a la gente.",
+      "zh": "但克莱门特想的不只是棒球；他还想帮助别人。",
+      "note": "pensar en 是“想着…”。no solo... también... 是“不仅…也…”。ayudar a + 人。"
+    },
+    {
+      "es": "En diciembre de 1972 hubo un terremoto terrible en Nicaragua.",
+      "zh": "1972年12月，尼加拉瓜发生了一场可怕的地震。",
+      "note": "hubo 是 hay 的简单过去时，表示“发生了、有过”。terremoto 是“地震”。"
+    },
+    {
+      "es": "Clemente reunió comida y medicinas, y decidió llevarlas él mismo en un avión.",
+      "zh": "克莱门特募集了食物和药品，并决定亲自乘飞机送去。",
+      "note": "llevarlas = llevar + las（指食物和药品）。él mismo 是“他本人”。"
+    },
+    {
+      "es": "El avión cayó al mar la última noche del año, y nunca encontraron su cuerpo.",
+      "zh": "飞机在那年的最后一夜坠入大海，人们始终没有找到他的遗体。",
+      "note": "cayó 是 caer（掉落）的过去时，拼写中 i 变 y。encontraron 是 encontrar 的“他们”形式。"
+    },
+    {
+      "es": "Toda la isla lloró a su héroe.",
+      "zh": "整个岛都为自己的英雄痛哭。",
+      "note": "llorar a alguien 是“哀悼某人”。héroe 的 h 不发音，重音在 hé。"
+    },
+    {
+      "es": "Poco después, fue el primer latinoamericano en entrar al Salón de la Fama.",
+      "zh": "不久之后，他成为第一位进入名人堂的拉丁美洲人。",
+      "note": "primer 是 primero 在阳性单数名词前的短形式。Salón de la Fama 是棒球名人堂。"
+    },
+    {
+      "es": "Hoy muchos estadios, escuelas y calles llevan su nombre, y los boricuas todavía lo recuerdan con orgullo.",
+      "zh": "今天许多体育场、学校和街道以他的名字命名，波多黎各人仍然骄傲地怀念他。",
+      "note": "llevar su nombre 是“以他的名字命名”。recuerdan 来自 recordar（o→ue）。boricua 是波多黎各人的自称。"
+    }
+  ],
+  "phrases": {
+    "de niño": "小时候",
+    "todos los días": "每天",
+    "le dicen": "人们把它叫作",
+    "estados unidos": "美国",
+    "al principio": "起初",
+    "no solo": "不仅",
+    "él mismo": "他本人",
+    "poco después": "不久之后",
+    "salón de la fama": "名人堂",
+    "series mundiales": "世界大赛（美国职棒总决赛）"
+  },
+  "gloss": {
+    "roberto": [
+      "Roberto",
+      "罗伯托（人名）",
+      "Roberto"
+    ],
+    "clemente": [
+      "Roberto Clemente",
+      "克莱门特（波多黎各棒球传奇）",
+      "Clemente"
+    ],
+    "nació": [
+      "nacer",
+      "出生（过去时，他/她）",
+      "was born"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "carolina": [
+      "Carolina",
+      "卡罗利纳（圣胡安附近的市）",
+      "Carolina (town)"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "pueblo": [
+      "el pueblo",
+      "城镇，村镇",
+      "town"
+    ],
+    "cerca": [
+      "cerca",
+      "近；(cerca de) 在…附近",
+      "near"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "san": [
+      "San Juan",
+      "圣；(San Juan) 圣胡安",
+      "Saint; San (Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "(San Juan) 圣胡安",
+      "(San) Juan"
+    ],
+    "su": [
+      "su",
+      "他/她/他们的",
+      "his, her, their"
+    ],
+    "familia": [
+      "la familia",
+      "家庭，家人",
+      "family"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "tenía": [
+      "tener",
+      "有（未完成时，他/她）",
+      "had"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "much, a lot"
+    ],
+    "dinero": [
+      "el dinero",
+      "钱",
+      "money"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "padre": [
+      "el padre",
+      "父亲",
+      "father"
+    ],
+    "trabajaba": [
+      "trabajar",
+      "工作（未完成时，他）",
+      "he worked"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "campos": [
+      "el campo",
+      "田地（复数）",
+      "fields"
+    ],
+    "caña": [
+      "la caña",
+      "甘蔗",
+      "sugar cane"
+    ],
+    "niño": [
+      "el niño",
+      "小孩；(de niño) 小时候",
+      "child"
+    ],
+    "jugaba": [
+      "jugar",
+      "玩，打（球）（未完成时，他）",
+      "he used to play"
+    ],
+    "pelota": [
+      "la pelota",
+      "球；棒球（波多黎各口语）",
+      "ball; baseball (PR)"
+    ],
+    "todos": [
+      "todo",
+      "所有人；所有的（阳性复数）",
+      "everyone; all"
+    ],
+    "días": [
+      "el día",
+      "天，日子（复数）",
+      "days"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "sus": [
+      "su",
+      "他/她/他们的（复数）",
+      "his, her, their"
+    ],
+    "amigos": [
+      "el amigo",
+      "朋友们",
+      "friends"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "barrio": [
+      "el barrio",
+      "街区，社区",
+      "neighbourhood"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "(Puerto) Rico"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…",
+      "to the, at the"
+    ],
+    "béisbol": [
+      "el béisbol",
+      "棒球",
+      "baseball"
+    ],
+    "le": [
+      "le",
+      "（对）他/她/您（间接宾语代词）",
+      "to him/her/it"
+    ],
+    "dicen": [
+      "decir",
+      "说（现在时，他们/人们）",
+      "they say"
+    ],
+    "simplemente": [
+      "simplemente",
+      "简单地，干脆",
+      "simply"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词",
+      "the"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "era": [
+      "ser",
+      "是（未完成时，他）",
+      "was"
+    ],
+    "joven": [
+      "joven",
+      "年轻的",
+      "young"
+    ],
+    "se": [
+      "se",
+      "自己（反身代词）；互相；(无人称/被动)",
+      "oneself; each other"
+    ],
+    "fue": [
+      "ser / ir(se)",
+      "是（ser 过去时，他/它）；(se fue) 去了、离开了",
+      "was; went"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间）；(人前的宾语标记)",
+      "to, at"
+    ],
+    "estados": [
+      "Estados Unidos",
+      "(Estados Unidos) 美国",
+      "States"
+    ],
+    "unidos": [
+      "Estados Unidos",
+      "(Estados Unidos) 美国",
+      "United"
+    ],
+    "para": [
+      "para",
+      "为了；给；往",
+      "for, to, in order to"
+    ],
+    "jugar": [
+      "jugar",
+      "玩，打（球）",
+      "to play"
+    ],
+    "piratas": [
+      "los Piratas",
+      "海盗；(los Piratas) 匹兹堡海盗队",
+      "Pirates"
+    ],
+    "pittsburgh": [
+      "Pittsburgh",
+      "匹兹堡（美国城市）",
+      "Pittsburgh"
+    ],
+    "principio": [
+      "el principio",
+      "开始；(al principio) 起初",
+      "beginning"
+    ],
+    "fácil": [
+      "fácil",
+      "容易的",
+      "easy"
+    ],
+    "hablaba": [
+      "hablar",
+      "说（未完成时，他）",
+      "he spoke"
+    ],
+    "poco": [
+      "poco",
+      "少；(poco después) 不久之后",
+      "little"
+    ],
+    "inglés": [
+      "el inglés",
+      "英语",
+      "English"
+    ],
+    "sufrió": [
+      "sufrir",
+      "遭受（过去时，他）",
+      "he suffered"
+    ],
+    "racismo": [
+      "el racismo",
+      "种族歧视",
+      "racism"
+    ],
+    "algunos": [
+      "alguno",
+      "一些（阳性复数）",
+      "some"
+    ],
+    "periodistas": [
+      "el/la periodista",
+      "记者（复数）",
+      "journalists"
+    ],
+    "lo": [
+      "lo",
+      "他（直接宾语代词）",
+      "him"
+    ],
+    "llamaban": [
+      "llamar",
+      "叫，称呼（未完成时，他们）",
+      "they used to call"
+    ],
+    "bob": [
+      "Bob",
+      "鲍勃（英语名 Robert 的昵称）",
+      "Bob"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "él": [
+      "él",
+      "他",
+      "he"
+    ],
+    "siempre": [
+      "siempre",
+      "总是；(desde siempre) 一直以来",
+      "always"
+    ],
+    "decía": [
+      "decir",
+      "说（未完成时，他）",
+      "he used to say"
+    ],
+    "me": [
+      "me",
+      "我（宾语/反身代词）",
+      "me, myself"
+    ],
+    "llamo": [
+      "llamarse",
+      "(me llamo) 我叫…",
+      "my name is"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "terreno": [
+      "el terreno",
+      "场地，球场",
+      "field"
+    ],
+    "increíble": [
+      "increíble",
+      "难以置信的",
+      "incredible"
+    ],
+    "bateaba": [
+      "batear",
+      "击球（未完成时，他）",
+      "he batted"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 很",
+      "well; very"
+    ],
+    "corría": [
+      "correr",
+      "跑（未完成时，他）",
+      "he ran"
+    ],
+    "rápido": [
+      "rápido",
+      "快",
+      "fast"
+    ],
+    "brazo": [
+      "el brazo",
+      "手臂",
+      "arm"
+    ],
+    "fortísimo": [
+      "fuerte",
+      "极强的（fuerte 的最高级）",
+      "extremely strong"
+    ],
+    "jugó": [
+      "jugar",
+      "打（球）（过去时，他）",
+      "he played"
+    ],
+    "dieciocho": [
+      "dieciocho",
+      "十八",
+      "eighteen"
+    ],
+    "temporadas": [
+      "la temporada",
+      "赛季（复数）",
+      "seasons"
+    ],
+    "mismo": [
+      "mismo",
+      "同一个；(él mismo) 他本人",
+      "same; himself"
+    ],
+    "equipo": [
+      "el equipo",
+      "球队，队伍",
+      "team"
+    ],
+    "usó": [
+      "usar",
+      "用，穿（号码）（过去时，他）",
+      "he used, wore"
+    ],
+    "número": [
+      "el número",
+      "号码，数字",
+      "number"
+    ],
+    "veintiuno": [
+      "veintiuno",
+      "二十一",
+      "twenty-one"
+    ],
+    "ganó": [
+      "ganar",
+      "赢得（过去时，他）",
+      "he won"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "series": [
+      "la serie",
+      "系列赛；(Series Mundiales) 世界大赛",
+      "Series"
+    ],
+    "mundiales": [
+      "mundial",
+      "世界的；(Series Mundiales) 世界大赛",
+      "world"
+    ],
+    "conectó": [
+      "conectar",
+      "打出（安打）（过去时，他）",
+      "he hit (connected)"
+    ],
+    "exactamente": [
+      "exactamente",
+      "正好，恰好",
+      "exactly"
+    ],
+    "tres": [
+      "tres",
+      "三",
+      "three"
+    ],
+    "mil": [
+      "mil",
+      "千",
+      "thousand"
+    ],
+    "hits": [
+      "el hit",
+      "安打（棒球，借自英语，复数）",
+      "hits"
+    ],
+    "solo": [
+      "solo",
+      "(no solo) 不仅",
+      "(not) only"
+    ],
+    "pensaba": [
+      "pensar",
+      "想（未完成时，他）",
+      "he thought"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "quería": [
+      "querer",
+      "想要（未完成时，他）",
+      "he wanted"
+    ],
+    "ayudar": [
+      "ayudar",
+      "帮助",
+      "to help"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "diciembre": [
+      "diciembre",
+      "十二月",
+      "December"
+    ],
+    "hubo": [
+      "haber",
+      "发生了，有过（hay 的过去时）",
+      "there was"
+    ],
+    "terremoto": [
+      "el terremoto",
+      "地震",
+      "earthquake"
+    ],
+    "terrible": [
+      "terrible",
+      "可怕的",
+      "terrible"
+    ],
+    "nicaragua": [
+      "Nicaragua",
+      "尼加拉瓜",
+      "Nicaragua"
+    ],
+    "reunió": [
+      "reunir",
+      "收集，募集（过去时，他）",
+      "he gathered"
+    ],
+    "comida": [
+      "la comida",
+      "食物，饭菜",
+      "food"
+    ],
+    "medicinas": [
+      "la medicina",
+      "药品（复数）",
+      "medicines"
+    ],
+    "decidió": [
+      "decidir",
+      "决定（过去时，他）",
+      "he decided"
+    ],
+    "llevarlas": [
+      "llevar",
+      "把它们带去（llevar + las）",
+      "to take them"
+    ],
+    "avión": [
+      "el avión",
+      "飞机",
+      "plane"
+    ],
+    "cayó": [
+      "caer",
+      "掉落，坠落（过去时，它）",
+      "fell"
+    ],
+    "mar": [
+      "el mar",
+      "大海",
+      "sea"
+    ],
+    "última": [
+      "último",
+      "最后的（阴性）",
+      "last"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "año": [
+      "el año",
+      "年",
+      "year"
+    ],
+    "nunca": [
+      "nunca",
+      "从不，从未",
+      "never"
+    ],
+    "encontraron": [
+      "encontrar",
+      "找到（过去时，他们）",
+      "they found"
+    ],
+    "cuerpo": [
+      "el cuerpo",
+      "身体；遗体",
+      "body"
+    ],
+    "toda": [
+      "todo",
+      "整个（阴性）",
+      "whole, all"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "lloró": [
+      "llorar",
+      "哭，哀悼（过去时，它）",
+      "wept"
+    ],
+    "héroe": [
+      "el héroe",
+      "英雄",
+      "hero"
+    ],
+    "después": [
+      "después",
+      "之后，然后",
+      "after, later"
+    ],
+    "primer": [
+      "primero",
+      "第一个（阳性单数名词前的短形式）",
+      "first"
+    ],
+    "latinoamericano": [
+      "el latinoamericano",
+      "拉丁美洲人",
+      "Latin American"
+    ],
+    "entrar": [
+      "entrar",
+      "进入",
+      "to enter"
+    ],
+    "salón": [
+      "el salón",
+      "大厅；(Salón de la Fama) 名人堂",
+      "hall"
+    ],
+    "fama": [
+      "la fama",
+      "名声；(Salón de la Fama) 名人堂",
+      "fame"
+    ],
+    "hoy": [
+      "hoy",
+      "今天，如今",
+      "today"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（阳性复数）",
+      "many"
+    ],
+    "estadios": [
+      "el estadio",
+      "体育场（复数）",
+      "stadiums"
+    ],
+    "escuelas": [
+      "la escuela",
+      "学校（复数）",
+      "schools"
+    ],
+    "calles": [
+      "la calle",
+      "街道（复数）",
+      "streets"
+    ],
+    "llevan": [
+      "llevar",
+      "带有；(llevan su nombre) 以他的名字命名（现在时，它们）",
+      "they bear"
+    ],
+    "nombre": [
+      "el nombre",
+      "名字",
+      "name"
+    ],
+    "boricuas": [
+      "el/la boricua",
+      "波多黎各人（复数）",
+      "Puerto Ricans"
+    ],
+    "todavía": [
+      "todavía",
+      "仍然，还",
+      "still"
+    ],
+    "recuerdan": [
+      "recordar",
+      "记得，怀念（现在时，他们）",
+      "they remember"
+    ],
+    "orgullo": [
+      "el orgullo",
+      "骄傲，自豪",
+      "pride"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cómo le dicen al béisbol en Puerto Rico?",
+      "options": [
+        "El terreno",
+        "La pelota",
+        "El hit",
+        "La caña"
+      ],
+      "answer": 1,
+      "why": "文中说 al béisbol le dicen simplemente \"la pelota\"。"
+    },
+    {
+      "q": "¿Por qué viajaba Clemente en el avión?",
+      "options": [
+        "Para jugar en Nicaragua",
+        "Para ir de vacaciones",
+        "Para volver a Pittsburgh",
+        "Para llevar ayuda después de un terremoto"
+      ],
+      "answer": 3,
+      "why": "尼加拉瓜地震后，他募集了食物和药品，决定亲自送去。"
+    },
+    {
+      "q": "¿Qué número usaba Clemente?",
+      "options": [
+        "El veintiuno",
+        "El dieciocho",
+        "El tres",
+        "El dos"
+      ],
+      "answer": 0,
+      "why": "siempre usó el número veintiuno：他一直穿21号。十八是赛季数。"
+    }
+  ]
+}

@@ -1,0 +1,767 @@
+{
+  "id": "comida-06-cafe",
+  "topic": "comida",
+  "level": 2,
+  "type": "story",
+  "title": "El café de la isla",
+  "title_zh": "岛上的咖啡",
+  "intro_zh": "在波多黎各只说“来杯咖啡”是不够的。山里的咖啡是怎么来的？pocillo 和 cortadito 又是什么？",
+  "sentences": [
+    {
+      "es": "En Puerto Rico, el café no es solo una bebida: es una costumbre de todos los días.",
+      "zh": "在波多黎各，咖啡不只是一种饮料，而是每天的习惯。",
+      "note": "no es solo… 是“不只是……”。costumbre 是“习惯、风俗”，以 -umbre 结尾的名词是阴性。"
+    },
+    {
+      "es": "El café crece en las montañas del centro de la isla, en pueblos como Yauco, Adjuntas, Jayuya y Maricao.",
+      "zh": "咖啡生长在岛中部的山区，比如 Yauco、Adjuntas、Jayuya 和 Maricao 这些小镇。",
+      "note": "crece 来自 crecer（生长）。como 这里是“比如”。Yauco 被称为 el Pueblo del Café（咖啡之乡）。"
+    },
+    {
+      "es": "Allí el clima es fresco y llueve mucho, y a las matas de café les gusta eso.",
+      "zh": "那里气候凉爽，雨水多，咖啡树就喜欢这样。",
+      "note": "llueve 来自 llover（下雨）。mata 在波多黎各口语里就是“植株、树”。a… les gusta 是 gustar 结构，复数用 les。clima 是阳性名词。"
+    },
+    {
+      "es": "Hace muchos años, el café de la isla era famoso en Europa.",
+      "zh": "很多年以前，岛上的咖啡在欧洲很有名。",
+      "note": "hace + 时间 表示“……以前”。era 是 ser 的未完成过去时，描述过去的状况。十九世纪波多黎各咖啡大量出口到欧洲。"
+    },
+    {
+      "es": "Hoy todavía puedes visitar haciendas antiguas donde te enseñan cómo se cultiva y se tuesta el grano.",
+      "zh": "今天你还可以参观古老的庄园，那里的人会教你咖啡豆是怎么种植和烘焙的。",
+      "note": "hacienda 是种植园、庄园。se cultiva、se tuesta 是无人称被动：“被种植、被烘焙”。tuesta 来自 tostar（o 变 ue）。"
+    },
+    {
+      "es": "Los trabajadores recogen los granos rojos a mano, uno por uno.",
+      "zh": "工人们用手一颗一颗地采摘红色的咖啡果。",
+      "note": "recoger 是“采摘、收”。uno por uno 是“一个一个地”。成熟的咖啡果是红色的，所以说 granos rojos。"
+    },
+    {
+      "es": "Pero lo más importante para el viajero es saber pedirlo.",
+      "zh": "不过对旅行者来说，最重要的是会点咖啡。",
+      "note": "lo más importante 是“最重要的事”。saber + 动词原形是“会做某事”。pedirlo = pedir + lo，代词接在原形动词后面。"
+    },
+    {
+      "es": "Un «café con leche» lleva mucha leche caliente y se toma sobre todo en el desayuno.",
+      "zh": "“牛奶咖啡”里有很多热牛奶，主要是早餐时喝。",
+      "note": "llevar 说食物时是“含有、里面有”。sobre todo 是“尤其、主要”。tomar 在拉美就是“喝”。"
+    },
+    {
+      "es": "Un «cortadito» es café fuerte con solo un poquito de leche.",
+      "zh": "cortadito 是只加一点点牛奶的浓咖啡。",
+      "note": "cortadito 来自 cortar（切）：牛奶把咖啡“切”了一下。poquito 是 poco 的指小形式，波多黎各人特别爱用 -ito。"
+    },
+    {
+      "es": "Un «pocillo» es una taza pequeña de café negro, sin leche.",
+      "zh": "pocillo 是一小杯不加牛奶的黑咖啡。",
+      "note": "pocillo 本来指小杯子，在波多黎各指一小杯浓黑咖啡。sin 是 con 的反义词：“不带”。"
+    },
+    {
+      "es": "Ayer entré en una panadería y pedí «un café», nada más.",
+      "zh": "昨天我走进一家面包店，只说了“一杯咖啡”，别的什么都没说。",
+      "note": "entré、pedí 是过去时 yo 形式。nada más 是“仅此而已”。在波多黎各，panadería 也是喝咖啡、吃早餐的地方。"
+    },
+    {
+      "es": "La señora me miró y me preguntó: «¿Negro, cortadito o con leche? ¿Con azúcar o sin azúcar?».",
+      "zh": "那位女士看着我问：“黑咖啡、cortadito 还是牛奶咖啡？加糖还是不加糖？”",
+      "note": "miró、preguntó 是过去时 ella 形式。me 在 me miró 里是直接宾语，在 me preguntó 里是间接宾语，形式一样。"
+    },
+    {
+      "es": "Me puse nervioso y le dije: «Como usted lo toma».",
+      "zh": "我紧张起来，对她说：“就照您平时喝的那样。”",
+      "note": "ponerse + 形容词是“变得……”，puse 是 poner 的不规则过去时。dije 来自 decir。como 这里是“像……那样”。"
+    },
+    {
+      "es": "Me dio un café puya, o sea, negro y sin azúcar.",
+      "zh": "她给了我一杯 café puya，也就是不加糖的黑咖啡。",
+      "note": "café puya 是波多黎各说法，指不加糖的黑咖啡。o sea 是口语里常用的“也就是说”。dio 是 dar 的过去时。"
+    },
+    {
+      "es": "Estaba fuerte y amargo, pero me despertó mejor que mi alarma.",
+      "zh": "它又浓又苦，但比我的闹钟更能把我叫醒。",
+      "note": "estaba 是 estar 的未完成过去时，描写当时的味道。mejor que 是“比……更好”。despertar 是“叫醒”。"
+    },
+    {
+      "es": "Ahora siempre digo: «Un cortadito, por favor», y me siento casi boricua.",
+      "zh": "现在我总是说：“请来一杯 cortadito”，感觉自己差不多是个波多黎各人了。",
+      "note": "me siento 来自 sentirse（感觉）。boricua 是波多黎各人的自称，来自岛的泰诺语名字 Borikén。"
+    }
+  ],
+  "phrases": {
+    "todos los días": "每天",
+    "hace muchos años": "很多年以前",
+    "a mano": "用手，手工",
+    "uno por uno": "一个一个地",
+    "sobre todo": "尤其，主要",
+    "nada más": "仅此而已",
+    "me puse nervioso": "我紧张起来",
+    "o sea": "也就是说",
+    "mejor que": "比……更好",
+    "por favor": "请",
+    "café con leche": "牛奶咖啡",
+    "lo más importante": "最重要的事"
+  },
+  "gloss": {
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（字面“富饶的港口”）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "café": [
+      "el café",
+      "咖啡",
+      "coffee"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "solo": [
+      "solo",
+      "只，仅仅",
+      "only, just"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "bebida": [
+      "la bebida",
+      "饮料",
+      "drink, beverage"
+    ],
+    "costumbre": [
+      "la costumbre",
+      "习惯，风俗",
+      "custom, habit"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "todos": [
+      "todo",
+      "所有的；(todos los días) 每天",
+      "all, every"
+    ],
+    "los": [
+      "los",
+      "这些（阳性复数定冠词）；它们（宾语代词）",
+      "the; them"
+    ],
+    "días": [
+      "el día",
+      "天，日子；(buenos días) 早上好",
+      "days"
+    ],
+    "crece": [
+      "crecer",
+      "生长（现在时，它）",
+      "grows"
+    ],
+    "las": [
+      "las",
+      "这些（阴性复数定冠词）",
+      "the"
+    ],
+    "montañas": [
+      "la montaña",
+      "山",
+      "mountains"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "centro": [
+      "el centro",
+      "中部，中心",
+      "centre"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "pueblos": [
+      "el pueblo",
+      "小镇，村镇",
+      "towns"
+    ],
+    "como": [
+      "como",
+      "像，如同；比如",
+      "like, as; such as"
+    ],
+    "yauco": [
+      "Yauco",
+      "亚乌科（波多黎各的“咖啡之乡”）",
+      "Yauco (the coffee town)"
+    ],
+    "adjuntas": [
+      "Adjuntas",
+      "阿洪塔斯（波多黎各山区产咖啡的小镇）",
+      "Adjuntas (mountain town)"
+    ],
+    "jayuya": [
+      "Jayuya",
+      "哈尤亚（波多黎各山区小镇）",
+      "Jayuya (mountain town)"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "maricao": [
+      "Maricao",
+      "马里考（波多黎各山区产咖啡的小镇）",
+      "Maricao (mountain town)"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "clima": [
+      "el clima",
+      "气候",
+      "climate"
+    ],
+    "fresco": [
+      "fresco",
+      "凉爽的",
+      "cool"
+    ],
+    "llueve": [
+      "llover",
+      "下雨（现在时）",
+      "it rains"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot, much"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "matas": [
+      "la mata",
+      "植株，树（波多黎各口语）",
+      "plants, bushes"
+    ],
+    "les": [
+      "les",
+      "给他们/你们/它们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "gusta": [
+      "gustar",
+      "使喜欢（me gusta 我喜欢；les gusta 它们喜欢）",
+      "is pleasing to, like"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事；(por eso) 所以；(eso sí) 不过",
+      "that"
+    ],
+    "hace": [
+      "hacer",
+      "(hace calor) 天气热；(hace + 时间) ……以前；做（现在时，他）",
+      "it is (weather); ago; does"
+    ],
+    "muchos": [
+      "mucho",
+      "很多的",
+      "many"
+    ],
+    "años": [
+      "el año",
+      "年",
+      "years"
+    ],
+    "era": [
+      "ser",
+      "是（未完成过去时，我/它）",
+      "was"
+    ],
+    "famoso": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "europa": [
+      "Europa",
+      "欧洲",
+      "Europe"
+    ],
+    "hoy": [
+      "hoy",
+      "今天；如今",
+      "today"
+    ],
+    "todavía": [
+      "todavía",
+      "还，仍然",
+      "still"
+    ],
+    "puedes": [
+      "poder",
+      "能，可以（现在时，你）",
+      "you can"
+    ],
+    "visitar": [
+      "visitar",
+      "参观",
+      "to visit"
+    ],
+    "haciendas": [
+      "la hacienda",
+      "庄园，种植园",
+      "estates, plantations"
+    ],
+    "antiguas": [
+      "antiguo",
+      "古老的",
+      "old, ancient"
+    ],
+    "donde": [
+      "donde",
+      "在那里，……的地方",
+      "where"
+    ],
+    "te": [
+      "te",
+      "你（宾语代词）；给你",
+      "you, to you"
+    ],
+    "enseñan": [
+      "enseñar",
+      "教，展示（现在时，他们）",
+      "they show, teach"
+    ],
+    "cómo": [
+      "cómo",
+      "怎样，如何",
+      "how"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "cultiva": [
+      "cultivar",
+      "种植（现在时，se cultiva 被种植）",
+      "is grown"
+    ],
+    "tuesta": [
+      "tostar",
+      "烘焙（现在时，se tuesta 被烘焙）",
+      "is roasted"
+    ],
+    "grano": [
+      "el grano",
+      "豆，粒（咖啡豆）",
+      "bean, grain"
+    ],
+    "trabajadores": [
+      "el trabajador",
+      "工人",
+      "workers"
+    ],
+    "recogen": [
+      "recoger",
+      "采摘（现在时，他们）",
+      "they pick"
+    ],
+    "granos": [
+      "el grano",
+      "豆，粒（咖啡果）",
+      "beans, grains"
+    ],
+    "rojos": [
+      "rojo",
+      "红色的",
+      "red"
+    ],
+    "mano": [
+      "la mano",
+      "手；(a mano) 用手",
+      "hand; (by hand)"
+    ],
+    "uno": [
+      "uno",
+      "一个",
+      "one"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "lo": [
+      "lo",
+      "它，他（直接宾语代词）；(lo + 形容词) ……的东西",
+      "it, him; the ... thing"
+    ],
+    "más": [
+      "más",
+      "更；最；再",
+      "more, most"
+    ],
+    "importante": [
+      "importante",
+      "重要的",
+      "important"
+    ],
+    "para": [
+      "para",
+      "为了；对……来说",
+      "for, in order to"
+    ],
+    "viajero": [
+      "el viajero",
+      "旅行者",
+      "traveller"
+    ],
+    "saber": [
+      "saber",
+      "知道；会",
+      "to know"
+    ],
+    "pedirlo": [
+      "pedir + lo",
+      "点它",
+      "to order it"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "leche": [
+      "la leche",
+      "牛奶，奶",
+      "milk"
+    ],
+    "lleva": [
+      "llevar",
+      "含有，里面有（现在时，它）",
+      "contains, has"
+    ],
+    "mucha": [
+      "mucho",
+      "很多的",
+      "a lot of, much"
+    ],
+    "caliente": [
+      "caliente",
+      "热的，烫的",
+      "hot"
+    ],
+    "toma": [
+      "tomar",
+      "喝（现在时；se toma 人们喝；usted lo toma 您喝）",
+      "drinks, is drunk"
+    ],
+    "sobre": [
+      "sobre",
+      "(sobre todo) 尤其，主要",
+      "(above all, especially)"
+    ],
+    "todo": [
+      "todo",
+      "一切，全部；整个",
+      "everything, all"
+    ],
+    "desayuno": [
+      "el desayuno",
+      "早餐",
+      "breakfast"
+    ],
+    "cortadito": [
+      "el cortadito",
+      "加一点牛奶的浓咖啡",
+      "strong coffee with a little milk"
+    ],
+    "fuerte": [
+      "fuerte",
+      "强烈的；浓的",
+      "strong"
+    ],
+    "poquito": [
+      "un poquito",
+      "一点点（poco 的指小形式）",
+      "a tiny bit"
+    ],
+    "pocillo": [
+      "el pocillo",
+      "一小杯黑咖啡（波多黎各用法）",
+      "small cup of black coffee (PR)"
+    ],
+    "taza": [
+      "la taza",
+      "杯子（带把的）",
+      "cup"
+    ],
+    "pequeña": [
+      "pequeño",
+      "小的",
+      "small"
+    ],
+    "negro": [
+      "negro",
+      "黑的；(café negro) 黑咖啡",
+      "black"
+    ],
+    "sin": [
+      "sin",
+      "没有，不带",
+      "without"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "entré": [
+      "entrar",
+      "进入（过去时，我）",
+      "I went in"
+    ],
+    "panadería": [
+      "la panadería",
+      "面包店",
+      "bakery"
+    ],
+    "pedí": [
+      "pedir",
+      "点（过去时，我）",
+      "I ordered"
+    ],
+    "nada": [
+      "nada",
+      "什么都不，一点也不；(nada más) 仅此而已",
+      "nothing, not at all"
+    ],
+    "señora": [
+      "la señora",
+      "女士，太太",
+      "lady, ma'am"
+    ],
+    "me": [
+      "me",
+      "我（宾语代词）；给我",
+      "me, to me"
+    ],
+    "miró": [
+      "mirar",
+      "看（过去时，她）",
+      "looked at"
+    ],
+    "preguntó": [
+      "preguntar",
+      "问（过去时，她）",
+      "asked"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "azúcar": [
+      "el azúcar",
+      "糖",
+      "sugar"
+    ],
+    "puse": [
+      "ponerse",
+      "变得（过去时，我；me puse）",
+      "I got, became"
+    ],
+    "nervioso": [
+      "nervioso",
+      "紧张的",
+      "nervous"
+    ],
+    "le": [
+      "le",
+      "给他/她/您/它（间接宾语代词）",
+      "to him/her/you/it"
+    ],
+    "dije": [
+      "decir",
+      "说（过去时，我）",
+      "I said"
+    ],
+    "usted": [
+      "usted",
+      "您",
+      "you (formal)"
+    ],
+    "dio": [
+      "dar",
+      "给（过去时，他/她/它）",
+      "gave"
+    ],
+    "puya": [
+      "café puya",
+      "不加糖的黑咖啡（波多黎各用法）",
+      "unsweetened black coffee (PR)"
+    ],
+    "sea": [
+      "ser",
+      "(o sea) 也就是说",
+      "(that is, I mean)"
+    ],
+    "estaba": [
+      "estar",
+      "是，处于（未完成过去时，它）",
+      "was"
+    ],
+    "amargo": [
+      "amargo",
+      "苦的",
+      "bitter"
+    ],
+    "despertó": [
+      "despertar",
+      "叫醒（过去时，它）",
+      "woke (me) up"
+    ],
+    "mejor": [
+      "mejor",
+      "更好的；最好的",
+      "better; best"
+    ],
+    "que": [
+      "que",
+      "（连词）……说/认为的内容；（关系代词）……的；(tan…que) 以至于；比",
+      "that, which, than"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "alarma": [
+      "la alarma",
+      "闹钟，警报",
+      "alarm"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "siempre": [
+      "siempre",
+      "总是",
+      "always"
+    ],
+    "digo": [
+      "decir",
+      "说（现在时，我）",
+      "I say"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please)"
+    ],
+    "siento": [
+      "sentirse",
+      "感觉（现在时，我；me siento）",
+      "I feel"
+    ],
+    "casi": [
+      "casi",
+      "几乎，差不多",
+      "almost"
+    ],
+    "boricua": [
+      "boricua",
+      "波多黎各人（自称）",
+      "Puerto Rican (colloquial)"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde crece el café en Puerto Rico?",
+      "options": [
+        "En la playa",
+        "En el Viejo San Juan",
+        "En las montañas del centro",
+        "En Europa"
+      ],
+      "answer": 2,
+      "why": "文中说 El café crece en las montañas del centro de la isla。"
+    },
+    {
+      "q": "¿Qué es un «cortadito»?",
+      "options": [
+        "Café fuerte con un poquito de leche",
+        "Café frío con hielo",
+        "Leche sin café",
+        "Un pan dulce"
+      ],
+      "answer": 0,
+      "why": "文中说 cortadito 是 café fuerte con solo un poquito de leche。"
+    },
+    {
+      "q": "¿Cómo era el café puya que le dieron?",
+      "options": [
+        "Dulce y con leche",
+        "Negro y sin azúcar",
+        "Frío y suave",
+        "Con mucha azúcar"
+      ],
+      "answer": 1,
+      "why": "café puya, o sea, negro y sin azúcar（不加糖的黑咖啡），而且 fuerte y amargo。"
+    }
+  ]
+}

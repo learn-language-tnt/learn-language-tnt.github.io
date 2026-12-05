@@ -1,0 +1,984 @@
+{
+  "id": "viaje-07-ferry",
+  "topic": "viaje",
+  "level": 3,
+  "type": "dialogue",
+  "title": "No quedan boletos para Culebra",
+  "title_zh": "去库莱布拉的票卖光了",
+  "intro_zh": "林起了个大早开车到塞瓦码头，结果去库莱布拉的船票早就卖完了。排在后面的一位太太给他出了个主意。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Buenos días. Quisiera un boleto para el ferry de Culebra de las nueve, por favor.",
+      "zh": "早上好。我想要一张九点去库莱布拉的渡轮票，谢谢。",
+      "note": "quisiera 是 querer 的虚拟式过去时，用来非常礼貌地提出请求，相当于“我想要…”。拉美说 boleto（票），当地人渡轮也叫 la lancha。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Lo siento, joven, ese viaje está vendido desde la semana pasada.",
+      "zh": "抱歉，小伙子，那一班上星期就卖完了。",
+      "note": "estar vendido = 已售完（vender 的过去分词）。desde = 从…起。去库莱布拉的票旺季很抢手，这是真实情况。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Cómo? Me levanté a las cinco y guié una hora desde San Juan para nada.",
+      "zh": "什么？我五点起床，从圣胡安开了一个小时的车，结果白跑了。",
+      "note": "guié 是 guiar（开车，波多黎各用法）的过去时。para nada 在这里是“白费、一场空”。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Si hubieras comprado el boleto por internet, no tendrías este problema.",
+      "zh": "要是你在网上买了票，就不会有这个问题了。",
+      "note": "与过去事实相反的假设：si + hubieras comprado（虚拟式过去完成时），主句用条件式 tendrías。意思是“可惜你没买”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Lo intenté anoche, pero la página no me dejó pagar.",
+      "zh": "我昨晚试过了，可是网页不让我付款。",
+      "note": "intentar = 尝试。dejar + 动词原形 = “让、允许”，no me dejó pagar = 没让我付成。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Eso pasa. Te recomiendo que te quedes cerca de la ventanilla, por si alguien cancela.",
+      "zh": "常有的事。我建议你待在窗口附近，万一有人取消呢。",
+      "note": "recomendar que + 虚拟式：te quedes 是 quedarse 的虚拟式现在时。por si = “以防、万一”，后面用陈述式。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Y es probable que alguien cancele?",
+      "zh": "有人取消的可能性大吗？",
+      "note": "es probable que + 虚拟式（cancele）。表示可能性、不确定的句型都要用虚拟式。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "No te lo puedo prometer. A veces sobran espacios, a veces no.",
+      "zh": "这我没法向你保证。有时候有空位剩下，有时候没有。",
+      "note": "sobrar = 剩余、多出来。a veces = 有时候。te lo：间接宾语 te 在前，直接宾语 lo 在后。"
+    },
+    {
+      "sp": "Señora",
+      "es": "Mijo, perdona que me meta, pero ¿por qué no vas a Vieques? Para Vieques casi siempre quedan boletos.",
+      "zh": "孩子，恕我多嘴，你为什么不去别克斯呢？去别克斯几乎总是有票的。",
+      "note": "perdona que me meta：meterse = 插手、多管闲事，perdonar que 后面用虚拟式。quedar = 剩下，quedan boletos = 还有票。"
+    },
+    {
+      "sp": "Lin",
+      "es": "No lo había pensado. ¿Vale la pena?",
+      "zh": "我还真没想过。值得去吗？",
+      "note": "había pensado 是过去完成时（haber 的未完成时 + 过去分词）。valer la pena = 值得。"
+    },
+    {
+      "sp": "Señora",
+      "es": "¡Claro! Yo soy de allá. Si yo fuera tú, me quedaría una noche para ver la bahía bioluminiscente.",
+      "zh": "当然！我就是那儿的人。我要是你，就住一晚去看荧光海湾。",
+      "note": "si yo fuera tú = “如果我是你”：si + 虚拟式过去时（fuera），主句用条件式（me quedaría）。别克斯的荧光海湾是世界上最亮的之一。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿La bahía que brilla de noche? Pensaba que eso era un cuento para turistas.",
+      "zh": "那个晚上会发光的海湾？我还以为那是哄游客的故事呢。",
+      "note": "pensaba 和 era 是过去未完成时：“我原来一直以为…”。cuento 是“故事”，也指“瞎编的话”。"
+    },
+    {
+      "sp": "Señora",
+      "es": "Ningún cuento. Cuando mueves la mano en el agua, se prende como si tuviera estrellas adentro.",
+      "zh": "才不是瞎编。你的手在水里一动，水就亮起来，好像里面有星星一样。",
+      "note": "como si + 虚拟式过去时（tuviera）= “好像…一样”。prenderse = 亮起来。la mano 以 -o 结尾却是阴性。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Me convenció. Señor, ¿queda algún boleto para Vieques hoy?",
+      "zh": "您说服我了。先生，今天去别克斯的票还有吗？",
+      "note": "convenció 是 convencer（说服）的过去时。queda 是单数，因为主语是 algún boleto。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Para el de las nueve y media sí. Pero el carro alquilado no puede subir; tienes que dejarlo en el estacionamiento.",
+      "zh": "九点半那班有。不过租的车不能上船，你得把它停在停车场。",
+      "note": "el de las nueve y media 省略了 viaje。dejarlo = dejar + lo（它，指车）。estacionamiento 是拉美的“停车场”，波多黎各口语也说 el parking。"
+    },
+    {
+      "sp": "Lin",
+      "es": "No hay problema. ¿Y para regresar mañana?",
+      "zh": "没问题。那明天回来的呢？",
+      "note": "regresar = 返回，拉美比 volver 更常用。no hay problema 是万能的“没问题”。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Te aconsejo que compres el de regreso ahora mismo, antes de que se acabe.",
+      "zh": "我劝你现在马上把回程票也买了，免得卖完。",
+      "note": "aconsejar que + 虚拟式（compres）；antes de que 后面永远用虚拟式（se acabe）。acabarse = 用完、卖完。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Démelo, entonces. No quiero quedarme a vivir en Vieques... aunque no suena tan mal.",
+      "zh": "那就给我吧。我可不想留在别克斯住下来……虽然听起来也不坏。",
+      "note": "démelo = dé（dar 对 usted 的命令式）+ me + lo。suena 来自 sonar（听起来）。aunque = 虽然。"
+    },
+    {
+      "sp": "Señora",
+      "es": "Eso dijeron muchos, y allá siguen. Cuando llegues, busca los caballos sueltos por la calle.",
+      "zh": "很多人都这么说过，结果现在还在那儿。等你到了，找找街上自由走动的马。",
+      "note": "dijeron 是 decir 的过去时。cuando + 虚拟式（llegues）表示将来“等你到了的时候”。别克斯街上真的有散养的马到处走。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Caballos sueltos? Esta isla cada día me sorprende más.",
+      "zh": "到处跑的马？这座岛真是一天比一天让我吃惊。",
+      "note": "suelto = 松开的、没拴着的。cada día… más = 一天比一天更…。sorprender 的用法像 gustar：某物让我吃惊。"
+    }
+  ],
+  "phrases": {
+    "por favor": "请；麻烦",
+    "lo siento": "对不起；抱歉",
+    "la semana pasada": "上星期",
+    "para nada": "白费；毫无结果",
+    "por internet": "在网上",
+    "por si": "以防；万一",
+    "es probable que": "很可能…",
+    "a veces": "有时候",
+    "perdona que me meta": "恕我多嘴",
+    "vale la pena": "值得",
+    "si yo fuera tú": "如果我是你",
+    "bahía bioluminiscente": "荧光海湾",
+    "de noche": "在夜里",
+    "como si": "好像…一样",
+    "tienes que": "你必须",
+    "no hay problema": "没问题",
+    "ahora mismo": "现在马上",
+    "antes de que": "在…之前",
+    "cada día": "每一天"
+  },
+  "gloss": {
+    "buenos": [
+      "bueno",
+      "(buenos días) 早上好",
+      "good (morning)"
+    ],
+    "días": [
+      "el día",
+      "(buenos días) 早上好；天（复数）",
+      "days, (good morning)"
+    ],
+    "quisiera": [
+      "querer",
+      "想要（虚拟式过去时，我；礼貌请求）",
+      "I would like"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "boleto": [
+      "el boleto",
+      "票",
+      "ticket"
+    ],
+    "para": [
+      "para",
+      "为了；给；去往",
+      "for, to"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "ferry": [
+      "el ferry",
+      "渡轮",
+      "ferry"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "culebra": [
+      "Culebra",
+      "库莱布拉岛（波多黎各东边的小岛）",
+      "Culebra (island)"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "nueve": [
+      "nueve",
+      "九",
+      "nine"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please) favor"
+    ],
+    "lo": [
+      "lo",
+      "它；他；您（直接宾语）；(lo que) …的事",
+      "it, him, you"
+    ],
+    "siento": [
+      "sentir",
+      "(lo siento) 对不起",
+      "(I'm) sorry"
+    ],
+    "joven": [
+      "el joven",
+      "年轻人；小伙子",
+      "young man"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "viaje": [
+      "el viaje",
+      "路程；班次；旅行",
+      "trip"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "vendido": [
+      "vender",
+      "售完的（过去分词）",
+      "sold (out)"
+    ],
+    "desde": [
+      "desde",
+      "从…起；自从",
+      "from, since"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "semana": [
+      "la semana",
+      "星期；周",
+      "week"
+    ],
+    "pasada": [
+      "pasado",
+      "上一个；过去的（阴性）",
+      "last, past"
+    ],
+    "cómo": [
+      "cómo",
+      "怎么；什么",
+      "how, what"
+    ],
+    "me": [
+      "me",
+      "我（宾语/自反代词）",
+      "me, myself"
+    ],
+    "levanté": [
+      "levantarse",
+      "起床（过去时，我）",
+      "I got up"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "cinco": [
+      "cinco",
+      "五",
+      "five"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "guié": [
+      "guiar",
+      "开车（过去时，我）",
+      "I drove"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "hora": [
+      "la hora",
+      "小时；钟点",
+      "hour, time"
+    ],
+    "san": [
+      "San Juan",
+      "圣（San Juan 圣胡安）",
+      "San (Juan), Saint"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan"
+    ],
+    "nada": [
+      "nada",
+      "什么也没有；(para nada) 白费",
+      "nothing"
+    ],
+    "si": [
+      "si",
+      "如果；是否",
+      "if, whether"
+    ],
+    "hubieras": [
+      "haber",
+      "助动词（虚拟式过去完成时，你）",
+      "had (aux., subj.)"
+    ],
+    "comprado": [
+      "comprar",
+      "买（过去分词）",
+      "bought"
+    ],
+    "internet": [
+      "el internet",
+      "互联网",
+      "internet"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "tendrías": [
+      "tener",
+      "会有（条件式，你）",
+      "you would have"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）",
+      "this"
+    ],
+    "problema": [
+      "el problema",
+      "问题",
+      "problem"
+    ],
+    "intenté": [
+      "intentar",
+      "尝试（过去时，我）",
+      "I tried"
+    ],
+    "anoche": [
+      "anoche",
+      "昨晚",
+      "last night"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "página": [
+      "la página",
+      "网页；页",
+      "(web) page"
+    ],
+    "dejó": [
+      "dejar",
+      "让、允许（过去时，它）",
+      "it let"
+    ],
+    "pagar": [
+      "pagar",
+      "付款",
+      "to pay"
+    ],
+    "eso": [
+      "eso",
+      "那个；那件事（中性）",
+      "that"
+    ],
+    "pasa": [
+      "pasar",
+      "发生（现在时，它）",
+      "happens"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "recomiendo": [
+      "recomendar",
+      "建议（现在时，我）",
+      "I recommend"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "quedes": [
+      "quedarse",
+      "留下、待着（虚拟式，你）",
+      "you stay (subj.)"
+    ],
+    "cerca": [
+      "cerca",
+      "近；(cerca de) 在…附近",
+      "near"
+    ],
+    "ventanilla": [
+      "la ventanilla",
+      "售票窗口",
+      "ticket window"
+    ],
+    "alguien": [
+      "alguien",
+      "某人；有人",
+      "someone"
+    ],
+    "cancela": [
+      "cancelar",
+      "取消（现在时，他）",
+      "cancels"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "probable": [
+      "probable",
+      "很可能的",
+      "likely"
+    ],
+    "cancele": [
+      "cancelar",
+      "取消（虚拟式，他）",
+      "cancels (subj.)"
+    ],
+    "puedo": [
+      "poder",
+      "能（现在时，我）",
+      "I can"
+    ],
+    "prometer": [
+      "prometer",
+      "保证；许诺",
+      "to promise"
+    ],
+    "veces": [
+      "la vez",
+      "次（复数）；(a veces) 有时",
+      "times"
+    ],
+    "sobran": [
+      "sobrar",
+      "剩余、多出（现在时，它们）",
+      "are left over"
+    ],
+    "espacios": [
+      "el espacio",
+      "空位（复数）",
+      "spaces, seats"
+    ],
+    "mijo": [
+      "mijo",
+      "孩子（mi hijo 的缩合，亲切称呼）",
+      "sonny, dear"
+    ],
+    "perdona": [
+      "perdonar",
+      "原谅（命令式，你）",
+      "forgive, pardon"
+    ],
+    "meta": [
+      "meterse",
+      "插手、多嘴（虚拟式，我）",
+      "I butt in (subj.)"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "vas": [
+      "ir",
+      "去；(vas a) 将要（现在时，你）",
+      "you go, are going to"
+    ],
+    "vieques": [
+      "Vieques",
+      "别克斯岛（波多黎各东边的岛）",
+      "Vieques (island)"
+    ],
+    "casi": [
+      "casi",
+      "几乎；差点",
+      "almost"
+    ],
+    "siempre": [
+      "siempre",
+      "总是",
+      "always"
+    ],
+    "quedan": [
+      "quedar",
+      "剩下、还有（现在时，它们）",
+      "are left"
+    ],
+    "boletos": [
+      "el boleto",
+      "票（复数）",
+      "tickets"
+    ],
+    "había": [
+      "haber",
+      "助动词（过去完成时，我）",
+      "had (aux.)"
+    ],
+    "pensado": [
+      "pensar",
+      "想（过去分词）",
+      "thought"
+    ],
+    "vale": [
+      "valer",
+      "(vale la pena) 值得（现在时，它）",
+      "is worth"
+    ],
+    "pena": [
+      "la pena",
+      "(vale la pena) 值得",
+      "(worth it) trouble"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "soy": [
+      "ser",
+      "是（现在时，我）",
+      "I am"
+    ],
+    "allá": [
+      "allá",
+      "那边；那儿",
+      "over there"
+    ],
+    "fuera": [
+      "ser",
+      "是（虚拟式过去时，我）",
+      "were (subj.)"
+    ],
+    "tú": [
+      "tú",
+      "你",
+      "you"
+    ],
+    "quedaría": [
+      "quedarse",
+      "会留下（条件式，我）",
+      "I would stay"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "bahía": [
+      "la bahía",
+      "海湾",
+      "bay"
+    ],
+    "bioluminiscente": [
+      "bioluminiscente",
+      "生物发光的；荧光的",
+      "bioluminescent"
+    ],
+    "brilla": [
+      "brillar",
+      "发光（现在时，它）",
+      "shines, glows"
+    ],
+    "pensaba": [
+      "pensar",
+      "以为（未完成过去时，我）",
+      "I thought"
+    ],
+    "era": [
+      "ser",
+      "是（未完成过去时，它）",
+      "was"
+    ],
+    "cuento": [
+      "el cuento",
+      "故事；瞎编的话",
+      "story, tale"
+    ],
+    "turistas": [
+      "el turista",
+      "游客（复数）",
+      "tourists"
+    ],
+    "ningún": [
+      "ninguno",
+      "没有任何（阳性单数名词前）",
+      "no, not any"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "mueves": [
+      "mover",
+      "移动、挥动（现在时，你）",
+      "you move"
+    ],
+    "mano": [
+      "la mano",
+      "手",
+      "hand"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "prende": [
+      "prenderse",
+      "亮起来（现在时，它）",
+      "lights up"
+    ],
+    "como": [
+      "como",
+      "像；大约；(como si) 好像",
+      "like, about, as (if)"
+    ],
+    "tuviera": [
+      "tener",
+      "有（虚拟式过去时，它）",
+      "had (subj.)"
+    ],
+    "estrellas": [
+      "la estrella",
+      "星星（复数）",
+      "stars"
+    ],
+    "adentro": [
+      "adentro",
+      "在里面",
+      "inside"
+    ],
+    "convenció": [
+      "convencer",
+      "说服（过去时，您）",
+      "you convinced"
+    ],
+    "señor": [
+      "el señor",
+      "先生",
+      "sir, mister"
+    ],
+    "queda": [
+      "quedar",
+      "剩下、还有（现在时，它）",
+      "is left"
+    ],
+    "algún": [
+      "alguno",
+      "某个；任何一个（阳性单数名词前）",
+      "some, any"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "media": [
+      "medio",
+      "半；(media hora) 半小时；(y media) …点半",
+      "half"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "carro": [
+      "el carro",
+      "汽车（拉美/波多黎各用法）",
+      "car"
+    ],
+    "alquilado": [
+      "alquilado",
+      "租来的（过去分词）",
+      "rented"
+    ],
+    "puede": [
+      "poder",
+      "能（现在时，它）",
+      "can"
+    ],
+    "subir": [
+      "subir",
+      "上（船、车）",
+      "to board, go up"
+    ],
+    "tienes": [
+      "tener",
+      "有；(tienes que) 必须（现在时，你）",
+      "you have"
+    ],
+    "dejarlo": [
+      "dejar",
+      "把它留下（原形+lo）",
+      "to leave it"
+    ],
+    "estacionamiento": [
+      "el estacionamiento",
+      "停车场",
+      "parking lot"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "regresar": [
+      "regresar",
+      "返回",
+      "to return"
+    ],
+    "mañana": [
+      "mañana",
+      "明天",
+      "tomorrow"
+    ],
+    "aconsejo": [
+      "aconsejar",
+      "建议、劝（现在时，我）",
+      "I advise"
+    ],
+    "compres": [
+      "comprar",
+      "买（虚拟式，你）",
+      "you buy (subj.)"
+    ],
+    "regreso": [
+      "el regreso",
+      "返回；回程",
+      "return"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "mismo": [
+      "mismo",
+      "(así mismo) 正是；(ahora mismo) 马上",
+      "same, very, right (now)"
+    ],
+    "antes": [
+      "antes",
+      "之前；(antes de que) 在…之前",
+      "before"
+    ],
+    "acabe": [
+      "acabarse",
+      "卖完、用完（虚拟式，它）",
+      "runs out (subj.)"
+    ],
+    "démelo": [
+      "dar",
+      "把它给我（命令式，您 + me + lo）",
+      "give it to me"
+    ],
+    "entonces": [
+      "entonces",
+      "那么；那样的话",
+      "then, so"
+    ],
+    "quiero": [
+      "querer",
+      "想要（现在时，我）",
+      "I want"
+    ],
+    "quedarme": [
+      "quedarse",
+      "留下（原形+me）",
+      "to stay"
+    ],
+    "vivir": [
+      "vivir",
+      "生活；居住",
+      "to live"
+    ],
+    "aunque": [
+      "aunque",
+      "虽然；尽管",
+      "although"
+    ],
+    "suena": [
+      "sonar",
+      "听起来（现在时，它）",
+      "sounds"
+    ],
+    "tan": [
+      "tan",
+      "这么；那么",
+      "so"
+    ],
+    "mal": [
+      "mal",
+      "坏；不好",
+      "bad"
+    ],
+    "dijeron": [
+      "decir",
+      "说（过去时，他们）",
+      "they said"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（阳性复数）；很多人",
+      "many"
+    ],
+    "siguen": [
+      "seguir",
+      "仍然（在）（现在时，他们）",
+      "they are still"
+    ],
+    "llegues": [
+      "llegar",
+      "到达（虚拟式，你）",
+      "you arrive (subj.)"
+    ],
+    "busca": [
+      "buscar",
+      "找（命令式，你）",
+      "look for (imperative)"
+    ],
+    "los": [
+      "los",
+      "定冠词（阳性复数）",
+      "the"
+    ],
+    "caballos": [
+      "el caballo",
+      "马（复数）",
+      "horses"
+    ],
+    "sueltos": [
+      "suelto",
+      "没拴着的；散放的（复数）",
+      "loose, roaming free"
+    ],
+    "calle": [
+      "la calle",
+      "街道",
+      "street"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "cada": [
+      "cada",
+      "每；每个",
+      "each, every"
+    ],
+    "día": [
+      "el día",
+      "天；日子",
+      "day"
+    ],
+    "sorprende": [
+      "sorprender",
+      "使吃惊（现在时，它）",
+      "surprises"
+    ],
+    "más": [
+      "más",
+      "更；更多",
+      "more"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué Lin no puede ir a Culebra a las nueve?",
+      "options": [
+        "Porque llegó tarde",
+        "Porque el ferry no funciona hoy",
+        "Porque no tiene dinero",
+        "Porque los boletos están vendidos"
+      ],
+      "answer": 3,
+      "why": "售票员说：ese viaje está vendido desde la semana pasada（那班上周就卖完了）。"
+    },
+    {
+      "q": "¿Qué le recomienda la señora?",
+      "options": [
+        "Volver a San Juan",
+        "Ir a Vieques y quedarse una noche",
+        "Comprar un carro",
+        "Esperar hasta mañana"
+      ],
+      "answer": 1,
+      "why": "她建议去别克斯：Si yo fuera tú, me quedaría una noche para ver la bahía bioluminiscente。"
+    },
+    {
+      "q": "¿Qué tiene que hacer Lin con el carro alquilado?",
+      "options": [
+        "Dejarlo en el estacionamiento",
+        "Subirlo al ferry",
+        "Devolverlo en San Juan",
+        "Venderlo"
+      ],
+      "answer": 0,
+      "why": "El carro alquilado no puede subir; tienes que dejarlo en el estacionamiento。"
+    }
+  ]
+}

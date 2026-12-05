@@ -1,0 +1,999 @@
+{
+  "id": "historia-03-arecibo",
+  "topic": "historia",
+  "level": 3,
+  "type": "story",
+  "title": "El oído gigante de Arecibo",
+  "title_zh": "阿雷西博的巨耳",
+  "intro_zh": "它曾向群星发出人类的问候，也曾是全世界最大的射电望远镜——阿雷西博的故事，波多黎各人说起来至今仍会眼眶发红。",
+  "sentences": [
+    {
+      "es": "Entre las montañas verdes de Arecibo, en el norte de Puerto Rico, hubo durante casi sesenta años un oído gigante que escuchaba el universo.",
+      "zh": "在波多黎各北部阿雷西博的青山之间，曾经有一只巨大的耳朵，聆听宇宙将近六十年。",
+      "note": "hubo 是 hay 的简单过去时，表示“曾经有过”（现在已不在）。el oído 是“听觉、内耳”，外面的耳朵叫 la oreja。"
+    },
+    {
+      "es": "Era el radiotelescopio de Arecibo, inaugurado en 1963.",
+      "zh": "那就是1963年落成的阿雷西博射电望远镜。",
+      "note": "inaugurado 是 inaugurar（落成、启用）的过去分词，作形容词。radiotelescopio = radio + telescopio。"
+    },
+    {
+      "es": "Su plato medía unos trescientos metros de diámetro y estaba construido dentro de un hoyo natural del terreno.",
+      "zh": "它的碟形天线直径约三百米，建在一个天然的地面凹坑里。",
+      "note": "medía 来自 medir（测量、有…长）。unos + 数字 = 大约。这一带是喀斯特地貌，天然的洼地正好托住巨大的“盘子”。"
+    },
+    {
+      "es": "Durante décadas fue el radiotelescopio de un solo plato más grande del mundo.",
+      "zh": "几十年间，它一直是世界上最大的单口径射电望远镜。",
+      "note": "fue 是 ser 的简单过去时，概括一整段已结束的时期。el más grande del mundo：最高级后面用 de 而不是 en。"
+    },
+    {
+      "es": "Con él, los científicos descubrieron cuánto tarda Mercurio en dar una vuelta sobre sí mismo.",
+      "zh": "科学家们用它发现了水星自转一周需要多长时间。",
+      "note": "tardar en + 动词原形 = 花多少时间做某事。dar una vuelta sobre sí mismo = 自转一圈。él 带重音是代词“它”。"
+    },
+    {
+      "es": "También encontraron el primer púlsar binario, un hallazgo que más tarde ganó el Premio Nobel de Física.",
+      "zh": "他们还发现了第一颗脉冲双星，这项发现后来获得了诺贝尔物理学奖。",
+      "note": "el hallazgo（发现）来自动词 hallar（找到），比 descubrimiento 更书面。más tarde = 后来。"
+    },
+    {
+      "es": "Y desde aquí se detectaron los primeros planetas fuera de nuestro sistema solar.",
+      "zh": "人类最早发现的太阳系外行星，也是从这里探测到的。",
+      "note": "se detectaron 是被动的 se：“被探测到”。el planeta、el sistema 都以 -a 结尾却是阳性。fuera de = 在…之外。"
+    },
+    {
+      "es": "En 1974, el telescopio envió al espacio el famoso «mensaje de Arecibo».",
+      "zh": "1974年，这台望远镜向太空发送了著名的“阿雷西博信息”。",
+      "note": "envió 是 enviar（发送）的简单过去时。el mensaje 以 -aje 结尾，是阳性名词。"
+    },
+    {
+      "es": "Era un dibujo sencillo hecho con señales de radio: los números, una figura humana, el sistema solar y el propio telescopio.",
+      "zh": "那是一幅用无线电信号组成的简单图画：数字、一个人形、太阳系，还有望远镜本身。",
+      "note": "hecho 是 hacer 的不规则过去分词，“做成的”。el propio telescopio = 望远镜自己；propio 放在名词前表示强调。"
+    },
+    {
+      "es": "Iba dirigido a un grupo de estrellas tan lejano que el mensaje tardará miles de años en llegar.",
+      "zh": "它被发往一个极其遥远的星团，这条信息要过成千上万年才能到达。",
+      "note": "ir dirigido a = 是发给…的。tardará 是 tardar 的将来时。tan… que… = 如此…以至于…。miles de = 成千上万的。"
+    },
+    {
+      "es": "Aunque nadie conteste nunca, aquel mensaje decía algo importante: «Aquí estamos».",
+      "zh": "即使永远没有人回复，那条信息也说出了一件重要的事：“我们在这里。”",
+      "note": "aunque + 虚拟式（conteste）=“即使…”，表示假设的让步；aunque + 陈述式则是“虽然…”。"
+    },
+    {
+      "es": "El telescopio salió además en películas como «GoldenEye» y «Contact».",
+      "zh": "这台望远镜还在《黄金眼》和《超时空接触》等电影里露过面。",
+      "note": "salir en una película = 在电影里出现。además = 此外。007 就是在这只“大锅”上打斗的。"
+    },
+    {
+      "es": "Para los puertorriqueños era mucho más que una máquina: miles de niños lo visitaron con su escuela y allí decidieron que querían ser científicos.",
+      "zh": "对波多黎各人来说，它远不只是一台机器：成千上万的孩子跟着学校来参观过，并在那里决定长大要当科学家。",
+      "note": "mucho más que = 远不止是。decidieron（简单过去时）是一次性的决定，querían（过去未完成时）是当时的愿望。"
+    },
+    {
+      "es": "En 2020 se rompieron dos de los cables que sostenían la plataforma sobre el plato.",
+      "zh": "2020年，把平台悬吊在碟形天线上方的钢缆断了两根。",
+      "note": "romperse = 断裂、坏掉；se rompieron 是简单过去时。sostenían 来自 sostener（支撑），变位同 tener。"
+    },
+    {
+      "es": "Los ingenieros advirtieron que era demasiado peligroso repararlo, y antes de que pudieran desmontarlo, la plataforma cayó y destrozó el plato.",
+      "zh": "工程师们警告说修复它太危险了，而还没等他们把它拆除，平台就坠落下来，砸毁了碟形天线。",
+      "note": "advirtieron 来自 advertir（警告），e→i。antes de que 后面永远用虚拟式：pudieran（poder）。cayó 来自 caer。"
+    },
+    {
+      "es": "Mucha gente en la isla lloró como si hubiera perdido a un familiar.",
+      "zh": "岛上很多人哭了，就好像失去了一位亲人。",
+      "note": "como si + 虚拟式过去完成时（hubiera perdido）=“就好像（已经）…”。un familiar 是“亲属”，不是“熟悉的”。"
+    },
+    {
+      "es": "Ojalá que algún día se construya allí un nuevo telescopio.",
+      "zh": "但愿有一天那里能建起一台新的望远镜。",
+      "note": "ojalá (que) + 虚拟式表示愿望；这个词来自阿拉伯语，原意是“愿真主允许”。se construya 是被动 se 的虚拟式。"
+    },
+    {
+      "es": "Mientras tanto, el mensaje de Arecibo sigue viajando entre las estrellas, y lleva consigo un pedacito de Puerto Rico.",
+      "zh": "与此同时，阿雷西博信息仍在群星之间旅行，随身带着一小片波多黎各。",
+      "note": "seguir + 副动词 = 继续做某事。consigo = con + sí，“随身”。pedacito 是 pedazo（块）的指小词。"
+    }
+  ],
+  "phrases": {
+    "dentro de": "在…里面",
+    "más tarde": "后来",
+    "fuera de": "在…之外",
+    "dar una vuelta": "转一圈",
+    "sobre sí mismo": "绕着自己（自转）",
+    "tan lejano que": "如此遥远以至于…",
+    "miles de": "成千上万的",
+    "mucho más que": "远不止是",
+    "antes de que": "在…之前（+虚拟式）",
+    "como si": "就好像",
+    "ojalá que": "但愿",
+    "mientras tanto": "与此同时",
+    "sigue viajando": "仍在旅行",
+    "sistema solar": "太阳系"
+  },
+  "gloss": {
+    "entre": [
+      "entre",
+      "在…之间",
+      "between, among"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "montañas": [
+      "la montaña",
+      "山",
+      "mountains"
+    ],
+    "verdes": [
+      "verde",
+      "绿色的（复数）",
+      "green"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "arecibo": [
+      "Arecibo",
+      "阿雷西博（波多黎各北部城镇）",
+      "Arecibo"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "norte": [
+      "el norte",
+      "北部",
+      "north"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "hubo": [
+      "haber",
+      "曾经有（简单过去时）",
+      "there was"
+    ],
+    "durante": [
+      "durante",
+      "在…期间",
+      "during, for"
+    ],
+    "casi": [
+      "casi",
+      "几乎",
+      "almost"
+    ],
+    "sesenta": [
+      "sesenta",
+      "六十",
+      "sixty"
+    ],
+    "años": [
+      "el año",
+      "年",
+      "years"
+    ],
+    "un": [
+      "un",
+      "一个（阳性）",
+      "a, one"
+    ],
+    "oído": [
+      "el oído",
+      "耳朵；听觉",
+      "ear, hearing"
+    ],
+    "gigante": [
+      "gigante",
+      "巨大的",
+      "giant"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "escuchaba": [
+      "escuchar",
+      "聆听（过去未完成时，它）",
+      "listened to"
+    ],
+    "universo": [
+      "el universo",
+      "宇宙",
+      "universe"
+    ],
+    "era": [
+      "ser",
+      "是（过去未完成时，他/它）",
+      "was"
+    ],
+    "radiotelescopio": [
+      "el radiotelescopio",
+      "射电望远镜",
+      "radio telescope"
+    ],
+    "inaugurado": [
+      "inaugurar",
+      "落成；启用（过去分词）",
+      "inaugurated"
+    ],
+    "su": [
+      "su",
+      "他/她/它/他们的",
+      "his, her, its, their"
+    ],
+    "plato": [
+      "el plato",
+      "碟形天线；盘子",
+      "dish"
+    ],
+    "medía": [
+      "medir",
+      "长度为；测量（过去未完成时，它）",
+      "measured"
+    ],
+    "unos": [
+      "unos",
+      "一些；大约",
+      "some; about"
+    ],
+    "trescientos": [
+      "trescientos",
+      "三百",
+      "three hundred"
+    ],
+    "metros": [
+      "el metro",
+      "米",
+      "metres"
+    ],
+    "diámetro": [
+      "el diámetro",
+      "直径",
+      "diameter"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "estaba": [
+      "estar",
+      "在；处于（过去未完成时，他/它）",
+      "was"
+    ],
+    "construido": [
+      "construir",
+      "建造（过去分词）",
+      "built"
+    ],
+    "dentro": [
+      "dentro",
+      "在里面",
+      "inside"
+    ],
+    "hoyo": [
+      "el hoyo",
+      "坑；洞",
+      "hole, pit"
+    ],
+    "natural": [
+      "natural",
+      "天然的",
+      "natural"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "terreno": [
+      "el terreno",
+      "地面；地形",
+      "terrain"
+    ],
+    "décadas": [
+      "la década",
+      "十年",
+      "decades"
+    ],
+    "fue": [
+      "ser",
+      "是（简单过去时，它）",
+      "was"
+    ],
+    "solo": [
+      "solo",
+      "单一的；(un solo plato) 单口径",
+      "single"
+    ],
+    "más": [
+      "más",
+      "更；最；更多",
+      "more, most"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "mundo": [
+      "el mundo",
+      "世界",
+      "world"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "él": [
+      "él",
+      "它；他",
+      "it, him"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "científicos": [
+      "el científico",
+      "科学家",
+      "scientists"
+    ],
+    "descubrieron": [
+      "descubrir",
+      "发现（简单过去时，他们）",
+      "they discovered"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "tarda": [
+      "tardar",
+      "花（时间）（现在时，它）",
+      "takes (time)"
+    ],
+    "mercurio": [
+      "Mercurio",
+      "水星",
+      "Mercury"
+    ],
+    "dar": [
+      "dar",
+      "给；(dar una vuelta) 转一圈",
+      "to give; to make (a turn)"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "vuelta": [
+      "la vuelta",
+      "一圈；转动",
+      "turn, rotation"
+    ],
+    "sobre": [
+      "sobre",
+      "在…上面；关于",
+      "on, over, about"
+    ],
+    "sí": [
+      "sí",
+      "自己（sobre sí mismo 绕着自己）",
+      "itself"
+    ],
+    "mismo": [
+      "mismo",
+      "同一个；自己",
+      "same; self"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "encontraron": [
+      "encontrar",
+      "找到（简单过去时，他们）",
+      "they found"
+    ],
+    "primer": [
+      "primero",
+      "第一（阳性名词前）",
+      "first"
+    ],
+    "púlsar": [
+      "el púlsar",
+      "脉冲星",
+      "pulsar"
+    ],
+    "binario": [
+      "binario",
+      "双星的；二元的",
+      "binary"
+    ],
+    "hallazgo": [
+      "el hallazgo",
+      "发现",
+      "finding, discovery"
+    ],
+    "tarde": [
+      "tarde",
+      "晚；(más tarde) 后来",
+      "late; later"
+    ],
+    "ganó": [
+      "ganar",
+      "赢得（简单过去时，它）",
+      "won"
+    ],
+    "premio": [
+      "el premio",
+      "奖",
+      "prize"
+    ],
+    "nobel": [
+      "el Premio Nobel",
+      "诺贝尔（奖）",
+      "Nobel"
+    ],
+    "física": [
+      "la física",
+      "物理学",
+      "physics"
+    ],
+    "desde": [
+      "desde",
+      "从",
+      "from, since"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "detectaron": [
+      "detectar",
+      "探测到（简单过去时；se detectaron 被探测到）",
+      "were detected"
+    ],
+    "primeros": [
+      "primero",
+      "最早的；第一批",
+      "first"
+    ],
+    "planetas": [
+      "el planeta",
+      "行星",
+      "planets"
+    ],
+    "fuera": [
+      "fuera",
+      "在外面；(fuera de) 在…之外",
+      "outside"
+    ],
+    "nuestro": [
+      "nuestro",
+      "我们的",
+      "our"
+    ],
+    "sistema": [
+      "el sistema",
+      "系统；(sistema solar) 太阳系",
+      "system"
+    ],
+    "solar": [
+      "solar",
+      "太阳的",
+      "solar"
+    ],
+    "telescopio": [
+      "el telescopio",
+      "望远镜",
+      "telescope"
+    ],
+    "envió": [
+      "enviar",
+      "发送（简单过去时，它）",
+      "sent"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "espacio": [
+      "el espacio",
+      "太空",
+      "space"
+    ],
+    "famoso": [
+      "famoso",
+      "著名的",
+      "famous"
+    ],
+    "mensaje": [
+      "el mensaje",
+      "信息",
+      "message"
+    ],
+    "dibujo": [
+      "el dibujo",
+      "图画",
+      "drawing"
+    ],
+    "sencillo": [
+      "sencillo",
+      "简单的",
+      "simple"
+    ],
+    "hecho": [
+      "hacer",
+      "做成的（过去分词）",
+      "made"
+    ],
+    "señales": [
+      "la señal",
+      "信号",
+      "signals"
+    ],
+    "radio": [
+      "la radio",
+      "无线电",
+      "radio"
+    ],
+    "números": [
+      "el número",
+      "数字",
+      "numbers"
+    ],
+    "figura": [
+      "la figura",
+      "形象；图形",
+      "figure"
+    ],
+    "humana": [
+      "humano",
+      "人类的",
+      "human"
+    ],
+    "propio": [
+      "propio",
+      "本身；自己的",
+      "own, itself"
+    ],
+    "iba": [
+      "ir",
+      "(iba dirigido a) 是发往…的（过去未完成时，它）",
+      "was (directed)"
+    ],
+    "dirigido": [
+      "dirigir",
+      "指向；发给（过去分词）",
+      "directed, addressed"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "grupo": [
+      "el grupo",
+      "群；组",
+      "group"
+    ],
+    "estrellas": [
+      "la estrella",
+      "星星",
+      "stars"
+    ],
+    "tan": [
+      "tan",
+      "这么；如此",
+      "so"
+    ],
+    "lejano": [
+      "lejano",
+      "遥远的",
+      "distant"
+    ],
+    "tardará": [
+      "tardar",
+      "将花（时间）（将来时，它）",
+      "will take"
+    ],
+    "miles": [
+      "mil",
+      "成千上万（miles de）",
+      "thousands"
+    ],
+    "llegar": [
+      "llegar",
+      "到达",
+      "to arrive"
+    ],
+    "aunque": [
+      "aunque",
+      "即使；虽然",
+      "even if, although"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "conteste": [
+      "contestar",
+      "回答（虚拟式现在时，他）",
+      "answers (subjunctive)"
+    ],
+    "nunca": [
+      "nunca",
+      "从不；永远不",
+      "never"
+    ],
+    "aquel": [
+      "aquel",
+      "那个（较远/较久以前）",
+      "that (distant)"
+    ],
+    "decía": [
+      "decir",
+      "说（过去未完成时，它）",
+      "said"
+    ],
+    "algo": [
+      "algo",
+      "某事；某物",
+      "something"
+    ],
+    "importante": [
+      "importante",
+      "重要的",
+      "important"
+    ],
+    "estamos": [
+      "estar",
+      "在（现在时，我们）",
+      "we are"
+    ],
+    "salió": [
+      "salir",
+      "出现（在电影里）（简单过去时，它）",
+      "appeared"
+    ],
+    "además": [
+      "además",
+      "此外",
+      "besides, also"
+    ],
+    "películas": [
+      "la película",
+      "电影",
+      "films"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "goldeneye": [
+      "GoldenEye",
+      "《黄金眼》（007系列电影）",
+      "GoldenEye (film)"
+    ],
+    "contact": [
+      "Contact",
+      "《超时空接触》（电影）",
+      "Contact (film)"
+    ],
+    "para": [
+      "para",
+      "为了；给",
+      "for, in order to"
+    ],
+    "puertorriqueños": [
+      "el puertorriqueño",
+      "波多黎各人",
+      "Puerto Ricans"
+    ],
+    "mucho": [
+      "mucho",
+      "很多",
+      "much, a lot"
+    ],
+    "máquina": [
+      "la máquina",
+      "机器",
+      "machine"
+    ],
+    "niños": [
+      "el niño",
+      "孩子",
+      "children"
+    ],
+    "lo": [
+      "lo",
+      "他/它（宾格）",
+      "him, it"
+    ],
+    "visitaron": [
+      "visitar",
+      "参观（简单过去时，他们）",
+      "they visited"
+    ],
+    "escuela": [
+      "la escuela",
+      "学校",
+      "school"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "decidieron": [
+      "decidir",
+      "决定（简单过去时，他们）",
+      "they decided"
+    ],
+    "querían": [
+      "querer",
+      "想要（过去未完成时，他们）",
+      "they wanted"
+    ],
+    "ser": [
+      "ser",
+      "成为；是",
+      "to be"
+    ],
+    "rompieron": [
+      "romperse",
+      "断裂（简单过去时，它们）",
+      "broke"
+    ],
+    "dos": [
+      "dos",
+      "二",
+      "two"
+    ],
+    "cables": [
+      "el cable",
+      "钢缆；电缆",
+      "cables"
+    ],
+    "sostenían": [
+      "sostener",
+      "支撑（过去未完成时，它们）",
+      "held up"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "plataforma": [
+      "la plataforma",
+      "平台",
+      "platform"
+    ],
+    "ingenieros": [
+      "el ingeniero",
+      "工程师",
+      "engineers"
+    ],
+    "advirtieron": [
+      "advertir",
+      "警告（简单过去时，他们）",
+      "they warned"
+    ],
+    "demasiado": [
+      "demasiado",
+      "太；过于",
+      "too"
+    ],
+    "peligroso": [
+      "peligroso",
+      "危险的",
+      "dangerous"
+    ],
+    "repararlo": [
+      "reparar",
+      "修理它（reparar + lo）",
+      "to repair it"
+    ],
+    "antes": [
+      "antes",
+      "以前；之前",
+      "before"
+    ],
+    "pudieran": [
+      "poder",
+      "能（虚拟式过去未完成时，他们）",
+      "could (subjunctive)"
+    ],
+    "desmontarlo": [
+      "desmontar",
+      "拆除它（desmontar + lo）",
+      "to dismantle it"
+    ],
+    "cayó": [
+      "caer",
+      "坠落（简单过去时，它）",
+      "fell"
+    ],
+    "destrozó": [
+      "destrozar",
+      "砸毁（简单过去时，它）",
+      "destroyed"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "much, a lot of"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "lloró": [
+      "llorar",
+      "哭（简单过去时，他）",
+      "cried"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "hubiera": [
+      "haber",
+      "（助动词，虚拟式过去未完成时，构成虚拟式过去完成时）",
+      "had (subjunctive)"
+    ],
+    "perdido": [
+      "perder",
+      "失去（过去分词）",
+      "lost"
+    ],
+    "familiar": [
+      "el familiar",
+      "亲属",
+      "relative"
+    ],
+    "ojalá": [
+      "ojalá",
+      "但愿",
+      "hopefully, I wish"
+    ],
+    "algún": [
+      "alguno",
+      "某个",
+      "some"
+    ],
+    "día": [
+      "el día",
+      "白天；天",
+      "day"
+    ],
+    "construya": [
+      "construir",
+      "建造（虚拟式现在时；se construya 被建起）",
+      "be built (subjunctive)"
+    ],
+    "nuevo": [
+      "nuevo",
+      "新的",
+      "new"
+    ],
+    "mientras": [
+      "mientras",
+      "当…时；（mientras más）越…",
+      "while"
+    ],
+    "tanto": [
+      "tanto",
+      "(mientras tanto) 与此同时",
+      "(mientras tanto) meanwhile"
+    ],
+    "sigue": [
+      "seguir",
+      "继续（现在时，它）",
+      "continues"
+    ],
+    "viajando": [
+      "viajar",
+      "旅行（副动词）",
+      "travelling"
+    ],
+    "lleva": [
+      "llevar",
+      "带着（现在时，它）",
+      "carries"
+    ],
+    "consigo": [
+      "consigo",
+      "随身；带在自己身上",
+      "with itself"
+    ],
+    "pedacito": [
+      "el pedacito",
+      "一小块（pedazo 的指小词）",
+      "little piece"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde estaba construido el plato del radiotelescopio?",
+      "options": [
+        "En la playa de Arecibo",
+        "En un hoyo natural del terreno",
+        "En el techo de una escuela",
+        "En una isla pequeña"
+      ],
+      "answer": 1,
+      "why": "文中说它 estaba construido dentro de un hoyo natural del terreno——建在一个天然的地面凹坑里。"
+    },
+    {
+      "q": "¿Qué era el «mensaje de Arecibo»?",
+      "options": [
+        "Una carta para los niños de la isla",
+        "Una canción famosa",
+        "Un dibujo sencillo hecho con señales de radio y enviado al espacio",
+        "Una película"
+      ],
+      "answer": 2,
+      "why": "它是 un dibujo sencillo hecho con señales de radio，1974年由望远镜发往太空。"
+    },
+    {
+      "q": "¿Cómo reaccionó mucha gente en la isla cuando cayó la plataforma?",
+      "options": [
+        "Lloró como si hubiera perdido a un familiar",
+        "No le importó",
+        "Se alegró mucho",
+        "Construyó otro telescopio enseguida"
+      ],
+      "answer": 0,
+      "why": "Mucha gente en la isla lloró como si hubiera perdido a un familiar——像失去亲人一样哭了。"
+    }
+  ]
+}

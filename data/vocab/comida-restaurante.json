@@ -1,0 +1,410 @@
+{
+  "id": "comida-restaurante",
+  "title_zh": "餐厅点餐",
+  "icon": "🍽️",
+  "words": [
+    {
+      "es": "el restaurante",
+      "zh": "餐厅",
+      "en": "restaurant",
+      "pos": "n",
+      "ex": "Este restaurante siempre está lleno.",
+      "ex_zh": "这家餐厅总是满座。"
+    },
+    {
+      "es": "la mesa",
+      "zh": "桌子",
+      "en": "table",
+      "pos": "n",
+      "ex": "Una mesa para dos, por favor.",
+      "ex_zh": "请给我们一张两人桌。"
+    },
+    {
+      "es": "el menú",
+      "zh": "菜单",
+      "en": "menu",
+      "pos": "n",
+      "ex": "¿Me trae el menú, por favor?",
+      "ex_zh": "请给我拿一下菜单。"
+    },
+    {
+      "es": "el mesero",
+      "zh": "服务员",
+      "en": "waiter",
+      "pos": "n",
+      "ex": "El mesero ya viene.",
+      "ex_zh": "服务员马上就来。"
+    },
+    {
+      "es": "pedir",
+      "zh": "点（菜）；请求",
+      "en": "to order, to ask for",
+      "pos": "v",
+      "ex": "¿Ya saben qué van a pedir?",
+      "ex_zh": "你们想好点什么了吗？"
+    },
+    {
+      "es": "ordenar",
+      "zh": "点餐（受英语 order 影响，很常用）",
+      "en": "to order",
+      "pos": "v",
+      "ex": "¿Están listos para ordenar?",
+      "ex_zh": "可以点餐了吗？"
+    },
+    {
+      "es": "la cuenta",
+      "zh": "账单",
+      "en": "check, bill",
+      "pos": "n",
+      "ex": "La cuenta, por favor.",
+      "ex_zh": "请结账。"
+    },
+    {
+      "es": "la propina",
+      "zh": "小费",
+      "en": "tip",
+      "pos": "n",
+      "ex": "¿La propina está incluida?",
+      "ex_zh": "含小费了吗？"
+    },
+    {
+      "es": "pagar",
+      "zh": "付钱",
+      "en": "to pay",
+      "pos": "v",
+      "ex": "¿Puedo pagar con tarjeta?",
+      "ex_zh": "可以刷卡吗？"
+    },
+    {
+      "es": "el plato",
+      "zh": "菜；盘子",
+      "en": "dish, plate",
+      "pos": "n",
+      "ex": "¿Cuál es el plato del día?",
+      "ex_zh": "今日特色菜是什么？"
+    },
+    {
+      "es": "el tenedor",
+      "zh": "叉子",
+      "en": "fork",
+      "pos": "n",
+      "ex": "Se me cayó el tenedor.",
+      "ex_zh": "我的叉子掉了。"
+    },
+    {
+      "es": "el cuchillo",
+      "zh": "刀",
+      "en": "knife",
+      "pos": "n",
+      "ex": "Este cuchillo no corta.",
+      "ex_zh": "这把刀切不动。"
+    },
+    {
+      "es": "la cuchara",
+      "zh": "勺子",
+      "en": "spoon",
+      "pos": "n",
+      "ex": "Necesito una cuchara para la sopa.",
+      "ex_zh": "我需要一把勺子喝汤。"
+    },
+    {
+      "es": "la servilleta",
+      "zh": "餐巾纸",
+      "en": "napkin",
+      "pos": "n",
+      "ex": "¿Me da más servilletas?",
+      "ex_zh": "能再给我几张餐巾纸吗？"
+    },
+    {
+      "es": "el vaso",
+      "zh": "杯子（玻璃杯）",
+      "en": "glass",
+      "pos": "n",
+      "ex": "Un vaso de agua, por favor.",
+      "ex_zh": "请给我一杯水。"
+    },
+    {
+      "es": "el almuerzo",
+      "zh": "午餐",
+      "en": "lunch",
+      "pos": "n",
+      "ex": "El almuerzo es de doce a tres.",
+      "ex_zh": "午餐时间是十二点到三点。"
+    },
+    {
+      "es": "la cena",
+      "zh": "晚餐",
+      "en": "dinner",
+      "pos": "n",
+      "ex": "Vamos a salir para la cena.",
+      "ex_zh": "我们出去吃晚饭吧。"
+    },
+    {
+      "es": "el postre",
+      "zh": "甜点",
+      "en": "dessert",
+      "pos": "n",
+      "ex": "¿Qué tienen de postre?",
+      "ex_zh": "有什么甜点？"
+    },
+    {
+      "es": "el aperitivo",
+      "zh": "开胃菜",
+      "en": "appetizer",
+      "pos": "n",
+      "ex": "Pedimos unos aperitivos para compartir.",
+      "ex_zh": "我们点了几个开胃菜一起吃。"
+    },
+    {
+      "es": "la sopa",
+      "zh": "汤",
+      "en": "soup",
+      "pos": "n",
+      "ex": "La sopa del día es de pollo.",
+      "ex_zh": "今天的例汤是鸡汤。"
+    },
+    {
+      "es": "la ensalada",
+      "zh": "沙拉",
+      "en": "salad",
+      "pos": "n",
+      "ex": "Viene con arroz o ensalada.",
+      "ex_zh": "配米饭或者沙拉。"
+    },
+    {
+      "es": "frito",
+      "zh": "油炸的",
+      "en": "fried",
+      "pos": "adj",
+      "ex": "Aquí casi todo es frito.",
+      "ex_zh": "这儿几乎什么都是炸的。"
+    },
+    {
+      "es": "asado",
+      "zh": "烤的",
+      "en": "roasted",
+      "pos": "adj",
+      "ex": "Quiero el pollo asado.",
+      "ex_zh": "我要烤鸡。"
+    },
+    {
+      "es": "a la parrilla",
+      "zh": "炭烤的，铁架烤的",
+      "en": "grilled",
+      "pos": "phrase",
+      "ex": "El pescado a la parrilla está fresco.",
+      "ex_zh": "烤鱼很新鲜。"
+    },
+    {
+      "es": "al ajillo",
+      "zh": "蒜香的，蒜蓉的",
+      "en": "in garlic sauce",
+      "pos": "phrase",
+      "ex": "Los camarones al ajillo son mis favoritos.",
+      "ex_zh": "蒜香虾是我的最爱。"
+    },
+    {
+      "es": "guisado",
+      "zh": "炖的，烩的",
+      "en": "stewed",
+      "pos": "adj",
+      "ex": "Hoy hay pollo guisado.",
+      "ex_zh": "今天有炖鸡。"
+    },
+    {
+      "es": "empanado",
+      "zh": "裹面包屑炸的",
+      "en": "breaded",
+      "pos": "adj",
+      "ex": "El bistec empanado viene con tostones.",
+      "ex_zh": "炸牛排配炸大蕉饼。"
+    },
+    {
+      "es": "relleno",
+      "zh": "有馅的，酿的",
+      "en": "stuffed, filled",
+      "pos": "adj",
+      "ex": "Pedí mofongo relleno de camarones.",
+      "ex_zh": "我点了虾仁馅的蒙凤果。"
+    },
+    {
+      "es": "picante",
+      "zh": "辣的",
+      "en": "spicy",
+      "pos": "adj",
+      "ex": "La comida boricua no es picante.",
+      "ex_zh": "波多黎各菜不辣。"
+    },
+    {
+      "es": "salado",
+      "zh": "咸的",
+      "en": "salty",
+      "pos": "adj",
+      "ex": "El arroz quedó un poco salado.",
+      "ex_zh": "米饭有点咸。"
+    },
+    {
+      "es": "dulce",
+      "zh": "甜的",
+      "en": "sweet",
+      "pos": "adj",
+      "ex": "Este postre es demasiado dulce.",
+      "ex_zh": "这个甜点太甜了。"
+    },
+    {
+      "es": "rico",
+      "zh": "好吃的",
+      "en": "delicious, tasty",
+      "pos": "adj",
+      "ex": "¡Qué rico está esto!",
+      "ex_zh": "这个太好吃了！"
+    },
+    {
+      "es": "caliente",
+      "zh": "热的，烫的",
+      "en": "hot (temperature)",
+      "pos": "adj",
+      "ex": "Cuidado, el plato está caliente.",
+      "ex_zh": "小心，盘子很烫。"
+    },
+    {
+      "es": "frío",
+      "zh": "凉的，冷的",
+      "en": "cold",
+      "pos": "adj",
+      "ex": "La comida llegó fría.",
+      "ex_zh": "菜端上来是凉的。"
+    },
+    {
+      "es": "probar",
+      "zh": "尝",
+      "en": "to taste, to try",
+      "pos": "v",
+      "ex": "Tienes que probar el mofongo.",
+      "ex_zh": "你一定得尝尝蒙凤果。"
+    },
+    {
+      "es": "traer",
+      "zh": "拿来，带来",
+      "en": "to bring",
+      "pos": "v",
+      "ex": "¿Me puede traer más agua?",
+      "ex_zh": "能再给我拿点水吗？"
+    },
+    {
+      "es": "recomendar",
+      "zh": "推荐",
+      "en": "to recommend",
+      "pos": "v",
+      "ex": "¿Qué me recomienda?",
+      "ex_zh": "您给我推荐什么？"
+    },
+    {
+      "es": "compartir",
+      "zh": "分享，合吃",
+      "en": "to share",
+      "pos": "v",
+      "ex": "Vamos a compartir el postre.",
+      "ex_zh": "我们合吃这个甜点吧。"
+    },
+    {
+      "es": "para llevar",
+      "zh": "外带，打包",
+      "en": "to go, takeout",
+      "pos": "phrase",
+      "ex": "¿Es para comer aquí o para llevar?",
+      "ex_zh": "在这儿吃还是带走？"
+    },
+    {
+      "es": "la orden",
+      "zh": "（一）份；点的单",
+      "en": "order, serving",
+      "pos": "n",
+      "ex": "Una orden de tostones, por favor.",
+      "ex_zh": "请来一份炸大蕉饼。"
+    },
+    {
+      "es": "el chinchorro",
+      "zh": "路边小馆（便宜、随意，可吃炸物喝啤酒）",
+      "en": "casual roadside eatery/bar",
+      "pos": "n",
+      "pr": true,
+      "ex": "Paramos a comer en un chinchorro.",
+      "ex_zh": "我们停在一家路边小馆吃饭。"
+    },
+    {
+      "es": "el kiosko",
+      "zh": "小吃摊（如卢基约海滩的那一排）",
+      "en": "food kiosk",
+      "pos": "n",
+      "pr": true,
+      "ex": "Los kioskos de Luquillo son famosos.",
+      "ex_zh": "卢基约的小吃摊很有名。"
+    },
+    {
+      "es": "tener hambre",
+      "zh": "饿",
+      "en": "to be hungry",
+      "pos": "phrase",
+      "ex": "Tengo mucha hambre.",
+      "ex_zh": "我好饿。"
+    },
+    {
+      "es": "jarto",
+      "zh": "吃撑了（= harto，波多黎各口语）",
+      "en": "stuffed, full",
+      "pos": "adj",
+      "pr": true,
+      "ex": "No puedo más, estoy jarto.",
+      "ex_zh": "吃不下了，我撑着了。"
+    },
+    {
+      "es": "buen provecho",
+      "zh": "请慢用（路过别人吃饭时也会说）",
+      "en": "enjoy your meal",
+      "pos": "interj",
+      "ex": "¡Buen provecho!",
+      "ex_zh": "请慢用！"
+    },
+    {
+      "es": "la alergia",
+      "zh": "过敏",
+      "en": "allergy",
+      "pos": "n",
+      "ex": "Tengo alergia a los mariscos.",
+      "ex_zh": "我对海鲜过敏。"
+    },
+    {
+      "es": "vegetariano",
+      "zh": "素食的；素食者",
+      "en": "vegetarian",
+      "pos": "adj",
+      "ex": "¿Tienen algún plato vegetariano?",
+      "ex_zh": "有素菜吗？"
+    },
+    {
+      "es": "el acompañante",
+      "zh": "配菜",
+      "en": "side dish",
+      "pos": "n",
+      "ex": "Puede escoger dos acompañantes.",
+      "ex_zh": "可以选两样配菜。"
+    },
+    {
+      "es": "crudo",
+      "zh": "生的，没熟的",
+      "en": "raw, undercooked",
+      "pos": "adj",
+      "ex": "El pollo está crudo por dentro.",
+      "ex_zh": "鸡肉里面是生的。"
+    },
+    {
+      "es": "bien cocido",
+      "zh": "全熟",
+      "en": "well done",
+      "pos": "phrase",
+      "ex": "La carne bien cocida, por favor.",
+      "ex_zh": "肉要全熟，谢谢。"
+    }
+  ]
+}

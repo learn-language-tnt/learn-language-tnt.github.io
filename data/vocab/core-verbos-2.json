@@ -1,0 +1,407 @@
+{
+  "id": "core-verbos-2",
+  "title_zh": "核心动词 2",
+  "icon": "🤸",
+  "words": [
+    {
+      "es": "quedarse",
+      "zh": "留下；住（某处）",
+      "en": "to stay",
+      "pos": "v",
+      "ex": "Me quedo en casa de un amigo.",
+      "ex_zh": "我住在朋友家。"
+    },
+    {
+      "es": "irse",
+      "zh": "离开；走掉",
+      "en": "to leave, to go away",
+      "pos": "v",
+      "ex": "Ya me voy, adiós.",
+      "ex_zh": "我走了，再见。"
+    },
+    {
+      "es": "acordarse",
+      "zh": "记得；想起",
+      "en": "to remember",
+      "pos": "v",
+      "ex": "No me acuerdo del nombre.",
+      "ex_zh": "我不记得名字了。"
+    },
+    {
+      "es": "levantarse",
+      "zh": "起床；站起来",
+      "en": "to get up",
+      "pos": "v",
+      "ex": "Me levanto a las siete.",
+      "ex_zh": "我七点起床。"
+    },
+    {
+      "es": "sentarse",
+      "zh": "坐下",
+      "en": "to sit down",
+      "pos": "v",
+      "ex": "Siéntate aquí.",
+      "ex_zh": "坐这儿吧。"
+    },
+    {
+      "es": "acostarse",
+      "zh": "上床睡觉；躺下",
+      "en": "to go to bed, to lie down",
+      "pos": "v",
+      "ex": "Me acosté tarde anoche.",
+      "ex_zh": "我昨晚睡得晚。"
+    },
+    {
+      "es": "despertarse",
+      "zh": "醒来",
+      "en": "to wake up",
+      "pos": "v",
+      "ex": "Me desperté con el coquí.",
+      "ex_zh": "我被小树蛙的叫声吵醒了。"
+    },
+    {
+      "es": "bañarse",
+      "zh": "洗澡；（下水）游泳",
+      "en": "to bathe, to take a dip",
+      "pos": "v",
+      "ex": "Vamos a bañarnos en el río.",
+      "ex_zh": "我们去河里泡水吧。"
+    },
+    {
+      "es": "vestirse",
+      "zh": "穿衣服",
+      "en": "to get dressed",
+      "pos": "v",
+      "ex": "Me visto y salimos.",
+      "ex_zh": "我穿好衣服咱们就走。"
+    },
+    {
+      "es": "reírse",
+      "zh": "笑",
+      "en": "to laugh",
+      "pos": "v",
+      "ex": "Nos reímos mucho con él.",
+      "ex_zh": "跟他在一起我们笑个不停。"
+    },
+    {
+      "es": "cansarse",
+      "zh": "累；厌倦",
+      "en": "to get tired",
+      "pos": "v",
+      "ex": "Me canso con este calor.",
+      "ex_zh": "这么热我很容易累。"
+    },
+    {
+      "es": "preocuparse",
+      "zh": "担心",
+      "en": "to worry",
+      "pos": "v",
+      "ex": "No te preocupes.",
+      "ex_zh": "别担心。"
+    },
+    {
+      "es": "divertirse",
+      "zh": "玩得开心",
+      "en": "to have fun",
+      "pos": "v",
+      "ex": "Nos divertimos en la fiesta.",
+      "ex_zh": "我们在派对上玩得很开心。"
+    },
+    {
+      "es": "equivocarse",
+      "zh": "弄错；犯错",
+      "en": "to be wrong, to make a mistake",
+      "pos": "v",
+      "ex": "Me equivoqué de calle.",
+      "ex_zh": "我走错街了。"
+    },
+    {
+      "es": "mudarse",
+      "zh": "搬家",
+      "en": "to move (house)",
+      "pos": "v",
+      "ex": "Se mudaron a Orlando.",
+      "ex_zh": "他们搬到奥兰多去了。"
+    },
+    {
+      "es": "darse cuenta",
+      "zh": "意识到；发觉",
+      "en": "to realize",
+      "pos": "v",
+      "ex": "No me di cuenta de la hora.",
+      "ex_zh": "我没注意到时间。"
+    },
+    {
+      "es": "olvidarse",
+      "zh": "忘记",
+      "en": "to forget",
+      "pos": "v",
+      "ex": "Se me olvidó el pasaporte.",
+      "ex_zh": "我忘带护照了。"
+    },
+    {
+      "es": "traer",
+      "zh": "带来",
+      "en": "to bring",
+      "pos": "v",
+      "ex": "¿Me trae la cuenta, por favor?",
+      "ex_zh": "请把账单拿给我好吗？"
+    },
+    {
+      "es": "seguir",
+      "zh": "继续；跟随",
+      "en": "to continue, to follow",
+      "pos": "v",
+      "ex": "Sigue derecho dos cuadras.",
+      "ex_zh": "一直往前走两个街区。"
+    },
+    {
+      "es": "usar",
+      "zh": "用；使用",
+      "en": "to use",
+      "pos": "v",
+      "ex": "¿Puedo usar el baño?",
+      "ex_zh": "我可以用一下洗手间吗？"
+    },
+    {
+      "es": "escuchar",
+      "zh": "听",
+      "en": "to listen",
+      "pos": "v",
+      "ex": "Escucho salsa todo el día.",
+      "ex_zh": "我整天听萨尔萨。"
+    },
+    {
+      "es": "leer",
+      "zh": "读；看（书）",
+      "en": "to read",
+      "pos": "v",
+      "ex": "No puedo leer el letrero.",
+      "ex_zh": "我看不清那个牌子。"
+    },
+    {
+      "es": "escribir",
+      "zh": "写",
+      "en": "to write",
+      "pos": "v",
+      "ex": "¿Me lo puedes escribir?",
+      "ex_zh": "你能帮我写下来吗？"
+    },
+    {
+      "es": "aprender",
+      "zh": "学；学会",
+      "en": "to learn",
+      "pos": "v",
+      "ex": "Estoy aprendiendo español.",
+      "ex_zh": "我正在学西班牙语。"
+    },
+    {
+      "es": "jugar",
+      "zh": "玩；打（球）",
+      "en": "to play (games, sports)",
+      "pos": "v",
+      "ex": "Los nenes juegan en la plaza.",
+      "ex_zh": "孩子们在广场上玩。"
+    },
+    {
+      "es": "cocinar",
+      "zh": "做饭",
+      "en": "to cook",
+      "pos": "v",
+      "ex": "Mi abuela cocina riquísimo.",
+      "ex_zh": "我奶奶做饭特别好吃。"
+    },
+    {
+      "es": "beber",
+      "zh": "喝",
+      "en": "to drink",
+      "pos": "v",
+      "ex": "No bebo alcohol.",
+      "ex_zh": "我不喝酒。"
+    },
+    {
+      "es": "manejar",
+      "zh": "开车；驾驶",
+      "en": "to drive",
+      "pos": "v",
+      "ex": "No me gusta manejar de noche.",
+      "ex_zh": "我不喜欢晚上开车。"
+    },
+    {
+      "es": "viajar",
+      "zh": "旅行",
+      "en": "to travel",
+      "pos": "v",
+      "ex": "Viajamos por toda la isla.",
+      "ex_zh": "我们环岛旅行。"
+    },
+    {
+      "es": "entrar",
+      "zh": "进入",
+      "en": "to enter, to come in",
+      "pos": "v",
+      "ex": "Entra, la puerta está abierta.",
+      "ex_zh": "进来吧，门开着。"
+    },
+    {
+      "es": "subir",
+      "zh": "上去；上升；上（车）",
+      "en": "to go up, to get on",
+      "pos": "v",
+      "ex": "Subimos al Yunque a pie.",
+      "ex_zh": "我们步行爬上云盖雨林。"
+    },
+    {
+      "es": "bajar",
+      "zh": "下去；下降；下（车）",
+      "en": "to go down, to get off",
+      "pos": "v",
+      "ex": "Me bajo en la próxima parada.",
+      "ex_zh": "我下一站下车。"
+    },
+    {
+      "es": "cambiar",
+      "zh": "换；改变",
+      "en": "to change",
+      "pos": "v",
+      "ex": "Quiero cambiar de habitación.",
+      "ex_zh": "我想换个房间。"
+    },
+    {
+      "es": "ganar",
+      "zh": "赢；挣（钱）",
+      "en": "to win, to earn",
+      "pos": "v",
+      "ex": "¿Quién ganó el juego?",
+      "ex_zh": "谁赢了比赛？"
+    },
+    {
+      "es": "perder",
+      "zh": "丢失；输；错过",
+      "en": "to lose, to miss",
+      "pos": "v",
+      "ex": "Perdí mi celular.",
+      "ex_zh": "我的手机丢了。"
+    },
+    {
+      "es": "recordar",
+      "zh": "记住；提醒",
+      "en": "to remember, to remind",
+      "pos": "v",
+      "ex": "Recuérdame llamar al hotel.",
+      "ex_zh": "提醒我给酒店打电话。"
+    },
+    {
+      "es": "mandar",
+      "zh": "寄；发送；命令",
+      "en": "to send, to order",
+      "pos": "v",
+      "ex": "Mándame la dirección.",
+      "ex_zh": "把地址发给我。"
+    },
+    {
+      "es": "recibir",
+      "zh": "收到",
+      "en": "to receive",
+      "pos": "v",
+      "ex": "¿Recibiste mi mensaje?",
+      "ex_zh": "你收到我的消息了吗？"
+    },
+    {
+      "es": "contar",
+      "zh": "讲述；数",
+      "en": "to tell, to count",
+      "pos": "v",
+      "ex": "Cuéntame qué pasó.",
+      "ex_zh": "跟我讲讲发生了什么。"
+    },
+    {
+      "es": "mostrar",
+      "zh": "给…看；展示",
+      "en": "to show",
+      "pos": "v",
+      "ex": "Muéstrame la foto.",
+      "ex_zh": "给我看看那张照片。"
+    },
+    {
+      "es": "enseñar",
+      "zh": "教；给…看",
+      "en": "to teach, to show",
+      "pos": "v",
+      "ex": "Ella me enseña a bailar salsa.",
+      "ex_zh": "她教我跳萨尔萨。"
+    },
+    {
+      "es": "estudiar",
+      "zh": "学习",
+      "en": "to study",
+      "pos": "v",
+      "ex": "Estudio en la universidad.",
+      "ex_zh": "我在大学读书。"
+    },
+    {
+      "es": "descansar",
+      "zh": "休息",
+      "en": "to rest",
+      "pos": "v",
+      "ex": "Hoy quiero descansar.",
+      "ex_zh": "今天我想休息。"
+    },
+    {
+      "es": "lavar",
+      "zh": "洗",
+      "en": "to wash",
+      "pos": "v",
+      "ex": "Tengo que lavar la ropa.",
+      "ex_zh": "我得洗衣服。"
+    },
+    {
+      "es": "limpiar",
+      "zh": "打扫；清洁",
+      "en": "to clean",
+      "pos": "v",
+      "ex": "Están limpiando la habitación.",
+      "ex_zh": "他们正在打扫房间。"
+    },
+    {
+      "es": "correr",
+      "zh": "跑；跑步",
+      "en": "to run",
+      "pos": "v",
+      "ex": "Corro por la mañana.",
+      "ex_zh": "我早上跑步。"
+    },
+    {
+      "es": "nadar",
+      "zh": "游泳",
+      "en": "to swim",
+      "pos": "v",
+      "ex": "¿Se puede nadar aquí?",
+      "ex_zh": "这里可以游泳吗？"
+    },
+    {
+      "es": "bailar",
+      "zh": "跳舞",
+      "en": "to dance",
+      "pos": "v",
+      "ex": "¿Quieres bailar conmigo?",
+      "ex_zh": "你想跟我跳舞吗？"
+    },
+    {
+      "es": "cantar",
+      "zh": "唱歌",
+      "en": "to sing",
+      "pos": "v",
+      "ex": "El coquí canta de noche.",
+      "ex_zh": "小树蛙在夜里歌唱。"
+    },
+    {
+      "es": "visitar",
+      "zh": "参观；拜访",
+      "en": "to visit",
+      "pos": "v",
+      "ex": "Visitamos el Morro ayer.",
+      "ex_zh": "我们昨天参观了莫罗城堡。"
+    }
+  ]
+}

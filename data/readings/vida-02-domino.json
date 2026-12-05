@@ -1,0 +1,593 @@
+{
+  "id": "vida-02-domino",
+  "topic": "vida",
+  "level": 1,
+  "type": "story",
+  "title": "El dominó en la plaza",
+  "title_zh": "广场上的多米诺",
+  "intro_zh": "在波多黎各，多米诺骨牌不是安静的游戏——牌要拍得响，嘴也不能停。",
+  "sentences": [
+    {
+      "es": "Es domingo por la tarde en la plaza del pueblo.",
+      "zh": "星期天下午，在小镇的广场上。",
+      "note": "por la tarde 是“在下午”。每个波多黎各小镇中心都有一个 plaza，是大家聚会的地方。"
+    },
+    {
+      "es": "Cuatro hombres viejos juegan dominó debajo de un árbol.",
+      "zh": "四位老先生在一棵树下玩多米诺。",
+      "note": "juegan 是 jugar（玩）的现在时“他们”形式，u 变成 ue。debajo de 是“在…下面”。"
+    },
+    {
+      "es": "Don Pepe pone una ficha en la mesa con mucha fuerza. ¡Pum!",
+      "zh": "佩佩先生用力把一张牌拍在桌上。砰！",
+      "note": "pone 来自 poner（放）。ficha 是多米诺的“牌”。Don 加在名字前，是对年长男性的尊称。"
+    },
+    {
+      "es": "En Puerto Rico, el dominó no es un juego silencioso.",
+      "zh": "在波多黎各，多米诺可不是安静的游戏。",
+      "note": "juego 在这里是名词“游戏”。把牌重重拍在桌上是玩法的一部分，越响越有气势。"
+    },
+    {
+      "es": "Los jugadores hablan, gritan y se ríen todo el tiempo.",
+      "zh": "玩家们一直在说话、喊叫、大笑。",
+      "note": "se ríen 是反身动词 reírse（笑）的“他们”形式。todo el tiempo 是“一直”。"
+    },
+    {
+      "es": "—¡Tú no sabes jugar! —dice Don Pepe a su amigo Cheo.",
+      "zh": "“你根本不会玩！”佩佩先生对他的朋友切奥说。",
+      "note": "saber + 动词原形 表示“会做某事”。Cheo 是 José 的昵称，在波多黎各很常见。"
+    },
+    {
+      "es": "—Yo juego mejor que tú desde hace cuarenta años —contesta Cheo.",
+      "zh": "“我四十年来一直比你玩得好。”切奥回答。",
+      "note": "mejor que 是“比…更好”。desde hace + 时间 表示“从…以前到现在一直”。"
+    },
+    {
+      "es": "Los dos son amigos desde niños, pero en la mesa son enemigos.",
+      "zh": "他们俩从小就是朋友，可是在牌桌上是敌人。",
+      "note": "desde niños 是“从小时候起”。这种互相开玩笑、斗嘴的习惯在波多黎各叫 el relajo。"
+    },
+    {
+      "es": "Mucha gente mira el juego y también da su opinión.",
+      "zh": "很多人看牌，还要发表自己的意见。",
+      "note": "gente 是单数，所以动词用 mira、da。da 来自 dar（给）；dar su opinión 是“发表意见”。"
+    },
+    {
+      "es": "Una señora vende café y todos toman una taza.",
+      "zh": "一位太太在卖咖啡，大家都喝上一杯。",
+      "note": "vende 来自 vender（卖）；toman 来自 tomar，在拉美常用来表示“喝”。"
+    },
+    {
+      "es": "Don Pepe pone su última ficha y grita: «¡Capicú!»",
+      "zh": "佩佩先生放下最后一张牌，大喊：“卡皮库！”",
+      "note": "última 是“最后的”。capicú 是加勒比多米诺里最得意的赢法，下一句会解释。"
+    },
+    {
+      "es": "Capicú significa ganar con una ficha que sirve en los dos lados.",
+      "zh": "“卡皮库”的意思是用一张两头都能接上的牌赢。",
+      "note": "sirve 来自 servir（有用、合适）。最后一张牌在牌列的两端都能出，就叫 capicú。"
+    },
+    {
+      "es": "Cheo dice que su amigo tiene suerte, nada más.",
+      "zh": "切奥说他的朋友只是运气好罢了。",
+      "note": "tener suerte 是“运气好”。nada más 放在句尾表示“仅此而已”。"
+    },
+    {
+      "es": "Mañana van a jugar otra vez, a la misma hora y en la misma mesa.",
+      "zh": "明天他们还要再玩，同一个时间，同一张桌子。",
+      "note": "ir a + 动词原形 表示将要做某事。otra vez 是“再一次”。"
+    }
+  ],
+  "phrases": {
+    "por la tarde": "在下午",
+    "debajo de": "在…下面",
+    "todo el tiempo": "一直，始终",
+    "mejor que": "比…更好",
+    "desde hace": "从…以前到现在",
+    "nada más": "仅此而已",
+    "otra vez": "再一次",
+    "van a": "将要…（近将来时）"
+  },
+  "gloss": {
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "domingo": [
+      "el domingo",
+      "星期天",
+      "Sunday"
+    ],
+    "por": [
+      "por",
+      "在（时段）；通过，沿着；因为；每",
+      "for, by, through, per"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "tarde": [
+      "la tarde",
+      "下午",
+      "afternoon"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "plaza": [
+      "la plaza",
+      "广场",
+      "square"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "pueblo": [
+      "el pueblo",
+      "城镇，村镇",
+      "town"
+    ],
+    "cuatro": [
+      "cuatro",
+      "四",
+      "four"
+    ],
+    "hombres": [
+      "el hombre",
+      "男人（复数）",
+      "men"
+    ],
+    "viejos": [
+      "viejo",
+      "老的（阳性复数）",
+      "old"
+    ],
+    "juegan": [
+      "jugar",
+      "玩（现在时，他们）",
+      "they play"
+    ],
+    "dominó": [
+      "el dominó",
+      "多米诺骨牌",
+      "dominoes"
+    ],
+    "debajo": [
+      "debajo",
+      "在下面（debajo de）",
+      "under"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "árbol": [
+      "el árbol",
+      "树",
+      "tree"
+    ],
+    "don": [
+      "don",
+      "先生（用在男性名字前的尊称）",
+      "Mr. (respectful title)"
+    ],
+    "pepe": [
+      "Pepe",
+      "佩佩（José 的昵称）",
+      "Pepe"
+    ],
+    "pone": [
+      "poner",
+      "放（现在时，他）",
+      "puts"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an"
+    ],
+    "ficha": [
+      "la ficha",
+      "（多米诺的）牌",
+      "domino tile"
+    ],
+    "mesa": [
+      "la mesa",
+      "桌子",
+      "table"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "a lot of"
+    ],
+    "fuerza": [
+      "la fuerza",
+      "力量",
+      "strength, force"
+    ],
+    "pum": [
+      "pum",
+      "砰（拟声词）",
+      "bang"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "(Puerto) Rico"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "juego": [
+      "el juego / jugar",
+      "游戏，牌局（名词）；玩（现在时，我）",
+      "game; I play"
+    ],
+    "silencioso": [
+      "silencioso",
+      "安静的",
+      "quiet, silent"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "jugadores": [
+      "el jugador",
+      "玩家，球员（复数）",
+      "players"
+    ],
+    "hablan": [
+      "hablar",
+      "说话（现在时，他们）",
+      "they speak"
+    ],
+    "gritan": [
+      "gritar",
+      "喊（现在时，他们）",
+      "they shout"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "se": [
+      "se",
+      "自己（反身代词）；互相；(无人称/被动)",
+      "oneself; each other"
+    ],
+    "ríen": [
+      "reírse",
+      "(se ríen) 笑（现在时，他们）",
+      "they laugh"
+    ],
+    "todo": [
+      "todo",
+      "一切；整个，全部",
+      "all, everything"
+    ],
+    "tiempo": [
+      "el tiempo",
+      "时间；(todo el tiempo) 一直",
+      "time"
+    ],
+    "tú": [
+      "tú",
+      "你",
+      "you"
+    ],
+    "sabes": [
+      "saber",
+      "会，知道（现在时，你）",
+      "you know (how)"
+    ],
+    "jugar": [
+      "jugar",
+      "玩，打（球）",
+      "to play"
+    ],
+    "dice": [
+      "decir",
+      "说（现在时，他/她）",
+      "says"
+    ],
+    "a": [
+      "a",
+      "对；在（时间）；(ir a) 将要",
+      "to, at"
+    ],
+    "su": [
+      "su",
+      "他/她/他们的",
+      "his, her, their"
+    ],
+    "amigo": [
+      "el amigo",
+      "朋友",
+      "friend"
+    ],
+    "cheo": [
+      "Cheo",
+      "切奥（José 的昵称）",
+      "Cheo (nickname)"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "mejor": [
+      "mejor",
+      "更好（的）",
+      "better"
+    ],
+    "que": [
+      "que",
+      "比；…的（关系代词）；（连词）说…",
+      "than, that"
+    ],
+    "desde": [
+      "desde",
+      "从…起，自从",
+      "since, from"
+    ],
+    "hace": [
+      "hacer",
+      "(desde hace) 从…以前到现在",
+      "for (time)"
+    ],
+    "cuarenta": [
+      "cuarenta",
+      "四十",
+      "forty"
+    ],
+    "años": [
+      "el año",
+      "年（复数）",
+      "years"
+    ],
+    "contesta": [
+      "contestar",
+      "回答（现在时，他/她）",
+      "answers"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们/它们）",
+      "they are"
+    ],
+    "amigos": [
+      "el amigo",
+      "朋友们",
+      "friends"
+    ],
+    "niños": [
+      "el niño",
+      "小孩（复数）；(desde niños) 从小",
+      "children"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "enemigos": [
+      "el enemigo",
+      "敌人（复数）",
+      "enemies"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "mira": [
+      "mirar",
+      "看（现在时，它）",
+      "watches"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "da": [
+      "dar",
+      "给；(da su opinión) 发表（现在时，他/她）",
+      "gives"
+    ],
+    "opinión": [
+      "la opinión",
+      "意见",
+      "opinion"
+    ],
+    "señora": [
+      "la señora",
+      "太太，女士",
+      "lady, ma'am"
+    ],
+    "vende": [
+      "vender",
+      "卖（现在时，她）",
+      "sells"
+    ],
+    "café": [
+      "el café",
+      "咖啡",
+      "coffee"
+    ],
+    "todos": [
+      "todo",
+      "所有人；所有的（阳性复数）",
+      "everyone; all"
+    ],
+    "toman": [
+      "tomar",
+      "喝（现在时，他们）",
+      "they drink"
+    ],
+    "taza": [
+      "la taza",
+      "杯子",
+      "cup"
+    ],
+    "última": [
+      "último",
+      "最后的（阴性）",
+      "last"
+    ],
+    "grita": [
+      "gritar",
+      "喊（现在时，他）",
+      "shouts"
+    ],
+    "capicú": [
+      "el capicú",
+      "卡皮库（多米诺里用两头都能接的牌赢）",
+      "capicú (domino win on both ends)"
+    ],
+    "significa": [
+      "significar",
+      "意思是（现在时，它）",
+      "means"
+    ],
+    "ganar": [
+      "ganar",
+      "赢",
+      "to win"
+    ],
+    "sirve": [
+      "servir",
+      "合适，能用（现在时，它）",
+      "works, fits"
+    ],
+    "lados": [
+      "el lado",
+      "边，侧（复数）",
+      "sides"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/您）",
+      "has"
+    ],
+    "suerte": [
+      "la suerte",
+      "运气",
+      "luck"
+    ],
+    "nada": [
+      "nada",
+      "什么都不；(nada más) 仅此而已",
+      "nothing"
+    ],
+    "más": [
+      "más",
+      "(nada más) 仅此而已",
+      "(nothing) more"
+    ],
+    "mañana": [
+      "mañana",
+      "明天",
+      "tomorrow"
+    ],
+    "van": [
+      "ir",
+      "(van a) 将要（现在时，他们）",
+      "they are going to"
+    ],
+    "otra": [
+      "otro",
+      "另一个；(otra vez) 再一次",
+      "another"
+    ],
+    "vez": [
+      "la vez",
+      "次；(otra vez) 再一次；(tal vez) 也许",
+      "time"
+    ],
+    "misma": [
+      "mismo",
+      "同一个（阴性）",
+      "same"
+    ],
+    "hora": [
+      "la hora",
+      "小时，时间",
+      "hour, time"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde juegan dominó los hombres?",
+      "options": [
+        "En un bar",
+        "En la playa",
+        "En la plaza, debajo de un árbol",
+        "En casa de Cheo"
+      ],
+      "answer": 2,
+      "why": "第二句说 juegan dominó debajo de un árbol，地点是小镇广场。"
+    },
+    {
+      "q": "¿Cómo es el dominó en Puerto Rico?",
+      "options": [
+        "Con mucho ruido y muchas bromas",
+        "Silencioso",
+        "Muy serio y triste",
+        "Solo para niños"
+      ],
+      "answer": 0,
+      "why": "文中说多米诺不是安静的游戏，玩家们说话、喊叫、大笑。"
+    },
+    {
+      "q": "¿Qué dice Cheo cuando Don Pepe gana?",
+      "options": [
+        "Que no quiere jugar más",
+        "Que el café está frío",
+        "Que Don Pepe juega muy bien",
+        "Que su amigo solo tiene suerte"
+      ],
+      "answer": 3,
+      "why": "Cheo dice que su amigo tiene suerte, nada más：他说朋友只是运气好。"
+    }
+  ]
+}

@@ -1,0 +1,413 @@
+{
+  "id": "gente-familia",
+  "title_zh": "人与家庭",
+  "icon": "👨‍👩‍👧",
+  "words": [
+    {
+      "es": "la familia",
+      "zh": "家庭；家人",
+      "en": "family",
+      "pos": "n",
+      "ex": "Mi familia es grande.",
+      "ex_zh": "我家是个大家庭。"
+    },
+    {
+      "es": "la mamá",
+      "zh": "妈妈",
+      "en": "mom",
+      "pos": "n",
+      "ex": "Mi mamá cocina riquísimo.",
+      "ex_zh": "我妈妈做饭特别好吃。"
+    },
+    {
+      "es": "el papá",
+      "zh": "爸爸",
+      "en": "dad",
+      "pos": "n",
+      "ex": "Su papá es de Ponce.",
+      "ex_zh": "他爸爸是庞塞人。"
+    },
+    {
+      "es": "los padres",
+      "zh": "父母",
+      "en": "parents",
+      "pos": "n",
+      "ex": "Vivo con mis padres.",
+      "ex_zh": "我和父母住在一起。"
+    },
+    {
+      "es": "el hijo",
+      "zh": "儿子",
+      "en": "son",
+      "pos": "n",
+      "ex": "Su hijo mayor vive en Orlando.",
+      "ex_zh": "他的大儿子住在奥兰多。"
+    },
+    {
+      "es": "la hija",
+      "zh": "女儿",
+      "en": "daughter",
+      "pos": "n",
+      "ex": "Tengo una hija de diez años.",
+      "ex_zh": "我有一个十岁的女儿。"
+    },
+    {
+      "es": "el hermano",
+      "zh": "兄弟",
+      "en": "brother",
+      "pos": "n",
+      "ex": "Mi hermano trabaja en el aeropuerto.",
+      "ex_zh": "我哥哥在机场工作。"
+    },
+    {
+      "es": "la hermana",
+      "zh": "姐妹",
+      "en": "sister",
+      "pos": "n",
+      "ex": "Ella es mi hermana menor.",
+      "ex_zh": "她是我妹妹。"
+    },
+    {
+      "es": "el abuelo",
+      "zh": "祖父；外祖父",
+      "en": "grandfather",
+      "pos": "n",
+      "ex": "Mi abuelo juega dominó todas las tardes.",
+      "ex_zh": "我爷爷每天下午玩多米诺骨牌。"
+    },
+    {
+      "es": "la abuela",
+      "zh": "祖母；外祖母",
+      "en": "grandmother",
+      "pos": "n",
+      "ex": "La abuela hace los mejores pasteles.",
+      "ex_zh": "奶奶做的粽子最好吃。"
+    },
+    {
+      "es": "el tío",
+      "zh": "叔叔；舅舅；伯伯",
+      "en": "uncle",
+      "pos": "n",
+      "ex": "Mi tío tiene un colmado.",
+      "ex_zh": "我叔叔有一家小卖部。"
+    },
+    {
+      "es": "la tía",
+      "zh": "阿姨；姑姑；舅妈",
+      "en": "aunt",
+      "pos": "n",
+      "ex": "Mi tía vive en Nueva York.",
+      "ex_zh": "我姑姑住在纽约。"
+    },
+    {
+      "es": "el primo",
+      "zh": "堂/表兄弟",
+      "en": "cousin",
+      "pos": "n",
+      "ex": "Tengo primos por toda la isla.",
+      "ex_zh": "我在全岛各地都有表亲。"
+    },
+    {
+      "es": "el sobrino",
+      "zh": "侄子；外甥",
+      "en": "nephew",
+      "pos": "n",
+      "ex": "Mi sobrino cumple años hoy.",
+      "ex_zh": "我侄子今天过生日。"
+    },
+    {
+      "es": "el nieto",
+      "zh": "孙子；外孙",
+      "en": "grandson",
+      "pos": "n",
+      "ex": "Doña Carmen tiene seis nietos.",
+      "ex_zh": "卡门太太有六个孙辈。"
+    },
+    {
+      "es": "el esposo",
+      "zh": "丈夫",
+      "en": "husband",
+      "pos": "n",
+      "ex": "Mi esposo no habla español.",
+      "ex_zh": "我丈夫不会说西班牙语。"
+    },
+    {
+      "es": "la esposa",
+      "zh": "妻子",
+      "en": "wife",
+      "pos": "n",
+      "ex": "Te presento a mi esposa.",
+      "ex_zh": "给你介绍一下我妻子。"
+    },
+    {
+      "es": "la pareja",
+      "zh": "伴侣；一对",
+      "en": "partner, couple",
+      "pos": "n",
+      "ex": "Vine con mi pareja.",
+      "ex_zh": "我和我的伴侣一起来的。"
+    },
+    {
+      "es": "el novio",
+      "zh": "男朋友；新郎",
+      "en": "boyfriend; groom",
+      "pos": "n",
+      "ex": "Su novio es músico.",
+      "ex_zh": "她男朋友是音乐人。"
+    },
+    {
+      "es": "el nene",
+      "zh": "小男孩；孩子（波多黎各用法）",
+      "en": "little boy, kid",
+      "pos": "n",
+      "pr": true,
+      "ex": "El nene tiene sueño.",
+      "ex_zh": "小男孩困了。"
+    },
+    {
+      "es": "la nena",
+      "zh": "小女孩（波多黎各用法）",
+      "en": "little girl",
+      "pos": "n",
+      "pr": true,
+      "ex": "La nena quiere una piragua.",
+      "ex_zh": "小女孩想要一份刨冰。"
+    },
+    {
+      "es": "el bebé",
+      "zh": "婴儿",
+      "en": "baby",
+      "pos": "n",
+      "ex": "El bebé está durmiendo.",
+      "ex_zh": "宝宝在睡觉。"
+    },
+    {
+      "es": "el niño",
+      "zh": "孩子；男孩",
+      "en": "child, boy",
+      "pos": "n",
+      "ex": "Los niños entran gratis.",
+      "ex_zh": "儿童免费入场。"
+    },
+    {
+      "es": "el chamaco",
+      "zh": "小伙子；小孩（波多黎各用法）",
+      "en": "kid, young guy",
+      "pos": "n",
+      "pr": true,
+      "ex": "Ese chamaco juega muy bien.",
+      "ex_zh": "那小子打得很好。"
+    },
+    {
+      "es": "el muchacho",
+      "zh": "小伙子；年轻人",
+      "en": "young man, guy",
+      "pos": "n",
+      "ex": "El muchacho de la tienda me ayudó.",
+      "ex_zh": "店里的小伙子帮了我。"
+    },
+    {
+      "es": "la gente",
+      "zh": "人们",
+      "en": "people",
+      "pos": "n",
+      "ex": "La gente aquí es muy amable.",
+      "ex_zh": "这里的人很友好。"
+    },
+    {
+      "es": "la persona",
+      "zh": "人",
+      "en": "person",
+      "pos": "n",
+      "ex": "Somos cuatro personas.",
+      "ex_zh": "我们一共四个人。"
+    },
+    {
+      "es": "el hombre",
+      "zh": "男人",
+      "en": "man",
+      "pos": "n",
+      "ex": "Ese hombre es el dueño.",
+      "ex_zh": "那个男人是老板。"
+    },
+    {
+      "es": "la mujer",
+      "zh": "女人",
+      "en": "woman",
+      "pos": "n",
+      "ex": "La mujer de rojo es mi tía.",
+      "ex_zh": "穿红衣服的女人是我姑姑。"
+    },
+    {
+      "es": "el señor",
+      "zh": "先生",
+      "en": "sir, gentleman",
+      "pos": "n",
+      "ex": "Pregúntale a ese señor.",
+      "ex_zh": "问问那位先生。"
+    },
+    {
+      "es": "la señora",
+      "zh": "太太；女士",
+      "en": "lady, ma'am",
+      "pos": "n",
+      "ex": "La señora de al lado es muy simpática.",
+      "ex_zh": "隔壁的太太人很好。"
+    },
+    {
+      "es": "el amigo",
+      "zh": "朋友",
+      "en": "friend",
+      "pos": "n",
+      "ex": "Él es un amigo de la universidad.",
+      "ex_zh": "他是我大学的朋友。"
+    },
+    {
+      "es": "el pana",
+      "zh": "哥们儿；好朋友（波多黎各用法）",
+      "en": "buddy",
+      "pos": "n",
+      "pr": true,
+      "ex": "Él es mi pana desde chiquito.",
+      "ex_zh": "他是我从小的哥们儿。"
+    },
+    {
+      "es": "el vecino",
+      "zh": "邻居",
+      "en": "neighbor",
+      "pos": "n",
+      "ex": "El vecino pone música bien alta.",
+      "ex_zh": "邻居把音乐放得很大声。"
+    },
+    {
+      "es": "el jefe",
+      "zh": "老板；上司",
+      "en": "boss",
+      "pos": "n",
+      "ex": "Mi jefe me dio el día libre.",
+      "ex_zh": "老板给我放了一天假。"
+    },
+    {
+      "es": "el compañero",
+      "zh": "同事；同学；同伴",
+      "en": "coworker, classmate",
+      "pos": "n",
+      "ex": "Salí con mis compañeros de trabajo.",
+      "ex_zh": "我和同事们出去了。"
+    },
+    {
+      "es": "el dueño",
+      "zh": "主人；老板",
+      "en": "owner",
+      "pos": "n",
+      "ex": "¿Quién es el dueño de este carro?",
+      "ex_zh": "这辆车的车主是谁？"
+    },
+    {
+      "es": "el viejo",
+      "zh": "老人；（口语）老爸",
+      "en": "old man; (colloq.) dad",
+      "pos": "n",
+      "ex": "Mi viejo nació en Mayagüez.",
+      "ex_zh": "我老爸出生在马亚圭斯。"
+    },
+    {
+      "es": "joven",
+      "zh": "年轻的",
+      "en": "young",
+      "pos": "adj",
+      "ex": "Ella es muy joven para manejar.",
+      "ex_zh": "她太年轻了，还不能开车。"
+    },
+    {
+      "es": "el suegro",
+      "zh": "岳父；公公",
+      "en": "father-in-law",
+      "pos": "n",
+      "ex": "Mi suegro es de Cuba.",
+      "ex_zh": "我岳父是古巴人。"
+    },
+    {
+      "es": "el cuñado",
+      "zh": "姐夫；妹夫；大舅子",
+      "en": "brother-in-law",
+      "pos": "n",
+      "ex": "Mi cuñado nos llevó al aeropuerto.",
+      "ex_zh": "我姐夫送我们去了机场。"
+    },
+    {
+      "es": "el padrino",
+      "zh": "教父",
+      "en": "godfather",
+      "pos": "n",
+      "ex": "Mi tío es mi padrino.",
+      "ex_zh": "我叔叔是我的教父。"
+    },
+    {
+      "es": "casado",
+      "zh": "已婚的",
+      "en": "married",
+      "pos": "adj",
+      "ex": "Estoy casado y tengo dos hijos.",
+      "ex_zh": "我结婚了，有两个孩子。"
+    },
+    {
+      "es": "soltero",
+      "zh": "单身的",
+      "en": "single",
+      "pos": "adj",
+      "ex": "Mi hermano sigue soltero.",
+      "ex_zh": "我哥哥还单身。"
+    },
+    {
+      "es": "el corillo",
+      "zh": "一帮朋友（波多黎各用法）",
+      "en": "group of friends, crew",
+      "pos": "n",
+      "pr": true,
+      "ex": "Voy a la playa con el corillo.",
+      "ex_zh": "我和一帮朋友去海滩。"
+    },
+    {
+      "es": "el boricua",
+      "zh": "波多黎各人",
+      "en": "Puerto Rican",
+      "pos": "n",
+      "pr": true,
+      "ex": "Soy boricua de pura cepa.",
+      "ex_zh": "我是地地道道的波多黎各人。"
+    },
+    {
+      "es": "el gringo",
+      "zh": "美国佬；（美国来的）外国人",
+      "en": "American, foreigner (colloq.)",
+      "pos": "n",
+      "ex": "Aquí vienen muchos gringos en invierno.",
+      "ex_zh": "冬天有很多美国人来这里。"
+    },
+    {
+      "es": "el turista",
+      "zh": "游客",
+      "en": "tourist",
+      "pos": "n",
+      "ex": "Somos turistas, no conocemos la zona.",
+      "ex_zh": "我们是游客，不熟悉这一带。"
+    },
+    {
+      "es": "el extranjero",
+      "zh": "外国人",
+      "en": "foreigner",
+      "pos": "n",
+      "ex": "Hay muchos extranjeros en el hotel.",
+      "ex_zh": "酒店里有很多外国人。"
+    },
+    {
+      "es": "el tipo",
+      "zh": "家伙；那个人（口语）",
+      "en": "guy, dude",
+      "pos": "n",
+      "ex": "Ese tipo me cae bien.",
+      "ex_zh": "我挺喜欢那个家伙。"
+    }
+  ]
+}

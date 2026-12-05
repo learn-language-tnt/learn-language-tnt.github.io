@@ -1,0 +1,999 @@
+{
+ "id": "musica-08-vejigantes",
+ "topic": "musica",
+ "level": 3,
+ "type": "story",
+ "title": "Los vejigantes: demonios simpáticos",
+ "title_zh": "维希甘特：可爱的魔鬼",
+ "intro_zh": "满头尖角、獠牙外露——可孩子们追着它跑。波多黎各最有名的面具背后是个什么故事？",
+ "sentences": [
+  {
+   "es": "Si paseas por Puerto Rico, tarde o temprano verás una máscara con cuernos, colmillos y colores brillantes.",
+   "zh": "如果你在波多黎各逛，迟早会看到一种长着角、露着獠牙、色彩鲜艳的面具。",
+   "note": "tarde o temprano =“迟早”。verás 是 ver 的将来时。si + 现在时……将来时，是最基本的条件句。"
+  },
+  {
+   "es": "Es la cara del vejigante, el personaje más travieso de las fiestas de la isla.",
+   "zh": "那是 vejigante 的脸——岛上各种节庆里最调皮的角色。",
+   "note": "travieso =“调皮的、爱捣蛋的”，常用来说小孩。vejigante 是波多黎各特有的词。"
+  },
+  {
+   "es": "Su origen está en una antigua leyenda española sobre la lucha entre los cristianos y los moros.",
+   "zh": "它起源于一个古老的西班牙传说，讲的是基督徒与摩尔人之间的战斗。",
+   "note": "moros（摩尔人）指中世纪统治过西班牙的北非穆斯林。传说中使徒圣雅各（Santiago）帮助基督徒打败了他们。"
+  },
+  {
+   "es": "En esa historia, el vejigante representaba al enemigo, al mal que había que vencer.",
+   "zh": "在那个故事里，vejigante 代表敌人，代表必须战胜的邪恶。",
+   "note": "el mal 作名词是“邪恶”。había que + 原形 是 hay que 的未完成时：“（当时）必须…”。"
+  },
+  {
+   "es": "Con el tiempo, sin embargo, la tradición se mezcló con el arte africano y taíno, y el demonio se volvió simpático.",
+   "zh": "然而随着时间推移，这个传统与非洲和泰诺艺术融合在一起，魔鬼也变得讨人喜欢了。",
+   "note": "sin embargo =“然而”。volverse + 形容词 =“变得…”。taíno 指西班牙人到来之前岛上的原住民。"
+  },
+  {
+   "es": "El nombre viene de «vejiga»: antes, los vejigantes llevaban vejigas de vaca infladas para golpear a la gente en broma.",
+   "zh": "这个名字来自 vejiga（膀胱）：从前 vejigante 拿着吹鼓的牛膀胱，闹着玩地拍打路人。",
+   "note": "en broma =“开玩笑地”（反义：en serio）。llevaban 是未完成时，描述过去的习惯做法。"
+  },
+  {
+   "es": "En Loíza, las máscaras se tallan en cáscara de coco.",
+   "zh": "在洛伊萨，面具是用椰子壳雕出来的。",
+   "note": "se tallan =“被雕刻”（tallar）。cáscara 是“壳、皮”，鸡蛋壳、香蕉皮也用这个词。"
+  },
+  {
+   "es": "El artesano aprovecha la forma del coco para la cara y le añade varios cuernos.",
+   "zh": "手艺人利用椰子本身的形状做脸，再给它加上几只角。",
+   "note": "aprovechar =“利用、善用”。le añade：le 指面具（给它加上）。"
+  },
+  {
+   "es": "Salen cada julio en las Fiestas de Santiago Apóstol, junto a los caballeros, los viejos y las locas.",
+   "zh": "每年七月的圣雅各节上它们都会出场，同行的还有“骑士”“老头”和“疯婆子”。",
+   "note": "junto a =“和…一起、在…旁边”。caballeros 代表基督徒骑士；locas 是男人扮成的疯女人，拿着扫帚在街上扫地。"
+  },
+  {
+   "es": "En Ponce, en cambio, las máscaras son de papel maché y pueden tener muchísimos cuernos.",
+   "zh": "而在庞塞，面具是纸浆做的，角可以多得数不清。",
+   "note": "en cambio =“相反、而”，用于对比。ser de + 材料 =“是…做的”。muchísimos 是 muchos 的绝对最高级。"
+  },
+  {
+   "es": "Allí los vejigantes son los reyes del carnaval, que se celebra justo antes de la Cuaresma.",
+   "zh": "在那里，vejigante 是狂欢节的主角，狂欢节就在大斋期之前举行。",
+   "note": "Cuaresma 是复活节前四十天的大斋期，所以狂欢节是斋戒前最后的狂欢。justo antes de =“就在…之前”。"
+  },
+  {
+   "es": "Visten un traje ancho de colores, con alas como las de un murciélago cuando levantan los brazos.",
+   "zh": "它们穿着宽大的彩色连体服，一抬起手臂，就露出蝙蝠一样的翅膀。",
+   "note": "como las de un murciélago：las 代替 las alas，避免重复。vestir 也可以直接接衣服作宾语。"
+  },
+  {
+   "es": "Corren detrás de los niños, que gritan de miedo y de risa al mismo tiempo.",
+   "zh": "它们追着孩子们跑，孩子们又怕又笑地尖叫。",
+   "note": "detrás de =“在…后面”。gritar de miedo / de risa：de 表示原因。al mismo tiempo =“同时”。"
+  },
+  {
+   "es": "Es difícil que alguien les tenga miedo de verdad, porque hoy el vejigante es casi un héroe.",
+   "zh": "很难有人真的怕它们，因为如今的 vejigante 几乎成了英雄。",
+   "note": "es difícil que + 虚拟式（tenga）。tenerle miedo a alguien =“害怕某人”；de verdad =“真的”。"
+  },
+  {
+   "es": "Para muchos representa la mezcla de culturas, la alegría y la resistencia del pueblo.",
+   "zh": "对很多人来说，它代表着文化的交融、欢乐，以及人民的韧性。",
+   "note": "el pueblo 除了“小镇”还有“人民”的意思，这里是后者。mezcla 来自动词 mezclar（混合）。"
+  },
+  {
+   "es": "Los artesanos enseñan el oficio a sus hijos para que la tradición no se pierda.",
+   "zh": "手艺人把这门手艺传给子女，好让传统不至于失传。",
+   "note": "para que + 虚拟式 =“为了让…”；se pierda 来自 perderse（消失、失传）。oficio =“手艺、行当”。"
+  },
+  {
+   "es": "Si quieres llevarte una máscara, lo mejor sería comprársela directamente a quien la hizo.",
+   "zh": "如果你想带走一个面具，最好是直接从做它的人手里买。",
+   "note": "comprársela = comprar + se（= le，向他）+ la（面具）；le 在 la 前要变成 se。sería 是 ser 的条件式，语气委婉。"
+  },
+  {
+   "es": "Así tendrías un recuerdo único, y ayudarías a que este arte siga vivo.",
+   "zh": "这样你就会得到一件独一无二的纪念品，同时也帮助这门艺术延续下去。",
+   "note": "tendrías、ayudarías 是条件式（“会…”）。ayudar a que + 虚拟式（siga，来自 seguir）=“帮助使…”。"
+  }
+ ],
+ "phrases": {
+  "tarde o temprano": "迟早",
+  "había que": "（当时）必须",
+  "con el tiempo": "随着时间推移",
+  "sin embargo": "然而",
+  "se volvió": "变得",
+  "en broma": "开玩笑地",
+  "junto a": "和…一起",
+  "en cambio": "相反；而",
+  "antes de": "在…之前",
+  "detrás de": "在…后面",
+  "al mismo tiempo": "同时",
+  "de verdad": "真的",
+  "para que": "为了让…",
+  "lo mejor": "最好的（做法）"
+ },
+ "gloss": {
+  "si": [
+   "si",
+   "如果",
+   "if"
+  ],
+  "paseas": [
+   "pasear",
+   "闲逛（现在时，你）",
+   "you stroll"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "puerto": [
+   "Puerto Rico",
+   "波多黎各（Puerto 本义“港口”）",
+   "Puerto (Rico)"
+  ],
+  "rico": [
+   "Puerto Rico",
+   "波多黎各（Rico 本义“富饶的”）",
+   "(Puerto) Rico"
+  ],
+  "tarde": [
+   "tarde",
+   "晚；迟",
+   "late"
+  ],
+  "o": [
+   "o",
+   "或者",
+   "or"
+  ],
+  "temprano": [
+   "temprano",
+   "早",
+   "early"
+  ],
+  "verás": [
+   "ver",
+   "会看到（将来时，你）",
+   "you will see"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "máscara": [
+   "la máscara",
+   "面具",
+   "mask"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "cuernos": [
+   "el cuerno",
+   "角（复数）",
+   "horns"
+  ],
+  "colmillos": [
+   "el colmillo",
+   "獠牙（复数）",
+   "fangs"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "colores": [
+   "el color",
+   "颜色（复数）",
+   "colours"
+  ],
+  "brillantes": [
+   "brillante",
+   "鲜艳的；闪亮的（复数）",
+   "bright"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "cara": [
+   "la cara",
+   "脸",
+   "face"
+  ],
+  "del": [
+   "de + el",
+   "…的（de+el 缩合）",
+   "of the"
+  ],
+  "vejigante": [
+   "el vejigante",
+   "维希甘特（波多黎各节庆中的面具魔鬼）",
+   "vejigante (masked figure)"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "personaje": [
+   "el personaje",
+   "角色",
+   "character"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "travieso": [
+   "travieso",
+   "调皮的",
+   "mischievous"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "fiestas": [
+   "la fiesta",
+   "节庆；聚会（复数）",
+   "festivals, parties"
+  ],
+  "isla": [
+   "la isla",
+   "岛",
+   "island"
+  ],
+  "su": [
+   "su",
+   "他/她/他们的",
+   "his, her, their"
+  ],
+  "origen": [
+   "el origen",
+   "起源",
+   "origin"
+  ],
+  "está": [
+   "estar",
+   "在；处于（现在时，他/她）",
+   "is"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "antigua": [
+   "antiguo",
+   "古老的（阴性）",
+   "old, ancient"
+  ],
+  "leyenda": [
+   "la leyenda",
+   "传说",
+   "legend"
+  ],
+  "española": [
+   "español",
+   "西班牙的（阴性）",
+   "Spanish"
+  ],
+  "sobre": [
+   "sobre",
+   "关于",
+   "about"
+  ],
+  "lucha": [
+   "la lucha",
+   "战斗；斗争",
+   "fight"
+  ],
+  "entre": [
+   "entre",
+   "在…之间",
+   "among, between"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "cristianos": [
+   "el cristiano",
+   "基督徒（复数）",
+   "Christians"
+  ],
+  "moros": [
+   "el moro",
+   "摩尔人（复数）",
+   "Moors"
+  ],
+  "esa": [
+   "ese",
+   "那个（阴性）",
+   "that"
+  ],
+  "historia": [
+   "la historia",
+   "历史；故事",
+   "history, story"
+  ],
+  "representaba": [
+   "representar",
+   "代表（未完成时，它）",
+   "represented"
+  ],
+  "al": [
+   "a + el",
+   "到…；向…（a+el 缩合）",
+   "to the"
+  ],
+  "enemigo": [
+   "el enemigo",
+   "敌人",
+   "enemy"
+  ],
+  "mal": [
+   "el mal",
+   "邪恶",
+   "evil"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "había": [
+   "haber",
+   "(había que) 必须（未完成时）",
+   "had to"
+  ],
+  "vencer": [
+   "vencer",
+   "战胜",
+   "to defeat"
+  ],
+  "tiempo": [
+   "el tiempo",
+   "时间",
+   "time"
+  ],
+  "sin": [
+   "sin",
+   "没有；不",
+   "without"
+  ],
+  "embargo": [
+   "sin embargo",
+   "(sin embargo) 然而",
+   "however"
+  ],
+  "tradición": [
+   "la tradición",
+   "传统",
+   "tradition"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "mezcló": [
+   "mezclarse",
+   "(se mezcló) 融合（过去时，它）",
+   "got mixed"
+  ],
+  "arte": [
+   "el arte",
+   "艺术",
+   "art"
+  ],
+  "africano": [
+   "africano",
+   "非洲的",
+   "African"
+  ],
+  "taíno": [
+   "taíno",
+   "泰诺的（岛上原住民）",
+   "Taíno"
+  ],
+  "demonio": [
+   "el demonio",
+   "魔鬼",
+   "demon"
+  ],
+  "volvió": [
+   "volverse",
+   "(se volvió) 变得（过去时，它）",
+   "became"
+  ],
+  "simpático": [
+   "simpático",
+   "讨人喜欢的",
+   "likeable"
+  ],
+  "nombre": [
+   "el nombre",
+   "名字",
+   "name"
+  ],
+  "viene": [
+   "venir",
+   "来自（现在时，它）",
+   "comes"
+  ],
+  "vejiga": [
+   "la vejiga",
+   "膀胱",
+   "bladder"
+  ],
+  "antes": [
+   "antes",
+   "以前；之前",
+   "before"
+  ],
+  "vejigantes": [
+   "el vejigante",
+   "维希甘特（复数）",
+   "vejigantes"
+  ],
+  "llevaban": [
+   "llevar",
+   "带着（未完成时，他们）",
+   "used to carry"
+  ],
+  "vejigas": [
+   "la vejiga",
+   "膀胱（复数）",
+   "bladders"
+  ],
+  "vaca": [
+   "la vaca",
+   "母牛",
+   "cow"
+  ],
+  "infladas": [
+   "inflado",
+   "吹鼓的（阴性复数）",
+   "inflated"
+  ],
+  "para": [
+   "para",
+   "为了；对…来说",
+   "for, in order to"
+  ],
+  "golpear": [
+   "golpear",
+   "拍打",
+   "to hit"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "broma": [
+   "la broma",
+   "玩笑",
+   "joke"
+  ],
+  "loíza": [
+   "Loíza",
+   "洛伊萨（东北海岸小镇，非洲裔文化中心）",
+   "Loíza (town)"
+  ],
+  "máscaras": [
+   "la máscara",
+   "面具（复数）",
+   "masks"
+  ],
+  "tallan": [
+   "tallar",
+   "(se tallan) 雕刻（现在时）",
+   "are carved"
+  ],
+  "cáscara": [
+   "la cáscara",
+   "壳；皮",
+   "shell, husk"
+  ],
+  "coco": [
+   "el coco",
+   "椰子",
+   "coconut"
+  ],
+  "artesano": [
+   "el artesano",
+   "手工艺人",
+   "artisan"
+  ],
+  "aprovecha": [
+   "aprovechar",
+   "利用（现在时，他）",
+   "makes use of"
+  ],
+  "forma": [
+   "la forma",
+   "形状",
+   "shape"
+  ],
+  "le": [
+   "le",
+   "给他/她（间接宾语）",
+   "to him/her"
+  ],
+  "añade": [
+   "añadir",
+   "加上（现在时，他）",
+   "adds"
+  ],
+  "varios": [
+   "varios",
+   "几个",
+   "several"
+  ],
+  "salen": [
+   "salir",
+   "出场（现在时，它们）",
+   "they come out"
+  ],
+  "cada": [
+   "cada",
+   "每个",
+   "each, every"
+  ],
+  "julio": [
+   "julio",
+   "七月",
+   "July"
+  ],
+  "santiago": [
+   "Santiago Apóstol",
+   "圣雅各（使徒）",
+   "St James"
+  ],
+  "apóstol": [
+   "el apóstol",
+   "使徒",
+   "apostle"
+  ],
+  "junto": [
+   "junto",
+   "(junto a) 和…一起",
+   "together (with)"
+  ],
+  "caballeros": [
+   "el caballero",
+   "骑士（复数）",
+   "knights"
+  ],
+  "viejos": [
+   "el viejo",
+   "老头（复数，节庆角色）",
+   "old men"
+  ],
+  "locas": [
+   "la loca",
+   "疯婆子（复数，节庆角色）",
+   "crazy women"
+  ],
+  "ponce": [
+   "Ponce",
+   "庞塞（南部大城市）",
+   "Ponce (city)"
+  ],
+  "cambio": [
+   "el cambio",
+   "(en cambio) 相反；而",
+   "(on the other) hand"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "papel": [
+   "el papel",
+   "纸",
+   "paper"
+  ],
+  "maché": [
+   "papel maché",
+   "（纸）浆",
+   "(papier-)mâché"
+  ],
+  "pueden": [
+   "poder",
+   "可以（现在时，它们）",
+   "they can"
+  ],
+  "tener": [
+   "tener",
+   "有",
+   "to have"
+  ],
+  "muchísimos": [
+   "muchísimo",
+   "非常多的（复数）",
+   "a great many"
+  ],
+  "allí": [
+   "allí",
+   "那里",
+   "there"
+  ],
+  "reyes": [
+   "el rey",
+   "国王；主角（复数）",
+   "kings"
+  ],
+  "carnaval": [
+   "el carnaval",
+   "狂欢节",
+   "carnival"
+  ],
+  "celebra": [
+   "celebrar",
+   "(se celebra) 举行（现在时）",
+   "is celebrated"
+  ],
+  "justo": [
+   "justo",
+   "正好；就在",
+   "right, just"
+  ],
+  "cuaresma": [
+   "la Cuaresma",
+   "大斋期（复活节前四十天）",
+   "Lent"
+  ],
+  "visten": [
+   "vestir",
+   "穿（现在时，它们）",
+   "they wear"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "traje": [
+   "el traje",
+   "服装；连体服",
+   "costume"
+  ],
+  "ancho": [
+   "ancho",
+   "宽大的",
+   "wide, baggy"
+  ],
+  "alas": [
+   "el ala",
+   "翅膀（复数）",
+   "wings"
+  ],
+  "como": [
+   "como",
+   "像；如同",
+   "like, as"
+  ],
+  "murciélago": [
+   "el murciélago",
+   "蝙蝠",
+   "bat"
+  ],
+  "cuando": [
+   "cuando",
+   "当…的时候",
+   "when"
+  ],
+  "levantan": [
+   "levantar",
+   "抬起（现在时，它们）",
+   "they raise"
+  ],
+  "brazos": [
+   "el brazo",
+   "手臂（复数）",
+   "arms"
+  ],
+  "corren": [
+   "correr",
+   "跑（现在时，它们）",
+   "they run"
+  ],
+  "detrás": [
+   "detrás",
+   "(detrás de) 在…后面",
+   "behind"
+  ],
+  "niños": [
+   "el niño",
+   "孩子们",
+   "children"
+  ],
+  "gritan": [
+   "gritar",
+   "尖叫（现在时，他们）",
+   "they scream"
+  ],
+  "miedo": [
+   "el miedo",
+   "害怕",
+   "fear"
+  ],
+  "risa": [
+   "la risa",
+   "笑",
+   "laughter"
+  ],
+  "mismo": [
+   "mismo",
+   "同一个",
+   "same"
+  ],
+  "difícil": [
+   "difícil",
+   "难的",
+   "difficult, unlikely"
+  ],
+  "alguien": [
+   "alguien",
+   "某人",
+   "someone"
+  ],
+  "les": [
+   "le",
+   "给他们（间接宾语）",
+   "to them"
+  ],
+  "tenga": [
+   "tener",
+   "有（虚拟式现在时，他）",
+   "has (subj.)"
+  ],
+  "verdad": [
+   "la verdad",
+   "(de verdad) 真的",
+   "truth; really"
+  ],
+  "porque": [
+   "porque",
+   "因为",
+   "because"
+  ],
+  "hoy": [
+   "hoy",
+   "今天；如今",
+   "today"
+  ],
+  "casi": [
+   "casi",
+   "几乎",
+   "almost"
+  ],
+  "héroe": [
+   "el héroe",
+   "英雄",
+   "hero"
+  ],
+  "muchos": [
+   "mucho",
+   "很多（人/的）",
+   "many"
+  ],
+  "representa": [
+   "representar",
+   "代表（现在时，它）",
+   "represents"
+  ],
+  "mezcla": [
+   "la mezcla",
+   "混合；交融",
+   "mixture"
+  ],
+  "culturas": [
+   "la cultura",
+   "文化（复数）",
+   "cultures"
+  ],
+  "alegría": [
+   "la alegría",
+   "欢乐",
+   "joy"
+  ],
+  "resistencia": [
+   "la resistencia",
+   "抵抗；韧性",
+   "resistance"
+  ],
+  "pueblo": [
+   "el pueblo",
+   "小镇；人民",
+   "town; people"
+  ],
+  "artesanos": [
+   "el artesano",
+   "手工艺人（复数）",
+   "artisans"
+  ],
+  "enseñan": [
+   "enseñar",
+   "教（现在时，他们）",
+   "they teach"
+  ],
+  "oficio": [
+   "el oficio",
+   "手艺；行当",
+   "craft, trade"
+  ],
+  "sus": [
+   "su",
+   "他/她/他们的（复数）",
+   "his, her, their"
+  ],
+  "hijos": [
+   "el hijo",
+   "子女（复数）",
+   "children"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "pierda": [
+   "perderse",
+   "(se pierda) 失传（虚拟式现在时）",
+   "gets lost (subj.)"
+  ],
+  "quieres": [
+   "querer",
+   "想要（现在时，你）",
+   "you want"
+  ],
+  "llevarte": [
+   "llevarse",
+   "带走（原形 + te）",
+   "to take with you"
+  ],
+  "lo": [
+   "lo",
+   "它/他（宾格）；(lo + 形容词) …的事",
+   "it, him; the ... thing"
+  ],
+  "mejor": [
+   "mejor",
+   "更好的；(lo mejor) 最好的做法",
+   "best"
+  ],
+  "sería": [
+   "ser",
+   "会是（条件式）",
+   "would be"
+  ],
+  "comprársela": [
+   "comprar",
+   "向他买下它（原形 + se + la）",
+   "to buy it from him/her"
+  ],
+  "directamente": [
+   "directamente",
+   "直接地",
+   "directly"
+  ],
+  "quien": [
+   "quien",
+   "…的那个人",
+   "the one who"
+  ],
+  "hizo": [
+   "hacer",
+   "做（过去时，他/她）",
+   "made"
+  ],
+  "así": [
+   "así",
+   "这样",
+   "that way"
+  ],
+  "tendrías": [
+   "tener",
+   "会有（条件式，你）",
+   "you would have"
+  ],
+  "recuerdo": [
+   "el recuerdo",
+   "纪念品",
+   "souvenir"
+  ],
+  "único": [
+   "único",
+   "独一无二的",
+   "unique"
+  ],
+  "ayudarías": [
+   "ayudar",
+   "会帮助（条件式，你）",
+   "you would help"
+  ],
+  "este": [
+   "este",
+   "这个（阳性）",
+   "this"
+  ],
+  "siga": [
+   "seguir",
+   "继续（虚拟式现在时，它）",
+   "stays (subj.)"
+  ],
+  "vivo": [
+   "vivo",
+   "活着的；鲜活的",
+   "alive"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿De qué material son las máscaras de Loíza?",
+   "options": [
+    "De papel maché",
+    "De madera de pino",
+    "De metal",
+    "De cáscara de coco"
+   ],
+   "answer": 3,
+   "why": "En Loíza, las máscaras se tallan en cáscara de coco；纸浆面具是庞塞的。"
+  },
+  {
+   "q": "¿De dónde viene el nombre «vejigante»?",
+   "options": [
+    "De las vejigas de vaca que llevaban",
+    "Del nombre de un artesano",
+    "De una ciudad española",
+    "De una palabra taína para «coco»"
+   ],
+   "answer": 0,
+   "why": "名字来自 vejiga（膀胱）：从前他们拿吹鼓的牛膀胱拍打路人。"
+  },
+  {
+   "q": "¿Por qué los artesanos enseñan el oficio a sus hijos?",
+   "options": [
+    "Para ganar más dinero",
+    "Para que la tradición no se pierda",
+    "Porque el gobierno lo exige",
+    "Para vender máscaras en España"
+   ],
+   "answer": 1,
+   "why": "para que la tradición no se pierda：为了让这个传统不失传。"
+  }
+ ]
+}

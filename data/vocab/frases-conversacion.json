@@ -1,0 +1,412 @@
+{
+  "id": "frases-conversacion",
+  "title_zh": "会话常用句块",
+  "icon": "💬",
+  "words": [
+    {
+      "es": "¿cómo tú estás?",
+      "zh": "你好吗？（波多黎各语序，tú 放在动词前）",
+      "en": "how are you?",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "¡Hola, Marta! ¿Cómo tú estás?",
+      "ex_zh": "你好，玛尔塔！你好吗？"
+    },
+    {
+      "es": "¿qué es la que hay?",
+      "zh": "最近怎么样？有啥新鲜事？（很口语）",
+      "en": "what's up?",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "¡Mano! ¿Qué es la que hay?",
+      "ex_zh": "兄弟！最近怎么样？"
+    },
+    {
+      "es": "¿qué tal?",
+      "zh": "怎么样？你好吗？",
+      "en": "how's it going?",
+      "pos": "phrase",
+      "ex": "¿Qué tal el viaje?",
+      "ex_zh": "旅途怎么样？"
+    },
+    {
+      "es": "todo bien",
+      "zh": "一切都好",
+      "en": "all good",
+      "pos": "phrase",
+      "ex": "Todo bien, gracias a Dios.",
+      "ex_zh": "一切都好，感谢上帝。"
+    },
+    {
+      "es": "no te preocupes",
+      "zh": "别担心",
+      "en": "don't worry",
+      "pos": "phrase",
+      "ex": "No te preocupes, yo te ayudo.",
+      "ex_zh": "别担心，我帮你。"
+    },
+    {
+      "es": "no hay problema",
+      "zh": "没问题",
+      "en": "no problem",
+      "pos": "phrase",
+      "ex": "No hay problema, puedes pagar mañana.",
+      "ex_zh": "没问题，你可以明天付。"
+    },
+    {
+      "es": "claro que sí",
+      "zh": "当然可以",
+      "en": "of course",
+      "pos": "phrase",
+      "ex": "—¿Me ayudas? —¡Claro que sí!",
+      "ex_zh": "——你帮我吗？——当然！"
+    },
+    {
+      "es": "por supuesto",
+      "zh": "当然",
+      "en": "of course",
+      "pos": "phrase",
+      "ex": "Por supuesto, pasa adelante.",
+      "ex_zh": "当然，请进。"
+    },
+    {
+      "es": "con permiso",
+      "zh": "借过；失陪一下",
+      "en": "excuse me (passing by)",
+      "pos": "phrase",
+      "ex": "Con permiso, voy a pasar.",
+      "ex_zh": "借过，我过一下。"
+    },
+    {
+      "es": "no entiendo",
+      "zh": "我不明白",
+      "en": "I don't understand",
+      "pos": "phrase",
+      "ex": "Perdón, no entiendo esa palabra.",
+      "ex_zh": "对不起，我不懂那个词。"
+    },
+    {
+      "es": "más despacio",
+      "zh": "慢一点",
+      "en": "more slowly",
+      "pos": "phrase",
+      "ex": "¿Puede hablar más despacio, por favor?",
+      "ex_zh": "您能说慢一点吗？"
+    },
+    {
+      "es": "otra vez",
+      "zh": "再一次",
+      "en": "again",
+      "pos": "phrase",
+      "ex": "¿Puedes repetirlo otra vez?",
+      "ex_zh": "你能再重复一遍吗？"
+    },
+    {
+      "es": "¿cómo se dice…?",
+      "zh": "…怎么说？",
+      "en": "how do you say…?",
+      "pos": "phrase",
+      "ex": "¿Cómo se dice \"straw\" en español?",
+      "ex_zh": "“straw”用西班牙语怎么说？"
+    },
+    {
+      "es": "¿qué significa…?",
+      "zh": "…是什么意思？",
+      "en": "what does … mean?",
+      "pos": "phrase",
+      "ex": "¿Qué significa \"zafacón\"?",
+      "ex_zh": "“zafacón”是什么意思？"
+    },
+    {
+      "es": "¿me puedes…?",
+      "zh": "你能帮我…吗？",
+      "en": "can you … for me?",
+      "pos": "phrase",
+      "ex": "¿Me puedes tomar una foto?",
+      "ex_zh": "你能帮我拍张照吗？"
+    },
+    {
+      "es": "¿dónde queda…?",
+      "zh": "…在哪里？",
+      "en": "where is … located?",
+      "pos": "phrase",
+      "ex": "¿Dónde queda la parada de guaguas?",
+      "ex_zh": "公交车站在哪里？"
+    },
+    {
+      "es": "me gustaría…",
+      "zh": "我想要…（委婉）",
+      "en": "I would like…",
+      "pos": "phrase",
+      "ex": "Me gustaría probar el mofongo.",
+      "ex_zh": "我想尝尝蒙凤果。"
+    },
+    {
+      "es": "tengo ganas de…",
+      "zh": "我很想…",
+      "en": "I feel like…",
+      "pos": "phrase",
+      "ex": "Tengo ganas de ir a la playa.",
+      "ex_zh": "我很想去海滩。"
+    },
+    {
+      "es": "se me olvidó",
+      "zh": "我忘了",
+      "en": "I forgot",
+      "pos": "phrase",
+      "ex": "Se me olvidó la llave en el hotel.",
+      "ex_zh": "我把钥匙忘在酒店了。"
+    },
+    {
+      "es": "me da igual",
+      "zh": "我无所谓",
+      "en": "I don't mind, it's all the same to me",
+      "pos": "phrase",
+      "ex": "Pizza o pollo, me da igual.",
+      "ex_zh": "披萨还是鸡肉，我无所谓。"
+    },
+    {
+      "es": "¿en serio?",
+      "zh": "真的吗？",
+      "en": "seriously?",
+      "pos": "phrase",
+      "ex": "¿En serio? ¡No lo puedo creer!",
+      "ex_zh": "真的吗？我简直不敢相信！"
+    },
+    {
+      "es": "¿verdad?",
+      "zh": "对吧？是不是？",
+      "en": "right?",
+      "pos": "phrase",
+      "ex": "Hace calor hoy, ¿verdad?",
+      "ex_zh": "今天很热，对吧？"
+    },
+    {
+      "es": "de verdad",
+      "zh": "真的，确实",
+      "en": "really, truly",
+      "pos": "phrase",
+      "ex": "De verdad, la comida estuvo riquísima.",
+      "ex_zh": "真的，饭菜特别好吃。"
+    },
+    {
+      "es": "a lo mejor",
+      "zh": "也许，说不定",
+      "en": "maybe",
+      "pos": "phrase",
+      "ex": "A lo mejor llueve esta tarde.",
+      "ex_zh": "今天下午说不定会下雨。"
+    },
+    {
+      "es": "tal vez",
+      "zh": "也许",
+      "en": "perhaps",
+      "pos": "phrase",
+      "ex": "Tal vez vamos mañana.",
+      "ex_zh": "也许我们明天去。"
+    },
+    {
+      "es": "por si acaso",
+      "zh": "以防万一",
+      "en": "just in case",
+      "pos": "phrase",
+      "ex": "Lleva una sombrilla por si acaso.",
+      "ex_zh": "带把伞，以防万一。"
+    },
+    {
+      "es": "vale la pena",
+      "zh": "值得",
+      "en": "it's worth it",
+      "pos": "phrase",
+      "ex": "Vale la pena subir al fuerte.",
+      "ex_zh": "登上那座堡垒很值得。"
+    },
+    {
+      "es": "hace falta",
+      "zh": "需要，缺少",
+      "en": "is needed",
+      "pos": "phrase",
+      "ex": "Hace falta más hielo para la fiesta.",
+      "ex_zh": "派对还需要更多冰块。"
+    },
+    {
+      "es": "tienes razón",
+      "zh": "你说得对",
+      "en": "you're right",
+      "pos": "phrase",
+      "ex": "Tienes razón, mejor cogemos un taxi.",
+      "ex_zh": "你说得对，我们还是打车吧。"
+    },
+    {
+      "es": "no importa",
+      "zh": "没关系，不要紧",
+      "en": "it doesn't matter",
+      "pos": "phrase",
+      "ex": "No importa, lo hacemos después.",
+      "ex_zh": "没关系，我们以后再做。"
+    },
+    {
+      "es": "o sea",
+      "zh": "也就是说，我是说（口头禅）",
+      "en": "I mean, that is",
+      "pos": "phrase",
+      "ex": "Llego tarde, o sea, como a las diez.",
+      "ex_zh": "我会晚到，也就是说，十点左右。"
+    },
+    {
+      "es": "es que…",
+      "zh": "是因为…，其实是…（解释或找理由）",
+      "en": "it's just that…",
+      "pos": "phrase",
+      "ex": "Es que no tengo tiempo hoy.",
+      "ex_zh": "其实是我今天没时间。"
+    },
+    {
+      "es": "a ver",
+      "zh": "我看看，让我们看看",
+      "en": "let's see",
+      "pos": "phrase",
+      "ex": "A ver, ¿qué dice el menú?",
+      "ex_zh": "我看看，菜单上写了什么？"
+    },
+    {
+      "es": "¿tú sabes?",
+      "zh": "你懂吧？你知道吗？（口头禅）",
+      "en": "you know?",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Es un sitio bien tranquilo, ¿tú sabes?",
+      "ex_zh": "那是个很安静的地方，你懂吧？"
+    },
+    {
+      "es": "¿y eso?",
+      "zh": "怎么回事？为什么呢？",
+      "en": "how come?",
+      "pos": "phrase",
+      "ex": "—Hoy no trabajo. —¿Y eso?",
+      "ex_zh": "——我今天不上班。——怎么回事？"
+    },
+    {
+      "es": "¿qué pasó?",
+      "zh": "怎么了？发生了什么？",
+      "en": "what happened?",
+      "pos": "phrase",
+      "ex": "Estás mojado, ¿qué pasó?",
+      "ex_zh": "你全湿了，怎么了？"
+    },
+    {
+      "es": "¡qué bueno!",
+      "zh": "太好了！",
+      "en": "how great!",
+      "pos": "phrase",
+      "ex": "¡Qué bueno que viniste!",
+      "ex_zh": "你来了真好！"
+    },
+    {
+      "es": "¡qué pena!",
+      "zh": "真可惜！真遗憾！",
+      "en": "what a pity!",
+      "pos": "phrase",
+      "ex": "¡Qué pena que te vas mañana!",
+      "ex_zh": "你明天就走，真可惜！"
+    },
+    {
+      "es": "cógelo suave",
+      "zh": "放轻松，别急",
+      "en": "take it easy",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Cógelo suave, tenemos tiempo.",
+      "ex_zh": "放轻松，我们有时间。"
+    },
+    {
+      "es": "de una vez",
+      "zh": "马上，顺便一次办了",
+      "en": "right away, at once",
+      "pos": "phrase",
+      "ex": "Vamos a comer de una vez.",
+      "ex_zh": "我们现在就去吃吧。"
+    },
+    {
+      "es": "ahora mismo",
+      "zh": "现在，马上",
+      "en": "right now",
+      "pos": "phrase",
+      "ex": "Voy para allá ahora mismo.",
+      "ex_zh": "我马上就过去。"
+    },
+    {
+      "es": "ya mismo",
+      "zh": "马上，一会儿就",
+      "en": "very soon, in a moment",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "La comida está ya mismo.",
+      "ex_zh": "饭马上就好。"
+    },
+    {
+      "es": "poco a poco",
+      "zh": "慢慢地，一点一点地",
+      "en": "little by little",
+      "pos": "phrase",
+      "ex": "Poco a poco voy aprendiendo español.",
+      "ex_zh": "我正一点一点地学西班牙语。"
+    },
+    {
+      "es": "por fin",
+      "zh": "终于",
+      "en": "finally",
+      "pos": "phrase",
+      "ex": "¡Por fin llegó la guagua!",
+      "ex_zh": "公交车终于来了！"
+    },
+    {
+      "es": "de repente",
+      "zh": "突然；（加勒比口语）说不定",
+      "en": "suddenly; maybe",
+      "pos": "phrase",
+      "ex": "De repente empezó a llover.",
+      "ex_zh": "突然下起雨来了。"
+    },
+    {
+      "es": "más o menos",
+      "zh": "差不多，还行",
+      "en": "more or less, so-so",
+      "pos": "phrase",
+      "ex": "Hablo español más o menos.",
+      "ex_zh": "我西班牙语说得还凑合。"
+    },
+    {
+      "es": "a veces",
+      "zh": "有时候",
+      "en": "sometimes",
+      "pos": "phrase",
+      "ex": "A veces desayuno en la panadería.",
+      "ex_zh": "我有时候在面包店吃早餐。"
+    },
+    {
+      "es": "nos vemos",
+      "zh": "回头见",
+      "en": "see you",
+      "pos": "phrase",
+      "ex": "Nos vemos mañana en la plaza.",
+      "ex_zh": "明天广场见。"
+    },
+    {
+      "es": "cuídate",
+      "zh": "保重，照顾好自己",
+      "en": "take care",
+      "pos": "phrase",
+      "ex": "Cuídate mucho, hablamos pronto.",
+      "ex_zh": "多保重，我们很快再聊。"
+    },
+    {
+      "es": "buen provecho",
+      "zh": "请慢用，祝你好胃口",
+      "en": "enjoy your meal",
+      "pos": "phrase",
+      "ex": "Aquí está su plato. ¡Buen provecho!",
+      "ex_zh": "这是您的菜。请慢用！"
+    }
+  ]
+}

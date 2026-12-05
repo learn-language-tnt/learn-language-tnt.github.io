@@ -1,0 +1,408 @@
+{
+  "id": "sentimientos-opiniones",
+  "title_zh": "感受与观点",
+  "icon": "❤️",
+  "words": [
+    {
+      "es": "gustar",
+      "zh": "使喜欢（me gusta = 我喜欢）",
+      "en": "to like (to be pleasing)",
+      "pos": "v",
+      "ex": "Me gusta mucho esta isla.",
+      "ex_zh": "我很喜欢这个岛。"
+    },
+    {
+      "es": "me encanta",
+      "zh": "我非常喜欢，我超爱",
+      "en": "I love it",
+      "pos": "phrase",
+      "ex": "Me encanta la comida de aquí.",
+      "ex_zh": "我超爱这里的食物。"
+    },
+    {
+      "es": "querer",
+      "zh": "想要；爱",
+      "en": "to want; to love",
+      "pos": "v",
+      "ex": "Te quiero mucho, abuela.",
+      "ex_zh": "奶奶，我很爱你。"
+    },
+    {
+      "es": "sentirse",
+      "zh": "感觉，觉得（自己）",
+      "en": "to feel",
+      "pos": "v",
+      "ex": "Hoy me siento muy bien.",
+      "ex_zh": "我今天感觉很好。"
+    },
+    {
+      "es": "contento",
+      "zh": "高兴的",
+      "en": "happy, glad",
+      "pos": "adj",
+      "ex": "Estoy contento de estar aquí.",
+      "ex_zh": "我很高兴来到这里。"
+    },
+    {
+      "es": "feliz",
+      "zh": "幸福的，快乐的",
+      "en": "happy",
+      "pos": "adj",
+      "ex": "Los nenes están felices en la playa.",
+      "ex_zh": "孩子们在海滩上很开心。"
+    },
+    {
+      "es": "triste",
+      "zh": "难过的，伤心的",
+      "en": "sad",
+      "pos": "adj",
+      "ex": "Estoy triste porque te vas.",
+      "ex_zh": "你要走了，我很难过。"
+    },
+    {
+      "es": "enojado",
+      "zh": "生气的",
+      "en": "angry",
+      "pos": "adj",
+      "ex": "¿Estás enojado conmigo?",
+      "ex_zh": "你在生我的气吗？"
+    },
+    {
+      "es": "cansado",
+      "zh": "累的",
+      "en": "tired",
+      "pos": "adj",
+      "ex": "Estoy cansado de tanto caminar.",
+      "ex_zh": "走了这么多路我累了。"
+    },
+    {
+      "es": "preocupado",
+      "zh": "担心的",
+      "en": "worried",
+      "pos": "adj",
+      "ex": "Mi mamá está preocupada por mí.",
+      "ex_zh": "我妈妈在为我担心。"
+    },
+    {
+      "es": "nervioso",
+      "zh": "紧张的",
+      "en": "nervous",
+      "pos": "adj",
+      "ex": "Estoy nervioso por el vuelo.",
+      "ex_zh": "我因为坐飞机而紧张。"
+    },
+    {
+      "es": "tranquilo",
+      "zh": "平静的，放松的",
+      "en": "calm, relaxed",
+      "pos": "adj",
+      "ex": "Tranquilo, todo va a salir bien.",
+      "ex_zh": "放心，一切都会顺利的。"
+    },
+    {
+      "es": "aburrido",
+      "zh": "无聊的",
+      "en": "bored; boring",
+      "pos": "adj",
+      "ex": "Estoy aburrido en el hotel.",
+      "ex_zh": "我在酒店里很无聊。"
+    },
+    {
+      "es": "emocionado",
+      "zh": "激动的，兴奋的",
+      "en": "excited",
+      "pos": "adj",
+      "ex": "Estoy emocionado por el viaje.",
+      "ex_zh": "我对这次旅行很兴奋。"
+    },
+    {
+      "es": "sorprendido",
+      "zh": "惊讶的",
+      "en": "surprised",
+      "pos": "adj",
+      "ex": "Me quedé sorprendido con la noticia.",
+      "ex_zh": "听到这个消息我很惊讶。"
+    },
+    {
+      "es": "asustado",
+      "zh": "害怕的，受惊的",
+      "en": "scared",
+      "pos": "adj",
+      "ex": "El perrito está asustado por los truenos.",
+      "ex_zh": "小狗被雷声吓到了。"
+    },
+    {
+      "es": "orgulloso",
+      "zh": "骄傲的，自豪的",
+      "en": "proud",
+      "pos": "adj",
+      "ex": "Estoy orgulloso de ti.",
+      "ex_zh": "我为你骄傲。"
+    },
+    {
+      "es": "enamorado",
+      "zh": "恋爱中的，爱上…的",
+      "en": "in love",
+      "pos": "adj",
+      "ex": "Estoy enamorado de esta isla.",
+      "ex_zh": "我爱上了这个岛。"
+    },
+    {
+      "es": "celoso",
+      "zh": "吃醋的，嫉妒的",
+      "en": "jealous",
+      "pos": "adj",
+      "ex": "Su novio es muy celoso.",
+      "ex_zh": "她男朋友很爱吃醋。"
+    },
+    {
+      "es": "agradecido",
+      "zh": "感激的",
+      "en": "grateful",
+      "pos": "adj",
+      "ex": "Estoy muy agradecido por tu ayuda.",
+      "ex_zh": "我非常感谢你的帮助。"
+    },
+    {
+      "es": "confundido",
+      "zh": "糊涂的，困惑的",
+      "en": "confused",
+      "pos": "adj",
+      "ex": "Estoy confundido con las direcciones.",
+      "ex_zh": "这些路线把我搞糊涂了。"
+    },
+    {
+      "es": "me cae bien",
+      "zh": "我觉得（某人）不错，我对他有好感",
+      "en": "I like him/her (as a person)",
+      "pos": "phrase",
+      "ex": "Tu hermano me cae bien.",
+      "ex_zh": "我觉得你哥哥人不错。"
+    },
+    {
+      "es": "molestar",
+      "zh": "打扰；使烦恼",
+      "en": "to bother",
+      "pos": "v",
+      "ex": "¿Te molesta el ruido?",
+      "ex_zh": "噪音打扰到你了吗？"
+    },
+    {
+      "es": "extrañar",
+      "zh": "想念",
+      "en": "to miss",
+      "pos": "v",
+      "ex": "Extraño mucho a mi familia.",
+      "ex_zh": "我很想念我的家人。"
+    },
+    {
+      "es": "creer",
+      "zh": "认为；相信",
+      "en": "to believe, to think",
+      "pos": "v",
+      "ex": "Creo que va a llover.",
+      "ex_zh": "我觉得要下雨了。"
+    },
+    {
+      "es": "pensar",
+      "zh": "想；认为",
+      "en": "to think",
+      "pos": "v",
+      "ex": "¿Qué piensas de este sitio?",
+      "ex_zh": "你觉得这个地方怎么样？"
+    },
+    {
+      "es": "parecer",
+      "zh": "看起来；（me parece）我觉得",
+      "en": "to seem",
+      "pos": "v",
+      "ex": "Me parece una buena idea.",
+      "ex_zh": "我觉得这是个好主意。"
+    },
+    {
+      "es": "opinar",
+      "zh": "发表意见，认为",
+      "en": "to have an opinion",
+      "pos": "v",
+      "ex": "¿Tú qué opinas?",
+      "ex_zh": "你怎么看？"
+    },
+    {
+      "es": "preferir",
+      "zh": "更喜欢，宁愿",
+      "en": "to prefer",
+      "pos": "v",
+      "ex": "Prefiero la playa a la montaña.",
+      "ex_zh": "比起山我更喜欢海滩。"
+    },
+    {
+      "es": "estar de acuerdo",
+      "zh": "同意",
+      "en": "to agree",
+      "pos": "phrase",
+      "ex": "Estoy de acuerdo contigo.",
+      "ex_zh": "我同意你的看法。"
+    },
+    {
+      "es": "la opinión",
+      "zh": "意见，看法",
+      "en": "opinion",
+      "pos": "n",
+      "ex": "Es solo mi opinión.",
+      "ex_zh": "这只是我的看法。"
+    },
+    {
+      "es": "seguro",
+      "zh": "确定的；安全的",
+      "en": "sure; safe",
+      "pos": "adj",
+      "ex": "¿Estás seguro de que es por aquí?",
+      "ex_zh": "你确定是往这边走吗？"
+    },
+    {
+      "es": "la duda",
+      "zh": "疑问，怀疑",
+      "en": "doubt",
+      "pos": "n",
+      "ex": "Tengo una duda sobre el precio.",
+      "ex_zh": "我对价格有个疑问。"
+    },
+    {
+      "es": "el miedo",
+      "zh": "害怕，恐惧",
+      "en": "fear",
+      "pos": "n",
+      "ex": "Le tengo miedo a las alturas.",
+      "ex_zh": "我恐高。"
+    },
+    {
+      "es": "la alegría",
+      "zh": "喜悦，快乐",
+      "en": "joy",
+      "pos": "n",
+      "ex": "¡Qué alegría verte!",
+      "ex_zh": "见到你真高兴！"
+    },
+    {
+      "es": "el amor",
+      "zh": "爱，爱情",
+      "en": "love",
+      "pos": "n",
+      "ex": "Lo hizo por amor.",
+      "ex_zh": "他是出于爱才这么做的。"
+    },
+    {
+      "es": "el cariño",
+      "zh": "亲切的感情，疼爱",
+      "en": "affection",
+      "pos": "n",
+      "ex": "Aquí te tratan con mucho cariño.",
+      "ex_zh": "这里的人待你非常亲切。"
+    },
+    {
+      "es": "la vergüenza",
+      "zh": "害羞；羞耻，不好意思",
+      "en": "embarrassment, shame",
+      "pos": "n",
+      "ex": "Me da vergüenza hablar español.",
+      "ex_zh": "我不好意思说西班牙语。"
+    },
+    {
+      "es": "el coraje",
+      "zh": "气愤（波多黎各：me da coraje = 让我生气）",
+      "en": "anger",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me da coraje cuando llegan tarde.",
+      "ex_zh": "他们迟到的时候我很生气。"
+    },
+    {
+      "es": "la esperanza",
+      "zh": "希望",
+      "en": "hope",
+      "pos": "n",
+      "ex": "Nunca pierdas la esperanza.",
+      "ex_zh": "永远不要失去希望。"
+    },
+    {
+      "es": "llorar",
+      "zh": "哭",
+      "en": "to cry",
+      "pos": "v",
+      "ex": "La nena lloró toda la noche.",
+      "ex_zh": "小女孩哭了一整晚。"
+    },
+    {
+      "es": "reírse",
+      "zh": "笑",
+      "en": "to laugh",
+      "pos": "v",
+      "ex": "Nos reímos mucho con sus chistes.",
+      "ex_zh": "他的笑话让我们笑个不停。"
+    },
+    {
+      "es": "sonreír",
+      "zh": "微笑",
+      "en": "to smile",
+      "pos": "v",
+      "ex": "Ella siempre sonríe.",
+      "ex_zh": "她总是面带微笑。"
+    },
+    {
+      "es": "odiar",
+      "zh": "讨厌，恨",
+      "en": "to hate",
+      "pos": "v",
+      "ex": "Odio levantarme temprano.",
+      "ex_zh": "我讨厌早起。"
+    },
+    {
+      "es": "quejarse",
+      "zh": "抱怨",
+      "en": "to complain",
+      "pos": "v",
+      "ex": "Siempre se queja del calor.",
+      "ex_zh": "他总是抱怨天热。"
+    },
+    {
+      "es": "disfrutar",
+      "zh": "享受",
+      "en": "to enjoy",
+      "pos": "v",
+      "ex": "Disfruta tus vacaciones.",
+      "ex_zh": "好好享受你的假期。"
+    },
+    {
+      "es": "perdonar",
+      "zh": "原谅",
+      "en": "to forgive",
+      "pos": "v",
+      "ex": "Perdóname, fue sin querer.",
+      "ex_zh": "原谅我，我不是故意的。"
+    },
+    {
+      "es": "confiar",
+      "zh": "信任",
+      "en": "to trust",
+      "pos": "v",
+      "ex": "Confío en ti.",
+      "ex_zh": "我信任你。"
+    },
+    {
+      "es": "raro",
+      "zh": "奇怪的",
+      "en": "strange, weird",
+      "pos": "adj",
+      "ex": "Ese ruido es muy raro.",
+      "ex_zh": "那个声音很奇怪。"
+    },
+    {
+      "es": "increíble",
+      "zh": "难以置信的，太棒的",
+      "en": "incredible",
+      "pos": "adj",
+      "ex": "La vista desde aquí es increíble.",
+      "ex_zh": "从这里看的景色太棒了。"
+    }
+  ]
+}

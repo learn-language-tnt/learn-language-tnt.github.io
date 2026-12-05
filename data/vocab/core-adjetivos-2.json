@@ -1,0 +1,409 @@
+{
+  "id": "core-adjetivos-2",
+  "title_zh": "常用形容词 2",
+  "icon": "🖌️",
+  "words": [
+    {
+      "es": "simpático",
+      "zh": "和蔼可亲的；讨人喜欢的",
+      "en": "nice, friendly",
+      "pos": "adj",
+      "ex": "El mesero es muy simpático.",
+      "ex_zh": "那个服务员人很好。"
+    },
+    {
+      "es": "amable",
+      "zh": "友善的；客气的",
+      "en": "kind",
+      "pos": "adj",
+      "ex": "La gente aquí es muy amable.",
+      "ex_zh": "这里的人很友善。"
+    },
+    {
+      "es": "chévere",
+      "zh": "很棒的；很酷的",
+      "en": "cool, great",
+      "pos": "adj",
+      "pr": true,
+      "ex": "¡Qué chévere está este sitio!",
+      "ex_zh": "这地方真棒！"
+    },
+    {
+      "es": "guapo",
+      "zh": "帅的；漂亮的",
+      "en": "good-looking",
+      "pos": "adj",
+      "ex": "Tu hermano es guapo.",
+      "ex_zh": "你哥哥很帅。"
+    },
+    {
+      "es": "lindo",
+      "zh": "可爱的；漂亮的",
+      "en": "cute, lovely",
+      "pos": "adj",
+      "ex": "¡Qué lindo el bebé!",
+      "ex_zh": "宝宝真可爱！"
+    },
+    {
+      "es": "flaco",
+      "zh": "瘦的",
+      "en": "thin, skinny",
+      "pos": "adj",
+      "ex": "El perro está muy flaco.",
+      "ex_zh": "那条狗很瘦。"
+    },
+    {
+      "es": "gordo",
+      "zh": "胖的",
+      "en": "fat",
+      "pos": "adj",
+      "ex": "Tienen un gato gordo.",
+      "ex_zh": "他们有一只胖猫。"
+    },
+    {
+      "es": "inteligente",
+      "zh": "聪明的",
+      "en": "intelligent",
+      "pos": "adj",
+      "ex": "Tu hija es muy inteligente.",
+      "ex_zh": "你女儿很聪明。"
+    },
+    {
+      "es": "loco",
+      "zh": "疯的；疯狂的",
+      "en": "crazy",
+      "pos": "adj",
+      "ex": "¡Estás loco!",
+      "ex_zh": "你疯了！"
+    },
+    {
+      "es": "gracioso",
+      "zh": "好笑的；有趣的",
+      "en": "funny",
+      "pos": "adj",
+      "ex": "Tu amigo es muy gracioso.",
+      "ex_zh": "你朋友很搞笑。"
+    },
+    {
+      "es": "serio",
+      "zh": "严肃的；认真的",
+      "en": "serious",
+      "pos": "adj",
+      "ex": "Mi jefe es un hombre serio.",
+      "ex_zh": "我老板是个严肃的人。"
+    },
+    {
+      "es": "tranquilo",
+      "zh": "安静的；平静的；放松的",
+      "en": "calm, quiet",
+      "pos": "adj",
+      "ex": "Es un barrio tranquilo.",
+      "ex_zh": "这是个安静的街区。"
+    },
+    {
+      "es": "nervioso",
+      "zh": "紧张的",
+      "en": "nervous",
+      "pos": "adj",
+      "ex": "Estoy nerviosa por el vuelo.",
+      "ex_zh": "我因为要坐飞机很紧张。"
+    },
+    {
+      "es": "enojado",
+      "zh": "生气的",
+      "en": "angry",
+      "pos": "adj",
+      "ex": "¿Estás enojado conmigo?",
+      "ex_zh": "你在生我的气吗？"
+    },
+    {
+      "es": "contento",
+      "zh": "高兴的；满意的",
+      "en": "glad, pleased",
+      "pos": "adj",
+      "ex": "Estoy contenta con el hotel.",
+      "ex_zh": "我对酒店很满意。"
+    },
+    {
+      "es": "aburrido",
+      "zh": "无聊的；感到无聊",
+      "en": "boring, bored",
+      "pos": "adj",
+      "ex": "La película es aburrida.",
+      "ex_zh": "那部电影很无聊。"
+    },
+    {
+      "es": "divertido",
+      "zh": "好玩的；有趣的",
+      "en": "fun",
+      "pos": "adj",
+      "ex": "El paseo fue muy divertido.",
+      "ex_zh": "这次出游很好玩。"
+    },
+    {
+      "es": "preocupado",
+      "zh": "担心的",
+      "en": "worried",
+      "pos": "adj",
+      "ex": "Mi mamá está preocupada.",
+      "ex_zh": "我妈妈很担心。"
+    },
+    {
+      "es": "enfermo",
+      "zh": "生病的",
+      "en": "sick",
+      "pos": "adj",
+      "ex": "Mi hijo está enfermo.",
+      "ex_zh": "我儿子病了。"
+    },
+    {
+      "es": "borracho",
+      "zh": "喝醉的",
+      "en": "drunk",
+      "pos": "adj",
+      "ex": "Ese tipo está borracho.",
+      "ex_zh": "那个家伙喝醉了。"
+    },
+    {
+      "es": "tímido",
+      "zh": "害羞的",
+      "en": "shy",
+      "pos": "adj",
+      "ex": "La nena es un poco tímida.",
+      "ex_zh": "那个小女孩有点害羞。"
+    },
+    {
+      "es": "vago",
+      "zh": "懒的",
+      "en": "lazy",
+      "pos": "adj",
+      "ex": "No seas vago, levántate.",
+      "ex_zh": "别懒了，起来。"
+    },
+    {
+      "es": "orgulloso",
+      "zh": "骄傲的；自豪的",
+      "en": "proud",
+      "pos": "adj",
+      "ex": "Están orgullosos de su isla.",
+      "ex_zh": "他们为自己的岛感到自豪。"
+    },
+    {
+      "es": "dulce",
+      "zh": "甜的",
+      "en": "sweet",
+      "pos": "adj",
+      "ex": "Este postre es muy dulce.",
+      "ex_zh": "这个甜点很甜。"
+    },
+    {
+      "es": "salado",
+      "zh": "咸的",
+      "en": "salty",
+      "pos": "adj",
+      "ex": "La sopa está salada.",
+      "ex_zh": "汤太咸了。"
+    },
+    {
+      "es": "picante",
+      "zh": "辣的",
+      "en": "spicy",
+      "pos": "adj",
+      "ex": "La comida boricua no es picante.",
+      "ex_zh": "波多黎各菜不辣。"
+    },
+    {
+      "es": "amargo",
+      "zh": "苦的",
+      "en": "bitter",
+      "pos": "adj",
+      "ex": "El café sin azúcar es amargo.",
+      "ex_zh": "不加糖的咖啡是苦的。"
+    },
+    {
+      "es": "fresco",
+      "zh": "新鲜的；凉爽的",
+      "en": "fresh; cool",
+      "pos": "adj",
+      "ex": "El pescado está fresco.",
+      "ex_zh": "鱼很新鲜。"
+    },
+    {
+      "es": "sabroso",
+      "zh": "美味的",
+      "en": "tasty",
+      "pos": "adj",
+      "ex": "El pernil quedó sabroso.",
+      "ex_zh": "烤猪腿做得很香。"
+    },
+    {
+      "es": "crudo",
+      "zh": "生的",
+      "en": "raw",
+      "pos": "adj",
+      "ex": "La carne está cruda.",
+      "ex_zh": "肉是生的。"
+    },
+    {
+      "es": "frito",
+      "zh": "油炸的",
+      "en": "fried",
+      "pos": "adj",
+      "ex": "Quiero plátano frito.",
+      "ex_zh": "我要炸大蕉。"
+    },
+    {
+      "es": "maduro",
+      "zh": "熟的；成熟的",
+      "en": "ripe; mature",
+      "pos": "adj",
+      "ex": "El aguacate ya está maduro.",
+      "ex_zh": "牛油果已经熟了。"
+    },
+    {
+      "es": "tibio",
+      "zh": "温的",
+      "en": "lukewarm",
+      "pos": "adj",
+      "ex": "El agua del mar está tibia.",
+      "ex_zh": "海水是温的。"
+    },
+    {
+      "es": "seco",
+      "zh": "干的",
+      "en": "dry",
+      "pos": "adj",
+      "ex": "La ropa ya está seca.",
+      "ex_zh": "衣服已经干了。"
+    },
+    {
+      "es": "mojado",
+      "zh": "湿的；淋湿的",
+      "en": "wet",
+      "pos": "adj",
+      "ex": "Tengo los zapatos mojados.",
+      "ex_zh": "我的鞋湿了。"
+    },
+    {
+      "es": "húmedo",
+      "zh": "潮湿的",
+      "en": "humid, damp",
+      "pos": "adj",
+      "ex": "El clima aquí es húmedo.",
+      "ex_zh": "这里的气候很潮湿。"
+    },
+    {
+      "es": "ancho",
+      "zh": "宽的",
+      "en": "wide",
+      "pos": "adj",
+      "ex": "Es una avenida ancha.",
+      "ex_zh": "那是一条宽阔的大道。"
+    },
+    {
+      "es": "estrecho",
+      "zh": "窄的",
+      "en": "narrow",
+      "pos": "adj",
+      "ex": "Las calles son estrechas.",
+      "ex_zh": "街道很窄。"
+    },
+    {
+      "es": "pesado",
+      "zh": "重的；烦人的",
+      "en": "heavy; annoying",
+      "pos": "adj",
+      "ex": "Esta maleta está pesada.",
+      "ex_zh": "这个行李箱很重。"
+    },
+    {
+      "es": "liviano",
+      "zh": "轻的；清淡的",
+      "en": "light (weight)",
+      "pos": "adj",
+      "ex": "Quiero una comida liviana.",
+      "ex_zh": "我想吃点清淡的。"
+    },
+    {
+      "es": "suave",
+      "zh": "柔软的；温和的；轻柔的",
+      "en": "soft, gentle",
+      "pos": "adj",
+      "ex": "La arena es blanca y suave.",
+      "ex_zh": "沙子又白又软。"
+    },
+    {
+      "es": "duro",
+      "zh": "硬的；艰难的",
+      "en": "hard",
+      "pos": "adj",
+      "ex": "El pan está duro.",
+      "ex_zh": "面包硬了。"
+    },
+    {
+      "es": "oscuro",
+      "zh": "黑暗的；深色的",
+      "en": "dark",
+      "pos": "adj",
+      "ex": "La calle está oscura.",
+      "ex_zh": "街上很黑。"
+    },
+    {
+      "es": "claro",
+      "zh": "明亮的；浅色的；清楚的",
+      "en": "clear, light",
+      "pos": "adj",
+      "ex": "El agua es muy clara.",
+      "ex_zh": "水很清澈。"
+    },
+    {
+      "es": "ruidoso",
+      "zh": "吵闹的",
+      "en": "noisy",
+      "pos": "adj",
+      "ex": "El bar es ruidoso.",
+      "ex_zh": "那家酒吧很吵。"
+    },
+    {
+      "es": "peligroso",
+      "zh": "危险的",
+      "en": "dangerous",
+      "pos": "adj",
+      "ex": "Nadar aquí es peligroso.",
+      "ex_zh": "在这里游泳很危险。"
+    },
+    {
+      "es": "cómodo",
+      "zh": "舒服的；方便的",
+      "en": "comfortable",
+      "pos": "adj",
+      "ex": "La cama es muy cómoda.",
+      "ex_zh": "床很舒服。"
+    },
+    {
+      "es": "raro",
+      "zh": "奇怪的；少见的",
+      "en": "strange, rare",
+      "pos": "adj",
+      "ex": "Oí un ruido raro.",
+      "ex_zh": "我听到一个奇怪的声音。"
+    },
+    {
+      "es": "roto",
+      "zh": "破的；坏了的",
+      "en": "broken",
+      "pos": "adj",
+      "ex": "El aire acondicionado está roto.",
+      "ex_zh": "空调坏了。"
+    },
+    {
+      "es": "brutal",
+      "zh": "太棒了；绝了（口语）",
+      "en": "awesome (slang)",
+      "pos": "adj",
+      "pr": true,
+      "ex": "¡El concierto estuvo brutal!",
+      "ex_zh": "演唱会太棒了！"
+    }
+  ]
+}

@@ -1,0 +1,805 @@
+{
+ "id": "musica-05-bomba-plena",
+ "topic": "musica",
+ "level": 2,
+ "type": "story",
+ "title": "La bomba y la plena",
+ "title_zh": "邦巴与普莱纳",
+ "intro_zh": "在邦巴里，不是舞者跟着鼓跳，而是鼓手跟着舞者打——身体提问，鼓来回答。",
+ "sentences": [
+  {
+   "es": "Mucho antes de la salsa y el reguetón, en Puerto Rico ya sonaban la bomba y la plena.",
+   "zh": "早在萨尔萨和雷鬼顿之前，波多黎各就已经响着邦巴和普莱纳了。",
+   "note": "mucho antes de =“远在…之前”。sonaban 是 sonar 的未完成时；主语 la bomba y la plena 在动词后面，所以用复数。"
+  },
+  {
+   "es": "La bomba nació hace varios siglos entre los africanos esclavizados que trabajaban en las haciendas de azúcar.",
+   "zh": "邦巴诞生于几个世纪以前，出自在甘蔗庄园里劳作的被奴役的非洲人。",
+   "note": "hace + 时间 =“…以前”。esclavizados =“被奴役的”，如今比 esclavos 更常用，强调他们是“被迫”成为奴隶的。"
+  },
+  {
+   "es": "Después del trabajo, se reunían para tocar, cantar y bailar.",
+   "zh": "干完活以后，他们聚在一起打鼓、唱歌、跳舞。",
+   "note": "reunirse =“聚集”，未完成时表示过去的习惯。tocar 用于乐器是“演奏”，不是“触摸”。"
+  },
+  {
+   "es": "Los tambores se llaman barriles porque antes se hacían con barriles de ron.",
+   "zh": "这种鼓叫 barriles（桶），因为以前是用朗姆酒桶做的。",
+   "note": "se hacían 是无人称被动：“（它们）被制作”。ron 是朗姆酒，波多黎各的特产。"
+  },
+  {
+   "es": "Lo más especial de la bomba es que el bailador manda, no el músico.",
+   "zh": "邦巴最特别的地方在于：说了算的是舞者，而不是乐手。",
+   "note": "mandar =“发号施令、做主”。bailador 是民间舞蹈的“舞者”，专业舞蹈演员一般叫 bailarín。"
+  },
+  {
+   "es": "Una persona entra al círculo y saluda al tambor principal.",
+   "zh": "一个人走进圈子，向主鼓致意。",
+   "note": "entrar a（拉美常用）= entrar en。向鼓行礼是规矩：舞者要先“打招呼”，对话才能开始。"
+  },
+  {
+   "es": "Luego hace movimientos rápidos con los brazos, los pies o la falda.",
+   "zh": "然后用手臂、脚或者裙子做出一个个迅速的动作。",
+   "note": "这些即兴动作叫 piquetes。女舞者常提着又宽又长的裙子甩动，裙子本身就是“说话”的工具。"
+  },
+  {
+   "es": "El tamborero la mira y marca cada movimiento con un golpe.",
+   "zh": "鼓手盯着她，用一记鼓点标出她的每一个动作。",
+   "note": "la mira：la 指那位舞者（una persona 是阴性）。marcar =“标记”；golpe =“一击、一下”。"
+  },
+  {
+   "es": "Es como una conversación: el cuerpo pregunta y el tambor contesta.",
+   "zh": "这就像一场对话：身体发问，鼓来回答。",
+   "note": "preguntar（问）和 contestar（答）是一对。和大多数舞蹈相反，这里是音乐跟着舞者走。"
+  },
+  {
+   "es": "Loíza, un pueblo de la costa norte, es famoso por mantener viva esta tradición.",
+   "zh": "北海岸的小镇洛伊萨，以让这一传统保持活力而闻名。",
+   "note": "ser famoso por + 动词原形 =“因…而出名”。mantener viva：viva 与 tradición 保持阴性一致。"
+  },
+  {
+   "es": "La plena es más joven: apareció en Ponce a principios del siglo veinte.",
+   "zh": "普莱纳要年轻一些：它在二十世纪初出现于庞塞。",
+   "note": "a principios de =“在…初”（a finales de =“在…末”）。apareció 是 aparecer 的过去时。"
+  },
+  {
+   "es": "Se toca con panderos, que son tambores de mano, y con un güiro.",
+   "zh": "它用 panderos（一种手鼓）和一个 güiro（刮葫）来演奏。",
+   "note": "se toca =“被演奏”。güiro 是用葫芦做的刮奏乐器，ü 上的两点表示 u 要发音：读 [gwiro]。"
+  },
+  {
+   "es": "La llamaban «el periódico cantado» porque sus canciones contaban las noticias del barrio.",
+   "zh": "人们叫它“唱出来的报纸”，因为它的歌讲的都是街区里的新闻。",
+   "note": "la llamaban：第三人称复数表示泛指“人们”。contar 这里是“讲述”，不是“数数”。"
+  },
+  {
+   "es": "Si había un huracán, un escándalo o una huelga, pronto salía una plena sobre eso.",
+   "zh": "要是来了飓风、出了丑闻或者闹了罢工，很快就会有一首关于这事的普莱纳问世。",
+   "note": "si + 未完成时……未完成时 =“过去每当…就…”。había 是 hay 的未完成时；huelga =“罢工”。"
+  },
+  {
+   "es": "Hoy todavía se oyen las dos en fiestas, protestas y plazas.",
+   "zh": "今天，在聚会、抗议活动和广场上，依然能听到这两种音乐。",
+   "note": "se oyen 来自 oír（听见）：“被听到”。在波多黎各，游行抗议时人们常常敲着 panderos 唱普莱纳。"
+  },
+  {
+   "es": "Si un día ves un círculo de gente alrededor de unos tambores, acércate sin miedo.",
+   "zh": "哪天你要是看到一群人围着几面鼓站成一圈，就放心走过去吧。",
+   "note": "acércate 是 acercarse（靠近）的命令式，代词 te 接在后面，所以要加重音符号。sin miedo =“别怕”。"
+  }
+ ],
+ "phrases": {
+  "antes de": "在…之前",
+  "después del": "在…之后",
+  "se llaman": "叫作",
+  "lo más especial": "最特别的是",
+  "es famoso por": "因…而出名",
+  "a principios del": "在…初",
+  "se toca": "（被）演奏",
+  "alrededor de": "在…周围",
+  "sin miedo": "不用怕",
+  "un día": "某一天"
+ },
+ "gloss": {
+  "mucho": [
+   "mucho",
+   "很多",
+   "much, a lot"
+  ],
+  "antes": [
+   "antes",
+   "以前；之前",
+   "before"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "salsa": [
+   "la salsa",
+   "萨尔萨（音乐/舞蹈）",
+   "salsa"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "reguetón": [
+   "el reguetón",
+   "雷鬼顿（也写作 reggaetón）",
+   "reggaeton"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "puerto": [
+   "Puerto Rico",
+   "波多黎各（Puerto 本义“港口”）",
+   "Puerto (Rico)"
+  ],
+  "rico": [
+   "Puerto Rico",
+   "波多黎各（Rico 本义“富饶的”）",
+   "(Puerto) Rico"
+  ],
+  "ya": [
+   "ya",
+   "已经；(ya no) 不再",
+   "already; no longer"
+  ],
+  "sonaban": [
+   "sonar",
+   "响着（未完成时，它们）",
+   "used to sound"
+  ],
+  "bomba": [
+   "la bomba",
+   "邦巴（非洲裔波多黎各鼓乐舞蹈）",
+   "bomba"
+  ],
+  "plena": [
+   "la plena",
+   "普莱纳（波多黎各民间歌曲）",
+   "plena"
+  ],
+  "nació": [
+   "nacer",
+   "诞生（过去时，它）",
+   "was born"
+  ],
+  "hace": [
+   "hacer",
+   "做（现在时，她）；(hace + 时间) …以前",
+   "does; ago"
+  ],
+  "varios": [
+   "varios",
+   "几个",
+   "several"
+  ],
+  "siglos": [
+   "el siglo",
+   "世纪（复数）",
+   "centuries"
+  ],
+  "entre": [
+   "entre",
+   "在…之间",
+   "among, between"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "africanos": [
+   "el africano",
+   "非洲人（复数）",
+   "Africans"
+  ],
+  "esclavizados": [
+   "esclavizado",
+   "被奴役的（复数）",
+   "enslaved"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "trabajaban": [
+   "trabajar",
+   "劳作（未完成时，他们）",
+   "used to work"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "haciendas": [
+   "la hacienda",
+   "庄园（复数）",
+   "plantations"
+  ],
+  "azúcar": [
+   "el azúcar",
+   "糖",
+   "sugar"
+  ],
+  "después": [
+   "después",
+   "之后",
+   "after"
+  ],
+  "del": [
+   "de + el",
+   "…的（de+el 缩合）",
+   "of the"
+  ],
+  "trabajo": [
+   "el trabajo",
+   "工作",
+   "work"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "reunían": [
+   "reunirse",
+   "(se reunían) 聚集（未完成时，他们）",
+   "used to gather"
+  ],
+  "para": [
+   "para",
+   "为了；对…来说",
+   "for, in order to"
+  ],
+  "tocar": [
+   "tocar",
+   "演奏",
+   "to play (music)"
+  ],
+  "cantar": [
+   "cantar",
+   "唱歌",
+   "to sing"
+  ],
+  "bailar": [
+   "bailar",
+   "跳舞",
+   "to dance"
+  ],
+  "tambores": [
+   "el tambor",
+   "鼓（复数）",
+   "drums"
+  ],
+  "llaman": [
+   "llamarse",
+   "(se llaman) 叫作（现在时）",
+   "are called"
+  ],
+  "barriles": [
+   "el barril",
+   "桶；邦巴鼓（复数）",
+   "barrels; bomba drums"
+  ],
+  "porque": [
+   "porque",
+   "因为",
+   "because"
+  ],
+  "hacían": [
+   "hacer",
+   "(se hacían) 被制作（未完成时）",
+   "were made"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "ron": [
+   "el ron",
+   "朗姆酒",
+   "rum"
+  ],
+  "lo": [
+   "lo",
+   "它/他（宾格）；(lo + 形容词) …的事",
+   "it, him; the ... thing"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "especial": [
+   "especial",
+   "特别的",
+   "special"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "bailador": [
+   "el bailador",
+   "（民间舞）舞者",
+   "dancer"
+  ],
+  "manda": [
+   "mandar",
+   "做主；指挥（现在时，他）",
+   "leads, is in charge"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "músico": [
+   "el músico",
+   "乐手",
+   "musician"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "persona": [
+   "la persona",
+   "人",
+   "person"
+  ],
+  "entra": [
+   "entrar",
+   "进入（现在时，她）",
+   "enters"
+  ],
+  "al": [
+   "a + el",
+   "到…；向…（a+el 缩合）",
+   "to the"
+  ],
+  "círculo": [
+   "el círculo",
+   "圆圈",
+   "circle"
+  ],
+  "saluda": [
+   "saludar",
+   "致意；打招呼（现在时，她）",
+   "greets"
+  ],
+  "tambor": [
+   "el tambor",
+   "鼓",
+   "drum"
+  ],
+  "principal": [
+   "principal",
+   "主要的",
+   "main"
+  ],
+  "luego": [
+   "luego",
+   "然后",
+   "then"
+  ],
+  "movimientos": [
+   "el movimiento",
+   "动作（复数）",
+   "movements"
+  ],
+  "rápidos": [
+   "rápido",
+   "快的（复数）",
+   "quick"
+  ],
+  "brazos": [
+   "el brazo",
+   "手臂（复数）",
+   "arms"
+  ],
+  "pies": [
+   "el pie",
+   "脚（复数）",
+   "feet"
+  ],
+  "o": [
+   "o",
+   "或者",
+   "or"
+  ],
+  "falda": [
+   "la falda",
+   "裙子",
+   "skirt"
+  ],
+  "tamborero": [
+   "el tamborero",
+   "鼓手",
+   "drummer"
+  ],
+  "mira": [
+   "mirar",
+   "看（现在时他/她；或命令式 tú）",
+   "looks; look!"
+  ],
+  "marca": [
+   "marcar",
+   "标出（现在时，他）",
+   "marks"
+  ],
+  "cada": [
+   "cada",
+   "每个",
+   "each, every"
+  ],
+  "movimiento": [
+   "el movimiento",
+   "动作",
+   "movement"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "golpe": [
+   "el golpe",
+   "一击；一下（鼓点）",
+   "beat, hit"
+  ],
+  "como": [
+   "como",
+   "像；如同",
+   "like, as"
+  ],
+  "conversación": [
+   "la conversación",
+   "对话",
+   "conversation"
+  ],
+  "cuerpo": [
+   "el cuerpo",
+   "身体",
+   "body"
+  ],
+  "pregunta": [
+   "preguntar",
+   "提问（现在时，它）",
+   "asks"
+  ],
+  "contesta": [
+   "contestar",
+   "回答（现在时，它）",
+   "answers"
+  ],
+  "loíza": [
+   "Loíza",
+   "洛伊萨（东北海岸小镇，非洲裔文化中心）",
+   "Loíza (town)"
+  ],
+  "pueblo": [
+   "el pueblo",
+   "小镇；人民",
+   "town; people"
+  ],
+  "costa": [
+   "la costa",
+   "海岸",
+   "coast"
+  ],
+  "norte": [
+   "norte",
+   "北部的",
+   "north"
+  ],
+  "famoso": [
+   "famoso",
+   "有名的",
+   "famous"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "mantener": [
+   "mantener",
+   "保持",
+   "to keep"
+  ],
+  "viva": [
+   "vivo",
+   "活着的；鲜活的（阴性）",
+   "alive"
+  ],
+  "esta": [
+   "este",
+   "这个（阴性）",
+   "this"
+  ],
+  "tradición": [
+   "la tradición",
+   "传统",
+   "tradition"
+  ],
+  "joven": [
+   "joven",
+   "年轻的",
+   "young"
+  ],
+  "apareció": [
+   "aparecer",
+   "出现（过去时，它）",
+   "appeared"
+  ],
+  "ponce": [
+   "Ponce",
+   "庞塞（南部大城市）",
+   "Ponce (city)"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "principios": [
+   "el principio",
+   "(a principios de) 在…初",
+   "beginning"
+  ],
+  "siglo": [
+   "el siglo",
+   "世纪",
+   "century"
+  ],
+  "veinte": [
+   "veinte",
+   "二十",
+   "twenty"
+  ],
+  "toca": [
+   "tocar",
+   "(se toca) 被演奏（现在时）",
+   "is played"
+  ],
+  "panderos": [
+   "el pandero",
+   "普莱纳手鼓（复数）",
+   "hand drums"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "mano": [
+   "la mano",
+   "手",
+   "hand"
+  ],
+  "güiro": [
+   "el güiro",
+   "刮葫（葫芦做的刮奏乐器）",
+   "güiro (scraper)"
+  ],
+  "llamaban": [
+   "llamar",
+   "称呼（未完成时，他们）",
+   "used to call"
+  ],
+  "periódico": [
+   "el periódico",
+   "报纸",
+   "newspaper"
+  ],
+  "cantado": [
+   "cantado",
+   "唱出来的",
+   "sung"
+  ],
+  "sus": [
+   "su",
+   "他/她/他们的（复数）",
+   "his, her, their"
+  ],
+  "canciones": [
+   "la canción",
+   "歌曲（复数）",
+   "songs"
+  ],
+  "contaban": [
+   "contar",
+   "讲述（未完成时，它们）",
+   "used to tell"
+  ],
+  "noticias": [
+   "la noticia",
+   "新闻（复数）",
+   "news"
+  ],
+  "barrio": [
+   "el barrio",
+   "街区；社区",
+   "neighbourhood"
+  ],
+  "si": [
+   "si",
+   "如果",
+   "if"
+  ],
+  "había": [
+   "haber",
+   "有（未完成时）",
+   "there was"
+  ],
+  "huracán": [
+   "el huracán",
+   "飓风",
+   "hurricane"
+  ],
+  "escándalo": [
+   "el escándalo",
+   "丑闻",
+   "scandal"
+  ],
+  "huelga": [
+   "la huelga",
+   "罢工",
+   "strike"
+  ],
+  "pronto": [
+   "pronto",
+   "很快",
+   "soon"
+  ],
+  "salía": [
+   "salir",
+   "问世；出来（未完成时，它）",
+   "would come out"
+  ],
+  "sobre": [
+   "sobre",
+   "关于",
+   "about"
+  ],
+  "eso": [
+   "eso",
+   "那个；那件事",
+   "that"
+  ],
+  "hoy": [
+   "hoy",
+   "今天；如今",
+   "today"
+  ],
+  "todavía": [
+   "todavía",
+   "仍然",
+   "still"
+  ],
+  "oyen": [
+   "oír",
+   "(se oyen) 被听到（现在时）",
+   "are heard"
+  ],
+  "dos": [
+   "dos",
+   "二",
+   "two"
+  ],
+  "fiestas": [
+   "la fiesta",
+   "节庆；聚会（复数）",
+   "festivals, parties"
+  ],
+  "protestas": [
+   "la protesta",
+   "抗议活动（复数）",
+   "protests"
+  ],
+  "plazas": [
+   "la plaza",
+   "广场（复数）",
+   "squares"
+  ],
+  "día": [
+   "el día",
+   "白天；一天",
+   "day"
+  ],
+  "ves": [
+   "ver",
+   "看见（现在时，你）",
+   "you see"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "alrededor": [
+   "alrededor",
+   "(alrededor de) 在…周围",
+   "around"
+  ],
+  "unos": [
+   "unos",
+   "一些",
+   "some"
+  ],
+  "acércate": [
+   "acercarse",
+   "靠近（命令式，tú）",
+   "come closer"
+  ],
+  "sin": [
+   "sin",
+   "没有；不",
+   "without"
+  ],
+  "miedo": [
+   "el miedo",
+   "害怕",
+   "fear"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "En la bomba, ¿quién manda?",
+   "options": [
+    "El cantante",
+    "El bailador",
+    "El público",
+    "El tamborero"
+   ],
+   "answer": 1,
+   "why": "el bailador manda, no el músico：舞者做主，鼓手跟着舞者的动作打。"
+  },
+  {
+   "q": "¿Por qué llamaban a la plena «el periódico cantado»?",
+   "options": [
+    "Porque se vendía con el periódico",
+    "Porque era muy vieja",
+    "Porque sus canciones contaban las noticias del barrio",
+    "Porque se cantaba por la mañana"
+   ],
+   "answer": 2,
+   "why": "因为普莱纳的歌讲的是街区里发生的新闻。"
+  },
+  {
+   "q": "¿Con qué se hacían antes los tambores de bomba?",
+   "options": [
+    "Con barriles de ron",
+    "Con cocos",
+    "Con panderos",
+    "Con güiros"
+   ],
+   "answer": 0,
+   "why": "se hacían con barriles de ron：以前用朗姆酒桶做，所以鼓就叫 barriles。"
+  }
+ ]
+}

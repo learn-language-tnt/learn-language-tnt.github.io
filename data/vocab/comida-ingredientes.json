@@ -1,0 +1,433 @@
+{
+  "id": "comida-ingredientes",
+  "title_zh": "食材与波多黎各菜",
+  "icon": "🍍",
+  "words": [
+    {
+      "es": "el arroz",
+      "zh": "米饭",
+      "en": "rice",
+      "pos": "n",
+      "ex": "Aquí se come arroz todos los días.",
+      "ex_zh": "这儿天天吃米饭。"
+    },
+    {
+      "es": "las habichuelas",
+      "zh": "豆子（波多黎各用法，= los frijoles）",
+      "en": "beans",
+      "pos": "n",
+      "pr": true,
+      "ex": "Quiero arroz con habichuelas.",
+      "ex_zh": "我要豆子饭。"
+    },
+    {
+      "es": "el pollo",
+      "zh": "鸡肉",
+      "en": "chicken",
+      "pos": "n",
+      "ex": "El pollo viene con papas.",
+      "ex_zh": "鸡肉配土豆。"
+    },
+    {
+      "es": "la carne",
+      "zh": "肉（常指牛肉）",
+      "en": "meat, beef",
+      "pos": "n",
+      "ex": "No como carne.",
+      "ex_zh": "我不吃肉。"
+    },
+    {
+      "es": "el cerdo",
+      "zh": "猪肉",
+      "en": "pork",
+      "pos": "n",
+      "ex": "El cerdo es muy popular en la isla.",
+      "ex_zh": "猪肉在岛上很受欢迎。"
+    },
+    {
+      "es": "el pescado",
+      "zh": "鱼（做菜的）",
+      "en": "fish",
+      "pos": "n",
+      "ex": "El pescado de hoy es fresco.",
+      "ex_zh": "今天的鱼很新鲜。"
+    },
+    {
+      "es": "los mariscos",
+      "zh": "海鲜",
+      "en": "seafood",
+      "pos": "n",
+      "ex": "En Joyuda sirven buenos mariscos.",
+      "ex_zh": "霍尤达那边的海鲜很不错。"
+    },
+    {
+      "es": "el camarón",
+      "zh": "虾",
+      "en": "shrimp",
+      "pos": "n",
+      "ex": "El arroz tiene camarones.",
+      "ex_zh": "饭里有虾。"
+    },
+    {
+      "es": "el huevo",
+      "zh": "鸡蛋",
+      "en": "egg",
+      "pos": "n",
+      "ex": "Quiero dos huevos fritos.",
+      "ex_zh": "我要两个煎蛋。"
+    },
+    {
+      "es": "el queso",
+      "zh": "奶酪",
+      "en": "cheese",
+      "pos": "n",
+      "ex": "Un sándwich de jamón y queso.",
+      "ex_zh": "一个火腿奶酪三明治。"
+    },
+    {
+      "es": "el pan",
+      "zh": "面包",
+      "en": "bread",
+      "pos": "n",
+      "ex": "Compra pan en la panadería.",
+      "ex_zh": "去面包店买点面包。"
+    },
+    {
+      "es": "el plátano",
+      "zh": "大蕉（做菜用的，不是生吃的香蕉）",
+      "en": "plantain",
+      "pos": "n",
+      "ex": "El mofongo se hace con plátano verde.",
+      "ex_zh": "蒙凤果是用青大蕉做的。"
+    },
+    {
+      "es": "el guineo",
+      "zh": "香蕉（波多黎各用法）",
+      "en": "banana",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me comí un guineo en el desayuno.",
+      "ex_zh": "我早饭吃了根香蕉。"
+    },
+    {
+      "es": "la china",
+      "zh": "橙子（波多黎各用法，= la naranja）",
+      "en": "orange",
+      "pos": "n",
+      "pr": true,
+      "ex": "Un jugo de china, por favor.",
+      "ex_zh": "请来一杯橙汁。"
+    },
+    {
+      "es": "la parcha",
+      "zh": "百香果（波多黎各用法，= la maracuyá）",
+      "en": "passion fruit",
+      "pos": "n",
+      "pr": true,
+      "ex": "El jugo de parcha es bien refrescante.",
+      "ex_zh": "百香果汁很解渴。"
+    },
+    {
+      "es": "la piña",
+      "zh": "菠萝",
+      "en": "pineapple",
+      "pos": "n",
+      "ex": "La piña de aquí es bien dulce.",
+      "ex_zh": "这儿的菠萝很甜。"
+    },
+    {
+      "es": "el mangó",
+      "zh": "芒果（波多黎各重音在后）",
+      "en": "mango",
+      "pos": "n",
+      "pr": true,
+      "ex": "En verano hay mangó por todas partes.",
+      "ex_zh": "夏天到处都是芒果。"
+    },
+    {
+      "es": "el coco",
+      "zh": "椰子",
+      "en": "coconut",
+      "pos": "n",
+      "ex": "Venden cocos fríos en la playa.",
+      "ex_zh": "海滩上有卖冰椰子的。"
+    },
+    {
+      "es": "el aguacate",
+      "zh": "牛油果",
+      "en": "avocado",
+      "pos": "n",
+      "ex": "¿Le pongo aguacate a la ensalada?",
+      "ex_zh": "沙拉里要加牛油果吗？"
+    },
+    {
+      "es": "la yuca",
+      "zh": "木薯",
+      "en": "cassava, yuca",
+      "pos": "n",
+      "ex": "La yuca con mojo es deliciosa.",
+      "ex_zh": "蒜油木薯很好吃。"
+    },
+    {
+      "es": "el ajo",
+      "zh": "大蒜",
+      "en": "garlic",
+      "pos": "n",
+      "ex": "El mofongo lleva mucho ajo.",
+      "ex_zh": "蒙凤果里放很多蒜。"
+    },
+    {
+      "es": "la cebolla",
+      "zh": "洋葱",
+      "en": "onion",
+      "pos": "n",
+      "ex": "Sin cebolla, por favor.",
+      "ex_zh": "请不要放洋葱。"
+    },
+    {
+      "es": "la sal",
+      "zh": "盐",
+      "en": "salt",
+      "pos": "n",
+      "ex": "¿Me pasas la sal?",
+      "ex_zh": "把盐递给我好吗？"
+    },
+    {
+      "es": "el azúcar",
+      "zh": "糖",
+      "en": "sugar",
+      "pos": "n",
+      "ex": "El café sin azúcar, por favor.",
+      "ex_zh": "咖啡不加糖，谢谢。"
+    },
+    {
+      "es": "el sofrito",
+      "zh": "索夫里托（辣椒、洋葱、蒜、香菜打成的底料，波多黎各菜的灵魂）",
+      "en": "sofrito (seasoning base)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Las habichuelas llevan sofrito.",
+      "ex_zh": "豆子里要放索夫里托。"
+    },
+    {
+      "es": "el pique",
+      "zh": "（自制）辣椒醋，辣酱",
+      "en": "homemade hot sauce",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Tienen pique para los tostones?",
+      "ex_zh": "有辣酱配炸大蕉饼吗？"
+    },
+    {
+      "es": "el mofongo",
+      "zh": "蒙凤果（炸青大蕉加蒜和猪油渣捣成的泥）",
+      "en": "mofongo (mashed fried plantain)",
+      "pos": "n",
+      "pr": true,
+      "ex": "El mofongo es el plato más famoso.",
+      "ex_zh": "蒙凤果是最有名的菜。"
+    },
+    {
+      "es": "los tostones",
+      "zh": "炸大蕉饼（青大蕉压扁炸两次）",
+      "en": "twice-fried green plantain slices",
+      "pos": "n",
+      "pr": true,
+      "ex": "Los tostones se comen con mayoketchup.",
+      "ex_zh": "炸大蕉饼蘸蛋黄番茄酱吃。"
+    },
+    {
+      "es": "los amarillos",
+      "zh": "炸熟大蕉（甜的）",
+      "en": "fried sweet ripe plantains",
+      "pos": "n",
+      "pr": true,
+      "ex": "Prefiero amarillos en vez de tostones.",
+      "ex_zh": "比起炸青蕉饼我更喜欢甜的炸熟蕉。"
+    },
+    {
+      "es": "la alcapurria",
+      "zh": "炸芋蕉肉卷（芋头和青蕉面糊包肉馅油炸）",
+      "en": "alcapurria (stuffed fritter)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Dame una alcapurria de carne.",
+      "ex_zh": "给我一个肉馅的炸芋蕉卷。"
+    },
+    {
+      "es": "el pernil",
+      "zh": "烤猪肩肉（节日必备）",
+      "en": "roast pork shoulder",
+      "pos": "n",
+      "pr": true,
+      "ex": "En Navidad siempre hay pernil.",
+      "ex_zh": "圣诞节总有烤猪肩肉。"
+    },
+    {
+      "es": "el lechón",
+      "zh": "烤乳猪，烤全猪",
+      "en": "roast suckling pig",
+      "pos": "n",
+      "ex": "En Guavate venden lechón asado.",
+      "ex_zh": "瓜瓦特那里卖烤全猪。"
+    },
+    {
+      "es": "el arroz con gandules",
+      "zh": "木豆饭（波多黎各国民菜）",
+      "en": "rice with pigeon peas",
+      "pos": "n",
+      "pr": true,
+      "ex": "El pernil viene con arroz con gandules.",
+      "ex_zh": "烤猪肩肉配木豆饭。"
+    },
+    {
+      "es": "los pasteles",
+      "zh": "波多黎各“粽子”（青蕉泥包肉，用蕉叶裹着煮）",
+      "en": "Puerto Rican pasteles",
+      "pos": "n",
+      "pr": true,
+      "ex": "Mi abuela hace pasteles en diciembre.",
+      "ex_zh": "我奶奶十二月包“粽子”。"
+    },
+    {
+      "es": "el bacalaíto",
+      "zh": "炸鳕鱼饼（薄脆的咸鱼面糊饼）",
+      "en": "salt-cod fritter",
+      "pos": "n",
+      "pr": true,
+      "ex": "El bacalaíto está crujiente.",
+      "ex_zh": "炸鳕鱼饼很脆。"
+    },
+    {
+      "es": "la empanadilla",
+      "zh": "炸馅饼（波多黎各叫法，也叫 pastelillo）",
+      "en": "fried turnover",
+      "pos": "n",
+      "pr": true,
+      "ex": "Quiero una empanadilla de pizza.",
+      "ex_zh": "我要一个披萨味的炸馅饼。"
+    },
+    {
+      "es": "el pincho",
+      "zh": "烤肉串（路边摊常见）",
+      "en": "meat skewer",
+      "pos": "n",
+      "pr": true,
+      "ex": "Compramos pinchos de pollo en la calle.",
+      "ex_zh": "我们在街边买了鸡肉串。"
+    },
+    {
+      "es": "el asopao",
+      "zh": "浓汤饭（介于汤和烩饭之间）",
+      "en": "soupy rice stew",
+      "pos": "n",
+      "pr": true,
+      "ex": "Un asopao de camarones para la lluvia.",
+      "ex_zh": "下雨天来一碗虾汤饭。"
+    },
+    {
+      "es": "la tripleta",
+      "zh": "三肉三明治（三种肉的大三明治）",
+      "en": "three-meat sandwich",
+      "pos": "n",
+      "pr": true,
+      "ex": "La tripleta es enorme.",
+      "ex_zh": "三肉三明治特别大。"
+    },
+    {
+      "es": "el chillo",
+      "zh": "红鲷鱼（波多黎各叫法）",
+      "en": "red snapper",
+      "pos": "n",
+      "pr": true,
+      "ex": "Pedí chillo frito entero.",
+      "ex_zh": "我点了一整条炸红鲷鱼。"
+    },
+    {
+      "es": "la langosta",
+      "zh": "龙虾",
+      "en": "lobster",
+      "pos": "n",
+      "ex": "La langosta es cara pero vale la pena.",
+      "ex_zh": "龙虾贵但是值。"
+    },
+    {
+      "es": "el pulpo",
+      "zh": "章鱼",
+      "en": "octopus",
+      "pos": "n",
+      "ex": "La ensalada de pulpo está buenísima.",
+      "ex_zh": "章鱼沙拉特别好吃。"
+    },
+    {
+      "es": "el carrucho",
+      "zh": "海螺肉（常做成凉拌）",
+      "en": "conch",
+      "pos": "n",
+      "pr": true,
+      "ex": "Probamos ensalada de carrucho.",
+      "ex_zh": "我们尝了凉拌海螺。"
+    },
+    {
+      "es": "el juey",
+      "zh": "陆蟹（波多黎各用法）",
+      "en": "land crab",
+      "pos": "n",
+      "pr": true,
+      "ex": "Las alcapurrias de juey son las mejores.",
+      "ex_zh": "蟹肉馅的炸芋蕉卷最好吃。"
+    },
+    {
+      "es": "el bistec",
+      "zh": "牛排（薄切）",
+      "en": "steak",
+      "pos": "n",
+      "ex": "El bistec encebollado es un clásico.",
+      "ex_zh": "洋葱牛排是经典菜。"
+    },
+    {
+      "es": "el tembleque",
+      "zh": "椰奶冻（撒肉桂粉）",
+      "en": "coconut pudding",
+      "pos": "n",
+      "pr": true,
+      "ex": "De postre hay tembleque.",
+      "ex_zh": "甜点有椰奶冻。"
+    },
+    {
+      "es": "el flan",
+      "zh": "焦糖布丁",
+      "en": "flan, caramel custard",
+      "pos": "n",
+      "ex": "El flan de queso es mi favorito.",
+      "ex_zh": "奶酪布丁是我的最爱。"
+    },
+    {
+      "es": "el quesito",
+      "zh": "奶酪酥卷（面包店常见的甜点）",
+      "en": "cream-cheese pastry",
+      "pos": "n",
+      "pr": true,
+      "ex": "Un café y un quesito, por favor.",
+      "ex_zh": "一杯咖啡一个奶酪酥卷，谢谢。"
+    },
+    {
+      "es": "la mallorca",
+      "zh": "马略卡甜面包（撒糖粉，常夹火腿奶酪）",
+      "en": "sweet bread roll with powdered sugar",
+      "pos": "n",
+      "pr": true,
+      "ex": "Desayuné una mallorca con jamón y queso.",
+      "ex_zh": "我早饭吃了火腿奶酪马略卡面包。"
+    },
+    {
+      "es": "la quenepa",
+      "zh": "西班牙青柠果（夏天路边卖的小果子）",
+      "en": "Spanish lime, quenepa",
+      "pos": "n",
+      "pr": true,
+      "ex": "Venden quenepas en la carretera.",
+      "ex_zh": "公路边有卖西班牙青柠果的。"
+    }
+  ]
+}

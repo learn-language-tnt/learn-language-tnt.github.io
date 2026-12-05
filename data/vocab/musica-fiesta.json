@@ -1,0 +1,418 @@
+{
+  "id": "musica-fiesta",
+  "title_zh": "音乐、派对与跳舞",
+  "icon": "🎶",
+  "words": [
+    {
+      "es": "la música",
+      "zh": "音乐",
+      "en": "music",
+      "pos": "n",
+      "ex": "Me gusta la música de aquí.",
+      "ex_zh": "我喜欢这里的音乐。"
+    },
+    {
+      "es": "la canción",
+      "zh": "歌曲",
+      "en": "song",
+      "pos": "n",
+      "ex": "Esa canción es muy famosa.",
+      "ex_zh": "那首歌很有名。"
+    },
+    {
+      "es": "bailar",
+      "zh": "跳舞",
+      "en": "to dance",
+      "pos": "v",
+      "ex": "¿Quieres bailar conmigo?",
+      "ex_zh": "你想和我跳舞吗？"
+    },
+    {
+      "es": "cantar",
+      "zh": "唱歌",
+      "en": "to sing",
+      "pos": "v",
+      "ex": "Mi tío canta muy bien.",
+      "ex_zh": "我叔叔唱歌很好听。"
+    },
+    {
+      "es": "la fiesta",
+      "zh": "派对，聚会；节日",
+      "en": "party",
+      "pos": "n",
+      "ex": "Hay una fiesta en casa de Luis.",
+      "ex_zh": "路易斯家有个派对。"
+    },
+    {
+      "es": "escuchar",
+      "zh": "听",
+      "en": "to listen to",
+      "pos": "v",
+      "ex": "Siempre escucho salsa en el carro.",
+      "ex_zh": "我在车里总是听萨尔萨。"
+    },
+    {
+      "es": "tocar",
+      "zh": "演奏；触摸",
+      "en": "to play (an instrument); to touch",
+      "pos": "v",
+      "ex": "Mi hermano toca el piano.",
+      "ex_zh": "我哥哥弹钢琴。"
+    },
+    {
+      "es": "el ritmo",
+      "zh": "节奏",
+      "en": "rhythm",
+      "pos": "n",
+      "ex": "Esta música tiene buen ritmo.",
+      "ex_zh": "这音乐节奏很好。"
+    },
+    {
+      "es": "la salsa",
+      "zh": "萨尔萨（音乐和舞蹈）；酱汁",
+      "en": "salsa",
+      "pos": "n",
+      "ex": "En Puerto Rico todos bailan salsa.",
+      "ex_zh": "在波多黎各人人都跳萨尔萨。"
+    },
+    {
+      "es": "el reguetón",
+      "zh": "雷鬼顿（发源于波多黎各的流行音乐）",
+      "en": "reggaeton",
+      "pos": "n",
+      "pr": true,
+      "ex": "El reguetón nació en Puerto Rico.",
+      "ex_zh": "雷鬼顿诞生于波多黎各。"
+    },
+    {
+      "es": "el baile",
+      "zh": "舞蹈；舞会",
+      "en": "dance",
+      "pos": "n",
+      "ex": "El baile empieza a las nueve.",
+      "ex_zh": "舞会九点开始。"
+    },
+    {
+      "es": "el concierto",
+      "zh": "演唱会，音乐会",
+      "en": "concert",
+      "pos": "n",
+      "ex": "Tengo boletos para el concierto.",
+      "ex_zh": "我有演唱会的票。"
+    },
+    {
+      "es": "el cantante",
+      "zh": "歌手",
+      "en": "singer",
+      "pos": "n",
+      "ex": "Es mi cantante favorito.",
+      "ex_zh": "他是我最喜欢的歌手。"
+    },
+    {
+      "es": "la banda",
+      "zh": "乐队",
+      "en": "band",
+      "pos": "n",
+      "ex": "La banda toca en vivo los viernes.",
+      "ex_zh": "乐队每周五现场演出。"
+    },
+    {
+      "es": "la letra",
+      "zh": "歌词；字母",
+      "en": "lyrics; letter",
+      "pos": "n",
+      "ex": "No entiendo la letra de la canción.",
+      "ex_zh": "我听不懂这首歌的歌词。"
+    },
+    {
+      "es": "la voz",
+      "zh": "嗓音，声音",
+      "en": "voice",
+      "pos": "n",
+      "ex": "Ella tiene una voz preciosa.",
+      "ex_zh": "她的嗓音非常美。"
+    },
+    {
+      "es": "el coro",
+      "zh": "副歌；合唱团",
+      "en": "chorus; choir",
+      "pos": "n",
+      "ex": "Todo el mundo canta el coro.",
+      "ex_zh": "所有人都跟着唱副歌。"
+    },
+    {
+      "es": "la bomba",
+      "zh": "邦巴（源自非洲的波多黎各鼓乐与舞蹈）",
+      "en": "bomba (Afro-Puerto Rican music)",
+      "pos": "n",
+      "pr": true,
+      "ex": "En Loíza se baila mucha bomba.",
+      "ex_zh": "在洛伊萨人们常跳邦巴。"
+    },
+    {
+      "es": "la plena",
+      "zh": "普莱纳（波多黎各民间音乐，用手鼓伴奏）",
+      "en": "plena (Puerto Rican folk music)",
+      "pos": "n",
+      "pr": true,
+      "ex": "La plena cuenta historias del barrio.",
+      "ex_zh": "普莱纳讲述街区里的故事。"
+    },
+    {
+      "es": "el tambor",
+      "zh": "鼓",
+      "en": "drum",
+      "pos": "n",
+      "ex": "Se oyen los tambores desde la calle.",
+      "ex_zh": "从街上就能听到鼓声。"
+    },
+    {
+      "es": "el cuatro",
+      "zh": "夸特罗琴（波多黎各的民族弦乐器）",
+      "en": "cuatro (Puerto Rican string instrument)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Mi abuelo toca el cuatro en Navidad.",
+      "ex_zh": "我爷爷圣诞节弹夸特罗琴。"
+    },
+    {
+      "es": "el güiro",
+      "zh": "刮瓜（用葫芦做的刮奏乐器）",
+      "en": "güiro (gourd scraper)",
+      "pos": "n",
+      "pr": true,
+      "ex": "El güiro se hace de una higüera.",
+      "ex_zh": "刮瓜是用葫芦做的。"
+    },
+    {
+      "es": "las maracas",
+      "zh": "沙锤",
+      "en": "maracas",
+      "pos": "n",
+      "ex": "El niño toca las maracas.",
+      "ex_zh": "那个男孩在摇沙锤。"
+    },
+    {
+      "es": "la guitarra",
+      "zh": "吉他",
+      "en": "guitar",
+      "pos": "n",
+      "ex": "Trae la guitarra a la playa.",
+      "ex_zh": "把吉他带到海滩来。"
+    },
+    {
+      "es": "la trompeta",
+      "zh": "小号",
+      "en": "trumpet",
+      "pos": "n",
+      "ex": "La trompeta suena muy fuerte.",
+      "ex_zh": "小号的声音很响。"
+    },
+    {
+      "es": "el pandero",
+      "zh": "手鼓（演奏普莱纳用）",
+      "en": "hand drum (used in plena)",
+      "pos": "n",
+      "pr": true,
+      "ex": "La plena se toca con panderos.",
+      "ex_zh": "普莱纳是用手鼓演奏的。"
+    },
+    {
+      "es": "la pareja",
+      "zh": "舞伴；一对，伴侣",
+      "en": "partner; couple",
+      "pos": "n",
+      "ex": "Necesito una pareja para bailar.",
+      "ex_zh": "我需要一个舞伴。"
+    },
+    {
+      "es": "el paso",
+      "zh": "舞步；步子",
+      "en": "step",
+      "pos": "n",
+      "ex": "Enséñame el paso básico de salsa.",
+      "ex_zh": "教我萨尔萨的基本步。"
+    },
+    {
+      "es": "la pista",
+      "zh": "舞池；跑道",
+      "en": "dance floor; track",
+      "pos": "n",
+      "ex": "La pista está llena de gente.",
+      "ex_zh": "舞池里挤满了人。"
+    },
+    {
+      "es": "perrear",
+      "zh": "跳雷鬼顿（贴身舞，略俗的口语）",
+      "en": "to dance reggaeton (grind)",
+      "pos": "v",
+      "pr": true,
+      "ex": "Los jóvenes perrean en la discoteca.",
+      "ex_zh": "年轻人在舞厅里跳雷鬼顿。"
+    },
+    {
+      "es": "la bachata",
+      "zh": "巴恰塔（源自多米尼加的音乐和舞蹈）",
+      "en": "bachata",
+      "pos": "n",
+      "ex": "La bachata es más lenta que la salsa.",
+      "ex_zh": "巴恰塔比萨尔萨慢。"
+    },
+    {
+      "es": "el merengue",
+      "zh": "梅伦格舞曲",
+      "en": "merengue",
+      "pos": "n",
+      "ex": "El merengue es fácil de bailar.",
+      "ex_zh": "梅伦格很容易跳。"
+    },
+    {
+      "es": "la bocina",
+      "zh": "音箱，喇叭",
+      "en": "speaker",
+      "pos": "n",
+      "pr": true,
+      "ex": "Sube el volumen de la bocina.",
+      "ex_zh": "把音箱的音量调大。"
+    },
+    {
+      "es": "la discoteca",
+      "zh": "舞厅，夜店",
+      "en": "nightclub",
+      "pos": "n",
+      "ex": "La discoteca abre a las diez.",
+      "ex_zh": "夜店十点开门。"
+    },
+    {
+      "es": "la barra",
+      "zh": "酒吧；吧台",
+      "en": "bar",
+      "pos": "n",
+      "pr": true,
+      "ex": "Te espero en la barra.",
+      "ex_zh": "我在吧台等你。"
+    },
+    {
+      "es": "el trago",
+      "zh": "（一杯）酒",
+      "en": "drink (alcoholic)",
+      "pos": "n",
+      "ex": "Vamos a darnos un trago.",
+      "ex_zh": "我们去喝一杯吧。"
+    },
+    {
+      "es": "brindar",
+      "zh": "干杯，祝酒",
+      "en": "to toast",
+      "pos": "v",
+      "ex": "Vamos a brindar por los novios.",
+      "ex_zh": "让我们为新人干杯。"
+    },
+    {
+      "es": "salud",
+      "zh": "干杯！；（别人打喷嚏时）保重",
+      "en": "cheers!; bless you",
+      "pos": "interj",
+      "ex": "¡Salud! ¡Por la amistad!",
+      "ex_zh": "干杯！为了友谊！"
+    },
+    {
+      "es": "el ron",
+      "zh": "朗姆酒",
+      "en": "rum",
+      "pos": "n",
+      "ex": "El ron de Puerto Rico es famoso.",
+      "ex_zh": "波多黎各的朗姆酒很有名。"
+    },
+    {
+      "es": "la parranda",
+      "zh": "圣诞串门唱歌的聚会（半夜到朋友家唱歌）",
+      "en": "Christmas caroling party",
+      "pos": "n",
+      "pr": true,
+      "ex": "Anoche nos dieron una parranda.",
+      "ex_zh": "昨晚有人来我们家唱圣诞串门歌。"
+    },
+    {
+      "es": "las fiestas patronales",
+      "zh": "守护神节（各镇每年的庆典）",
+      "en": "patron saint festivities",
+      "pos": "n",
+      "pr": true,
+      "ex": "En julio son las fiestas patronales de Loíza.",
+      "ex_zh": "七月是洛伊萨的守护神节。"
+    },
+    {
+      "es": "el festival",
+      "zh": "节庆，艺术节",
+      "en": "festival",
+      "pos": "n",
+      "ex": "Este fin de semana hay un festival.",
+      "ex_zh": "这个周末有个节庆活动。"
+    },
+    {
+      "es": "la tarima",
+      "zh": "舞台",
+      "en": "stage",
+      "pos": "n",
+      "ex": "El cantante subió a la tarima.",
+      "ex_zh": "歌手走上了舞台。"
+    },
+    {
+      "es": "la taquilla",
+      "zh": "售票处；（波多黎各）门票",
+      "en": "ticket office; ticket",
+      "pos": "n",
+      "ex": "Compra los boletos en la taquilla.",
+      "ex_zh": "在售票处买票。"
+    },
+    {
+      "es": "el público",
+      "zh": "观众",
+      "en": "audience",
+      "pos": "n",
+      "ex": "El público cantó toda la noche.",
+      "ex_zh": "观众唱了一整晚。"
+    },
+    {
+      "es": "aplaudir",
+      "zh": "鼓掌",
+      "en": "to applaud",
+      "pos": "v",
+      "ex": "La gente aplaudió mucho.",
+      "ex_zh": "大家热烈鼓掌。"
+    },
+    {
+      "es": "divertirse",
+      "zh": "玩得开心",
+      "en": "to have fun",
+      "pos": "v",
+      "ex": "Nos divertimos mucho en la fiesta.",
+      "ex_zh": "我们在派对上玩得很开心。"
+    },
+    {
+      "es": "celebrar",
+      "zh": "庆祝",
+      "en": "to celebrate",
+      "pos": "v",
+      "ex": "Hoy celebramos el cumpleaños de mami.",
+      "ex_zh": "今天我们给妈妈庆祝生日。"
+    },
+    {
+      "es": "el cumpleaños",
+      "zh": "生日",
+      "en": "birthday",
+      "pos": "n",
+      "ex": "¡Feliz cumpleaños, Carla!",
+      "ex_zh": "生日快乐，卡拉！"
+    },
+    {
+      "es": "el ambiente",
+      "zh": "气氛，氛围",
+      "en": "atmosphere",
+      "pos": "n",
+      "ex": "Aquí hay muy buen ambiente.",
+      "ex_zh": "这里气氛很好。"
+    }
+  ]
+}

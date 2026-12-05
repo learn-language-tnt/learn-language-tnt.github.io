@@ -1,0 +1,414 @@
+{
+  "id": "viaje-hotel",
+  "title_zh": "住宿",
+  "icon": "🏨",
+  "words": [
+    {
+      "es": "el hotel",
+      "zh": "酒店",
+      "en": "hotel",
+      "pos": "n",
+      "ex": "El hotel queda frente al mar.",
+      "ex_zh": "酒店正对着大海。"
+    },
+    {
+      "es": "la habitación",
+      "zh": "客房，房间",
+      "en": "room",
+      "pos": "n",
+      "ex": "Reservé una habitación doble.",
+      "ex_zh": "我订了一间双人房。"
+    },
+    {
+      "es": "el cuarto",
+      "zh": "房间（口语更常用）",
+      "en": "room",
+      "pos": "n",
+      "ex": "El cuarto es pequeño pero limpio.",
+      "ex_zh": "房间小但是干净。"
+    },
+    {
+      "es": "la reservación",
+      "zh": "预订",
+      "en": "reservation",
+      "pos": "n",
+      "ex": "Tengo una reservación a nombre de Li.",
+      "ex_zh": "我有预订，名字是李。"
+    },
+    {
+      "es": "reservar",
+      "zh": "预订",
+      "en": "to reserve, to book",
+      "pos": "v",
+      "ex": "Quiero reservar dos noches.",
+      "ex_zh": "我想订两晚。"
+    },
+    {
+      "es": "la recepción",
+      "zh": "前台",
+      "en": "front desk",
+      "pos": "n",
+      "ex": "Deja la llave en la recepción.",
+      "ex_zh": "把钥匙留在前台。"
+    },
+    {
+      "es": "quedarse",
+      "zh": "住；留下",
+      "en": "to stay",
+      "pos": "v",
+      "ex": "Nos quedamos en Rincón tres días.",
+      "ex_zh": "我们在林孔住三天。"
+    },
+    {
+      "es": "la noche",
+      "zh": "夜晚；（住宿的）一晚",
+      "en": "night",
+      "pos": "n",
+      "ex": "¿Cuánto cuesta por noche?",
+      "ex_zh": "一晚多少钱？"
+    },
+    {
+      "es": "la cama",
+      "zh": "床",
+      "en": "bed",
+      "pos": "n",
+      "ex": "¿Tiene un cuarto con dos camas?",
+      "ex_zh": "有两张床的房间吗？"
+    },
+    {
+      "es": "el baño",
+      "zh": "卫生间，浴室",
+      "en": "bathroom",
+      "pos": "n",
+      "ex": "¿Dónde está el baño?",
+      "ex_zh": "卫生间在哪儿？"
+    },
+    {
+      "es": "la ducha",
+      "zh": "淋浴",
+      "en": "shower",
+      "pos": "n",
+      "ex": "La ducha no tiene agua.",
+      "ex_zh": "淋浴没水。"
+    },
+    {
+      "es": "la toalla",
+      "zh": "毛巾",
+      "en": "towel",
+      "pos": "n",
+      "ex": "¿Me puede traer otra toalla?",
+      "ex_zh": "能再给我拿条毛巾吗？"
+    },
+    {
+      "es": "el jabón",
+      "zh": "肥皂，香皂",
+      "en": "soap",
+      "pos": "n",
+      "ex": "No hay jabón en el baño.",
+      "ex_zh": "卫生间里没有肥皂。"
+    },
+    {
+      "es": "el aire acondicionado",
+      "zh": "空调",
+      "en": "air conditioning",
+      "pos": "n",
+      "ex": "El aire acondicionado no enfría.",
+      "ex_zh": "空调不制冷。"
+    },
+    {
+      "es": "el abanico",
+      "zh": "电风扇（波多黎各用法，= el ventilador）",
+      "en": "fan",
+      "pos": "n",
+      "pr": true,
+      "ex": "Prende el abanico, que hace calor.",
+      "ex_zh": "把风扇打开，好热。"
+    },
+    {
+      "es": "la almohada",
+      "zh": "枕头",
+      "en": "pillow",
+      "pos": "n",
+      "ex": "Necesito una almohada más.",
+      "ex_zh": "我还需要一个枕头。"
+    },
+    {
+      "es": "la sábana",
+      "zh": "床单",
+      "en": "sheet",
+      "pos": "n",
+      "ex": "¿Pueden cambiar las sábanas?",
+      "ex_zh": "可以换一下床单吗？"
+    },
+    {
+      "es": "la frisa",
+      "zh": "毯子（波多黎各用法，= la manta）",
+      "en": "blanket",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hace frío; ¿tiene una frisa?",
+      "ex_zh": "有点冷，有毯子吗？"
+    },
+    {
+      "es": "el piso",
+      "zh": "楼层；地板",
+      "en": "floor",
+      "pos": "n",
+      "ex": "Mi cuarto está en el tercer piso.",
+      "ex_zh": "我的房间在三楼。"
+    },
+    {
+      "es": "el elevador",
+      "zh": "电梯",
+      "en": "elevator",
+      "pos": "n",
+      "ex": "El elevador está a la derecha.",
+      "ex_zh": "电梯在右边。"
+    },
+    {
+      "es": "las escaleras",
+      "zh": "楼梯",
+      "en": "stairs",
+      "pos": "n",
+      "ex": "Subimos por las escaleras.",
+      "ex_zh": "我们走楼梯上去。"
+    },
+    {
+      "es": "la piscina",
+      "zh": "游泳池",
+      "en": "swimming pool",
+      "pos": "n",
+      "ex": "La piscina abre a las nueve.",
+      "ex_zh": "游泳池九点开放。"
+    },
+    {
+      "es": "la playa",
+      "zh": "海滩",
+      "en": "beach",
+      "pos": "n",
+      "ex": "El hotel está a pasos de la playa.",
+      "ex_zh": "酒店离海滩只有几步路。"
+    },
+    {
+      "es": "la vista",
+      "zh": "景色，视野",
+      "en": "view",
+      "pos": "n",
+      "ex": "Quiero un cuarto con vista al mar.",
+      "ex_zh": "我想要一间海景房。"
+    },
+    {
+      "es": "el balcón",
+      "zh": "阳台",
+      "en": "balcony",
+      "pos": "n",
+      "ex": "Desayunamos en el balcón.",
+      "ex_zh": "我们在阳台上吃早饭。"
+    },
+    {
+      "es": "el desayuno",
+      "zh": "早餐",
+      "en": "breakfast",
+      "pos": "n",
+      "ex": "¿A qué hora sirven el desayuno?",
+      "ex_zh": "早餐几点供应？"
+    },
+    {
+      "es": "incluido",
+      "zh": "包含在内的",
+      "en": "included",
+      "pos": "adj",
+      "ex": "El desayuno está incluido.",
+      "ex_zh": "含早餐。"
+    },
+    {
+      "es": "el huésped",
+      "zh": "住客，客人",
+      "en": "guest",
+      "pos": "n",
+      "ex": "La piscina es solo para huéspedes.",
+      "ex_zh": "游泳池仅供住客使用。"
+    },
+    {
+      "es": "registrarse",
+      "zh": "办理入住；登记",
+      "en": "to check in, to register",
+      "pos": "v",
+      "ex": "Puede registrarse a partir de las tres.",
+      "ex_zh": "三点以后可以办理入住。"
+    },
+    {
+      "es": "la contraseña",
+      "zh": "密码",
+      "en": "password",
+      "pos": "n",
+      "ex": "¿Cuál es la contraseña del wifi?",
+      "ex_zh": "无线网密码是多少？"
+    },
+    {
+      "es": "la nevera",
+      "zh": "冰箱",
+      "en": "refrigerator",
+      "pos": "n",
+      "ex": "¿El cuarto tiene nevera?",
+      "ex_zh": "房间里有冰箱吗？"
+    },
+    {
+      "es": "el zafacón",
+      "zh": "垃圾桶（波多黎各用法）",
+      "en": "trash can",
+      "pos": "n",
+      "pr": true,
+      "ex": "Bota eso en el zafacón.",
+      "ex_zh": "把那个扔进垃圾桶。"
+    },
+    {
+      "es": "el inodoro",
+      "zh": "马桶",
+      "en": "toilet",
+      "pos": "n",
+      "ex": "El inodoro está tapado.",
+      "ex_zh": "马桶堵了。"
+    },
+    {
+      "es": "el papel de baño",
+      "zh": "卫生纸",
+      "en": "toilet paper",
+      "pos": "n",
+      "ex": "Se acabó el papel de baño.",
+      "ex_zh": "卫生纸用完了。"
+    },
+    {
+      "es": "el agua caliente",
+      "zh": "热水",
+      "en": "hot water",
+      "pos": "n",
+      "ex": "No sale agua caliente.",
+      "ex_zh": "没有热水。"
+    },
+    {
+      "es": "el apagón",
+      "zh": "停电",
+      "en": "power outage, blackout",
+      "pos": "n",
+      "ex": "Anoche hubo un apagón.",
+      "ex_zh": "昨晚停电了。"
+    },
+    {
+      "es": "la planta eléctrica",
+      "zh": "发电机（口语常简称 la planta）",
+      "en": "generator",
+      "pos": "n",
+      "pr": true,
+      "ex": "El hotel tiene planta eléctrica.",
+      "ex_zh": "酒店有发电机。"
+    },
+    {
+      "es": "limpiar",
+      "zh": "打扫，清洁",
+      "en": "to clean",
+      "pos": "v",
+      "ex": "¿Pueden limpiar el cuarto hoy?",
+      "ex_zh": "今天可以打扫房间吗？"
+    },
+    {
+      "es": "el ruido",
+      "zh": "噪音",
+      "en": "noise",
+      "pos": "n",
+      "ex": "Hay mucho ruido en la calle.",
+      "ex_zh": "街上很吵。"
+    },
+    {
+      "es": "tranquilo",
+      "zh": "安静的；平静的",
+      "en": "quiet, calm",
+      "pos": "adj",
+      "ex": "Es un sitio muy tranquilo.",
+      "ex_zh": "这是个很安静的地方。"
+    },
+    {
+      "es": "cómodo",
+      "zh": "舒服的",
+      "en": "comfortable",
+      "pos": "adj",
+      "ex": "La cama es bien cómoda.",
+      "ex_zh": "床很舒服。"
+    },
+    {
+      "es": "disponible",
+      "zh": "有空的，可用的",
+      "en": "available",
+      "pos": "adj",
+      "ex": "¿Tiene cuartos disponibles para hoy?",
+      "ex_zh": "今天有空房吗？"
+    },
+    {
+      "es": "la tarifa",
+      "zh": "房价，费率",
+      "en": "rate",
+      "pos": "n",
+      "ex": "La tarifa sube en temporada alta.",
+      "ex_zh": "旺季房价会涨。"
+    },
+    {
+      "es": "el depósito",
+      "zh": "押金",
+      "en": "deposit",
+      "pos": "n",
+      "ex": "Hay que dejar un depósito.",
+      "ex_zh": "需要交押金。"
+    },
+    {
+      "es": "dañado",
+      "zh": "坏了的（波多黎各常这样说东西坏了）",
+      "en": "broken, out of order",
+      "pos": "adj",
+      "pr": true,
+      "ex": "El elevador está dañado.",
+      "ex_zh": "电梯坏了。"
+    },
+    {
+      "es": "funcionar",
+      "zh": "运转，能用",
+      "en": "to work, to function",
+      "pos": "v",
+      "ex": "El televisor no funciona.",
+      "ex_zh": "电视坏了。"
+    },
+    {
+      "es": "el enchufe",
+      "zh": "插座；插头",
+      "en": "outlet, plug",
+      "pos": "n",
+      "ex": "¿Hay un enchufe cerca de la cama?",
+      "ex_zh": "床边有插座吗？"
+    },
+    {
+      "es": "la caja fuerte",
+      "zh": "保险箱",
+      "en": "safe",
+      "pos": "n",
+      "ex": "Guarda el pasaporte en la caja fuerte.",
+      "ex_zh": "把护照放进保险箱。"
+    },
+    {
+      "es": "el parador",
+      "zh": "乡村旅馆（波多黎各各地的小型特色旅店）",
+      "en": "country inn",
+      "pos": "n",
+      "pr": true,
+      "ex": "Nos quedamos en un parador en la montaña.",
+      "ex_zh": "我们住在山里的一家乡村旅馆。"
+    },
+    {
+      "es": "el coquí",
+      "zh": "科奇蛙（波多黎各特有的小树蛙，夜里叫声“ko-kí”）",
+      "en": "coquí tree frog",
+      "pos": "n",
+      "pr": true,
+      "ex": "De noche se oye el coquí.",
+      "ex_zh": "夜里能听到科奇蛙叫。"
+    }
+  ]
+}

@@ -1,0 +1,577 @@
+{
+  "id": "naturaleza-02-playa",
+  "topic": "naturaleza",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Un día de playa",
+  "title_zh": "海滩上的一天",
+  "intro_zh": "加勒比的太阳很毒，海浪也不客气——跟着玛尔塔和路易斯去海滩，学会租椅子、看警示旗。",
+  "sentences": [
+    {
+      "sp": "Luis",
+      "es": "¡Mira qué linda está la playa hoy!",
+      "zh": "你看今天的海滩多美啊！",
+      "note": "mira 是 mirar 的命令式（tú）。qué + 形容词 用来感叹“多么…”。linda 在拉美比 bonita 更常用。"
+    },
+    {
+      "sp": "Marta",
+      "es": "Sí, pero el sol está muy fuerte. ¿Tienes protector solar?",
+      "zh": "是啊，可是太阳很晒。你有防晒霜吗？",
+      "note": "el protector solar = 防晒霜，也说 el bloqueador。太阳“晒”用 fuerte（强）来形容。"
+    },
+    {
+      "sp": "Luis",
+      "es": "Claro, aquí está. Ponte bastante, que el sol del Caribe quema.",
+      "zh": "当然，给你。多涂点，加勒比的太阳会晒伤人的。",
+      "note": "ponte = pon（poner 的命令式）+ te，“给你自己涂上”。这里的 que 相当于“因为”。quemar = 烧、晒伤。"
+    },
+    {
+      "sp": "Marta",
+      "es": "Buenos días. ¿Cuánto cuesta alquilar dos sillas y una sombrilla?",
+      "zh": "早上好。租两把椅子和一把遮阳伞多少钱？",
+      "note": "¿Cuánto cuesta…? 是问价钱的万能句。alquilar = 租；在波多黎各也常听到 rentar。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Veinte dólares por todo el día.",
+      "zh": "一整天二十美元。",
+      "note": "波多黎各使用美元，口语里也把美元叫 pesos。por todo el día = 一整天。"
+    },
+    {
+      "sp": "Marta",
+      "es": "Está bien. ¿Aceptan tarjeta?",
+      "zh": "好的。可以刷卡吗？",
+      "note": "aceptan 是 aceptar 的 ustedes 形式，用来问商家“你们收…吗”。la tarjeta = 卡。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "No, solo efectivo o ATH Móvil.",
+      "zh": "不行，只收现金或者 ATH Móvil。",
+      "note": "el efectivo = 现金。ATH Móvil 是波多黎各人人都用的手机转账应用，ATH 按字母读作 a-te-hache。"
+    },
+    {
+      "sp": "Luis",
+      "es": "Yo tengo chavos. Toma.",
+      "zh": "我有钱。给你。",
+      "note": "chavos 是波多黎各口语里的“钱”。toma 是 tomar 的命令式，递东西时说“拿着”。"
+    },
+    {
+      "sp": "Marta",
+      "es": "El agua está tibia. ¡Vamos a nadar!",
+      "zh": "水是温的。我们去游泳吧！",
+      "note": "tibio = 温的，不冷不热。¡Vamos a + 动词原形! = “咱们…吧！”"
+    },
+    {
+      "sp": "Empleado",
+      "es": "Tengan cuidado: hoy hay bandera amarilla y las corrientes están fuertes.",
+      "zh": "你们要小心：今天挂的是黄旗，水流很急。",
+      "note": "tengan 是 tener 的 ustedes 命令式；tener cuidado = 小心。海滩上黄旗表示要当心，红旗表示危险。"
+    },
+    {
+      "sp": "Luis",
+      "es": "Gracias. Nos quedamos cerca de la orilla.",
+      "zh": "谢谢。我们就待在岸边。",
+      "note": "quedarse = 留下、待着，自复动词。la orilla = 水边、岸边。"
+    },
+    {
+      "sp": "Marta",
+      "es": "¡Ay, qué ola tan grande! Tengo la boca llena de agua salada.",
+      "zh": "哎呀，好大的浪！我满嘴都是咸水。",
+      "note": "qué + 名词 + tan + 形容词 是感叹句型：“多么…的…啊”。lleno de = 充满…的。"
+    },
+    {
+      "sp": "Luis",
+      "es": "¡Bienvenida al mar! ¿Quieres una piragua después?",
+      "zh": "欢迎来到大海！等会儿想吃一份刨冰吗？",
+      "note": "piragua 是波多黎各的刨冰，堆成尖尖的金字塔形，淋上果味糖浆，由街头小推车售卖。"
+    },
+    {
+      "sp": "Marta",
+      "es": "¡Sí! De parcha, por favor.",
+      "zh": "要！要百香果味的，谢谢。",
+      "note": "parcha 是波多黎各对百香果的叫法（别的国家说 maracuyá）。de + 口味 表示“…味的”。"
+    }
+  ],
+  "phrases": {
+    "protector solar": "防晒霜",
+    "cuánto cuesta": "多少钱",
+    "está bien": "好的；行",
+    "vamos a": "我们去…吧",
+    "tengan cuidado": "你们要小心",
+    "cerca de": "在…附近",
+    "por favor": "请；劳驾",
+    "buenos días": "早上好"
+  },
+  "gloss": {
+    "mira": [
+      "mirar",
+      "看（命令式，你）",
+      "look"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what; how"
+    ],
+    "linda": [
+      "lindo",
+      "漂亮的",
+      "pretty"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "playa": [
+      "la playa",
+      "海滩",
+      "beach"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "sol": [
+      "el sol",
+      "太阳",
+      "sun"
+    ],
+    "muy": [
+      "muy",
+      "非常",
+      "very"
+    ],
+    "fuerte": [
+      "fuerte",
+      "强的；猛烈的",
+      "strong"
+    ],
+    "tienes": [
+      "tener",
+      "有（现在时，你）",
+      "you have"
+    ],
+    "protector": [
+      "el protector solar",
+      "防晒霜（protector solar）",
+      "sunscreen"
+    ],
+    "solar": [
+      "solar",
+      "太阳的",
+      "solar, sun-"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "ponte": [
+      "ponerse",
+      "给自己涂上/穿上（命令式，你）",
+      "put on (yourself)"
+    ],
+    "bastante": [
+      "bastante",
+      "足够多；不少",
+      "plenty, enough"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "caribe": [
+      "el Caribe",
+      "加勒比海地区",
+      "the Caribbean"
+    ],
+    "quema": [
+      "quemar",
+      "灼烧；晒伤（现在时，它）",
+      "burns"
+    ],
+    "buenos": [
+      "bueno",
+      "好的（buenos días 早上好）",
+      "good"
+    ],
+    "días": [
+      "el día",
+      "天；(buenos días) 早上好",
+      "day; good morning"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "cuesta": [
+      "costar",
+      "花费；值（现在时，它）",
+      "costs"
+    ],
+    "alquilar": [
+      "alquilar",
+      "租",
+      "to rent"
+    ],
+    "dos": [
+      "dos",
+      "二",
+      "two"
+    ],
+    "sillas": [
+      "la silla",
+      "椅子",
+      "chairs"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "sombrilla": [
+      "la sombrilla",
+      "遮阳伞",
+      "beach umbrella"
+    ],
+    "veinte": [
+      "veinte",
+      "二十",
+      "twenty"
+    ],
+    "dólares": [
+      "el dólar",
+      "美元",
+      "dollars"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "todo": [
+      "todo",
+      "一切；整个",
+      "all, everything"
+    ],
+    "día": [
+      "el día",
+      "白天；天",
+      "day"
+    ],
+    "bien": [
+      "bien",
+      "好",
+      "well, fine"
+    ],
+    "aceptan": [
+      "aceptar",
+      "接受（现在时，你们）",
+      "do you accept"
+    ],
+    "tarjeta": [
+      "la tarjeta",
+      "（银行）卡",
+      "card"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "solo": [
+      "solo",
+      "只；独自的",
+      "only; alone"
+    ],
+    "efectivo": [
+      "el efectivo",
+      "现金",
+      "cash"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "ath": [
+      "ATH Móvil",
+      "波多黎各的手机支付应用 ATH Móvil",
+      "ATH Móvil (payment app)"
+    ],
+    "móvil": [
+      "ATH Móvil",
+      "移动的（ATH Móvil 支付应用）",
+      "mobile (ATH Móvil app)"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "tengo": [
+      "tener",
+      "有（现在时，我）",
+      "I have"
+    ],
+    "chavos": [
+      "los chavos",
+      "钱（波多黎各口语）",
+      "money (PR slang)"
+    ],
+    "toma": [
+      "tomar",
+      "拿着（命令式，你）",
+      "here, take it"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "tibia": [
+      "tibio",
+      "温的",
+      "lukewarm"
+    ],
+    "vamos": [
+      "ir",
+      "我们去；(vamos a) 咱们…吧",
+      "let's go"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "nadar": [
+      "nadar",
+      "游泳",
+      "to swim"
+    ],
+    "tengan": [
+      "tener",
+      "有；(tengan cuidado) 你们要小心（命令式，你们）",
+      "have (be careful)"
+    ],
+    "cuidado": [
+      "el cuidado",
+      "小心",
+      "care"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is/are"
+    ],
+    "bandera": [
+      "la bandera",
+      "旗",
+      "flag"
+    ],
+    "amarilla": [
+      "amarillo",
+      "黄色的",
+      "yellow"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "corrientes": [
+      "la corriente",
+      "水流",
+      "currents"
+    ],
+    "están": [
+      "estar",
+      "在；处于（现在时，他们）",
+      "are"
+    ],
+    "fuertes": [
+      "fuerte",
+      "强的；急的",
+      "strong"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾格/自复）",
+      "us, ourselves"
+    ],
+    "quedamos": [
+      "quedarse",
+      "留下；待着（现在时，我们）",
+      "we stay"
+    ],
+    "cerca": [
+      "cerca",
+      "近；附近",
+      "near"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "orilla": [
+      "la orilla",
+      "岸边；水边",
+      "shore"
+    ],
+    "ay": [
+      "ay",
+      "哎呀",
+      "oh!"
+    ],
+    "ola": [
+      "la ola",
+      "海浪",
+      "wave"
+    ],
+    "tan": [
+      "tan",
+      "这么；如此",
+      "so"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big"
+    ],
+    "boca": [
+      "la boca",
+      "嘴",
+      "mouth"
+    ],
+    "llena": [
+      "lleno",
+      "满的",
+      "full"
+    ],
+    "salada": [
+      "salado",
+      "咸的",
+      "salty"
+    ],
+    "bienvenida": [
+      "bienvenido",
+      "欢迎（对女性说）",
+      "welcome"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "mar": [
+      "el mar",
+      "海",
+      "sea"
+    ],
+    "quieres": [
+      "querer",
+      "想要（现在时，你）",
+      "do you want"
+    ],
+    "piragua": [
+      "la piragua",
+      "波多黎各刨冰",
+      "PR shaved ice"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "after, later"
+    ],
+    "parcha": [
+      "la parcha",
+      "百香果（波多黎各用法）",
+      "passion fruit (PR)"
+    ],
+    "favor": [
+      "por favor",
+      "请（por favor）",
+      "please"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cuánto cuesta alquilar las sillas y la sombrilla?",
+      "options": [
+        "Dos dólares",
+        "Veinte dólares por todo el día",
+        "Veinte dólares por hora",
+        "Es gratis"
+      ],
+      "answer": 1,
+      "why": "店员说 Veinte dólares por todo el día：一整天二十美元。"
+    },
+    {
+      "q": "¿Cómo paga Luis?",
+      "options": [
+        "Con tarjeta",
+        "No paga",
+        "Con el celular",
+        "Con efectivo"
+      ],
+      "answer": 3,
+      "why": "店员只收现金或 ATH Móvil，路易斯说 Yo tengo chavos（我有钱）并递给他，所以是付现金。"
+    },
+    {
+      "q": "¿Por qué deben tener cuidado en el agua?",
+      "options": [
+        "Porque las corrientes están fuertes",
+        "Porque el agua está muy fría",
+        "Porque hay tiburones",
+        "Porque es de noche"
+      ],
+      "answer": 0,
+      "why": "店员提醒：hay bandera amarilla y las corrientes están fuertes——挂了黄旗，水流很急。"
+    }
+  ]
+}

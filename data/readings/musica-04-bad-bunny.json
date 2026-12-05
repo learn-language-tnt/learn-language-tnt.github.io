@@ -1,0 +1,813 @@
+{
+ "id": "musica-04-bad-bunny",
+ "topic": "musica",
+ "level": 2,
+ "type": "story",
+ "title": "Bad Bunny: del supermercado al mundo",
+ "title_zh": "Bad Bunny：从超市走向世界",
+ "intro_zh": "他曾在超市给顾客装袋，晚上在电脑上写歌——后来全世界都在听他用西班牙语唱歌。",
+ "sentences": [
+  {
+   "es": "Benito Antonio Martínez Ocasio nació en Vega Baja, un pueblo del norte de Puerto Rico.",
+   "zh": "贝尼托·安东尼奥·马丁内斯·奥卡西奥出生在波多黎各北部的小镇 Vega Baja。",
+   "note": "nació 是 nacer（出生）的简单过去时。西语国家的人有两个姓：父姓 Martínez 在前，母姓 Ocasio 在后。"
+  },
+  {
+   "es": "Su papá manejaba un camión y su mamá era maestra.",
+   "zh": "他爸爸开卡车，妈妈是老师。",
+   "note": "manejaba、era 是过去未完成时，描述过去的长期状态。manejar 是拉美说法的“开车”（西班牙说 conducir）。"
+  },
+  {
+   "es": "De niño cantaba en el coro de la iglesia.",
+   "zh": "小时候他在教堂的唱诗班唱歌。",
+   "note": "de niño =“小时候”（= cuando era niño）。cantaba 用未完成时，表示过去经常做的事。"
+  },
+  {
+   "es": "En casa escuchaba salsa, merengue y mucho reguetón.",
+   "zh": "在家里他听萨尔萨、梅伦格，还有很多雷鬼顿。",
+   "note": "merengue 是来自多米尼加的舞曲，在波多黎各也非常流行。escuchaba 仍是过去的习惯。"
+  },
+  {
+   "es": "Cuando era estudiante, trabajaba en un supermercado.",
+   "zh": "上大学的时候，他在一家超市打工。",
+   "note": "cuando + 未完成时，交代背景：“当他还是学生时”。两个动词都是未完成时，表示同时持续的状态。"
+  },
+  {
+   "es": "Allí ponía las compras de los clientes en bolsas.",
+   "zh": "他在那里把顾客买的东西装进袋子。",
+   "note": "ponía 来自 poner（放）。las compras 是“买的东西”；在波多黎各说 hacer la compra 就是“去买菜”。"
+  },
+  {
+   "es": "Por las noches hacía canciones en su computadora y las subía a internet.",
+   "zh": "到了晚上，他就在电脑上做歌，然后传到网上。",
+   "note": "las subía：las 指代 canciones，放在变位动词前。subir 本义“上升”，这里是“上传”。"
+  },
+  {
+   "es": "Un día, un productor escuchó una de esas canciones y lo llamó.",
+   "zh": "有一天，一位制作人听到了其中一首歌，就给他打了电话。",
+   "note": "un día 引出一次性的事件，所以动词换成简单过去时 escuchó、llamó。lo llamó =“给他打电话”。"
+  },
+  {
+   "es": "Benito dejó el supermercado y se convirtió en Bad Bunny.",
+   "zh": "贝尼托离开了超市，变成了 Bad Bunny。",
+   "note": "convertirse en =“变成”；过去时第三人称 e 变 i：se convirtió。dejar 这里是“离开、辞掉”。"
+  },
+  {
+   "es": "El nombre viene de una foto: de niño lo vistieron de conejo y él salió muy serio.",
+   "zh": "这个名字来自一张照片：小时候大人给他穿上兔子装，他在照片里板着脸。",
+   "note": "vestir a alguien de... =“把某人打扮成…”；vistieron 是不规则过去时。salir 在这里指“（照片上）拍出来”。"
+  },
+  {
+   "es": "En pocos años llegó a ser uno de los artistas más escuchados del mundo.",
+   "zh": "没几年，他就成了全世界被收听最多的歌手之一。",
+   "note": "llegar a ser =“（经过努力）成为”。uno de los ... más ... del mundo 是最高级的常见结构。"
+  },
+  {
+   "es": "Lo más sorprendente es que nunca cambió de idioma: sus discos son en español.",
+   "zh": "最让人惊讶的是，他从没换过语言：他的专辑都是西班牙语的。",
+   "note": "lo más + 形容词 =“最…的一点”。cambiar de + 名词（不带冠词）=“换…”：cambiar de idioma / de casa。"
+  },
+  {
+   "es": "Tampoco cambió su acento: habla y canta como la gente de su pueblo.",
+   "zh": "他也没改口音：说话唱歌都和家乡人一样。",
+   "note": "tampoco =“也不”，是 también 的否定形式。波多黎各口音常把词尾的 s 吞掉、把 r 发得像 l，他的歌里都听得到。"
+  },
+  {
+   "es": "A veces usa falda o se pinta las uñas, y no le importa la opinión de los demás.",
+   "zh": "他有时穿裙子，或者涂指甲油，也不在乎别人怎么看。",
+   "note": "pintarse las uñas：身体部位用定冠词 las，不用 sus。no le importa =“他不在乎”；los demás =“其他人”。"
+  },
+  {
+   "es": "En sus canciones también habla de los problemas de la isla, como los apagones.",
+   "zh": "他在歌里也讲岛上的问题，比如停电。",
+   "note": "el apagón 是“大停电”，来自 apagar（关掉）。波多黎各经常停电，他有一首歌就叫《El Apagón》。problema 是阳性名词。"
+  },
+  {
+   "es": "Hace poco dio muchos conciertos seguidos en San Juan, y vino gente de todo el mundo.",
+   "zh": "不久前，他在圣胡安连开了很多场演唱会，世界各地的人都来了。",
+   "note": "hace poco =“不久前”。dio（dar）和 vino（venir）都是不规则过去时。dar un concierto =“开演唱会”。"
+  },
+  {
+   "es": "Para muchos boricuas, él demuestra que no hay que irse ni cambiar para triunfar.",
+   "zh": "对很多波多黎各人来说，他证明了：不必离开、也不必改变自己，同样能成功。",
+   "note": "demuestra 来自 demostrar（证明），o 变 ue。no hay que =“不必”；irse =“离开”（很多波多黎各人移居美国本土）。"
+  }
+ ],
+ "phrases": {
+  "de niño": "小时候",
+  "por las noches": "每到晚上",
+  "un día": "有一天",
+  "se convirtió en": "变成了",
+  "llegó a ser": "成为了",
+  "lo más sorprendente": "最令人惊讶的是",
+  "cambió de idioma": "换语言",
+  "a veces": "有时",
+  "no le importa": "他不在乎",
+  "los demás": "其他人",
+  "hace poco": "不久前",
+  "no hay que": "不必",
+  "todo el mundo": "全世界"
+ },
+ "gloss": {
+  "benito": [
+   "Benito",
+   "贝尼托（Bad Bunny 的本名）",
+   "Benito"
+  ],
+  "antonio": [
+   "Antonio",
+   "安东尼奥（名字）",
+   "Antonio"
+  ],
+  "martínez": [
+   "Martínez",
+   "马丁内斯（父姓）",
+   "Martínez"
+  ],
+  "ocasio": [
+   "Ocasio",
+   "奥卡西奥（母姓）",
+   "Ocasio"
+  ],
+  "nació": [
+   "nacer",
+   "出生（过去时，他）",
+   "was born"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "vega": [
+   "Vega Baja",
+   "Vega Baja（北部海岸小镇）",
+   "Vega Baja (town)"
+  ],
+  "baja": [
+   "Vega Baja",
+   "Vega Baja（北部海岸小镇）",
+   "Vega Baja (town)"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "pueblo": [
+   "el pueblo",
+   "小镇；人民",
+   "town; people"
+  ],
+  "del": [
+   "de + el",
+   "…的（de+el 缩合）",
+   "of the"
+  ],
+  "norte": [
+   "el norte",
+   "北部",
+   "north"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "puerto": [
+   "Puerto Rico",
+   "波多黎各（Puerto 本义“港口”）",
+   "Puerto (Rico)"
+  ],
+  "rico": [
+   "Puerto Rico",
+   "波多黎各（Rico 本义“富饶的”）",
+   "(Puerto) Rico"
+  ],
+  "su": [
+   "su",
+   "他/她/他们的",
+   "his, her, their"
+  ],
+  "papá": [
+   "el papá",
+   "爸爸",
+   "dad"
+  ],
+  "manejaba": [
+   "manejar",
+   "驾驶（未完成时，他）",
+   "used to drive"
+  ],
+  "camión": [
+   "el camión",
+   "卡车",
+   "truck"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "mamá": [
+   "la mamá",
+   "妈妈",
+   "mom"
+  ],
+  "era": [
+   "ser",
+   "是（未完成时，他/她）",
+   "was"
+  ],
+  "maestra": [
+   "la maestra",
+   "（女）教师",
+   "teacher"
+  ],
+  "niño": [
+   "el niño",
+   "小孩",
+   "child"
+  ],
+  "cantaba": [
+   "cantar",
+   "唱歌（未完成时，他）",
+   "used to sing"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "coro": [
+   "el coro",
+   "唱诗班；合唱团",
+   "choir"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "iglesia": [
+   "la iglesia",
+   "教堂",
+   "church"
+  ],
+  "casa": [
+   "la casa",
+   "家；房子",
+   "house, home"
+  ],
+  "escuchaba": [
+   "escuchar",
+   "听（未完成时，他）",
+   "used to listen"
+  ],
+  "salsa": [
+   "la salsa",
+   "萨尔萨（音乐/舞蹈）",
+   "salsa"
+  ],
+  "merengue": [
+   "el merengue",
+   "梅伦格舞曲",
+   "merengue"
+  ],
+  "mucho": [
+   "mucho",
+   "很多",
+   "much, a lot"
+  ],
+  "reguetón": [
+   "el reguetón",
+   "雷鬼顿（也写作 reggaetón）",
+   "reggaeton"
+  ],
+  "cuando": [
+   "cuando",
+   "当…的时候",
+   "when"
+  ],
+  "estudiante": [
+   "el estudiante",
+   "学生",
+   "student"
+  ],
+  "trabajaba": [
+   "trabajar",
+   "工作（未完成时，他）",
+   "used to work"
+  ],
+  "supermercado": [
+   "el supermercado",
+   "超市",
+   "supermarket"
+  ],
+  "allí": [
+   "allí",
+   "那里",
+   "there"
+  ],
+  "ponía": [
+   "poner",
+   "放（未完成时，他）",
+   "used to put"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "compras": [
+   "la compra",
+   "买的东西（复数）",
+   "groceries, shopping"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "clientes": [
+   "el cliente",
+   "顾客（复数）",
+   "customers"
+  ],
+  "bolsas": [
+   "la bolsa",
+   "袋子（复数）",
+   "bags"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "noches": [
+   "la noche",
+   "夜晚（复数）",
+   "nights"
+  ],
+  "hacía": [
+   "hacer",
+   "做（未完成时，他）",
+   "used to make"
+  ],
+  "canciones": [
+   "la canción",
+   "歌曲（复数）",
+   "songs"
+  ],
+  "computadora": [
+   "la computadora",
+   "电脑",
+   "computer"
+  ],
+  "subía": [
+   "subir",
+   "上传（未完成时，他）",
+   "used to upload"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "internet": [
+   "internet",
+   "互联网",
+   "internet"
+  ],
+  "día": [
+   "el día",
+   "白天；一天",
+   "day"
+  ],
+  "productor": [
+   "el productor",
+   "制作人",
+   "producer"
+  ],
+  "escuchó": [
+   "escuchar",
+   "听到（过去时，他）",
+   "heard"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "esas": [
+   "ese",
+   "那些（阴性）",
+   "those"
+  ],
+  "lo": [
+   "lo",
+   "它/他（宾格）；(lo + 形容词) …的事",
+   "it, him; the ... thing"
+  ],
+  "llamó": [
+   "llamar",
+   "打电话（过去时，他）",
+   "called"
+  ],
+  "dejó": [
+   "dejar",
+   "离开；辞掉（过去时，他）",
+   "left, quit"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "convirtió": [
+   "convertirse",
+   "(se convirtió en) 变成（过去时，他）",
+   "became"
+  ],
+  "bad": [
+   "Bad Bunny",
+   "Bad Bunny（英语“坏兔子”）",
+   "Bad Bunny"
+  ],
+  "bunny": [
+   "Bad Bunny",
+   "Bad Bunny（英语“坏兔子”）",
+   "Bad Bunny"
+  ],
+  "nombre": [
+   "el nombre",
+   "名字",
+   "name"
+  ],
+  "viene": [
+   "venir",
+   "来自（现在时，它）",
+   "comes"
+  ],
+  "foto": [
+   "la foto",
+   "照片",
+   "photo"
+  ],
+  "vistieron": [
+   "vestir",
+   "给…穿衣（过去时，他们）",
+   "they dressed"
+  ],
+  "conejo": [
+   "el conejo",
+   "兔子",
+   "rabbit"
+  ],
+  "él": [
+   "él",
+   "他",
+   "he, him"
+  ],
+  "salió": [
+   "salir",
+   "（照片上）显得（过去时，他）",
+   "came out"
+  ],
+  "muy": [
+   "muy",
+   "很",
+   "very"
+  ],
+  "serio": [
+   "serio",
+   "严肃的",
+   "serious"
+  ],
+  "pocos": [
+   "poco",
+   "很少的（复数）",
+   "few"
+  ],
+  "años": [
+   "el año",
+   "年（复数）",
+   "years"
+  ],
+  "llegó": [
+   "llegar",
+   "(llegó a ser) 成为（过去时，他）",
+   "came (to be)"
+  ],
+  "ser": [
+   "ser",
+   "是；成为",
+   "to be"
+  ],
+  "uno": [
+   "uno",
+   "一个；之一",
+   "one"
+  ],
+  "artistas": [
+   "el artista",
+   "艺人（复数）",
+   "artists"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "escuchados": [
+   "escuchado",
+   "被收听的（复数）",
+   "listened-to"
+  ],
+  "mundo": [
+   "el mundo",
+   "世界",
+   "world"
+  ],
+  "sorprendente": [
+   "sorprendente",
+   "令人惊讶的",
+   "surprising"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "nunca": [
+   "nunca",
+   "从不",
+   "never"
+  ],
+  "cambió": [
+   "cambiar",
+   "改变；换（过去时，他）",
+   "changed"
+  ],
+  "idioma": [
+   "el idioma",
+   "语言",
+   "language"
+  ],
+  "sus": [
+   "su",
+   "他/她/他们的（复数）",
+   "his, her, their"
+  ],
+  "discos": [
+   "el disco",
+   "唱片；专辑（复数）",
+   "albums"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "español": [
+   "el español",
+   "西班牙语",
+   "Spanish"
+  ],
+  "tampoco": [
+   "tampoco",
+   "也不",
+   "neither"
+  ],
+  "acento": [
+   "el acento",
+   "口音",
+   "accent"
+  ],
+  "habla": [
+   "hablar",
+   "说话；讲（现在时，他）",
+   "speaks"
+  ],
+  "canta": [
+   "cantar",
+   "唱（现在时，他）",
+   "sings"
+  ],
+  "como": [
+   "como",
+   "像；如同",
+   "like, as"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "veces": [
+   "la vez",
+   "次（a veces 有时）",
+   "times"
+  ],
+  "usa": [
+   "usar",
+   "穿；用（现在时，他）",
+   "wears, uses"
+  ],
+  "falda": [
+   "la falda",
+   "裙子",
+   "skirt"
+  ],
+  "o": [
+   "o",
+   "或者",
+   "or"
+  ],
+  "pinta": [
+   "pintarse",
+   "(se pinta) 给自己涂（现在时，他）",
+   "paints"
+  ],
+  "uñas": [
+   "la uña",
+   "指甲（复数）",
+   "nails"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "le": [
+   "le",
+   "给他/她（间接宾语）",
+   "to him/her"
+  ],
+  "importa": [
+   "importar",
+   "使在乎（现在时）",
+   "matters"
+  ],
+  "opinión": [
+   "la opinión",
+   "看法",
+   "opinion"
+  ],
+  "demás": [
+   "los demás",
+   "其他人",
+   "the others"
+  ],
+  "también": [
+   "también",
+   "也",
+   "also"
+  ],
+  "problemas": [
+   "el problema",
+   "问题（复数）",
+   "problems"
+  ],
+  "isla": [
+   "la isla",
+   "岛",
+   "island"
+  ],
+  "apagones": [
+   "el apagón",
+   "大停电（复数）",
+   "blackouts"
+  ],
+  "hace": [
+   "hacer",
+   "(hace poco) 不久前",
+   "ago"
+  ],
+  "poco": [
+   "poco",
+   "一点；(hace poco) 不久前",
+   "little; recently"
+  ],
+  "dio": [
+   "dar",
+   "举办；给（过去时，他）",
+   "gave"
+  ],
+  "muchos": [
+   "mucho",
+   "很多（人/的）",
+   "many"
+  ],
+  "conciertos": [
+   "el concierto",
+   "演唱会（复数）",
+   "concerts"
+  ],
+  "seguidos": [
+   "seguido",
+   "连续的（复数）",
+   "in a row"
+  ],
+  "san": [
+   "San Juan",
+   "圣胡安（San 即“圣”）",
+   "San (Juan)"
+  ],
+  "juan": [
+   "San Juan",
+   "圣胡安（波多黎各首府）",
+   "(San) Juan"
+  ],
+  "vino": [
+   "venir",
+   "来（过去时，他/她）",
+   "came"
+  ],
+  "todo": [
+   "todo",
+   "一切；全部",
+   "all, everything"
+  ],
+  "para": [
+   "para",
+   "为了；对…来说",
+   "for, in order to"
+  ],
+  "boricuas": [
+   "boricua",
+   "波多黎各人（复数）",
+   "Puerto Ricans"
+  ],
+  "demuestra": [
+   "demostrar",
+   "证明（现在时，他）",
+   "shows, proves"
+  ],
+  "hay": [
+   "haber",
+   "有（无人称）",
+   "there is/are"
+  ],
+  "irse": [
+   "irse",
+   "离开",
+   "to leave"
+  ],
+  "ni": [
+   "ni",
+   "也不",
+   "nor"
+  ],
+  "cambiar": [
+   "cambiar",
+   "改变",
+   "to change"
+  ],
+  "triunfar": [
+   "triunfar",
+   "成功",
+   "to succeed"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Dónde trabajaba Benito cuando era estudiante?",
+   "options": [
+    "En una iglesia",
+    "En un camión",
+    "En una escuela",
+    "En un supermercado"
+   ],
+   "answer": 3,
+   "why": "Cuando era estudiante, trabajaba en un supermercado，给顾客装袋。"
+  },
+  {
+   "q": "¿De dónde viene el nombre «Bad Bunny»?",
+   "options": [
+    "De una foto de niño, vestido de conejo",
+    "De una canción de salsa",
+    "De su mamá, que era maestra",
+    "De un productor"
+   ],
+   "answer": 0,
+   "why": "小时候他被打扮成兔子拍照，照片上表情很严肃，名字由此而来。"
+  },
+  {
+   "q": "¿Qué es lo más sorprendente de su carrera?",
+   "options": [
+    "Que canta en inglés",
+    "Que nunca cambió de idioma",
+    "Que dejó la música",
+    "Que no vive en la isla"
+   ],
+   "answer": 1,
+   "why": "Lo más sorprendente es que nunca cambió de idioma：他一直用西班牙语出专辑。"
+  }
+ ]
+}

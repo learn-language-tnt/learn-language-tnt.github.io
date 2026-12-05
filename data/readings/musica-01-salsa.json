@@ -1,0 +1,538 @@
+{
+ "id": "musica-01-salsa",
+ "topic": "musica",
+ "level": 1,
+ "type": "story",
+ "title": "Una noche de salsa",
+ "title_zh": "萨尔萨之夜",
+ "intro_zh": "不会跳舞的游客走进圣胡安的一家小酒吧，一位老太太把她拉进了舞池……",
+ "sentences": [
+  {
+   "es": "Es viernes por la noche en San Juan.",
+   "zh": "圣胡安，星期五的晚上。",
+   "note": "por la noche 是“在晚上”；星期几前面不用介词，直接说 es viernes。"
+  },
+  {
+   "es": "Mei entra en un bar pequeño con música en vivo.",
+   "zh": "小美走进一家有现场音乐的小酒吧。",
+   "note": "música en vivo 是“现场音乐”，在酒吧门口常能看到这几个字。entra 来自 entrar（进入）。"
+  },
+  {
+   "es": "La orquesta tiene diez músicos: trompetas, congas, piano y un cantante.",
+   "zh": "乐队有十位乐手：小号、康加鼓、钢琴，还有一位歌手。",
+   "note": "萨尔萨乐队习惯叫 orquesta，而不是 banda。congas 是用手拍的高鼓，是萨尔萨的灵魂。"
+  },
+  {
+   "es": "La música es rápida y alegre.",
+   "zh": "音乐又快又欢乐。",
+   "note": "形容词要和名词保持性数一致：música 是阴性，所以用 rápida，不用 rápido。"
+  },
+  {
+   "es": "Todo el mundo baila: jóvenes, abuelos, parejas.",
+   "zh": "所有人都在跳舞：年轻人、爷爷奶奶、一对对舞伴。",
+   "note": "todo el mundo 字面是“整个世界”，实际意思是“每个人”，动词用单数 baila。"
+  },
+  {
+   "es": "Mei no sabe bailar y tiene vergüenza.",
+   "zh": "小美不会跳舞，觉得很不好意思。",
+   "note": "saber + 动词原形 = 会做某事。tener vergüenza 是“害羞、难为情”，用 tener 而不是 ser/estar。"
+  },
+  {
+   "es": "Una señora mayor le dice: «Ven, nena, yo te enseño».",
+   "zh": "一位年长的太太对她说：“来，姑娘，我教你。”",
+   "note": "nena 是波多黎各人对女孩、年轻女性的亲切称呼。ven 是 venir 的命令式；te enseño =“我教你”。"
+  },
+  {
+   "es": "«Es fácil: un, dos, tres... cinco, seis, siete».",
+   "zh": "“很简单：一、二、三……五、六、七。”",
+   "note": "萨尔萨基本步数八拍，但第四拍和第八拍停顿不踩，所以口令里没有 cuatro 和 ocho。"
+  },
+  {
+   "es": "Mei mira sus pies y cuenta en voz baja.",
+   "zh": "小美盯着自己的脚，小声数着拍子。",
+   "note": "cuenta 来自 contar（数数），o 变 ue。en voz baja =“小声地”，反义是 en voz alta。"
+  },
+  {
+   "es": "«¡No mires los pies! Escucha la clave», dice la señora.",
+   "zh": "“别看脚！听 clave 的节拍。”太太说。",
+   "note": "no mires 是否定命令式（mirar）。la clave 是两根木棒敲出的固定节奏型，整首萨尔萨都跟着它走。"
+  },
+  {
+   "es": "Poco a poco, Mei siente el ritmo.",
+   "zh": "渐渐地，小美感觉到了节奏。",
+   "note": "poco a poco =“一点一点地”。siente 来自 sentir（感觉），e 变 ie。"
+  },
+  {
+   "es": "El cantante grita: «¡Wepa!», y todos aplauden.",
+   "zh": "歌手大喊一声“¡Wepa!”，大家都鼓起掌来。",
+   "note": "¡Wepa! 是波多黎各人最有代表性的欢呼，表示高兴、叫好，在聚会上到处都能听到。"
+  },
+  {
+   "es": "Mei ya no tiene vergüenza; ahora no quiere parar.",
+   "zh": "小美不再害羞了；现在她根本不想停下来。",
+   "note": "ya no =“不再”。querer + 动词原形 =“想要做某事”；parar 是“停下”。"
+  },
+  {
+   "es": "A las dos de la mañana, todavía está en la pista.",
+   "zh": "凌晨两点，她还在舞池里。",
+   "note": "la pista (de baile) 是“舞池”。de la mañana 也用于凌晨的钟点；todavía =“仍然”。"
+  }
+ ],
+ "phrases": {
+  "por la noche": "在晚上",
+  "en vivo": "现场（演出）",
+  "todo el mundo": "所有人",
+  "tiene vergüenza": "害羞、不好意思",
+  "en voz baja": "小声地",
+  "poco a poco": "渐渐地",
+  "ya no": "不再",
+  "de la mañana": "早上/凌晨（钟点）"
+ },
+ "gloss": {
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "viernes": [
+   "el viernes",
+   "星期五",
+   "Friday"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "noche": [
+   "la noche",
+   "夜晚",
+   "night"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "san": [
+   "San Juan",
+   "圣胡安（San 即“圣”）",
+   "San (Juan)"
+  ],
+  "juan": [
+   "San Juan",
+   "圣胡安（波多黎各首府）",
+   "(San) Juan"
+  ],
+  "mei": [
+   "Mei",
+   "小美（人名）",
+   "Mei (name)"
+  ],
+  "entra": [
+   "entrar",
+   "进入（现在时，她）",
+   "enters"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "bar": [
+   "el bar",
+   "酒吧",
+   "bar"
+  ],
+  "pequeño": [
+   "pequeño",
+   "小的",
+   "small"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "música": [
+   "la música",
+   "音乐",
+   "music"
+  ],
+  "vivo": [
+   "en vivo",
+   "(en vivo) 现场的",
+   "live"
+  ],
+  "orquesta": [
+   "la orquesta",
+   "（萨尔萨）乐队",
+   "orchestra, band"
+  ],
+  "tiene": [
+   "tener",
+   "有（现在时，他/她）",
+   "has"
+  ],
+  "diez": [
+   "diez",
+   "十",
+   "ten"
+  ],
+  "músicos": [
+   "el músico",
+   "乐手（复数）",
+   "musicians"
+  ],
+  "trompetas": [
+   "la trompeta",
+   "小号（复数）",
+   "trumpets"
+  ],
+  "congas": [
+   "la conga",
+   "康加鼓（复数）",
+   "conga drums"
+  ],
+  "piano": [
+   "el piano",
+   "钢琴",
+   "piano"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "cantante": [
+   "el cantante",
+   "歌手",
+   "singer"
+  ],
+  "rápida": [
+   "rápido",
+   "快的（阴性）",
+   "fast"
+  ],
+  "alegre": [
+   "alegre",
+   "欢快的",
+   "cheerful"
+  ],
+  "todo": [
+   "todo",
+   "一切；全部",
+   "all, everything"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "mundo": [
+   "el mundo",
+   "世界",
+   "world"
+  ],
+  "baila": [
+   "bailar",
+   "跳舞（现在时，他/她）",
+   "dances"
+  ],
+  "jóvenes": [
+   "el joven",
+   "年轻人（复数）",
+   "young people"
+  ],
+  "abuelos": [
+   "el abuelo",
+   "祖父母；老人们",
+   "grandparents"
+  ],
+  "parejas": [
+   "la pareja",
+   "情侣；舞伴（复数）",
+   "couples"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "sabe": [
+   "saber",
+   "会；知道（现在时，她）",
+   "knows how to"
+  ],
+  "bailar": [
+   "bailar",
+   "跳舞",
+   "to dance"
+  ],
+  "vergüenza": [
+   "la vergüenza",
+   "害羞；难为情",
+   "shame, embarrassment"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "señora": [
+   "la señora",
+   "太太；女士",
+   "lady"
+  ],
+  "mayor": [
+   "mayor",
+   "年长的",
+   "older, elderly"
+  ],
+  "le": [
+   "le",
+   "给他/她（间接宾语）",
+   "to him/her"
+  ],
+  "dice": [
+   "decir",
+   "说（现在时，他/她）",
+   "says"
+  ],
+  "ven": [
+   "venir",
+   "来（命令式，tú）",
+   "come!"
+  ],
+  "nena": [
+   "la nena",
+   "姑娘（波多黎各亲切称呼）",
+   "girl, honey"
+  ],
+  "yo": [
+   "yo",
+   "我",
+   "I"
+  ],
+  "te": [
+   "te",
+   "你（宾格/与格）",
+   "you"
+  ],
+  "enseño": [
+   "enseñar",
+   "教（现在时，我）",
+   "I teach"
+  ],
+  "fácil": [
+   "fácil",
+   "容易的",
+   "easy"
+  ],
+  "dos": [
+   "dos",
+   "二",
+   "two"
+  ],
+  "tres": [
+   "tres",
+   "三",
+   "three"
+  ],
+  "cinco": [
+   "cinco",
+   "五",
+   "five"
+  ],
+  "seis": [
+   "seis",
+   "六",
+   "six"
+  ],
+  "siete": [
+   "siete",
+   "七",
+   "seven"
+  ],
+  "mira": [
+   "mirar",
+   "看（现在时他/她；或命令式 tú）",
+   "looks; look!"
+  ],
+  "sus": [
+   "su",
+   "他/她/他们的（复数）",
+   "his, her, their"
+  ],
+  "pies": [
+   "el pie",
+   "脚（复数）",
+   "feet"
+  ],
+  "cuenta": [
+   "contar",
+   "数数（现在时，她）",
+   "counts"
+  ],
+  "voz": [
+   "la voz",
+   "声音",
+   "voice"
+  ],
+  "baja": [
+   "bajo",
+   "低的（阴性）",
+   "low"
+  ],
+  "mires": [
+   "mirar",
+   "看（否定命令式，tú）",
+   "(don't) look"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "escucha": [
+   "escuchar",
+   "听（命令式，tú）",
+   "listen!"
+  ],
+  "clave": [
+   "la clave",
+   "克拉维节奏；响棒",
+   "clave (rhythm)"
+  ],
+  "poco": [
+   "poco",
+   "一点",
+   "little"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "siente": [
+   "sentir",
+   "感觉到（现在时，她）",
+   "feels"
+  ],
+  "ritmo": [
+   "el ritmo",
+   "节奏",
+   "rhythm"
+  ],
+  "grita": [
+   "gritar",
+   "喊（现在时，他）",
+   "shouts"
+  ],
+  "wepa": [
+   "¡wepa!",
+   "哇！太棒了！（波多黎各欢呼语）",
+   "woo-hoo! (PR cheer)"
+  ],
+  "todos": [
+   "todo",
+   "所有人；所有的",
+   "everyone, all"
+  ],
+  "aplauden": [
+   "aplaudir",
+   "鼓掌（现在时，他们）",
+   "they applaud"
+  ],
+  "ya": [
+   "ya",
+   "已经；(ya no) 不再",
+   "already; no longer"
+  ],
+  "ahora": [
+   "ahora",
+   "现在",
+   "now"
+  ],
+  "quiere": [
+   "querer",
+   "想要（现在时，她）",
+   "wants"
+  ],
+  "parar": [
+   "parar",
+   "停下",
+   "to stop"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "mañana": [
+   "la mañana",
+   "早晨；凌晨",
+   "morning"
+  ],
+  "todavía": [
+   "todavía",
+   "仍然",
+   "still"
+  ],
+  "está": [
+   "estar",
+   "在；处于（现在时，他/她）",
+   "is"
+  ],
+  "pista": [
+   "la pista",
+   "舞池",
+   "dance floor"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Qué instrumentos tiene la orquesta?",
+   "options": [
+    "Guitarras y violines",
+    "Solo un piano",
+    "Trompetas, congas y piano",
+    "Tambores de bomba"
+   ],
+   "answer": 2,
+   "why": "文中说乐队有 trompetas, congas, piano y un cantante。"
+  },
+  {
+   "q": "¿Por qué Mei no baila al principio?",
+   "options": [
+    "Porque no sabe bailar y tiene vergüenza",
+    "Porque no le gusta la música",
+    "Porque está cansada",
+    "Porque el bar es muy pequeño"
+   ],
+   "answer": 0,
+   "why": "Mei no sabe bailar y tiene vergüenza：她不会跳，又害羞。"
+  },
+  {
+   "q": "¿Qué dice la señora?",
+   "options": [
+    "«Mira tus pies»",
+    "«Cuenta hasta diez»",
+    "«Vamos a casa»",
+    "«No mires los pies, escucha la clave»"
+   ],
+   "answer": 3,
+   "why": "老太太让她别看脚，要听 clave 的节奏。"
+  }
+ ]
+}

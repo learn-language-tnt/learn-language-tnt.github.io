@@ -1,0 +1,683 @@
+{
+  "id": "comida-04-lechonera",
+  "topic": "comida",
+  "level": 2,
+  "type": "dialogue",
+  "title": "En la lechonera de Guavate",
+  "title_zh": "在瓜瓦特的烤猪店",
+  "intro_zh": "山里的“烤猪之路”上，整只乳猪在炭火上转了一上午。小梅敢不敢尝尝那根黑乎乎的血肠？",
+  "sentences": [
+    {
+      "sp": "Carlos",
+      "es": "Llegamos a Guavate. Aquí está la famosa Ruta del Lechón.",
+      "zh": "我们到瓜瓦特了。这里就是著名的“烤猪之路”。",
+      "note": "llegamos 是 llegar 的简单过去时（nosotros），形式和现在时一样。Guavate 在山城 Cayey，一条路上全是 lechoneras（烤猪店），周末特别热闹。"
+    },
+    {
+      "sp": "Mei",
+      "es": "¡Qué olor tan rico! Ya me dio hambre.",
+      "zh": "好香啊！我一下子就饿了。",
+      "note": "¡Qué + 名词 + tan + 形容词! 是感叹句型。me dio hambre 字面是“它给了我饿”，dio 是 dar 的过去时；这是“我饿了”的地道说法。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Mira, asaron ese lechón en la vara durante horas.",
+      "zh": "你看，那只猪是串在杆子上烤了好几个小时的。",
+      "note": "asaron 是 asar（烤）的过去时 ellos 形式，这里泛指“人们”。lechón a la vara 就是把整猪串在长杆上慢慢转着烤。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "¡Buenas! ¿Qué les sirvo?",
+      "zh": "你们好！给你们来点什么？",
+      "note": "¡Buenas! 是很随意的问候，一天中什么时候都能用。sirvo 来自 servir（e 变 i）；les 是“给你们”。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Una libra de lechón, por favor. Y con bastante cuerito.",
+      "zh": "请来一磅烤猪肉。多给点脆皮。",
+      "note": "在 lechonera 烤猪肉按磅（libra）卖。bastante 是“相当多”。cuerito 是 cuero（皮）的指小形式，专指烤猪的脆皮。"
+    },
+    {
+      "sp": "Mei",
+      "es": "¿Qué es el cuerito?",
+      "zh": "cuerito 是什么？",
+      "note": "又是万能问句 ¿Qué es…?。很多波多黎各的食物名字在课本里找不到，直接问就好。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Es la piel del lechón, bien crujiente. Es lo mejor.",
+      "zh": "就是烤猪的皮，特别脆。那是最好吃的部分。",
+      "note": "bien + 形容词在口语里等于 muy（非常）。lo mejor 是“最好的东西/部分”，lo + 形容词可以构成抽象名词。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "¿Lo quieren con arroz con gandules?",
+      "zh": "要配木豆饭吗？",
+      "note": "lo 指 el lechón。arroz con gandules（木豆饭）用 sofrito 调味，是波多黎各的“国饭”，烤猪的固定搭档。"
+    },
+    {
+      "sp": "Mei",
+      "es": "Sí, claro. Ayer lo probé en San Juan y me encantó.",
+      "zh": "当然要。我昨天在圣胡安尝过，特别喜欢。",
+      "note": "probé 是 probar（尝）的过去时 yo 形式。me encantó 是 encantar 的过去时，用法和 gustar 一样：“它让我着迷”。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "¿Y morcilla? La hicimos esta mañana.",
+      "zh": "血肠要吗？我们今天早上刚做的。",
+      "note": "hicimos 是 hacer 的过去时 nosotros 形式（不规则：hice, hiciste, hizo, hicimos…）。la 指 la morcilla。"
+    },
+    {
+      "sp": "Mei",
+      "es": "No sé... ¿De qué es?",
+      "zh": "我不知道……是用什么做的？",
+      "note": "sé 是 saber 的 yo 形式，注意重音符号（se 没有重音时是代词）。¿De qué es? 问的是“用什么做的”。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Es una salchicha de sangre con arroz y especias. Pruébala, no te vas a arrepentir.",
+      "zh": "是用血、米饭和香料做的香肠。尝尝吧，你不会后悔的。",
+      "note": "pruébala = prueba（probar 的 tú 命令式）+ la，代词接在肯定命令式后面，要加重音符号。arrepentirse 是“后悔”。"
+    },
+    {
+      "sp": "Mei",
+      "es": "Bueno, deme un pedacito. Si no me gusta, te la doy.",
+      "zh": "好吧，给我一小块。要是我不喜欢，就给你。",
+      "note": "deme = dé（dar 的 usted 命令式）+ me。te la doy 有两个代词：间接宾语 te 在前，直接宾语 la 在后。"
+    },
+    {
+      "sp": "Empleado",
+      "es": "¿Algo más? ¿Guineítos, yuca, algo de beber?",
+      "zh": "还要别的吗？小青蕉、木薯，或者喝点什么？",
+      "note": "guineítos 一般指 guineítos en escabeche，用醋和橄榄油腌的青香蕉片。guineo 是波多黎各对香蕉的叫法。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Dos maltas bien frías. Hoy no vamos a contar calorías.",
+      "zh": "两瓶冰镇麦芽汽水。今天我们不数卡路里。",
+      "note": "malta 是一种不含酒精的深色麦芽饮料，很甜，波多黎各人从小喝到大。vamos a + 动词原形表示将要做的事。"
+    },
+    {
+      "sp": "Mei",
+      "es": "¡La morcilla está buenísima! Ya no te la voy a dar.",
+      "zh": "这血肠太好吃了！我不给你了。",
+      "note": "buenísima = buena + -ísima（非常）。说食物“好吃”用 estar bueno。ya no 表示“不再……了”。"
+    },
+    {
+      "sp": "Carlos",
+      "es": "Lo sabía. Cuando era niño, mi familia venía aquí todos los domingos.",
+      "zh": "我就知道。我小时候，我们一家每个星期天都来这儿。",
+      "note": "sabía、era、venía 都是未完成过去时（imperfecto），用来讲过去的习惯和背景。Lo sabía 是“我早就知道”。"
+    },
+    {
+      "sp": "Mei",
+      "es": "Con razón. ¡Yo también voy a volver!",
+      "zh": "怪不得。我也要再来！",
+      "note": "con razón 是“难怪、怪不得”。volver 是“回来、再来”。"
+    }
+  ],
+  "phrases": {
+    "me dio hambre": "我饿了（字面：它给了我饿）",
+    "por favor": "请",
+    "arroz con gandules": "木豆饭（波多黎各国菜）",
+    "lo mejor": "最好的部分",
+    "con razón": "难怪，怪不得",
+    "ya no": "不再",
+    "algo más": "还要别的吗",
+    "lo sabía": "我就知道",
+    "de qué es": "是什么做的",
+    "ruta del lechón": "烤猪之路（瓜瓦特的美食公路）"
+  },
+  "gloss": {
+    "llegamos": [
+      "llegar",
+      "到达（过去时，我们）",
+      "we arrived"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "guavate": [
+      "Guavate",
+      "瓜瓦特（Cayey 山区以烤猪闻名的地方）",
+      "Guavate (famous for roast pork)"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "está": [
+      "estar",
+      "在；是（现在时，它/她）",
+      "is"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "famosa": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "ruta": [
+      "la ruta",
+      "路线；(Ruta del Lechón) 烤猪之路",
+      "route"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "lechón": [
+      "el lechón",
+      "烤乳猪，烤猪",
+      "roast suckling pig"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么（感叹）",
+      "what; how (exclamation)"
+    ],
+    "olor": [
+      "el olor",
+      "气味，香味",
+      "smell"
+    ],
+    "tan": [
+      "tan",
+      "这么，如此",
+      "so, such"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "ya": [
+      "ya",
+      "已经；(ya no) 不再",
+      "already; (no longer)"
+    ],
+    "me": [
+      "me",
+      "我（宾语代词）；给我",
+      "me, to me"
+    ],
+    "dio": [
+      "dar",
+      "给（过去时，他/她/它）",
+      "gave"
+    ],
+    "hambre": [
+      "el hambre",
+      "饿，饥饿",
+      "hunger"
+    ],
+    "mira": [
+      "mirar",
+      "看（命令式，你）",
+      "look"
+    ],
+    "asaron": [
+      "asar",
+      "烤（过去时，他们/人们）",
+      "they roasted"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "vara": [
+      "la vara",
+      "长杆（烤猪用的杆子）",
+      "pole, spit"
+    ],
+    "durante": [
+      "durante",
+      "在……期间",
+      "during, for"
+    ],
+    "horas": [
+      "la hora",
+      "小时",
+      "hours"
+    ],
+    "buenas": [
+      "bueno",
+      "(¡Buenas!) 你好（随意的问候）",
+      "hi, hello (informal greeting)"
+    ],
+    "les": [
+      "les",
+      "给他们/你们/它们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "sirvo": [
+      "servir",
+      "端上，给（现在时，我）",
+      "I serve"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "libra": [
+      "la libra",
+      "磅",
+      "pound"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please)"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "bastante": [
+      "bastante",
+      "相当多的，足够的",
+      "quite a lot of, plenty"
+    ],
+    "cuerito": [
+      "el cuerito",
+      "烤猪脆皮（cuero 的指小形式）",
+      "crispy pork skin"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "piel": [
+      "la piel",
+      "皮，皮肤",
+      "skin"
+    ],
+    "bien": [
+      "bien",
+      "好；（口语）很，非常",
+      "well; (colloquial) very"
+    ],
+    "crujiente": [
+      "crujiente",
+      "酥脆的",
+      "crispy, crunchy"
+    ],
+    "lo": [
+      "lo",
+      "它，他（直接宾语代词）；(lo + 形容词) ……的东西",
+      "it, him; the ... thing"
+    ],
+    "mejor": [
+      "mejor",
+      "更好的；最好的",
+      "better; best"
+    ],
+    "quieren": [
+      "querer",
+      "想要（现在时，你们）",
+      "you all want"
+    ],
+    "arroz": [
+      "el arroz",
+      "米饭，大米",
+      "rice"
+    ],
+    "gandules": [
+      "el gandul",
+      "木豆",
+      "pigeon peas"
+    ],
+    "sí": [
+      "sí",
+      "是的；确实（加强语气）",
+      "yes; indeed"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "probé": [
+      "probar",
+      "尝（过去时，我）",
+      "I tried, tasted"
+    ],
+    "san": [
+      "San Juan",
+      "圣（用在男性圣人名前）；(San Juan) 圣胡安",
+      "Saint; (San Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan (capital)"
+    ],
+    "encantó": [
+      "encantar",
+      "使非常喜欢（过去时；me encantó 我特别喜欢）",
+      "I loved it"
+    ],
+    "morcilla": [
+      "la morcilla",
+      "血肠",
+      "blood sausage"
+    ],
+    "hicimos": [
+      "hacer",
+      "做（过去时，我们）",
+      "we made"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "mañana": [
+      "la mañana / mañana",
+      "早上，上午",
+      "morning"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "sé": [
+      "saber",
+      "知道（现在时，我）",
+      "I know"
+    ],
+    "salchicha": [
+      "la salchicha",
+      "香肠",
+      "sausage"
+    ],
+    "sangre": [
+      "la sangre",
+      "血",
+      "blood"
+    ],
+    "especias": [
+      "la especia",
+      "香料",
+      "spices"
+    ],
+    "pruébala": [
+      "probar + la",
+      "尝尝它（命令式，你）",
+      "try it"
+    ],
+    "te": [
+      "te",
+      "你（宾语代词）；给你",
+      "you, to you"
+    ],
+    "vas": [
+      "ir",
+      "去（现在时，你）；(vas a) 将要",
+      "you go; you are going to"
+    ],
+    "arrepentir": [
+      "arrepentirse",
+      "后悔",
+      "to regret"
+    ],
+    "bueno": [
+      "bueno",
+      "好吧（语气词）；好的",
+      "well, okay; good"
+    ],
+    "deme": [
+      "dar + me",
+      "请给我（命令式，您）",
+      "give me (formal)"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "pedacito": [
+      "el pedacito",
+      "一小块（pedazo 的指小形式）",
+      "little piece"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "gusta": [
+      "gustar",
+      "使喜欢（me gusta 我喜欢；les gusta 它们喜欢）",
+      "is pleasing to, like"
+    ],
+    "doy": [
+      "dar",
+      "给（现在时，我）",
+      "I give"
+    ],
+    "algo": [
+      "algo",
+      "某物，一些东西",
+      "something"
+    ],
+    "más": [
+      "más",
+      "更；最；再",
+      "more, most"
+    ],
+    "guineítos": [
+      "el guineíto",
+      "小青香蕉（常指醋腌青蕉）",
+      "little green bananas (often pickled)"
+    ],
+    "yuca": [
+      "la yuca",
+      "木薯",
+      "cassava"
+    ],
+    "beber": [
+      "beber",
+      "喝",
+      "to drink"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "maltas": [
+      "la malta",
+      "麦芽汽水（无酒精）",
+      "malt sodas"
+    ],
+    "frías": [
+      "frío",
+      "冷的，冰的",
+      "cold"
+    ],
+    "hoy": [
+      "hoy",
+      "今天；如今",
+      "today"
+    ],
+    "vamos": [
+      "ir",
+      "去（现在时，我们）；(vamos a) 将要",
+      "we go; we are going to"
+    ],
+    "contar": [
+      "contar",
+      "数，计算",
+      "to count"
+    ],
+    "calorías": [
+      "la caloría",
+      "卡路里",
+      "calories"
+    ],
+    "buenísima": [
+      "buenísimo",
+      "非常好吃的，棒极了的",
+      "really delicious, great"
+    ],
+    "voy": [
+      "ir",
+      "去（现在时，我）；(voy a) 将要",
+      "I go; I am going to"
+    ],
+    "dar": [
+      "dar",
+      "给",
+      "to give"
+    ],
+    "sabía": [
+      "saber",
+      "知道（未完成过去时，我）",
+      "I knew"
+    ],
+    "cuando": [
+      "cuando",
+      "当……的时候",
+      "when"
+    ],
+    "era": [
+      "ser",
+      "是（未完成过去时，我/它）",
+      "was"
+    ],
+    "niño": [
+      "el niño",
+      "小男孩，孩子",
+      "boy, child"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "familia": [
+      "la familia",
+      "家庭，家人",
+      "family"
+    ],
+    "venía": [
+      "venir",
+      "来（未完成过去时，它/他们一家）",
+      "used to come"
+    ],
+    "todos": [
+      "todo",
+      "所有的；(todos los días) 每天",
+      "all, every"
+    ],
+    "los": [
+      "los",
+      "这些（阳性复数定冠词）；它们（宾语代词）",
+      "the; them"
+    ],
+    "domingos": [
+      "el domingo",
+      "星期天",
+      "Sundays"
+    ],
+    "razón": [
+      "la razón",
+      "道理；(tener razón) 说得对；(con razón) 难怪",
+      "reason; (to be right; no wonder)"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also, too"
+    ],
+    "volver": [
+      "volver",
+      "回来，再来",
+      "to come back, return"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué es el cuerito?",
+      "options": [
+        "Un refresco",
+        "Un postre",
+        "La piel crujiente del lechón",
+        "Un tipo de arroz"
+      ],
+      "answer": 2,
+      "why": "卡洛斯解释说 Es la piel del lechón, bien crujiente（烤猪的皮，很脆）。"
+    },
+    {
+      "q": "¿Le gusta la morcilla a Mei?",
+      "options": [
+        "No, se la da a Carlos",
+        "No la prueba",
+        "No, porque está fría",
+        "Sí, le gusta mucho"
+      ],
+      "answer": 3,
+      "why": "小梅说 ¡La morcilla está buenísima!，还说不给卡洛斯了。"
+    },
+    {
+      "q": "¿Cuándo venía la familia de Carlos a Guavate?",
+      "options": [
+        "Todos los domingos",
+        "Solo en Navidad",
+        "Todos los lunes",
+        "Nunca"
+      ],
+      "answer": 0,
+      "why": "卡洛斯说小时候 mi familia venía aquí todos los domingos（每个星期天都来）。"
+    }
+  ]
+}

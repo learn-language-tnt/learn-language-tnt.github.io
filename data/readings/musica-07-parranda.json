@@ -1,0 +1,1000 @@
+{
+ "id": "musica-07-parranda",
+ "topic": "musica",
+ "level": 3,
+ "type": "story",
+ "title": "La parranda: un asalto con música",
+ "title_zh": "帕兰达：一场带音乐的“突袭”",
+ "intro_zh": "半夜十点以后，一群人蹑手蹑脚来到你家门口，然后突然放声高歌——在波多黎各，这叫友谊。",
+ "sentences": [
+  {
+   "es": "En Puerto Rico, la Navidad no se celebra en silencio: se celebra con una parranda.",
+   "zh": "在波多黎各，圣诞节可不是安安静静过的：要用一场帕兰达来庆祝。",
+   "note": "se celebra 是无人称被动（“被庆祝”）。parranda 在其他国家泛指“狂欢”，在波多黎各特指圣诞季走家串户唱歌的习俗。"
+  },
+  {
+   "es": "Una parranda, también llamada asalto navideño, es una visita sorpresa con música en plena noche.",
+   "zh": "帕兰达又叫“圣诞突袭”，是深更半夜带着音乐的突然造访。",
+   "note": "asalto 本义是“袭击、抢劫”，这里是玩笑说法。en plena noche =“在深夜里”；en pleno/a + 名词 =“正当…之中”。"
+  },
+  {
+   "es": "Un grupo de amigos se reúne en secreto, a eso de las diez, con guitarras, cuatros, güiros, maracas y panderos.",
+   "zh": "一群朋友在十点左右悄悄集合，带着吉他、cuatro、刮葫、沙锤和手鼓。",
+   "note": "a eso de + 钟点 =“大约…点”。cuatro 是波多黎各的国民乐器，像小吉他，有五组双弦（名字却叫“四”）。"
+  },
+  {
+   "es": "Quien no sepa tocar nada lleva una olla y una cuchara, que también sirven.",
+   "zh": "什么乐器都不会的人，就带一口锅和一把勺子，那也管用。",
+   "note": "quien no sepa：quien + 虚拟式，指“任何不会…的人”（不确定是谁）。sepa 是 saber 的虚拟式；servir =“有用”。"
+  },
+  {
+   "es": "Llegan sin hacer ruido hasta la puerta de un vecino que ya duerme.",
+   "zh": "他们一点声响也不出，来到一位已经睡下的邻居门口。",
+   "note": "sin + 动词原形 =“不…地”：sin hacer ruido =“不出声”。duerme 来自 dormir，o 变 ue。"
+  },
+  {
+   "es": "Entonces alguien da la señal, y todos empiezan a cantar a gritos un aguinaldo.",
+   "zh": "这时有人发出信号，所有人开始扯着嗓子唱起一首 aguinaldo。",
+   "note": "a gritos =“大喊大叫地”。aguinaldo 是波多黎各的传统圣诞歌曲；empezar a + 原形 =“开始做”。"
+  },
+  {
+   "es": "Dentro de la casa se encienden las luces, y el dueño sale en pijama, medio dormido.",
+   "zh": "屋里的灯亮了，主人穿着睡衣、半睡半醒地走出来。",
+   "note": "encenderse =“（灯）亮起”，e 变 ie。medio dormido：medio 作副词是“半…”，不随性数变化。"
+  },
+  {
+   "es": "Aunque finja estar molesto, en el fondo está encantado de que hayan pensado en él.",
+   "zh": "就算他装作不高兴，其实心里美滋滋的：大家想到了他。",
+   "note": "aunque + 虚拟式 =“即使、就算”。de que hayan pensado 是现在完成时虚拟式，由表示情感的 estar encantado de que 引出。"
+  },
+  {
+   "es": "La tradición exige que abra la puerta y que les ofrezca algo de comer y de beber.",
+   "zh": "按照传统，他必须开门，还得给大家拿点吃的喝的。",
+   "note": "exigir que + 虚拟式（abra、ofrezca）：表示要求。ofrezca 来自 ofrecer，虚拟式 c 变 zc。"
+  },
+  {
+   "es": "Por eso, en diciembre, toda familia precavida guarda pasteles, arroz con gandules y una botella de coquito, por si acaso.",
+   "zh": "所以一到十二月，凡是有远见的人家都会备好 pasteles、木豆饭和一瓶 coquito，以防万一。",
+   "note": "por si acaso =“以防万一”。pasteles 是用香蕉叶包的肉馅“粽子”，不是蛋糕；coquito 是加朗姆酒的椰奶圣诞饮品。"
+  },
+  {
+   "es": "Después de una hora de canciones, los músicos anuncian que se van a la próxima casa.",
+   "zh": "唱了一个钟头以后，乐手们宣布要去下一家了。",
+   "note": "irse =“离开、走了”，se van 是现在时。próximo/a =“下一个”。"
+  },
+  {
+   "es": "Pero no se van solos: el dueño se viste y se une al grupo.",
+   "zh": "但他们可不是自己走的：主人穿好衣服，也加入了队伍。",
+   "note": "vestirse（e 变 i）=“穿衣服”；unirse a =“加入”。被“袭击”的人接着去“袭击”别人，这是帕兰达的规矩。"
+  },
+  {
+   "es": "Así, la parranda crece de casa en casa, como una bola de nieve en una isla donde nunca nieva.",
+   "zh": "就这样，帕兰达一家接一家地壮大，像个雪球——在一座从不下雪的岛上。",
+   "note": "de casa en casa =“挨家挨户”。crece 来自 crecer（增长）；nieva 是 nevar（下雪）的变位，e 变 ie。"
+  },
+  {
+   "es": "En la última casa, ya de madrugada, se sirve un asopao de pollo bien caliente.",
+   "zh": "到了最后一家，已是凌晨，主人端上热腾腾的鸡肉 asopao。",
+   "note": "asopao（= asopado，口语里 d 脱落）是介于汤和饭之间的浓稠米汤饭。bien 在这里是“非常”，加勒比口语常用。"
+  },
+  {
+   "es": "Dicen que, si no fuera por ese caldo espeso con arroz, nadie llegaría despierto al amanecer.",
+   "zh": "人们说，要不是这碗加了米的浓汤，谁也撑不到天亮。",
+   "note": "si no fuera por... + 条件式 =“要不是…就会…”。fuera 是 ser 的虚拟式过去时，llegaría 是条件式。"
+  },
+  {
+   "es": "Hay quienes se quejan de que cada año hay menos parrandas y de que ahora se avisa por teléfono.",
+   "zh": "有些人抱怨帕兰达一年比一年少，还抱怨现在都要先打电话通知。",
+   "note": "hay quienes + 动词 =“有些人…”。quejarse de que =“抱怨…”。avisar =“事先通知”——那样就不算“突袭”了。"
+  },
+  {
+   "es": "Pero mientras alguien tenga un cuatro y ganas de cantar, la tradición seguirá viva.",
+   "zh": "不过，只要还有人有一把 cuatro、有想唱歌的劲头，这个传统就会活下去。",
+   "note": "mientras + 虚拟式（tenga）=“只要…”。tener ganas de =“想要做”。seguirá 是 seguir 的将来时：“会继续”。"
+  },
+  {
+   "es": "Si te invitan a una, no digas que tienes sueño: di que sí y aprende el coro.",
+   "zh": "要是有人邀你参加，别说你困了：答应下来，把副歌学会。",
+   "note": "no digas 是 decir 的否定命令式（虚拟式形式），di 是肯定命令式。tener sueño =“困”；el coro 这里是“副歌”。"
+  }
+ ],
+ "phrases": {
+  "en plena noche": "在深夜",
+  "a eso de": "大约（几点）",
+  "sin hacer ruido": "不出声地",
+  "a gritos": "大喊大叫地",
+  "medio dormido": "半睡半醒",
+  "en el fondo": "其实；在心底",
+  "por eso": "因此",
+  "por si acaso": "以防万一",
+  "se van": "他们走了",
+  "de casa en casa": "挨家挨户",
+  "de madrugada": "在凌晨",
+  "si no fuera por": "要不是因为",
+  "hay quienes": "有些人",
+  "ganas de": "想要…的劲头",
+  "tienes sueño": "你困了"
+ },
+ "gloss": {
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "puerto": [
+   "Puerto Rico",
+   "波多黎各（Puerto 本义“港口”）",
+   "Puerto (Rico)"
+  ],
+  "rico": [
+   "Puerto Rico",
+   "波多黎各（Rico 本义“富饶的”）",
+   "(Puerto) Rico"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "navidad": [
+   "la Navidad",
+   "圣诞节",
+   "Christmas"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "celebra": [
+   "celebrar",
+   "(se celebra) 庆祝（现在时）",
+   "is celebrated"
+  ],
+  "silencio": [
+   "el silencio",
+   "安静",
+   "silence"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "parranda": [
+   "la parranda",
+   "帕兰达（圣诞季走家串户唱歌）",
+   "parranda (carolling party)"
+  ],
+  "también": [
+   "también",
+   "也",
+   "also"
+  ],
+  "llamada": [
+   "llamado",
+   "被称为…的（阴性）",
+   "called"
+  ],
+  "asalto": [
+   "el asalto",
+   "突袭；袭击",
+   "raid, assault"
+  ],
+  "navideño": [
+   "navideño",
+   "圣诞的",
+   "Christmas (adj.)"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "visita": [
+   "la visita",
+   "拜访",
+   "visit"
+  ],
+  "sorpresa": [
+   "la sorpresa",
+   "惊喜；突然的",
+   "surprise"
+  ],
+  "música": [
+   "la música",
+   "音乐",
+   "music"
+  ],
+  "plena": [
+   "pleno",
+   "(en plena noche) 正值…之中",
+   "the middle of"
+  ],
+  "noche": [
+   "la noche",
+   "夜晚",
+   "night"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "grupo": [
+   "el grupo",
+   "一群；队伍",
+   "group"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "amigos": [
+   "el amigo",
+   "朋友（复数）",
+   "friends"
+  ],
+  "reúne": [
+   "reunirse",
+   "(se reúne) 集合（现在时，它）",
+   "gathers"
+  ],
+  "secreto": [
+   "el secreto",
+   "(en secreto) 秘密地",
+   "secret"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "eso": [
+   "eso",
+   "那个；那件事",
+   "that"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "diez": [
+   "diez",
+   "十",
+   "ten"
+  ],
+  "guitarras": [
+   "la guitarra",
+   "吉他（复数）",
+   "guitars"
+  ],
+  "cuatros": [
+   "el cuatro",
+   "cuatro 琴（波多黎各国民乐器，复数）",
+   "cuatros (PR guitars)"
+  ],
+  "güiros": [
+   "el güiro",
+   "刮葫（复数）",
+   "güiros"
+  ],
+  "maracas": [
+   "la maraca",
+   "沙锤（复数）",
+   "maracas"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "panderos": [
+   "el pandero",
+   "手鼓（复数）",
+   "hand drums"
+  ],
+  "quien": [
+   "quien",
+   "…的人",
+   "whoever"
+  ],
+  "sepa": [
+   "saber",
+   "会（虚拟式现在时，他）",
+   "knows (subj.)"
+  ],
+  "tocar": [
+   "tocar",
+   "演奏",
+   "to play"
+  ],
+  "nada": [
+   "nada",
+   "什么也（不）",
+   "anything, nothing"
+  ],
+  "lleva": [
+   "llevar",
+   "带（现在时，他）",
+   "brings"
+  ],
+  "olla": [
+   "la olla",
+   "锅",
+   "pot"
+  ],
+  "cuchara": [
+   "la cuchara",
+   "勺子",
+   "spoon"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "sirven": [
+   "servir",
+   "有用（现在时，它们）",
+   "they work, are useful"
+  ],
+  "llegan": [
+   "llegar",
+   "到达（现在时，他们）",
+   "they arrive"
+  ],
+  "sin": [
+   "sin",
+   "没有；不",
+   "without"
+  ],
+  "hacer": [
+   "hacer",
+   "做；发出",
+   "to make"
+  ],
+  "ruido": [
+   "el ruido",
+   "噪音；声响",
+   "noise"
+  ],
+  "hasta": [
+   "hasta",
+   "直到；甚至",
+   "until; even"
+  ],
+  "puerta": [
+   "la puerta",
+   "门",
+   "door"
+  ],
+  "vecino": [
+   "el vecino",
+   "邻居",
+   "neighbour"
+  ],
+  "ya": [
+   "ya",
+   "已经；(ya no) 不再",
+   "already; no longer"
+  ],
+  "duerme": [
+   "dormir",
+   "睡觉（现在时，他）",
+   "sleeps"
+  ],
+  "entonces": [
+   "entonces",
+   "这时；然后",
+   "then"
+  ],
+  "alguien": [
+   "alguien",
+   "某人",
+   "someone"
+  ],
+  "da": [
+   "dar",
+   "给；发出（现在时，他）",
+   "gives"
+  ],
+  "señal": [
+   "la señal",
+   "信号",
+   "signal"
+  ],
+  "todos": [
+   "todo",
+   "所有人；所有的",
+   "everyone, all"
+  ],
+  "empiezan": [
+   "empezar",
+   "开始（现在时，他们）",
+   "they begin"
+  ],
+  "cantar": [
+   "cantar",
+   "唱歌",
+   "to sing"
+  ],
+  "gritos": [
+   "el grito",
+   "喊叫（a gritos 大喊着）",
+   "shouts"
+  ],
+  "aguinaldo": [
+   "el aguinaldo",
+   "波多黎各传统圣诞歌",
+   "Christmas folk song"
+  ],
+  "dentro": [
+   "dentro",
+   "(dentro de) 在…里面",
+   "inside"
+  ],
+  "casa": [
+   "la casa",
+   "家；房子",
+   "house, home"
+  ],
+  "encienden": [
+   "encenderse",
+   "(se encienden) 亮起（现在时，它们）",
+   "turn on"
+  ],
+  "luces": [
+   "la luz",
+   "灯（复数）",
+   "lights"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "dueño": [
+   "el dueño",
+   "主人",
+   "owner"
+  ],
+  "sale": [
+   "salir",
+   "出来（现在时，他）",
+   "comes out"
+  ],
+  "pijama": [
+   "el pijama",
+   "睡衣",
+   "pyjamas"
+  ],
+  "medio": [
+   "medio",
+   "半…",
+   "half"
+  ],
+  "dormido": [
+   "dormido",
+   "睡着的",
+   "asleep"
+  ],
+  "aunque": [
+   "aunque",
+   "即使；虽然",
+   "even if"
+  ],
+  "finja": [
+   "fingir",
+   "假装（虚拟式现在时，他）",
+   "pretends (subj.)"
+  ],
+  "estar": [
+   "estar",
+   "处于（状态）",
+   "to be"
+  ],
+  "molesto": [
+   "molesto",
+   "生气的；不高兴的",
+   "annoyed"
+  ],
+  "fondo": [
+   "el fondo",
+   "底部（en el fondo 在心底）",
+   "bottom; deep down"
+  ],
+  "está": [
+   "estar",
+   "在；处于（现在时，他/她）",
+   "is"
+  ],
+  "encantado": [
+   "encantado",
+   "非常高兴的",
+   "delighted"
+  ],
+  "hayan": [
+   "haber",
+   "（助动词，虚拟式现在完成时，他们）",
+   "have (subj.)"
+  ],
+  "pensado": [
+   "pensar",
+   "想到（过去分词）",
+   "thought"
+  ],
+  "él": [
+   "él",
+   "他",
+   "he, him"
+  ],
+  "tradición": [
+   "la tradición",
+   "传统",
+   "tradition"
+  ],
+  "exige": [
+   "exigir",
+   "要求（现在时，它）",
+   "demands"
+  ],
+  "abra": [
+   "abrir",
+   "打开（虚拟式现在时，他）",
+   "opens (subj.)"
+  ],
+  "les": [
+   "le",
+   "给他们（间接宾语）",
+   "to them"
+  ],
+  "ofrezca": [
+   "ofrecer",
+   "提供（虚拟式现在时，他）",
+   "offers (subj.)"
+  ],
+  "algo": [
+   "algo",
+   "某物；一点东西",
+   "something"
+  ],
+  "comer": [
+   "comer",
+   "吃",
+   "to eat"
+  ],
+  "beber": [
+   "beber",
+   "喝",
+   "to drink"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "diciembre": [
+   "diciembre",
+   "十二月",
+   "December"
+  ],
+  "toda": [
+   "todo",
+   "整个；每一个（阴性）",
+   "all, every"
+  ],
+  "familia": [
+   "la familia",
+   "家庭",
+   "family"
+  ],
+  "precavida": [
+   "precavido",
+   "有远见的；有准备的（阴性）",
+   "cautious, prepared"
+  ],
+  "guarda": [
+   "guardar",
+   "存放；备着（现在时，它）",
+   "keeps"
+  ],
+  "pasteles": [
+   "el pastel",
+   "波多黎各“粽子”（香蕉叶包的肉馅糕，复数）",
+   "pasteles (PR tamales)"
+  ],
+  "arroz": [
+   "el arroz",
+   "米饭",
+   "rice"
+  ],
+  "gandules": [
+   "el gandul",
+   "木豆（复数）",
+   "pigeon peas"
+  ],
+  "botella": [
+   "la botella",
+   "瓶",
+   "bottle"
+  ],
+  "coquito": [
+   "el coquito",
+   "椰奶朗姆圣诞酒",
+   "coconut eggnog"
+  ],
+  "si": [
+   "si",
+   "如果",
+   "if"
+  ],
+  "acaso": [
+   "acaso",
+   "(por si acaso) 以防万一",
+   "(just in) case"
+  ],
+  "después": [
+   "después",
+   "之后",
+   "after"
+  ],
+  "hora": [
+   "la hora",
+   "小时",
+   "hour"
+  ],
+  "canciones": [
+   "la canción",
+   "歌曲（复数）",
+   "songs"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "músicos": [
+   "el músico",
+   "乐手（复数）",
+   "musicians"
+  ],
+  "anuncian": [
+   "anunciar",
+   "宣布（现在时，他们）",
+   "they announce"
+  ],
+  "van": [
+   "irse",
+   "(se van) 离开（现在时，他们）",
+   "they leave"
+  ],
+  "próxima": [
+   "próximo",
+   "下一个（阴性）",
+   "next"
+  ],
+  "pero": [
+   "pero",
+   "但是",
+   "but"
+  ],
+  "solos": [
+   "solo",
+   "独自的（复数）",
+   "alone"
+  ],
+  "viste": [
+   "vestirse",
+   "(se viste) 穿衣服（现在时，他）",
+   "gets dressed"
+  ],
+  "une": [
+   "unirse",
+   "(se une a) 加入（现在时，他）",
+   "joins"
+  ],
+  "al": [
+   "a + el",
+   "到…；向…（a+el 缩合）",
+   "to the"
+  ],
+  "así": [
+   "así",
+   "就这样",
+   "thus, like this"
+  ],
+  "crece": [
+   "crecer",
+   "壮大；增长（现在时，它）",
+   "grows"
+  ],
+  "como": [
+   "como",
+   "像；如同",
+   "like, as"
+  ],
+  "bola": [
+   "la bola",
+   "球",
+   "ball"
+  ],
+  "nieve": [
+   "la nieve",
+   "雪",
+   "snow"
+  ],
+  "isla": [
+   "la isla",
+   "岛",
+   "island"
+  ],
+  "donde": [
+   "donde",
+   "在那里…的",
+   "where"
+  ],
+  "nunca": [
+   "nunca",
+   "从不",
+   "never"
+  ],
+  "nieva": [
+   "nevar",
+   "下雪（现在时）",
+   "it snows"
+  ],
+  "última": [
+   "último",
+   "最后的（阴性）",
+   "last"
+  ],
+  "madrugada": [
+   "la madrugada",
+   "凌晨",
+   "early morning"
+  ],
+  "sirve": [
+   "servir",
+   "(se sirve) 端上（现在时）",
+   "is served"
+  ],
+  "asopao": [
+   "el asopao",
+   "浓稠的汤饭（波多黎各菜）",
+   "soupy rice stew"
+  ],
+  "pollo": [
+   "el pollo",
+   "鸡肉",
+   "chicken"
+  ],
+  "bien": [
+   "bien",
+   "非常（口语）",
+   "really, very"
+  ],
+  "caliente": [
+   "caliente",
+   "热的",
+   "hot"
+  ],
+  "dicen": [
+   "decir",
+   "说（现在时，人们）",
+   "they say"
+  ],
+  "fuera": [
+   "ser",
+   "是（虚拟式过去时；si no fuera por 要不是）",
+   "were (subj.)"
+  ],
+  "ese": [
+   "ese",
+   "那个（阳性）",
+   "that"
+  ],
+  "caldo": [
+   "el caldo",
+   "汤",
+   "broth"
+  ],
+  "espeso": [
+   "espeso",
+   "浓稠的",
+   "thick"
+  ],
+  "nadie": [
+   "nadie",
+   "没有人",
+   "nobody"
+  ],
+  "llegaría": [
+   "llegar",
+   "会到达（条件式，他）",
+   "would arrive"
+  ],
+  "despierto": [
+   "despierto",
+   "醒着的",
+   "awake"
+  ],
+  "amanecer": [
+   "el amanecer",
+   "天亮；黎明",
+   "dawn"
+  ],
+  "hay": [
+   "haber",
+   "有（无人称）",
+   "there is/are"
+  ],
+  "quienes": [
+   "quien",
+   "…的人们",
+   "those who"
+  ],
+  "quejan": [
+   "quejarse",
+   "(se quejan) 抱怨（现在时，他们）",
+   "they complain"
+  ],
+  "cada": [
+   "cada",
+   "每个",
+   "each, every"
+  ],
+  "año": [
+   "el año",
+   "年",
+   "year"
+  ],
+  "menos": [
+   "menos",
+   "更少",
+   "fewer"
+  ],
+  "parrandas": [
+   "la parranda",
+   "帕兰达（复数）",
+   "parrandas"
+  ],
+  "ahora": [
+   "ahora",
+   "现在",
+   "now"
+  ],
+  "avisa": [
+   "avisar",
+   "(se avisa) 事先通知（现在时）",
+   "one gives notice"
+  ],
+  "teléfono": [
+   "el teléfono",
+   "电话",
+   "phone"
+  ],
+  "mientras": [
+   "mientras",
+   "只要；当…时",
+   "as long as"
+  ],
+  "tenga": [
+   "tener",
+   "有（虚拟式现在时，他）",
+   "has (subj.)"
+  ],
+  "cuatro": [
+   "el cuatro",
+   "cuatro 琴（波多黎各国民乐器）",
+   "cuatro (PR guitar)"
+  ],
+  "ganas": [
+   "las ganas",
+   "愿望；劲头",
+   "desire"
+  ],
+  "seguirá": [
+   "seguir",
+   "会继续（将来时，它）",
+   "will remain"
+  ],
+  "viva": [
+   "vivo",
+   "活着的；鲜活的（阴性）",
+   "alive"
+  ],
+  "te": [
+   "te",
+   "你（宾格/与格）",
+   "you"
+  ],
+  "invitan": [
+   "invitar",
+   "邀请（现在时，他们）",
+   "they invite"
+  ],
+  "digas": [
+   "decir",
+   "说（否定命令式，tú）",
+   "(don't) say"
+  ],
+  "tienes": [
+   "tener",
+   "有（现在时，你）",
+   "you have"
+  ],
+  "sueño": [
+   "el sueño",
+   "困意",
+   "sleepiness"
+  ],
+  "di": [
+   "decir",
+   "说（命令式，tú）",
+   "say!"
+  ],
+  "sí": [
+   "sí",
+   "是的",
+   "yes"
+  ],
+  "aprende": [
+   "aprender",
+   "学（命令式，tú）",
+   "learn!"
+  ],
+  "coro": [
+   "el coro",
+   "副歌",
+   "chorus"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Qué es una parranda?",
+   "options": [
+    "Un concierto en una plaza",
+    "Una visita sorpresa con música por la noche",
+    "Una comida de Navidad en un restaurante",
+    "Un baile de carnaval"
+   ],
+   "answer": 1,
+   "why": "es una visita sorpresa con música en plena noche：深夜带着音乐的突然造访。"
+  },
+  {
+   "q": "¿Qué hace el dueño de la casa cuando los músicos se van?",
+   "options": [
+    "Vuelve a dormir",
+    "Llama a la policía",
+    "Se viste y se une al grupo",
+    "Apaga las luces"
+   ],
+   "answer": 2,
+   "why": "el dueño se viste y se une al grupo：主人穿好衣服也跟着去下一家。"
+  },
+  {
+   "q": "¿Qué se come en la última casa?",
+   "options": [
+    "Asopao de pollo",
+    "Mofongo",
+    "Pizza",
+    "Solo coquito"
+   ],
+   "answer": 0,
+   "why": "En la última casa... se sirve un asopao de pollo bien caliente。"
+  }
+ ]
+}

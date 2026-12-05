@@ -1,0 +1,844 @@
+{
+  "id": "vida-06-santurce",
+  "topic": "vida",
+  "level": 2,
+  "type": "story",
+  "title": "Un paseo por Santurce",
+  "title_zh": "漫步桑图尔塞",
+  "intro_zh": "白天看巨幅壁画、逛菜市场；到了晚上，同一个菜市场变成全城最热闹的露天舞池。",
+  "sentences": [
+    {
+      "es": "El sábado pasado fui a Santurce, un barrio de San Juan lleno de arte.",
+      "zh": "上周六我去了桑图尔塞，圣胡安一个充满艺术的街区。",
+      "note": "fui 在这里是 ir 的简单过去时“我去了”。lleno de 是“充满…的”。"
+    },
+    {
+      "es": "Mi amiga Marisol vive allí y me llevó a caminar por la calle Cerra.",
+      "zh": "我的朋友玛丽索尔住在那儿，她带我去塞拉街散步。",
+      "note": "me llevó a + 动词原形 是“带我去做…”。calle Cerra 是桑图尔塞著名的涂鸦街。"
+    },
+    {
+      "es": "Las paredes estaban cubiertas de murales enormes de todos los colores.",
+      "zh": "墙上布满了五颜六色的巨幅壁画。",
+      "note": "estaban 是 estar 的未完成时，用来描写场景。cubiertas 是 cubrir 的过去分词，和 paredes 保持阴性复数。"
+    },
+    {
+      "es": "Vi una mujer gigante con flores en el pelo, un gallo azul y un coquí del tamaño de una guagua.",
+      "zh": "我看到一个头上戴花的巨人女子、一只蓝色的公鸡，还有一只公交车那么大的科基蛙。",
+      "note": "vi 是 ver 的过去时。coquí 是波多黎各特有的小树蛙，是岛的象征。guagua 是波多黎各的“公交车”。"
+    },
+    {
+      "es": "Marisol me explicó que artistas de la isla y de otros países vinieron a pintar estas paredes.",
+      "zh": "玛丽索尔告诉我，岛上和其他国家的艺术家来这里画了这些墙。",
+      "note": "explicó 来自 explicar。vinieron 是 venir 的不规则过去时“他们”形式。"
+    },
+    {
+      "es": "Antes, muchos edificios estaban abandonados; ahora la gente viene a sacarles fotos.",
+      "zh": "以前很多楼房都废弃了；现在人们专门来给它们拍照。",
+      "note": "sacar fotos 是“拍照”。sacarles 的 les 指 edificios：“给它们拍照”。"
+    },
+    {
+      "es": "Después caminamos hasta la Placita, la plaza del mercado de Santurce.",
+      "zh": "然后我们走到了 La Placita，也就是桑图尔塞的市场广场。",
+      "note": "caminamos 在这里是过去时（-ar 动词的“我们”形式现在时和过去时相同）。La Placita 是 plaza 的小称，“小广场”。"
+    },
+    {
+      "es": "De día es un mercado tranquilo donde venden frutas, viandas y jugos naturales.",
+      "zh": "白天它是个安静的市场，卖水果、根茎类蔬菜和天然果汁。",
+      "note": "de día 是“在白天”。viandas 在波多黎各指木薯、芋头、大蕉等淀粉类根茎蔬菜。jugo 是拉美的“果汁”。"
+    },
+    {
+      "es": "Compré un jugo de parcha y hablé con un señor que vendía aguacates.",
+      "zh": "我买了一杯百香果汁，还和一位卖牛油果的先生聊了天。",
+      "note": "parcha 是波多黎各对百香果的叫法（别处叫 maracuyá）。vendía 用未完成时，表示他当时正在卖。"
+    },
+    {
+      "es": "Me dijo: «Vuelve por la noche, que esto cambia mucho».",
+      "zh": "他对我说：“晚上再来，这儿可大不一样。”",
+      "note": "vuelve 是 volver 对 tú 的命令式。这里的 que 表示原因，相当于“因为”，口语里很常见。"
+    },
+    {
+      "es": "Volvimos a las diez, y casi no reconocí el lugar.",
+      "zh": "我们十点钟回去，我差点认不出那个地方。",
+      "note": "a las diez 是“在十点”。reconocí 来自 reconocer（认出）。"
+    },
+    {
+      "es": "Había música en cada esquina y cientos de personas bailaban salsa en la calle.",
+      "zh": "每个街角都有音乐，几百人在街上跳萨尔萨。",
+      "note": "había 是 hay 的未完成时，“（当时）有”。bailaban 描写当时正在进行的场面。"
+    },
+    {
+      "es": "Los bares y restaurantes alrededor del mercado estaban llenos.",
+      "zh": "市场周围的酒吧和餐馆都坐满了。",
+      "note": "alrededor de 是“在…周围”。尤其周四到周六晚上，La Placita 是圣胡安最热闹的地方之一。"
+    },
+    {
+      "es": "Yo no sabía bailar, pero una señora mayor me tomó de la mano y me enseñó los pasos.",
+      "zh": "我不会跳舞，但一位年长的太太拉起我的手，教了我舞步。",
+      "note": "sabía 是 saber 的未完成时。tomar de la mano 是“拉着手”。mayor 形容人时是“年长的”。"
+    },
+    {
+      "es": "«¡Aquí nadie se queda sentado!», me gritó.",
+      "zh": "“这儿谁都不许坐着！”她冲我喊。",
+      "note": "quedarse + 形容词 表示“保持某种状态”。nadie 放在动词前时不需要再加 no。"
+    },
+    {
+      "es": "Bailamos y comimos alcapurrias hasta muy tarde.",
+      "zh": "我们跳舞、吃炸肉卷，一直到很晚。",
+      "note": "alcapurria 是用青香蕉和芋头泥包肉馅炸成的小吃。comimos 是 comer 的过去时“我们”形式。"
+    },
+    {
+      "es": "Volví al hotel cansado, sudado y feliz.",
+      "zh": "我回到酒店，又累，又一身汗，又开心。",
+      "note": "volví 是 volver 的过去时“我”形式。sudado 来自 sudar（出汗）。三个形容词描述主语的状态。"
+    }
+  ],
+  "phrases": {
+    "lleno de": "充满…的",
+    "sacarles fotos": "给它们拍照",
+    "de día": "在白天",
+    "por la noche": "在晚上",
+    "a las diez": "在十点",
+    "alrededor del": "在…周围",
+    "de la mano": "拉着手",
+    "se queda sentado": "一直坐着",
+    "jugo de parcha": "百香果汁"
+  },
+  "gloss": {
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "sábado": [
+      "el sábado",
+      "星期六",
+      "Saturday"
+    ],
+    "pasado": [
+      "pasado",
+      "上一个，过去的",
+      "last, past"
+    ],
+    "fui": [
+      "ir",
+      "去（过去时，我）",
+      "I went"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间）；(人前的宾语标记)",
+      "to, at"
+    ],
+    "santurce": [
+      "Santurce",
+      "桑图尔塞（圣胡安的街区）",
+      "Santurce"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "barrio": [
+      "el barrio",
+      "街区，社区",
+      "neighbourhood"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "san": [
+      "San Juan",
+      "圣；(San Juan) 圣胡安",
+      "Saint; San (Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "(San Juan) 圣胡安",
+      "(San) Juan"
+    ],
+    "lleno": [
+      "lleno",
+      "满的；(lleno de) 充满…的",
+      "full"
+    ],
+    "arte": [
+      "el arte",
+      "艺术",
+      "art"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amiga": [
+      "la amiga",
+      "女性朋友",
+      "friend (female)"
+    ],
+    "marisol": [
+      "Marisol",
+      "玛丽索尔（人名）",
+      "Marisol"
+    ],
+    "vive": [
+      "vivir",
+      "住（现在时，她）",
+      "lives"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "me": [
+      "me",
+      "我（宾语代词）",
+      "me"
+    ],
+    "llevó": [
+      "llevar",
+      "带（某人去）（过去时，她）",
+      "she took"
+    ],
+    "caminar": [
+      "caminar",
+      "走路，散步",
+      "to walk"
+    ],
+    "por": [
+      "por",
+      "沿着；(por la noche) 在晚上",
+      "along; at (night)"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词",
+      "the"
+    ],
+    "calle": [
+      "la calle",
+      "街道",
+      "street"
+    ],
+    "cerra": [
+      "la calle Cerra",
+      "塞拉街（桑图尔塞的涂鸦街）",
+      "Cerra Street"
+    ],
+    "las": [
+      "las",
+      "阴性复数定冠词",
+      "the"
+    ],
+    "paredes": [
+      "la pared",
+      "墙（复数）",
+      "walls"
+    ],
+    "estaban": [
+      "estar",
+      "处于（未完成时，他们/它们）",
+      "they were"
+    ],
+    "cubiertas": [
+      "cubierto",
+      "被覆盖的（cubrir 的过去分词，阴性复数）",
+      "covered"
+    ],
+    "murales": [
+      "el mural",
+      "壁画（复数）",
+      "murals"
+    ],
+    "enormes": [
+      "enorme",
+      "巨大的（复数）",
+      "huge"
+    ],
+    "todos": [
+      "todo",
+      "所有人；所有的（阳性复数）",
+      "everyone; all"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "colores": [
+      "el color",
+      "颜色（复数）",
+      "colours"
+    ],
+    "vi": [
+      "ver",
+      "看见（过去时，我）",
+      "I saw"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an"
+    ],
+    "mujer": [
+      "la mujer",
+      "女人",
+      "woman"
+    ],
+    "gigante": [
+      "gigante",
+      "巨大的",
+      "giant"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "flores": [
+      "la flor",
+      "花（复数）",
+      "flowers"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "pelo": [
+      "el pelo",
+      "头发",
+      "hair"
+    ],
+    "gallo": [
+      "el gallo",
+      "公鸡",
+      "rooster"
+    ],
+    "azul": [
+      "azul",
+      "蓝色的",
+      "blue"
+    ],
+    "coquí": [
+      "el coquí",
+      "科基蛙（波多黎各特有的小树蛙）",
+      "coquí frog"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "tamaño": [
+      "el tamaño",
+      "大小，尺寸",
+      "size"
+    ],
+    "guagua": [
+      "la guagua",
+      "公交车（波多黎各用法）",
+      "bus (PR)"
+    ],
+    "explicó": [
+      "explicar",
+      "解释（过去时，她）",
+      "explained"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）；因为",
+      "that, who; because"
+    ],
+    "artistas": [
+      "el/la artista",
+      "艺术家（复数）",
+      "artists"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "otros": [
+      "otro",
+      "其他的（阳性复数）",
+      "other"
+    ],
+    "países": [
+      "el país",
+      "国家（复数）",
+      "countries"
+    ],
+    "vinieron": [
+      "venir",
+      "来（过去时，他们）",
+      "they came"
+    ],
+    "pintar": [
+      "pintar",
+      "画，涂",
+      "to paint"
+    ],
+    "estas": [
+      "este",
+      "这些（阴性）",
+      "these"
+    ],
+    "antes": [
+      "antes",
+      "以前；(antes de que) 在…之前",
+      "before"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（阳性复数）",
+      "many"
+    ],
+    "edificios": [
+      "el edificio",
+      "楼房，建筑（复数）",
+      "buildings"
+    ],
+    "abandonados": [
+      "abandonado",
+      "废弃的（阳性复数）",
+      "abandoned"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "viene": [
+      "venir",
+      "来；(viene de) 来自（现在时，他/她/它）",
+      "comes"
+    ],
+    "sacarles": [
+      "sacar",
+      "(sacarles fotos) 给它们拍照",
+      "to take (photos) of them"
+    ],
+    "fotos": [
+      "la foto",
+      "照片（复数）",
+      "photos"
+    ],
+    "después": [
+      "después",
+      "之后，然后",
+      "after, later"
+    ],
+    "caminamos": [
+      "caminar",
+      "走路（过去时，我们）",
+      "we walked"
+    ],
+    "hasta": [
+      "hasta",
+      "直到，到",
+      "until, as far as"
+    ],
+    "placita": [
+      "la Placita",
+      "小广场；La Placita 是桑图尔塞的市场广场",
+      "La Placita (market square)"
+    ],
+    "plaza": [
+      "la plaza",
+      "广场",
+      "square"
+    ],
+    "mercado": [
+      "el mercado",
+      "市场",
+      "market"
+    ],
+    "día": [
+      "el día",
+      "白天；(de día) 在白天",
+      "day"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "tranquilo": [
+      "tranquilo",
+      "安静的，平静的",
+      "quiet, calm"
+    ],
+    "donde": [
+      "donde",
+      "在…的地方",
+      "where"
+    ],
+    "venden": [
+      "vender",
+      "卖（现在时，他们）",
+      "they sell"
+    ],
+    "frutas": [
+      "la fruta",
+      "水果（复数）",
+      "fruit"
+    ],
+    "viandas": [
+      "las viandas",
+      "根茎类蔬菜（木薯、芋头等，波多黎各用法）",
+      "root vegetables (PR)"
+    ],
+    "jugos": [
+      "el jugo",
+      "果汁（复数）",
+      "juices"
+    ],
+    "naturales": [
+      "natural",
+      "天然的（复数）",
+      "natural"
+    ],
+    "compré": [
+      "comprar",
+      "买（过去时，我）",
+      "I bought"
+    ],
+    "jugo": [
+      "el jugo",
+      "果汁",
+      "juice"
+    ],
+    "parcha": [
+      "la parcha",
+      "百香果（波多黎各用法）",
+      "passion fruit (PR)"
+    ],
+    "hablé": [
+      "hablar",
+      "说话，交谈（过去时，我）",
+      "I talked"
+    ],
+    "señor": [
+      "el señor",
+      "先生",
+      "man, sir"
+    ],
+    "vendía": [
+      "vender",
+      "卖（未完成时，他）",
+      "was selling"
+    ],
+    "aguacates": [
+      "el aguacate",
+      "牛油果（复数）",
+      "avocados"
+    ],
+    "dijo": [
+      "decir",
+      "说（过去时，他）",
+      "he said"
+    ],
+    "vuelve": [
+      "volver",
+      "回来（命令式，你）",
+      "come back!"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "esto": [
+      "esto",
+      "这个，这儿（中性）",
+      "this"
+    ],
+    "cambia": [
+      "cambiar",
+      "变化（现在时，它）",
+      "changes"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "much, a lot"
+    ],
+    "volvimos": [
+      "volver",
+      "回来（过去时，我们）",
+      "we came back"
+    ],
+    "diez": [
+      "diez",
+      "十；(a las diez) 十点",
+      "ten"
+    ],
+    "casi": [
+      "casi",
+      "几乎",
+      "almost"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "reconocí": [
+      "reconocer",
+      "认出（过去时，我）",
+      "I recognised"
+    ],
+    "lugar": [
+      "el lugar",
+      "地方",
+      "place"
+    ],
+    "había": [
+      "haber",
+      "有（hay 的未完成时）",
+      "there was/were"
+    ],
+    "música": [
+      "la música",
+      "音乐",
+      "music"
+    ],
+    "cada": [
+      "cada",
+      "每个",
+      "each, every"
+    ],
+    "esquina": [
+      "la esquina",
+      "街角",
+      "corner"
+    ],
+    "cientos": [
+      "ciento",
+      "几百，数百",
+      "hundreds"
+    ],
+    "personas": [
+      "la persona",
+      "人（复数）",
+      "people"
+    ],
+    "bailaban": [
+      "bailar",
+      "跳舞（未完成时，他们）",
+      "they were dancing"
+    ],
+    "salsa": [
+      "la salsa",
+      "萨尔萨（音乐/舞蹈）",
+      "salsa"
+    ],
+    "bares": [
+      "el bar",
+      "酒吧（复数）",
+      "bars"
+    ],
+    "restaurantes": [
+      "el restaurante",
+      "餐馆（复数）",
+      "restaurants"
+    ],
+    "alrededor": [
+      "alrededor",
+      "在周围（alrededor de）",
+      "around"
+    ],
+    "llenos": [
+      "lleno",
+      "满的（阳性复数）",
+      "full"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "sabía": [
+      "saber",
+      "会，知道（未完成时，我）",
+      "I knew (how)"
+    ],
+    "bailar": [
+      "bailar",
+      "跳舞",
+      "to dance"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "señora": [
+      "la señora",
+      "太太，女士",
+      "lady, ma'am"
+    ],
+    "mayor": [
+      "mayor",
+      "年长的",
+      "older, elderly"
+    ],
+    "tomó": [
+      "tomar",
+      "拉，拿（过去时，她）",
+      "she took"
+    ],
+    "mano": [
+      "la mano",
+      "手",
+      "hand"
+    ],
+    "enseñó": [
+      "enseñar",
+      "教（过去时，她）",
+      "she taught"
+    ],
+    "pasos": [
+      "el paso",
+      "步子，舞步（复数）",
+      "steps"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "se": [
+      "se",
+      "(se queda) 反身代词",
+      "(reflexive)"
+    ],
+    "queda": [
+      "quedarse",
+      "(se queda sentado) 一直（坐着）（现在时）",
+      "stays"
+    ],
+    "sentado": [
+      "sentado",
+      "坐着的",
+      "sitting, seated"
+    ],
+    "gritó": [
+      "gritar",
+      "喊（过去时，她）",
+      "she shouted"
+    ],
+    "bailamos": [
+      "bailar",
+      "跳舞（过去时，我们）",
+      "we danced"
+    ],
+    "comimos": [
+      "comer",
+      "吃（过去时，我们）",
+      "we ate"
+    ],
+    "alcapurrias": [
+      "la alcapurria",
+      "炸肉卷（青香蕉芋头泥包肉馅的波多黎各小吃）",
+      "alcapurrias (fritters)"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "tarde": [
+      "tarde",
+      "晚",
+      "late"
+    ],
+    "volví": [
+      "volver",
+      "回到（过去时，我）",
+      "I went back"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…",
+      "to the, at the"
+    ],
+    "hotel": [
+      "el hotel",
+      "酒店",
+      "hotel"
+    ],
+    "cansado": [
+      "cansado",
+      "累的",
+      "tired"
+    ],
+    "sudado": [
+      "sudado",
+      "出了汗的",
+      "sweaty"
+    ],
+    "feliz": [
+      "feliz",
+      "幸福的，开心的",
+      "happy"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué hay en las paredes de la calle Cerra?",
+      "options": [
+        "Fotos viejas",
+        "Murales enormes",
+        "Mapas de la isla",
+        "Nada"
+      ],
+      "answer": 1,
+      "why": "Las paredes estaban cubiertas de murales enormes：墙上布满了巨幅壁画。"
+    },
+    {
+      "q": "¿Cómo es la Placita de día?",
+      "options": [
+        "Un mercado tranquilo",
+        "Una fiesta con música",
+        "Un edificio abandonado",
+        "Una playa"
+      ],
+      "answer": 0,
+      "why": "De día es un mercado tranquilo，卖水果、根茎蔬菜和果汁；晚上才变成派对。"
+    },
+    {
+      "q": "¿Quién le enseñó a bailar al narrador?",
+      "options": [
+        "Marisol",
+        "El señor de los aguacates",
+        "Un artista",
+        "Una señora mayor"
+      ],
+      "answer": 3,
+      "why": "una señora mayor me tomó de la mano y me enseñó los pasos：一位年长的太太教了他舞步。"
+    }
+  ]
+}

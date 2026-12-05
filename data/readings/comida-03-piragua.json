@@ -1,0 +1,559 @@
+{
+  "id": "comida-03-piragua",
+  "topic": "comida",
+  "level": 1,
+  "type": "story",
+  "title": "La piragua",
+  "title_zh": "金字塔刨冰",
+  "intro_zh": "老圣胡安的大热天里，最受欢迎的人不是歌星，而是推着彩色小车卖刨冰的路易斯先生。",
+  "sentences": [
+    {
+      "es": "Hoy hace mucho calor en el Viejo San Juan.",
+      "zh": "今天老圣胡安非常热。",
+      "note": "说天气用 hacer：hace calor（天热）、hace frío（天冷）。Viejo San Juan 是圣胡安的老城区，有彩色的房子和石板路。"
+    },
+    {
+      "es": "En la plaza hay un carrito de muchos colores.",
+      "zh": "广场上有一辆五颜六色的小推车。",
+      "note": "hay 表示“有”，单复数都不变。carrito 是 carro（车）的指小形式：小车。"
+    },
+    {
+      "es": "Es el carrito del piragüero, don Luis.",
+      "zh": "那是刨冰师傅路易斯先生的小车。",
+      "note": "piragüero 是卖 piragua 的人，ü 上的两点表示 u 要发音（gue 读 [gwe]）。don 加名字是对年长男性的尊称。"
+    },
+    {
+      "es": "Don Luis vende piraguas: hielo raspado con sirope de frutas.",
+      "zh": "路易斯先生卖 piragua：浇上水果糖浆的刨冰。",
+      "note": "vende 来自 vender（卖）。raspado 是 raspar（刮、刨）的过去分词，这里当形容词：“刨出来的”。sirope 是糖浆。"
+    },
+    {
+      "es": "Tiene un bloque grande de hielo y lo raspa a mano.",
+      "zh": "他有一大块冰，用手一下一下地刨。",
+      "note": "lo 指 el hielo（冰）。a mano 是“用手、手工”。传统的 piragüero 不用机器，用一个金属刨子。"
+    },
+    {
+      "es": "Luego pone el hielo en un vaso y le da forma de pirámide.",
+      "zh": "接着他把冰放进杯子里，做成金字塔的形状。",
+      "note": "dar forma de… 是“做成……的形状”。le 是间接宾语代词，指“给它（冰）”。"
+    },
+    {
+      "es": "Por eso se llama piragua: «pirámide» y «agua».",
+      "zh": "所以它叫 piragua：“金字塔”加“水”。",
+      "note": "por eso 是“因此”。se llama 来自 llamarse（叫作）。通常认为 piragua 这个名字是 pirámide 和 agua 两个词合成的。"
+    },
+    {
+      "es": "—¿De qué sabor la quiere? —pregunta don Luis.",
+      "zh": "“您要什么口味的？”路易斯先生问。",
+      "note": "la 指 la piragua。¿De qué sabor? 是问口味的固定说法，回答也用 de：de coco（椰子味的）。"
+    },
+    {
+      "es": "Hay de frambuesa, de tamarindo, de coco, de parcha y de china.",
+      "zh": "有覆盆子味、罗望子味、椰子味、百香果味和橙子味。",
+      "note": "波多黎各特色词：parcha 是百香果（别处叫 maracuyá），china 是橙子（别处叫 naranja）。所以 jugo de china 是橙汁，不是“中国汁”！"
+    },
+    {
+      "es": "Una niña pide una de frambuesa, roja como un carro de bomberos.",
+      "zh": "一个小女孩要了一个覆盆子味的，红得像一辆消防车。",
+      "note": "pide 来自 pedir（点、要），e 变 i。como 这里是“像”。carro de bomberos 是消防车；波多黎各说 carro 而不是 coche。"
+    },
+    {
+      "es": "Yo pido una de parcha porque es dulce y un poco ácida.",
+      "zh": "我要了一个百香果味的，因为它甜甜的，又带点酸。",
+      "note": "pido 是 pedir 的 yo 形式。un poco 是“有一点”。ácida 用阴性，因为说的是 la parcha。"
+    },
+    {
+      "es": "El sol es fuerte y la piragua se derrite rápido.",
+      "zh": "太阳很毒，刨冰化得很快。",
+      "note": "derretirse 是“融化”，e 变 i：se derrite。rápido 在这里当副词用：“快”。"
+    },
+    {
+      "es": "Como muy rápido y... ¡ay! ¡Qué frío en la cabeza!",
+      "zh": "我吃得飞快，结果……哎哟！脑袋好冰！",
+      "note": "这里的 como 是动词 comer 的 yo 形式（我吃），和上面表示“像”的 como 长得一样，要看上下文。¡Qué + 名词! 表示感叹。"
+    },
+    {
+      "es": "Cuesta poco y refresca mucho: es el mejor aire acondicionado de la isla.",
+      "zh": "它花钱不多，却特别解暑：这是全岛最好的“空调”。",
+      "note": "cuesta 来自 costar（花费），o 变 ue。el mejor… de… 是最高级：“……中最好的”。aire acondicionado 是空调。"
+    }
+  ],
+  "phrases": {
+    "hace mucho calor": "天气很热",
+    "por eso": "所以，因此",
+    "se llama": "叫作",
+    "a mano": "用手，手工",
+    "un poco": "有一点",
+    "aire acondicionado": "空调",
+    "carro de bomberos": "消防车",
+    "de qué sabor": "什么口味的",
+    "hielo raspado": "刨冰"
+  },
+  "gloss": {
+    "hoy": [
+      "hoy",
+      "今天；如今",
+      "today"
+    ],
+    "hace": [
+      "hacer",
+      "(hace calor) 天气热；(hace + 时间) ……以前；做（现在时，他）",
+      "it is (weather); ago; does"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot, much"
+    ],
+    "calor": [
+      "el calor",
+      "热；(hace calor) 天热",
+      "heat; (it's hot)"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "viejo": [
+      "viejo",
+      "老的；(Viejo San Juan) 老圣胡安",
+      "old; (Old San Juan)"
+    ],
+    "san": [
+      "San Juan",
+      "圣（用在男性圣人名前）；(San Juan) 圣胡安",
+      "Saint; (San Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan (capital)"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "plaza": [
+      "la plaza",
+      "广场",
+      "square, plaza"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is, there are"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "carrito": [
+      "el carrito",
+      "小推车（carro 的指小形式）",
+      "little cart"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "muchos": [
+      "mucho",
+      "很多的",
+      "many"
+    ],
+    "colores": [
+      "el color",
+      "颜色",
+      "colours"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "piragüero": [
+      "el piragüero",
+      "卖刨冰的人",
+      "piragua seller"
+    ],
+    "don": [
+      "don",
+      "先生（用在男性名字前的尊称）",
+      "Mr., Don (respectful title)"
+    ],
+    "luis": [
+      "Luis",
+      "路易斯（男名）",
+      "Luis (name)"
+    ],
+    "vende": [
+      "vender",
+      "卖（现在时，他）",
+      "sells"
+    ],
+    "piraguas": [
+      "la piragua",
+      "金字塔形刨冰",
+      "shaved ice cones"
+    ],
+    "hielo": [
+      "el hielo",
+      "冰",
+      "ice"
+    ],
+    "raspado": [
+      "raspado",
+      "刨出来的，刮碎的",
+      "shaved, scraped"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "sirope": [
+      "el sirope",
+      "糖浆",
+      "syrup"
+    ],
+    "frutas": [
+      "la fruta",
+      "水果",
+      "fruits"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）；(tiene razón) 说得对",
+      "has; you have"
+    ],
+    "bloque": [
+      "el bloque",
+      "块，大块",
+      "block"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big, large"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "lo": [
+      "lo",
+      "它，他（直接宾语代词）；(lo + 形容词) ……的东西",
+      "it, him; the ... thing"
+    ],
+    "raspa": [
+      "raspar",
+      "刮，刨（现在时，他）",
+      "scrapes, shaves"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "mano": [
+      "la mano",
+      "手；(a mano) 用手",
+      "hand; (by hand)"
+    ],
+    "luego": [
+      "luego",
+      "然后，接着",
+      "then"
+    ],
+    "pone": [
+      "poner",
+      "放（现在时，他）",
+      "puts"
+    ],
+    "vaso": [
+      "el vaso",
+      "杯子",
+      "cup, glass"
+    ],
+    "le": [
+      "le",
+      "给他/她/您/它（间接宾语代词）",
+      "to him/her/you/it"
+    ],
+    "da": [
+      "dar",
+      "给（现在时，他）；(dar forma) 做成形状；(dar trabajo) 费事",
+      "gives"
+    ],
+    "forma": [
+      "la forma",
+      "形状",
+      "shape"
+    ],
+    "pirámide": [
+      "la pirámide",
+      "金字塔",
+      "pyramid"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事；(por eso) 所以；(eso sí) 不过",
+      "that"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "llama": [
+      "llamarse",
+      "叫作（现在时，se llama）",
+      "is called"
+    ],
+    "piragua": [
+      "la piragua",
+      "金字塔形刨冰（波多黎各街头小吃）",
+      "shaved ice cone (PR)"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么（感叹）",
+      "what; how (exclamation)"
+    ],
+    "sabor": [
+      "el sabor",
+      "口味，味道",
+      "flavour"
+    ],
+    "quiere": [
+      "querer",
+      "想要（现在时，您/她）",
+      "want(s)"
+    ],
+    "pregunta": [
+      "preguntar",
+      "问（现在时，他）",
+      "asks"
+    ],
+    "frambuesa": [
+      "la frambuesa",
+      "覆盆子",
+      "raspberry"
+    ],
+    "tamarindo": [
+      "el tamarindo",
+      "罗望子，酸角",
+      "tamarind"
+    ],
+    "coco": [
+      "el coco",
+      "椰子",
+      "coconut"
+    ],
+    "parcha": [
+      "la parcha",
+      "百香果（波多黎各用法）",
+      "passion fruit (PR usage)"
+    ],
+    "china": [
+      "la china",
+      "橙子（波多黎各用法）",
+      "orange (PR usage)"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "niña": [
+      "la niña",
+      "小女孩",
+      "girl"
+    ],
+    "pide": [
+      "pedir",
+      "点，要；请求（现在时，他/她）",
+      "orders, asks for"
+    ],
+    "roja": [
+      "rojo",
+      "红色的",
+      "red"
+    ],
+    "como": [
+      "como / comer",
+      "像，如同；（动词 comer）我吃",
+      "like, as; I eat"
+    ],
+    "carro": [
+      "el carro",
+      "车，汽车（波多黎各用法）",
+      "car, truck"
+    ],
+    "bomberos": [
+      "el bombero",
+      "消防员；(carro de bomberos) 消防车",
+      "firefighters; (fire truck)"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "pido": [
+      "pedir",
+      "点，要（现在时，我）",
+      "I order"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "dulce": [
+      "dulce / el dulce",
+      "甜的；甜食",
+      "sweet"
+    ],
+    "poco": [
+      "poco",
+      "少；(un poco) 一点",
+      "little; (a bit)"
+    ],
+    "ácida": [
+      "ácido",
+      "酸的",
+      "sour, tart"
+    ],
+    "sol": [
+      "el sol",
+      "太阳",
+      "sun"
+    ],
+    "fuerte": [
+      "fuerte",
+      "强烈的；浓的",
+      "strong"
+    ],
+    "derrite": [
+      "derretirse",
+      "融化（现在时，se derrite）",
+      "melts"
+    ],
+    "rápido": [
+      "rápido",
+      "快，快地",
+      "fast, quickly"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "ay": [
+      "ay",
+      "哎哟（感叹词）",
+      "ouch, oh"
+    ],
+    "frío": [
+      "el frío",
+      "冷，寒冷",
+      "cold"
+    ],
+    "cabeza": [
+      "la cabeza",
+      "头，脑袋",
+      "head"
+    ],
+    "cuesta": [
+      "costar",
+      "花费，价钱是（现在时，它）",
+      "costs"
+    ],
+    "refresca": [
+      "refrescar",
+      "使凉爽，解暑（现在时，它）",
+      "refreshes, cools"
+    ],
+    "mejor": [
+      "mejor",
+      "更好的；最好的",
+      "better; best"
+    ],
+    "aire": [
+      "el aire",
+      "空气；(aire acondicionado) 空调",
+      "air"
+    ],
+    "acondicionado": [
+      "acondicionado",
+      "调节过的；(aire acondicionado) 空调",
+      "conditioned; (air conditioning)"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué vende don Luis?",
+      "options": [
+        "Café",
+        "Piraguas",
+        "Frutas frescas",
+        "Pan dulce"
+      ],
+      "answer": 1,
+      "why": "文中说 Don Luis vende piraguas，就是浇糖浆的刨冰。"
+    },
+    {
+      "q": "En Puerto Rico, ¿qué fruta es la «china»?",
+      "options": [
+        "El coco",
+        "La piña",
+        "La naranja",
+        "El guineo"
+      ],
+      "answer": 2,
+      "why": "china 是波多黎各对橙子（naranja）的叫法。"
+    },
+    {
+      "q": "¿Qué forma tiene la piragua?",
+      "options": [
+        "De pirámide",
+        "De bola",
+        "De carro",
+        "De sol"
+      ],
+      "answer": 0,
+      "why": "路易斯先生 le da forma de pirámide（做成金字塔形），名字也由此而来。"
+    }
+  ]
+}

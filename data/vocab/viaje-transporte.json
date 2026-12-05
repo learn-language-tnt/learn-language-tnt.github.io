@@ -1,0 +1,422 @@
+{
+  "id": "viaje-transporte",
+  "title_zh": "交通、开车与问路",
+  "icon": "🚗",
+  "words": [
+    {
+      "es": "el carro",
+      "zh": "汽车",
+      "en": "car",
+      "pos": "n",
+      "ex": "Dejé el carro frente al hotel.",
+      "ex_zh": "我把车停在酒店前面了。"
+    },
+    {
+      "es": "la guagua",
+      "zh": "公交车；面包车、SUV（波多黎各用法）",
+      "en": "bus; van, SUV",
+      "pos": "n",
+      "pr": true,
+      "ex": "La guagua pasa cada media hora.",
+      "ex_zh": "公交车每半小时一班。"
+    },
+    {
+      "es": "guiar",
+      "zh": "开车（波多黎各用法，= manejar）",
+      "en": "to drive",
+      "pos": "v",
+      "pr": true,
+      "ex": "¿Quién va a guiar esta noche?",
+      "ex_zh": "今晚谁开车？"
+    },
+    {
+      "es": "el tapón",
+      "zh": "堵车（波多黎各用法）",
+      "en": "traffic jam",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hay un tapón horrible en el expreso.",
+      "ex_zh": "高速上堵得厉害。"
+    },
+    {
+      "es": "la calle",
+      "zh": "街道",
+      "en": "street",
+      "pos": "n",
+      "ex": "El restaurante está en esta calle.",
+      "ex_zh": "餐厅就在这条街上。"
+    },
+    {
+      "es": "doblar",
+      "zh": "转弯",
+      "en": "to turn",
+      "pos": "v",
+      "ex": "Dobla a la derecha en la luz.",
+      "ex_zh": "在红绿灯那儿右转。"
+    },
+    {
+      "es": "derecho",
+      "zh": "直走；直的",
+      "en": "straight ahead",
+      "pos": "adv",
+      "ex": "Sigue derecho hasta la plaza.",
+      "ex_zh": "一直走到广场。"
+    },
+    {
+      "es": "la izquierda",
+      "zh": "左边",
+      "en": "left",
+      "pos": "n",
+      "ex": "La farmacia queda a la izquierda.",
+      "ex_zh": "药店在左边。"
+    },
+    {
+      "es": "la derecha",
+      "zh": "右边",
+      "en": "right",
+      "pos": "n",
+      "ex": "Mantente a la derecha.",
+      "ex_zh": "靠右走。"
+    },
+    {
+      "es": "la esquina",
+      "zh": "拐角，街角",
+      "en": "corner",
+      "pos": "n",
+      "ex": "Te espero en la esquina.",
+      "ex_zh": "我在街角等你。"
+    },
+    {
+      "es": "la cuadra",
+      "zh": "街区（两个路口之间的一段）",
+      "en": "block",
+      "pos": "n",
+      "ex": "Está a dos cuadras de aquí.",
+      "ex_zh": "离这儿两个街区。"
+    },
+    {
+      "es": "la luz",
+      "zh": "红绿灯（波多黎各用法）；灯",
+      "en": "traffic light; light",
+      "pos": "n",
+      "pr": true,
+      "ex": "En la segunda luz, dobla a la izquierda.",
+      "ex_zh": "在第二个红绿灯左转。"
+    },
+    {
+      "es": "parquear",
+      "zh": "停车（来自英语 park）",
+      "en": "to park",
+      "pos": "v",
+      "pr": true,
+      "ex": "¿Dónde puedo parquear el carro?",
+      "ex_zh": "我可以把车停在哪儿？"
+    },
+    {
+      "es": "el estacionamiento",
+      "zh": "停车场",
+      "en": "parking lot",
+      "pos": "n",
+      "ex": "El estacionamiento cuesta cinco dólares.",
+      "ex_zh": "停车费五美元。"
+    },
+    {
+      "es": "la gasolina",
+      "zh": "汽油",
+      "en": "gasoline",
+      "pos": "n",
+      "ex": "Tenemos que echar gasolina.",
+      "ex_zh": "我们得加油了。"
+    },
+    {
+      "es": "el garaje",
+      "zh": "加油站（波多黎各用法）",
+      "en": "gas station",
+      "pos": "n",
+      "pr": true,
+      "ex": "Hay un garaje en la próxima salida.",
+      "ex_zh": "下个出口有个加油站。"
+    },
+    {
+      "es": "el peaje",
+      "zh": "收费站；过路费",
+      "en": "toll",
+      "pos": "n",
+      "ex": "Esta carretera tiene tres peajes.",
+      "ex_zh": "这条路有三个收费站。"
+    },
+    {
+      "es": "el expreso",
+      "zh": "高速公路（波多黎各用法）",
+      "en": "expressway, highway",
+      "pos": "n",
+      "pr": true,
+      "ex": "Coge el expreso hacia Ponce.",
+      "ex_zh": "走去庞塞方向的高速。"
+    },
+    {
+      "es": "la carretera",
+      "zh": "公路",
+      "en": "road, highway",
+      "pos": "n",
+      "ex": "La carretera a la montaña tiene muchas curvas.",
+      "ex_zh": "上山的公路弯很多。"
+    },
+    {
+      "es": "la avenida",
+      "zh": "大道",
+      "en": "avenue",
+      "pos": "n",
+      "ex": "El hotel está en la avenida Ashford.",
+      "ex_zh": "酒店在阿什福德大道上。"
+    },
+    {
+      "es": "cerca",
+      "zh": "近",
+      "en": "near, close",
+      "pos": "adv",
+      "ex": "La playa está cerca de aquí.",
+      "ex_zh": "海滩离这儿很近。"
+    },
+    {
+      "es": "lejos",
+      "zh": "远",
+      "en": "far",
+      "pos": "adv",
+      "ex": "¿El Yunque está lejos?",
+      "ex_zh": "云盖雨林远吗？"
+    },
+    {
+      "es": "la parada",
+      "zh": "车站，停靠站",
+      "en": "stop (bus/train)",
+      "pos": "n",
+      "ex": "¿Dónde está la parada de guaguas?",
+      "ex_zh": "公交车站在哪儿？"
+    },
+    {
+      "es": "el taxi",
+      "zh": "出租车",
+      "en": "taxi",
+      "pos": "n",
+      "ex": "Vamos a coger un taxi.",
+      "ex_zh": "我们打个车吧。"
+    },
+    {
+      "es": "el chofer",
+      "zh": "司机",
+      "en": "driver",
+      "pos": "n",
+      "ex": "El chofer conoce bien la ruta.",
+      "ex_zh": "司机对路线很熟。"
+    },
+    {
+      "es": "alquilar",
+      "zh": "租",
+      "en": "to rent",
+      "pos": "v",
+      "ex": "Quiero alquilar un carro por tres días.",
+      "ex_zh": "我想租三天车。"
+    },
+    {
+      "es": "la licencia",
+      "zh": "驾照",
+      "en": "driver's license",
+      "pos": "n",
+      "ex": "¿Me enseña su licencia, por favor?",
+      "ex_zh": "请出示您的驾照。"
+    },
+    {
+      "es": "el seguro",
+      "zh": "保险",
+      "en": "insurance",
+      "pos": "n",
+      "ex": "¿El precio incluye el seguro?",
+      "ex_zh": "价格含保险吗？"
+    },
+    {
+      "es": "la llave",
+      "zh": "钥匙",
+      "en": "key",
+      "pos": "n",
+      "ex": "No encuentro la llave del carro.",
+      "ex_zh": "我找不到车钥匙了。"
+    },
+    {
+      "es": "la lancha",
+      "zh": "渡轮（去别克斯、库莱布拉岛的船）；小艇",
+      "en": "ferry, boat",
+      "pos": "n",
+      "pr": true,
+      "ex": "La lancha a Vieques sale de Ceiba.",
+      "ex_zh": "去别克斯岛的渡轮从塞瓦出发。"
+    },
+    {
+      "es": "el tren",
+      "zh": "火车；（圣胡安）城铁",
+      "en": "train",
+      "pos": "n",
+      "ex": "El Tren Urbano llega hasta Bayamón.",
+      "ex_zh": "城铁一直通到巴亚蒙。"
+    },
+    {
+      "es": "la goma",
+      "zh": "轮胎（波多黎各用法）",
+      "en": "tire",
+      "pos": "n",
+      "pr": true,
+      "ex": "Se nos vació una goma.",
+      "ex_zh": "我们有个轮胎瘪了。"
+    },
+    {
+      "es": "el hoyo",
+      "zh": "路上的坑（波多黎各的路上很常见）",
+      "en": "pothole",
+      "pos": "n",
+      "pr": true,
+      "ex": "¡Cuidado con ese hoyo!",
+      "ex_zh": "小心那个坑！"
+    },
+    {
+      "es": "el baúl",
+      "zh": "后备箱（波多黎各用法）",
+      "en": "trunk (of a car)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Pon las maletas en el baúl.",
+      "ex_zh": "把箱子放后备箱里。"
+    },
+    {
+      "es": "la marquesina",
+      "zh": "（房屋旁的）车棚、车库",
+      "en": "carport, garage",
+      "pos": "n",
+      "pr": true,
+      "ex": "El carro está en la marquesina.",
+      "ex_zh": "车在车棚里。"
+    },
+    {
+      "es": "el pon",
+      "zh": "搭便车，顺风车",
+      "en": "a ride, a lift",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Me das pon al pueblo?",
+      "ex_zh": "你能顺路捎我去镇上吗？"
+    },
+    {
+      "es": "montarse",
+      "zh": "上车（波多黎各常用）",
+      "en": "to get in/on (a vehicle)",
+      "pos": "v",
+      "pr": true,
+      "ex": "Móntate, que nos vamos.",
+      "ex_zh": "上车吧，我们要走了。"
+    },
+    {
+      "es": "bajarse",
+      "zh": "下车",
+      "en": "to get off",
+      "pos": "v",
+      "ex": "Me bajo en la próxima parada.",
+      "ex_zh": "我下一站下车。"
+    },
+    {
+      "es": "cruzar",
+      "zh": "穿过，过（马路）",
+      "en": "to cross",
+      "pos": "v",
+      "ex": "Cruza la calle con cuidado.",
+      "ex_zh": "过马路小心点。"
+    },
+    {
+      "es": "seguir",
+      "zh": "继续走；跟随",
+      "en": "to continue, to follow",
+      "pos": "v",
+      "ex": "Siga por esta calle hasta el final.",
+      "ex_zh": "沿这条街一直走到头。"
+    },
+    {
+      "es": "parar",
+      "zh": "停",
+      "en": "to stop",
+      "pos": "v",
+      "ex": "¿Puede parar aquí, por favor?",
+      "ex_zh": "可以在这儿停一下吗？"
+    },
+    {
+      "es": "perderse",
+      "zh": "迷路",
+      "en": "to get lost",
+      "pos": "v",
+      "ex": "Nos perdimos en el Viejo San Juan.",
+      "ex_zh": "我们在老圣胡安迷路了。"
+    },
+    {
+      "es": "el puente",
+      "zh": "桥",
+      "en": "bridge",
+      "pos": "n",
+      "ex": "Después del puente, dobla a la derecha.",
+      "ex_zh": "过了桥右转。"
+    },
+    {
+      "es": "el carril",
+      "zh": "车道",
+      "en": "lane",
+      "pos": "n",
+      "ex": "Quédate en el carril izquierdo.",
+      "ex_zh": "留在左车道。"
+    },
+    {
+      "es": "la velocidad",
+      "zh": "速度",
+      "en": "speed",
+      "pos": "n",
+      "ex": "El límite de velocidad está en millas.",
+      "ex_zh": "限速是用英里标的。"
+    },
+    {
+      "es": "despacio",
+      "zh": "慢慢地",
+      "en": "slowly",
+      "pos": "adv",
+      "ex": "Guía despacio, que está lloviendo.",
+      "ex_zh": "开慢点，下雨呢。"
+    },
+    {
+      "es": "la multa",
+      "zh": "罚单，罚款",
+      "en": "fine, ticket",
+      "pos": "n",
+      "ex": "Me dieron una multa por parquearme mal.",
+      "ex_zh": "我因为乱停车被开了罚单。"
+    },
+    {
+      "es": "el rótulo",
+      "zh": "路牌，招牌（波多黎各常用）",
+      "en": "sign",
+      "pos": "n",
+      "pr": true,
+      "ex": "Sigue los rótulos hacia el aeropuerto.",
+      "ex_zh": "跟着去机场的路牌走。"
+    },
+    {
+      "es": "la acera",
+      "zh": "人行道",
+      "en": "sidewalk",
+      "pos": "n",
+      "ex": "Camina por la acera.",
+      "ex_zh": "走人行道。"
+    },
+    {
+      "es": "caminar",
+      "zh": "走路",
+      "en": "to walk",
+      "pos": "v",
+      "ex": "Podemos ir caminando a la playa.",
+      "ex_zh": "我们可以走路去海滩。"
+    }
+  ]
+}

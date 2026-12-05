@@ -1,0 +1,887 @@
+{
+  "id": "vida-05-como-hablan",
+  "topic": "vida",
+  "level": 2,
+  "type": "story",
+  "title": "¿Cómo hablan los boricuas?",
+  "title_zh": "波多黎各人怎么说话？",
+  "intro_zh": "课本上学的是“¿Cómo estás?”，街上听到的却是“¿Cómo ehtá?”。这份小指南帮你听懂波多黎各口音。",
+  "sentences": [
+    {
+      "es": "Cuando llegué a Puerto Rico, pensaba que mi español era bastante bueno.",
+      "zh": "刚到波多黎各时，我以为自己的西班牙语相当不错。",
+      "note": "llegué 是 llegar 的简单过去时“我”形式（g 后加 u 保持发音）。pensaba 是未完成时，表示当时的想法。"
+    },
+    {
+      "es": "Pero el primer día casi no entendí nada, porque los boricuas hablan muy rápido.",
+      "zh": "可是第一天我几乎什么都没听懂，因为波多黎各人说话非常快。",
+      "note": "casi no... nada 是“几乎什么都不…”。entendí 是 entender 的过去时“我”形式。"
+    },
+    {
+      "es": "Poco a poco descubrí algunos secretos de su manera de hablar.",
+      "zh": "慢慢地，我发现了他们说话方式的一些秘密。",
+      "note": "poco a poco 是“一点一点地”。descubrí 来自 descubrir（发现）。"
+    },
+    {
+      "es": "Primero, la \"s\" al final de una sílaba casi desaparece: \"estás\" suena como \"ehtá\".",
+      "zh": "第一，音节末尾的 s 几乎消失：“estás”听起来像“ehtá”。",
+      "note": "这个 s 变成轻轻的送气音（像 h）或者完全不发。suena 来自 sonar（听起来），o 变 ue。"
+    },
+    {
+      "es": "Por eso \"¿cómo estás?\" suena \"¿cómo ehtá?\", y \"los amigos\" suena \"loh amigo\".",
+      "zh": "所以“¿cómo estás?”听起来是“¿cómo ehtá?”，“los amigos”听起来是“loh amigo”。",
+      "note": "por eso 是“因此”。注意：这只是发音，正式书写时仍然写 s。复数常要靠上下文和冠词来判断。"
+    },
+    {
+      "es": "Segundo, muchas veces la \"r\" se convierte en \"l\": dicen \"Puelto Rico\" y \"amol\".",
+      "zh": "第二，r 常常变成 l：他们说“Puelto Rico”和“amol”。",
+      "note": "convertirse en 是“变成”。这只发生在音节末尾的 r：puerto→puelto，amor→amol；词首的 r 不变。"
+    },
+    {
+      "es": "Mi amigo Javier me dijo riéndose: «No es un error, es nuestro sabor».",
+      "zh": "我的朋友哈维尔笑着对我说：“这不是错误，这是我们的味道。”",
+      "note": "dijo 是 decir 的不规则过去时。riéndose 是 reírse 的副动词，“笑着”。sabor 本义是味道，这里指特色。"
+    },
+    {
+      "es": "Tercero, les gusta cortar las palabras: \"para\" es \"pa'\", y \"para allá\" es \"pa'llá\".",
+      "zh": "第三，他们喜欢把词截短：“para”变成“pa'”，“para allá”变成“pa'llá”。",
+      "note": "les gusta + 动词原形 是“他们喜欢做…”。pa' 在歌词和日常对话里随处可见，比如 pa' la playa。"
+    },
+    {
+      "es": "También \"estoy cansado\" se convierte en \"toy cansao\".",
+      "zh": "同样，“estoy cansado”会变成“toy cansao”。",
+      "note": "estoy 丢掉 es- 变成 toy；词尾 -ado 丢掉 d 变成 -ao。这在整个加勒比地区都很常见。"
+    },
+    {
+      "es": "Además, el inglés está en todas partes, y lo mezclan con el español.",
+      "zh": "此外，英语无处不在，他们把它和西班牙语混在一起用。",
+      "note": "en todas partes 是“到处”。lo 指 el inglés。mezclan 来自 mezclar（混合）。"
+    },
+    {
+      "es": "Aquí nadie estaciona el carro: todo el mundo lo \"parquea\".",
+      "zh": "在这儿没有人“estaciona”车：大家都说“parquea”。",
+      "note": "parquear 来自英语 park，标准说法是 estacionar。carro 是拉美对汽车的叫法。todo el mundo 是“所有人”。"
+    },
+    {
+      "es": "Los jóvenes no salen con sus amigos; ellos \"janguean\", del inglés \"hang out\".",
+      "zh": "年轻人不说“和朋友出去”；他们说“janguean”，来自英语 hang out。",
+      "note": "janguear 是地道的波多黎各 Spanglish，意思是出去玩、闲逛。西班牙语的 j 发音像英语的 h。"
+    },
+    {
+      "es": "El sábado me invitaron a \"un party\" y me dijeron: «Te llamo pa' atrás».",
+      "zh": "星期六他们邀请我去“un party”，还对我说：“Te llamo pa' atrás。”",
+      "note": "invitaron、dijeron 是过去时“他们”形式。el party 比 la fiesta 更口语。"
+    },
+    {
+      "es": "Eso viene de \"I'll call you back\", y significa \"te devuelvo la llamada\".",
+      "zh": "这句话来自英语“I'll call you back”，意思是“我给你回电话”。",
+      "note": "viene de 是“来自”。llamar pa' atrás 是从英语逐字翻译来的；标准说法是 devolver la llamada。"
+    },
+    {
+      "es": "Al principio me reía, pero ahora yo también digo \"pa'\" sin pensar.",
+      "zh": "起初我听了会笑，但现在我自己也不假思索地说“pa'”了。",
+      "note": "me reía 是 reírse 的未完成时。sin + 动词原形 表示“不做某事”：sin pensar = 想都不想。"
+    },
+    {
+      "es": "Mi consejo es simple: no hay que tener miedo; escucha mucho y pregunta siempre.",
+      "zh": "我的建议很简单：不用害怕；多听，常问。",
+      "note": "hay que + 动词原形 是“必须、应该”。escucha、pregunta 是对 tú 的命令式。tener miedo 是“害怕”。"
+    },
+    {
+      "es": "Los boricuas tienen mucha paciencia y les encanta enseñar sus palabras.",
+      "zh": "波多黎各人很有耐心，而且非常喜欢教别人他们的词。",
+      "note": "les encanta 用法和 les gusta 一样，但程度更强：“非常喜欢”。"
+    }
+  ],
+  "phrases": {
+    "poco a poco": "慢慢地，一点一点地",
+    "al final de": "在…末尾",
+    "por eso": "因此，所以",
+    "muchas veces": "常常",
+    "se convierte en": "变成",
+    "en todas partes": "到处",
+    "todo el mundo": "所有人，大家",
+    "te llamo pa' atrás": "我给你回电话（波多黎各 Spanglish）",
+    "viene de": "来自",
+    "al principio": "起初",
+    "hay que": "必须，应该",
+    "tener miedo": "害怕"
+  },
+  "gloss": {
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "llegué": [
+      "llegar",
+      "到达（过去时，我）",
+      "I arrived"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间）；(人前的宾语标记)",
+      "to, at"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "Puerto (Rico)"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "(Puerto Rico) 波多黎各",
+      "(Puerto) Rico"
+    ],
+    "pensaba": [
+      "pensar",
+      "以为（未完成时，我）",
+      "I thought"
+    ],
+    "que": [
+      "que",
+      "（连词/关系代词）…的；比；因为",
+      "that, which, than"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "español": [
+      "el español",
+      "西班牙语",
+      "Spanish"
+    ],
+    "era": [
+      "ser",
+      "是（未完成时，它）",
+      "was"
+    ],
+    "bastante": [
+      "bastante",
+      "相当，挺",
+      "quite, fairly"
+    ],
+    "bueno": [
+      "bueno",
+      "好的",
+      "good"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "primer": [
+      "primero",
+      "第一个（阳性单数名词前的短形式）",
+      "first"
+    ],
+    "día": [
+      "el día",
+      "天，白天",
+      "day"
+    ],
+    "casi": [
+      "casi",
+      "几乎",
+      "almost"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "entendí": [
+      "entender",
+      "听懂，明白（过去时，我）",
+      "I understood"
+    ],
+    "nada": [
+      "nada",
+      "什么都不；(nada más) 仅此而已",
+      "nothing"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "boricuas": [
+      "el/la boricua",
+      "波多黎各人（复数）",
+      "Puerto Ricans"
+    ],
+    "hablan": [
+      "hablar",
+      "说话（现在时，他们）",
+      "they speak"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "rápido": [
+      "rápido",
+      "快",
+      "fast"
+    ],
+    "poco": [
+      "poco",
+      "少，一点；(poco a poco) 慢慢地；(poco después) 不久之后",
+      "little, a bit"
+    ],
+    "descubrí": [
+      "descubrir",
+      "发现（过去时，我）",
+      "I discovered"
+    ],
+    "algunos": [
+      "alguno",
+      "一些（阳性复数）",
+      "some"
+    ],
+    "secretos": [
+      "el secreto",
+      "秘密（复数）",
+      "secrets"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "su": [
+      "su",
+      "他/她/他们的",
+      "his, her, their"
+    ],
+    "manera": [
+      "la manera",
+      "方式",
+      "way, manner"
+    ],
+    "hablar": [
+      "hablar",
+      "说话",
+      "to speak"
+    ],
+    "primero": [
+      "primero",
+      "首先，第一",
+      "first"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词",
+      "the"
+    ],
+    "s": [
+      "la s",
+      "字母 s",
+      "the letter s"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…",
+      "to the, at the"
+    ],
+    "final": [
+      "el final",
+      "末尾，结尾",
+      "end"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an"
+    ],
+    "sílaba": [
+      "la sílaba",
+      "音节",
+      "syllable"
+    ],
+    "desaparece": [
+      "desaparecer",
+      "消失（现在时，它）",
+      "disappears"
+    ],
+    "estás": [
+      "estar",
+      "处于（现在时，你）",
+      "you are"
+    ],
+    "suena": [
+      "sonar",
+      "听起来（现在时，它）",
+      "sounds"
+    ],
+    "como": [
+      "como",
+      "像",
+      "like"
+    ],
+    "ehtá": [
+      "estás",
+      "“estás”的波多黎各口语发音，s 变成送气音",
+      "\"estás\" in PR pronunciation"
+    ],
+    "por": [
+      "por",
+      "在（时段）；通过，沿着；因为；每",
+      "for, by, through, per"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事（中性）",
+      "that"
+    ],
+    "cómo": [
+      "cómo",
+      "怎么，如何",
+      "how"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "amigos": [
+      "el amigo",
+      "朋友们",
+      "friends"
+    ],
+    "loh": [
+      "los",
+      "“los”的口语发音，s 变成送气音",
+      "\"los\" in PR pronunciation"
+    ],
+    "amigo": [
+      "el amigo",
+      "朋友；(loh amigo) “los amigos”的口语发音",
+      "friend"
+    ],
+    "segundo": [
+      "segundo",
+      "第二，其次",
+      "second"
+    ],
+    "muchas": [
+      "mucho",
+      "很多（阴性复数）",
+      "many"
+    ],
+    "veces": [
+      "la vez",
+      "次（复数）；(muchas veces) 常常；(a veces) 有时",
+      "times"
+    ],
+    "r": [
+      "la r",
+      "字母 r",
+      "the letter r"
+    ],
+    "se": [
+      "se",
+      "自己（反身代词）；互相；(无人称/被动)",
+      "oneself; each other"
+    ],
+    "convierte": [
+      "convertir(se)",
+      "(se convierte en) 变成（现在时，它）",
+      "turns into"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "l": [
+      "la l",
+      "字母 l",
+      "the letter l"
+    ],
+    "dicen": [
+      "decir",
+      "说（现在时，他们/人们）",
+      "they say"
+    ],
+    "puelto": [
+      "Puerto",
+      "“Puerto”的波多黎各口语发音，r 变 l",
+      "\"Puerto\" in PR pronunciation"
+    ],
+    "amol": [
+      "el amor",
+      "“amor”（爱）的波多黎各口语发音，r 变 l",
+      "\"amor\" (love) in PR pronunciation"
+    ],
+    "javier": [
+      "Javier",
+      "哈维尔（人名）",
+      "Javier"
+    ],
+    "me": [
+      "me",
+      "我（宾语/反身代词）",
+      "me, myself"
+    ],
+    "dijo": [
+      "decir",
+      "说（过去时，他）",
+      "he said"
+    ],
+    "riéndose": [
+      "reírse",
+      "笑着（副动词）",
+      "laughing"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，它）",
+      "is"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "error": [
+      "el error",
+      "错误",
+      "mistake"
+    ],
+    "nuestro": [
+      "nuestro",
+      "我们的",
+      "our"
+    ],
+    "sabor": [
+      "el sabor",
+      "味道，风味",
+      "flavour"
+    ],
+    "tercero": [
+      "tercero",
+      "第三",
+      "third"
+    ],
+    "les": [
+      "les",
+      "（对）他们/你们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "gusta": [
+      "gustar",
+      "(les gusta) 他们喜欢",
+      "they like"
+    ],
+    "cortar": [
+      "cortar",
+      "剪，截短",
+      "to cut"
+    ],
+    "las": [
+      "las",
+      "阴性复数定冠词",
+      "the"
+    ],
+    "palabras": [
+      "la palabra",
+      "词，单词（复数）",
+      "words"
+    ],
+    "para": [
+      "para",
+      "为了；往（口语常缩成 pa'）",
+      "for, to"
+    ],
+    "pa": [
+      "para",
+      "para 的口语缩略：往，为了",
+      "\"para\" shortened (to, for)"
+    ],
+    "allá": [
+      "allá",
+      "那边",
+      "over there"
+    ],
+    "llá": [
+      "allá",
+      "(pa'llá = para allá) 往那边",
+      "(over) there"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "estoy": [
+      "estar",
+      "处于（现在时，我）",
+      "I am"
+    ],
+    "cansado": [
+      "cansado",
+      "累的",
+      "tired"
+    ],
+    "toy": [
+      "estoy",
+      "“estoy”的口语缩略形式",
+      "\"estoy\" shortened"
+    ],
+    "cansao": [
+      "cansado",
+      "“cansado”（累）的口语发音，-ado 变 -ao",
+      "\"cansado\" (tired), colloquial"
+    ],
+    "además": [
+      "además",
+      "此外，而且",
+      "besides, also"
+    ],
+    "inglés": [
+      "el inglés",
+      "英语",
+      "English"
+    ],
+    "está": [
+      "estar",
+      "在（现在时，它）",
+      "is"
+    ],
+    "todas": [
+      "todo",
+      "所有的（阴性复数）",
+      "all"
+    ],
+    "partes": [
+      "la parte",
+      "地方；(en todas partes) 到处",
+      "places, parts"
+    ],
+    "lo": [
+      "lo",
+      "它（直接宾语代词，指英语/车）",
+      "it"
+    ],
+    "mezclan": [
+      "mezclar",
+      "混合（现在时，他们）",
+      "they mix"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "estaciona": [
+      "estacionar",
+      "停（车）（现在时，他）",
+      "parks"
+    ],
+    "carro": [
+      "el carro",
+      "汽车",
+      "car"
+    ],
+    "todo": [
+      "todo",
+      "一切；整个，全部",
+      "all, everything"
+    ],
+    "mundo": [
+      "el mundo",
+      "世界；(todo el mundo) 所有人",
+      "world; everybody"
+    ],
+    "parquea": [
+      "parquear",
+      "停（车）（现在时，他；来自英语 park）",
+      "parks (Spanglish)"
+    ],
+    "jóvenes": [
+      "el/la joven",
+      "年轻人（复数）",
+      "young people"
+    ],
+    "salen": [
+      "salir",
+      "出去（现在时，他们）",
+      "they go out"
+    ],
+    "sus": [
+      "su",
+      "他/她/他们的（复数）",
+      "his, her, their"
+    ],
+    "ellos": [
+      "ellos",
+      "他们",
+      "they"
+    ],
+    "janguean": [
+      "janguear",
+      "出去玩，闲逛（现在时，他们；来自英语 hang out）",
+      "they hang out"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "hang": [
+      "hang out",
+      "（英语）hang out 出去玩",
+      "hang (English)"
+    ],
+    "out": [
+      "hang out",
+      "（英语）hang out 出去玩",
+      "out (English)"
+    ],
+    "sábado": [
+      "el sábado",
+      "星期六",
+      "Saturday"
+    ],
+    "invitaron": [
+      "invitar",
+      "邀请（过去时，他们）",
+      "they invited"
+    ],
+    "party": [
+      "el party",
+      "派对（借自英语）",
+      "party"
+    ],
+    "dijeron": [
+      "decir",
+      "说（过去时，他们）",
+      "they said"
+    ],
+    "te": [
+      "te",
+      "你（宾语/反身代词）",
+      "you, yourself"
+    ],
+    "llamo": [
+      "llamar",
+      "(te llamo) 我给你打电话（现在时，我）",
+      "I call"
+    ],
+    "atrás": [
+      "atrás",
+      "向后；(pa' atrás) 回",
+      "back"
+    ],
+    "viene": [
+      "venir",
+      "来；(viene de) 来自（现在时，他/她/它）",
+      "comes"
+    ],
+    "i": [
+      "I",
+      "（英语）我",
+      "I (English)"
+    ],
+    "ll": [
+      "I'll",
+      "（英语）will 的缩写，将",
+      "'ll (English)"
+    ],
+    "call": [
+      "call",
+      "（英语）打电话",
+      "call (English)"
+    ],
+    "you": [
+      "you",
+      "（英语）你",
+      "you (English)"
+    ],
+    "back": [
+      "back",
+      "（英语）回",
+      "back (English)"
+    ],
+    "significa": [
+      "significar",
+      "意思是（现在时，它）",
+      "means"
+    ],
+    "devuelvo": [
+      "devolver",
+      "归还；(devolver la llamada) 回电话（现在时，我）",
+      "I return"
+    ],
+    "llamada": [
+      "la llamada",
+      "电话，来电",
+      "phone call"
+    ],
+    "principio": [
+      "el principio",
+      "开始；(al principio) 起初",
+      "beginning"
+    ],
+    "reía": [
+      "reírse",
+      "(me reía) 笑（未完成时，我）",
+      "I used to laugh"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "digo": [
+      "decir",
+      "说（现在时，我）",
+      "I say"
+    ],
+    "sin": [
+      "sin",
+      "没有",
+      "without"
+    ],
+    "pensar": [
+      "pensar",
+      "想，思考",
+      "to think"
+    ],
+    "consejo": [
+      "el consejo",
+      "建议",
+      "advice"
+    ],
+    "simple": [
+      "simple",
+      "简单的",
+      "simple"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "tener": [
+      "tener",
+      "有；(tener miedo) 害怕",
+      "to have"
+    ],
+    "miedo": [
+      "el miedo",
+      "害怕；(tener miedo) 害怕",
+      "fear"
+    ],
+    "escucha": [
+      "escuchar",
+      "听（命令式，你）",
+      "listen!"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "much, a lot"
+    ],
+    "pregunta": [
+      "preguntar",
+      "问（命令式，你）",
+      "ask!"
+    ],
+    "siempre": [
+      "siempre",
+      "总是；(desde siempre) 一直以来",
+      "always"
+    ],
+    "tienen": [
+      "tener",
+      "有（现在时，他们）",
+      "they have"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "a lot of"
+    ],
+    "paciencia": [
+      "la paciencia",
+      "耐心",
+      "patience"
+    ],
+    "encanta": [
+      "encantar",
+      "(les encanta) 非常喜欢（现在时）",
+      "love (to do)"
+    ],
+    "enseñar": [
+      "enseñar",
+      "教",
+      "to teach"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué pasa con la \"s\" al final de una sílaba?",
+      "options": [
+        "Suena más fuerte",
+        "Se convierte en \"l\"",
+        "Casi desaparece",
+        "Se convierte en \"r\""
+      ],
+      "answer": 2,
+      "why": "文中说 la \"s\" al final de una sílaba casi desaparece，所以 estás 听起来像 ehtá。"
+    },
+    {
+      "q": "¿Qué significa \"janguear\"?",
+      "options": [
+        "Salir con los amigos",
+        "Estacionar el carro",
+        "Hablar rápido",
+        "Llamar por teléfono"
+      ],
+      "answer": 0,
+      "why": "janguear 来自英语 hang out，意思是和朋友出去玩。"
+    },
+    {
+      "q": "¿Cuál es el consejo del autor?",
+      "options": [
+        "Hablar solo inglés",
+        "No hablar con nadie",
+        "Estudiar solo con libros",
+        "Escuchar mucho y preguntar siempre"
+      ],
+      "answer": 3,
+      "why": "作者的建议是 escucha mucho y pregunta siempre：多听、常问，不用害怕。"
+    }
+  ]
+}

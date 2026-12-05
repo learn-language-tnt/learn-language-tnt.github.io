@@ -1,0 +1,815 @@
+{
+  "id": "comida-05-kioskos",
+  "topic": "comida",
+  "level": 2,
+  "type": "story",
+  "title": "Los kioskos de Luquillo",
+  "title_zh": "卢基约的小吃亭",
+  "intro_zh": "游完泳饿得前胸贴后背？卢基约海滩边那一长排小吃亭，就是为这一刻准备的。",
+  "sentences": [
+    {
+      "es": "El sábado pasado fuimos a la playa de Luquillo, en el este de la isla.",
+      "zh": "上个星期六，我们去了岛东边的卢基约海滩。",
+      "note": "fuimos 是 ir 的过去时 nosotros 形式（ir 和 ser 的过去时完全一样）。el sábado pasado 是“上周六”。"
+    },
+    {
+      "es": "Nadamos toda la mañana y salimos del agua con un hambre terrible.",
+      "zh": "我们游了一上午，从水里出来的时候饿得要命。",
+      "note": "nadamos、salimos 都是过去时 nosotros 形式。hambre 是阴性名词，但因为以重读的 a 开头，所以用 un/el：un hambre terrible。"
+    },
+    {
+      "es": "Por suerte, muy cerca de la playa están los famosos kioskos de Luquillo.",
+      "zh": "幸好，离海滩很近的地方就是著名的卢基约小吃亭。",
+      "note": "por suerte 是“幸好”。标准拼写是 quiosco，但在波多黎各大家都写 kiosko，路牌上也这么写。"
+    },
+    {
+      "es": "Es una larga fila de puestos de comida, uno al lado del otro.",
+      "zh": "那是长长的一排小吃摊，一家挨着一家。",
+      "note": "puesto 是“摊位”。uno al lado del otro 是“一个挨着一个”。每个 kiosko 都有编号，当地人会说“我们去几号”。"
+    },
+    {
+      "es": "Algunos son restaurantes modernos, pero otros todavía son sencillos y tienen las frituras en una vitrina.",
+      "zh": "有些是现代的餐厅，但另一些还是很简单，把炸货摆在玻璃柜里。",
+      "note": "algunos… otros… 是“有些……另一些……”。frituras 是各种油炸小吃的总称，来自 frito（炸的）。vitrina 是玻璃陈列柜。"
+    },
+    {
+      "es": "Las frituras son la comida de playa de los puertorriqueños.",
+      "zh": "炸货是波多黎各人的“海滩食品”。",
+      "note": "puertorriqueño 是“波多黎各人”，口语里也自称 boricua。注意国籍在西班牙语里不大写。"
+    },
+    {
+      "es": "Mi amiga Carmen me explicó todo con mucha paciencia.",
+      "zh": "我的朋友卡门非常耐心地给我解释了一切。",
+      "note": "explicó 是 explicar 的过去时 ella 形式。me 是间接宾语：“给我”解释。"
+    },
+    {
+      "es": "La alcapurria es una masa de guineo verde y yautía, rellena de carne o de jueyes.",
+      "zh": "alcapurria 是用青香蕉和芋头做的面团，里面包着肉或者陆蟹。",
+      "note": "yautía 是一种类似芋头的根茎。juey（复数 jueyes）是波多黎各的陆地螃蟹。rellena de… 是“填着……馅的”。"
+    },
+    {
+      "es": "El bacalaíto es una fritura plana y crujiente de bacalao, grande como un plato.",
+      "zh": "bacalaíto 是一种又扁又脆的炸鳕鱼饼，有盘子那么大。",
+      "note": "bacalao 是咸鳕鱼干，bacalaíto 是它的指小形式。grande como… 是“像……一样大”。"
+    },
+    {
+      "es": "Y la empanadilla es como una empanada: puede ser de carne, de pollo, de pizza o de mariscos.",
+      "zh": "empanadilla 就像炸饺子：可以是肉馅、鸡肉馅、披萨馅或者海鲜馅的。",
+      "note": "empanadilla de pizza（番茄酱加奶酪馅）是波多黎各孩子的最爱。在岛上的一些地方，同样的东西叫 pastelillo。"
+    },
+    {
+      "es": "Yo pedí una alcapurria de jueyes y le eché un poco de pique, la salsa picante de aquí.",
+      "zh": "我点了一个蟹肉 alcapurria，还往上面倒了一点 pique，就是这里的辣酱。",
+      "note": "pedí 是 pedir 的过去时，eché 是 echar（倒、加）的过去时。pique 是用辣椒泡在醋里做的本地辣酱。le 指“往它上面”。"
+    },
+    {
+      "es": "Estaba tan caliente que me quemé la lengua, pero no me importó.",
+      "zh": "它烫得我把舌头都烫着了，可我不在乎。",
+      "note": "tan… que… 是“如此……以至于……”。estaba 用未完成过去时描写状态；me quemé 来自 quemarse。说身体部位用 la lengua，不说 mi lengua。"
+    },
+    {
+      "es": "Carmen se comió dos bacalaítos y me dijo que «solo eran un aperitivo».",
+      "zh": "卡门一口气吃了两个炸鳕鱼饼，还跟我说“这只是开胃菜”。",
+      "note": "comerse 比 comer 更强调“吃光、吃掉”。dijo 是 decir 的过去时（不规则）。eran 是 ser 的未完成过去时。"
+    },
+    {
+      "es": "Mientras comíamos, sonaba salsa en el kiosko de al lado y la gente bailaba.",
+      "zh": "我们吃的时候，隔壁的小吃亭放着萨尔萨音乐，人们在跳舞。",
+      "note": "mientras + 未完成过去时，描写同时进行的背景动作。这里的 salsa 是音乐，不是酱！la gente 是单数，所以动词用 bailaba。"
+    },
+    {
+      "es": "Después pedimos agua de coco fría, directamente del coco.",
+      "zh": "后来我们点了冰椰子水，直接从椰子里喝。",
+      "note": "agua 也是阴性名词，所以形容词用 fría。路边的摊主会用砍刀当场把椰子砍开。"
+    },
+    {
+      "es": "Volvimos a la playa muy llenos y nos dormimos debajo de una palma.",
+      "zh": "我们吃得饱饱的回到海滩，在一棵棕榈树下睡着了。",
+      "note": "lleno 是“饱的、满的”。dormirse 是“睡着”，和 dormir（睡觉）不同。palma 是棕榈树、椰子树。"
+    },
+    {
+      "es": "Ahora entiendo por qué nadie sale flaco de Luquillo.",
+      "zh": "现在我明白为什么没有人能瘦着离开卢基约了。",
+      "note": "entiendo 来自 entender（e 变 ie）。por qué 分开写且带重音是“为什么”。nadie 放在动词前就不需要再加 no。"
+    }
+  ],
+  "phrases": {
+    "por suerte": "幸好",
+    "al lado": "旁边，隔壁",
+    "uno al lado del otro": "一个挨着一个",
+    "un poco de": "一点儿",
+    "agua de coco": "椰子水",
+    "por qué": "为什么",
+    "sábado pasado": "上周六",
+    "debajo de": "在……下面",
+    "cerca de": "离……近",
+    "salsa picante": "辣酱"
+  },
+  "gloss": {
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "sábado": [
+      "el sábado",
+      "星期六",
+      "Saturday"
+    ],
+    "pasado": [
+      "pasado",
+      "上一个，过去的",
+      "last, past"
+    ],
+    "fuimos": [
+      "ir",
+      "去（过去时，我们）",
+      "we went"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "playa": [
+      "la playa",
+      "海滩",
+      "beach"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "luquillo": [
+      "Luquillo",
+      "卢基约（波多黎各东北部的海滨小镇）",
+      "Luquillo (beach town)"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "este": [
+      "el este",
+      "东边，东部",
+      "east"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "nadamos": [
+      "nadar",
+      "游泳（过去时，我们）",
+      "we swam"
+    ],
+    "toda": [
+      "todo",
+      "整个，全部的",
+      "all, whole"
+    ],
+    "mañana": [
+      "la mañana / mañana",
+      "早上，上午",
+      "morning"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "salimos": [
+      "salir",
+      "出来，离开（过去时，我们）",
+      "we came out"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "hambre": [
+      "el hambre",
+      "饿，饥饿",
+      "hunger"
+    ],
+    "terrible": [
+      "terrible",
+      "可怕的，厉害的",
+      "terrible"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "suerte": [
+      "la suerte",
+      "运气；(por suerte) 幸好",
+      "luck; (luckily)"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "cerca": [
+      "cerca",
+      "近；(cerca de) 离……近",
+      "near, close"
+    ],
+    "están": [
+      "estar",
+      "在；是（现在时，他们）",
+      "are"
+    ],
+    "los": [
+      "los",
+      "这些（阳性复数定冠词）；它们（宾语代词）",
+      "the; them"
+    ],
+    "famosos": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "kioskos": [
+      "el kiosko",
+      "小吃亭（标准拼写 quiosco）",
+      "kiosks, food stalls"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "larga": [
+      "largo",
+      "长的",
+      "long"
+    ],
+    "fila": [
+      "la fila",
+      "排，行",
+      "row, line"
+    ],
+    "puestos": [
+      "el puesto",
+      "摊位",
+      "stalls"
+    ],
+    "comida": [
+      "la comida",
+      "食物，饭",
+      "food, meal"
+    ],
+    "uno": [
+      "uno",
+      "一个",
+      "one"
+    ],
+    "al": [
+      "a + el",
+      "到；在（a 和 el 的缩合）",
+      "to the, at the"
+    ],
+    "lado": [
+      "el lado",
+      "边，旁边；(al lado) 在旁边",
+      "side; (next to)"
+    ],
+    "otro": [
+      "otro",
+      "另一个",
+      "other, another"
+    ],
+    "algunos": [
+      "alguno",
+      "有些，一些",
+      "some"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们/它们）",
+      "are"
+    ],
+    "restaurantes": [
+      "el restaurante",
+      "餐厅",
+      "restaurants"
+    ],
+    "modernos": [
+      "moderno",
+      "现代的",
+      "modern"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "otros": [
+      "otro",
+      "另一些",
+      "others"
+    ],
+    "todavía": [
+      "todavía",
+      "还，仍然",
+      "still"
+    ],
+    "sencillos": [
+      "sencillo",
+      "简单的，朴素的",
+      "simple, plain"
+    ],
+    "tienen": [
+      "tener",
+      "有（现在时，他们）",
+      "they have"
+    ],
+    "las": [
+      "las",
+      "这些（阴性复数定冠词）",
+      "the"
+    ],
+    "frituras": [
+      "la fritura",
+      "油炸小吃",
+      "fritters, fried snacks"
+    ],
+    "vitrina": [
+      "la vitrina",
+      "玻璃陈列柜",
+      "display case"
+    ],
+    "puertorriqueños": [
+      "el puertorriqueño",
+      "波多黎各人",
+      "Puerto Ricans"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amiga": [
+      "la amiga",
+      "（女性）朋友",
+      "(female) friend"
+    ],
+    "carmen": [
+      "Carmen",
+      "卡门（女名）",
+      "Carmen (name)"
+    ],
+    "me": [
+      "me",
+      "我（宾语代词）；给我",
+      "me, to me"
+    ],
+    "explicó": [
+      "explicar",
+      "解释（过去时，她）",
+      "explained"
+    ],
+    "todo": [
+      "todo",
+      "一切，全部；整个",
+      "everything, all"
+    ],
+    "mucha": [
+      "mucho",
+      "很多的",
+      "a lot of, much"
+    ],
+    "paciencia": [
+      "la paciencia",
+      "耐心",
+      "patience"
+    ],
+    "alcapurria": [
+      "la alcapurria",
+      "炸肉馅青蕉卷（波多黎各炸货）",
+      "alcapurria (stuffed fritter)"
+    ],
+    "masa": [
+      "la masa",
+      "面团",
+      "dough"
+    ],
+    "guineo": [
+      "el guineo",
+      "香蕉（波多黎各用法）",
+      "banana (PR usage)"
+    ],
+    "verde": [
+      "verde",
+      "绿的；没熟的，青的",
+      "green; unripe"
+    ],
+    "yautía": [
+      "la yautía",
+      "芋头类根茎（热带根茎蔬菜）",
+      "taro-like root vegetable"
+    ],
+    "rellena": [
+      "relleno",
+      "有馅的；(rellena de) 包着……馅",
+      "stuffed, filled"
+    ],
+    "carne": [
+      "la carne",
+      "肉",
+      "meat"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "jueyes": [
+      "el juey",
+      "陆蟹（波多黎各用词）",
+      "land crabs (PR word)"
+    ],
+    "bacalaíto": [
+      "el bacalaíto",
+      "炸鳕鱼饼（波多黎各炸货）",
+      "codfish fritter"
+    ],
+    "fritura": [
+      "la fritura",
+      "油炸小吃",
+      "fritter, fried snack"
+    ],
+    "plana": [
+      "plano",
+      "扁平的",
+      "flat"
+    ],
+    "crujiente": [
+      "crujiente",
+      "酥脆的",
+      "crispy, crunchy"
+    ],
+    "bacalao": [
+      "el bacalao",
+      "鳕鱼（咸鳕鱼干）",
+      "cod (salt cod)"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big, large"
+    ],
+    "como": [
+      "como",
+      "像，如同；比如",
+      "like, as; such as"
+    ],
+    "plato": [
+      "el plato",
+      "一道菜；盘子",
+      "dish; plate"
+    ],
+    "empanadilla": [
+      "la empanadilla",
+      "炸馅角（波多黎各炸货）",
+      "fried turnover"
+    ],
+    "empanada": [
+      "la empanada",
+      "馅饼，炸饺子",
+      "empanada, turnover"
+    ],
+    "puede": [
+      "poder",
+      "能，可以；可能（现在时，它）",
+      "can, may"
+    ],
+    "ser": [
+      "ser",
+      "是",
+      "to be"
+    ],
+    "pollo": [
+      "el pollo",
+      "鸡肉",
+      "chicken"
+    ],
+    "pizza": [
+      "la pizza",
+      "披萨",
+      "pizza"
+    ],
+    "mariscos": [
+      "el marisco",
+      "海鲜",
+      "seafood"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "pedí": [
+      "pedir",
+      "点（过去时，我）",
+      "I ordered"
+    ],
+    "le": [
+      "le",
+      "给他/她/您/它（间接宾语代词）",
+      "to him/her/you/it"
+    ],
+    "eché": [
+      "echar",
+      "倒，加（过去时，我）",
+      "I put, poured"
+    ],
+    "poco": [
+      "poco",
+      "少；(un poco) 一点",
+      "little; (a bit)"
+    ],
+    "pique": [
+      "el pique",
+      "波多黎各辣酱（辣椒泡醋）",
+      "PR hot sauce"
+    ],
+    "salsa": [
+      "la salsa",
+      "酱；萨尔萨（音乐/舞蹈）",
+      "sauce; salsa (music)"
+    ],
+    "picante": [
+      "picante",
+      "辣的",
+      "spicy, hot"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "estaba": [
+      "estar",
+      "是，处于（未完成过去时，它）",
+      "was"
+    ],
+    "tan": [
+      "tan",
+      "这么，如此",
+      "so, such"
+    ],
+    "caliente": [
+      "caliente",
+      "热的，烫的",
+      "hot"
+    ],
+    "que": [
+      "que",
+      "（连词）……说/认为的内容；（关系代词）……的；(tan…que) 以至于；比",
+      "that, which, than"
+    ],
+    "quemé": [
+      "quemarse",
+      "烫伤（过去时，我；me quemé）",
+      "I burned"
+    ],
+    "lengua": [
+      "la lengua",
+      "舌头",
+      "tongue"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "importó": [
+      "importar",
+      "使在乎（过去时；no me importó 我不在乎）",
+      "mattered"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "comió": [
+      "comerse",
+      "吃掉（过去时，她；se comió）",
+      "she ate up"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "bacalaítos": [
+      "el bacalaíto",
+      "炸鳕鱼饼（波多黎各炸货）",
+      "codfish fritters"
+    ],
+    "dijo": [
+      "decir",
+      "说（过去时，她）",
+      "she said"
+    ],
+    "solo": [
+      "solo",
+      "只，仅仅",
+      "only, just"
+    ],
+    "eran": [
+      "ser",
+      "是（未完成过去时，它们）",
+      "were"
+    ],
+    "aperitivo": [
+      "el aperitivo",
+      "开胃菜",
+      "appetizer"
+    ],
+    "mientras": [
+      "mientras",
+      "当……的时候；(mientras tanto) 与此同时",
+      "while; (meanwhile)"
+    ],
+    "comíamos": [
+      "comer",
+      "吃（未完成过去时，我们）",
+      "we were eating"
+    ],
+    "sonaba": [
+      "sonar",
+      "响着，播放着（未完成过去时，它）",
+      "was playing"
+    ],
+    "kiosko": [
+      "el kiosko",
+      "小吃亭（标准拼写 quiosco）",
+      "kiosk, food stall"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "bailaba": [
+      "bailar",
+      "跳舞（未完成过去时，人们）",
+      "was dancing"
+    ],
+    "después": [
+      "después",
+      "然后，之后",
+      "afterwards, then"
+    ],
+    "pedimos": [
+      "pedir",
+      "点（过去时，我们）",
+      "we ordered"
+    ],
+    "coco": [
+      "el coco",
+      "椰子",
+      "coconut"
+    ],
+    "fría": [
+      "frío",
+      "冷的，冰的",
+      "cold"
+    ],
+    "directamente": [
+      "directamente",
+      "直接地",
+      "directly"
+    ],
+    "volvimos": [
+      "volver",
+      "回到（过去时，我们）",
+      "we went back"
+    ],
+    "llenos": [
+      "lleno",
+      "饱的",
+      "full"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾语/自反代词）",
+      "us, ourselves"
+    ],
+    "dormimos": [
+      "dormirse",
+      "睡着（过去时，我们；nos dormimos）",
+      "we fell asleep"
+    ],
+    "debajo": [
+      "debajo",
+      "在下面；(debajo de) 在……下面",
+      "under, underneath"
+    ],
+    "palma": [
+      "la palma",
+      "棕榈树，椰子树",
+      "palm tree"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "entiendo": [
+      "entender",
+      "明白（现在时，我）",
+      "I understand"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么（感叹）",
+      "what; how (exclamation)"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "sale": [
+      "salir",
+      "离开（现在时，他）",
+      "leaves"
+    ],
+    "flaco": [
+      "flaco",
+      "瘦的",
+      "thin, skinny"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde están los kioskos?",
+      "options": [
+        "En el Viejo San Juan",
+        "Cerca de la playa de Luquillo",
+        "En las montañas",
+        "En el aeropuerto"
+      ],
+      "answer": 1,
+      "why": "文中说 muy cerca de la playa están los famosos kioskos de Luquillo。"
+    },
+    {
+      "q": "¿Qué es el «pique»?",
+      "options": [
+        "Un baile",
+        "Un pescado",
+        "Una bebida de coco",
+        "Una salsa picante"
+      ],
+      "answer": 3,
+      "why": "文中解释 pique, la salsa picante de aquí（这里的辣酱）。"
+    },
+    {
+      "q": "¿Qué hicieron después de comer?",
+      "options": [
+        "Fueron al cine",
+        "Bailaron salsa toda la noche",
+        "Se durmieron debajo de una palma",
+        "Volvieron a casa"
+      ],
+      "answer": 2,
+      "why": "最后说 nos dormimos debajo de una palma（我们在棕榈树下睡着了）。"
+    }
+  ]
+}

@@ -1,0 +1,754 @@
+{
+ "id": "musica-06-sanse",
+ "topic": "musica",
+ "level": 2,
+ "type": "dialogue",
+ "title": "Perdidos en la Sanse",
+ "title_zh": "在“桑塞节”走散了",
+ "intro_zh": "一月的老圣胡安人山人海：大头娃娃满街走，手艺人摆摊，迭戈差点被踩到脚。",
+ "sentences": [
+  {
+   "sp": "Diego",
+   "es": "¡Ana! ¡Por fin te encontré! ¿Dónde estabas?",
+   "zh": "安娜！总算找到你了！你刚才在哪儿？",
+   "note": "por fin =“终于”。encontré 是过去时（一次完成的动作），estabas 是未完成时（当时所处的状态）。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Estaba ahí mismo, pero con tanta gente no te veía.",
+   "zh": "我就在那儿啊，可是人这么多，我看不见你。",
+   "note": "ahí mismo =“就在那儿”。tanta gente =“这么多人”；veía 是 ver 的未完成时。"
+  },
+  {
+   "sp": "Diego",
+   "es": "Nunca vi el Viejo San Juan tan lleno.",
+   "zh": "我从没见过老圣胡安这么挤。",
+   "note": "vi 是 ver 的过去时（我）。tan + 形容词 =“这么…”。Viejo San Juan 是圣胡安的殖民老城区。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Es que la Sanse es la fiesta más grande del año. Con ella termina la Navidad boricua.",
+   "zh": "因为桑塞节是一年里最大的节日嘛。波多黎各的圣诞季就是以它收尾的。",
+   "note": "la Sanse 是 Fiestas de la Calle San Sebastián（圣塞巴斯蒂安街节）的昵称。es que... 用来解释原因。"
+  },
+  {
+   "sp": "Diego",
+   "es": "¿En enero? ¡La Navidad aquí es larguísima!",
+   "zh": "一月份？这儿的圣诞节也太长了吧！",
+   "note": "-ísimo/-ísima 表示“非常”：largo → larguísima（加 u 保持 g 的发音）。波多黎各人自豪地说他们的圣诞季是世界上最长的。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Claro. Mira, ahí vienen los cabezudos.",
+   "zh": "那当然。你看，大头娃娃来了。",
+   "note": "cabezudo 来自 cabeza（头）：戴着巨大纸糊脑袋的游行人偶。ahí vienen =“（他们）过来了”。"
+  },
+  {
+   "sp": "Diego",
+   "es": "¿Esos muñecos con la cabeza enorme? ¿Quiénes son?",
+   "zh": "那些脑袋巨大的人偶？他们是谁啊？",
+   "note": "quiénes 是 quién 的复数，问的是好几个人时用。muñeco =“玩偶、人偶”。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Son personajes de nuestra cultura y de la historia de la isla.",
+   "zh": "是我们文化里和岛上历史中的人物。",
+   "note": "personaje 指故事或历史中的“人物、角色”，不要和 persona（人）混淆。这些大头形象多是民间故事角色和名人。"
+  },
+  {
+   "sp": "Diego",
+   "es": "Ese me saludó. ¡Y casi me pisó!",
+   "zh": "那个刚跟我打了招呼。还差点踩到我！",
+   "note": "me saludó / me pisó：宾格代词 me 放在变位动词前。pisar =“踩”；casi =“差一点”。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Ja, ja. Ven, quiero enseñarte a los artesanos.",
+   "zh": "哈哈。来，我想带你看看那些手工艺人。",
+   "note": "enseñarte：代词 te 接在动词原形后面连写。enseñar 既是“教”，也是“给…看”。"
+  },
+  {
+   "sp": "Diego",
+   "es": "¿Qué venden?",
+   "zh": "他们卖什么？",
+   "note": "venden 是 vender 的第三人称复数。节日期间老城的广场上有很大的手工艺集市。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Máscaras, santos de madera, pinturas... Todo lo hacen a mano.",
+   "zh": "面具、木雕圣像、画……全都是手工做的。",
+   "note": "santos de madera 是手工雕刻的小圣像，是波多黎各很古老的民间工艺。Todo lo hacen：todo 提前时要用 lo 复指。"
+  },
+  {
+   "sp": "Diego",
+   "es": "Le voy a comprar una máscara a mi mamá.",
+   "zh": "我要给我妈妈买一个面具。",
+   "note": "le ... a mi mamá：间接宾语即使已经说出来，也常用 le 重复一次。voy a + 原形 = 将要做。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Cómprala ahora, porque de noche no vas a poder caminar por aquí.",
+   "zh": "现在就买吧，因为到了晚上这一带根本走不动。",
+   "note": "cómprala = compra（命令式）+ la（指 la máscara），连写后要加重音符号。por aquí =“这一带”。"
+  },
+  {
+   "sp": "Diego",
+   "es": "¿Y de noche qué pasa?",
+   "zh": "那晚上有什么？",
+   "note": "¿Qué pasa? =“发生什么事？”，也是朋友间常用的问候语。"
+  },
+  {
+   "sp": "Ana",
+   "es": "Hay música en todas las plazas, y la gente baila y canta hasta tarde.",
+   "zh": "所有广场上都有音乐，大家唱歌跳舞一直到很晚。",
+   "note": "hasta tarde =“直到很晚”。节日的夜晚有舞台演出，街上也到处是敲着手鼓唱普莱纳的人群。"
+  },
+  {
+   "sp": "Diego",
+   "es": "Entonces compro la máscara, comemos algo y nos quedamos.",
+   "zh": "那我买了面具，咱们吃点东西，然后就留下来。",
+   "note": "quedarse =“留下、待着”。这里用现在时表示马上要做的计划，口语里很常见。"
+  },
+  {
+   "sp": "Ana",
+   "es": "¡Así se habla! Pero no me sueltes la mano, que te pierdo otra vez.",
+   "zh": "这才像话！不过别松开我的手，不然我又把你弄丢了。",
+   "note": "¡Así se habla! 表示赞同：“说得好！”。no me sueltes 是 soltar 的否定命令式；这里的 que 表示原因（“因为、不然”）。"
+  }
+ ],
+ "phrases": {
+  "por fin": "终于",
+  "ahí mismo": "就在那儿",
+  "es que": "因为；是这样的",
+  "a mano": "手工",
+  "de noche": "在晚上",
+  "por aquí": "这一带",
+  "qué pasa": "怎么了；有什么事",
+  "hasta tarde": "直到很晚",
+  "así se habla": "说得好！",
+  "otra vez": "再一次",
+  "voy a": "我将要…"
+ },
+ "gloss": {
+  "ana": [
+   "Ana",
+   "安娜（人名）",
+   "Ana (name)"
+  ],
+  "por": [
+   "por",
+   "因为；经过；在（某时段）",
+   "for, by, through"
+  ],
+  "fin": [
+   "el fin",
+   "(por fin) 终于",
+   "end; finally"
+  ],
+  "te": [
+   "te",
+   "你（宾格/与格）",
+   "you"
+  ],
+  "encontré": [
+   "encontrar",
+   "找到（过去时，我）",
+   "I found"
+  ],
+  "dónde": [
+   "dónde",
+   "哪里",
+   "where"
+  ],
+  "estabas": [
+   "estar",
+   "在（未完成时，你）",
+   "you were"
+  ],
+  "estaba": [
+   "estar",
+   "在（未完成时，我）",
+   "I was"
+  ],
+  "ahí": [
+   "ahí",
+   "那儿",
+   "there"
+  ],
+  "mismo": [
+   "mismo",
+   "(ahí mismo) 就在（那儿）",
+   "right (there)"
+  ],
+  "pero": [
+   "pero",
+   "但是",
+   "but"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "tanta": [
+   "tanto",
+   "这么多的（阴性）",
+   "so much"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "veía": [
+   "ver",
+   "看见（未完成时，我）",
+   "I could see"
+  ],
+  "nunca": [
+   "nunca",
+   "从不",
+   "never"
+  ],
+  "vi": [
+   "ver",
+   "看见（过去时，我）",
+   "I saw"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "viejo": [
+   "Viejo San Juan",
+   "老（圣胡安）；旧的",
+   "Old (San Juan)"
+  ],
+  "san": [
+   "San Juan",
+   "圣胡安（San 即“圣”）",
+   "San (Juan)"
+  ],
+  "juan": [
+   "San Juan",
+   "圣胡安（波多黎各首府）",
+   "(San) Juan"
+  ],
+  "tan": [
+   "tan",
+   "这么；如此",
+   "so"
+  ],
+  "lleno": [
+   "lleno",
+   "满的；挤的",
+   "full"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "sanse": [
+   "la Sanse",
+   "桑塞节（圣塞巴斯蒂安街节的昵称）",
+   "SanSe festival"
+  ],
+  "fiesta": [
+   "la fiesta",
+   "聚会；节日",
+   "party, festival"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "grande": [
+   "grande",
+   "大的",
+   "big"
+  ],
+  "del": [
+   "de + el",
+   "…的（de+el 缩合）",
+   "of the"
+  ],
+  "año": [
+   "el año",
+   "年",
+   "year"
+  ],
+  "ella": [
+   "ella",
+   "她；它（指 la fiesta）",
+   "her, it"
+  ],
+  "termina": [
+   "terminar",
+   "结束（现在时，它）",
+   "ends"
+  ],
+  "navidad": [
+   "la Navidad",
+   "圣诞节",
+   "Christmas"
+  ],
+  "boricua": [
+   "boricua",
+   "波多黎各的；波多黎各人",
+   "Puerto Rican"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "enero": [
+   "enero",
+   "一月",
+   "January"
+  ],
+  "aquí": [
+   "aquí",
+   "这里",
+   "here"
+  ],
+  "larguísima": [
+   "largo",
+   "非常长的（阴性，最高级）",
+   "very long"
+  ],
+  "claro": [
+   "claro",
+   "当然",
+   "of course"
+  ],
+  "mira": [
+   "mirar",
+   "看（现在时他/她；或命令式 tú）",
+   "looks; look!"
+  ],
+  "vienen": [
+   "venir",
+   "来（现在时，他们）",
+   "they come"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "cabezudos": [
+   "el cabezudo",
+   "大头人偶（复数）",
+   "big-headed figures"
+  ],
+  "esos": [
+   "ese",
+   "那些",
+   "those"
+  ],
+  "muñecos": [
+   "el muñeco",
+   "人偶（复数）",
+   "puppets, figures"
+  ],
+  "cabeza": [
+   "la cabeza",
+   "头",
+   "head"
+  ],
+  "enorme": [
+   "enorme",
+   "巨大的",
+   "enormous"
+  ],
+  "quiénes": [
+   "quién",
+   "谁（复数）",
+   "who (pl.)"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "personajes": [
+   "el personaje",
+   "人物；角色（复数）",
+   "characters"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "nuestra": [
+   "nuestro",
+   "我们的（阴性）",
+   "our"
+  ],
+  "cultura": [
+   "la cultura",
+   "文化",
+   "culture"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "historia": [
+   "la historia",
+   "历史；故事",
+   "history, story"
+  ],
+  "isla": [
+   "la isla",
+   "岛",
+   "island"
+  ],
+  "ese": [
+   "ese",
+   "那个（阳性）",
+   "that"
+  ],
+  "me": [
+   "me",
+   "我（宾格/与格）",
+   "me"
+  ],
+  "saludó": [
+   "saludar",
+   "打招呼（过去时，他）",
+   "greeted"
+  ],
+  "casi": [
+   "casi",
+   "差点；几乎",
+   "almost"
+  ],
+  "pisó": [
+   "pisar",
+   "踩（过去时，他）",
+   "stepped on"
+  ],
+  "ja": [
+   "ja",
+   "哈（笑声）",
+   "ha"
+  ],
+  "ven": [
+   "venir",
+   "来（命令式，tú）",
+   "come!"
+  ],
+  "quiero": [
+   "querer",
+   "想要（现在时，我）",
+   "I want"
+  ],
+  "enseñarte": [
+   "enseñar",
+   "给你看（原形 + te）",
+   "to show you"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "artesanos": [
+   "el artesano",
+   "手工艺人（复数）",
+   "artisans"
+  ],
+  "qué": [
+   "qué",
+   "什么；多么",
+   "what; how"
+  ],
+  "venden": [
+   "vender",
+   "卖（现在时，他们）",
+   "they sell"
+  ],
+  "máscaras": [
+   "la máscara",
+   "面具（复数）",
+   "masks"
+  ],
+  "santos": [
+   "el santo",
+   "圣像（复数）",
+   "carved saints"
+  ],
+  "madera": [
+   "la madera",
+   "木头",
+   "wood"
+  ],
+  "pinturas": [
+   "la pintura",
+   "画（复数）",
+   "paintings"
+  ],
+  "todo": [
+   "todo",
+   "一切；全部",
+   "all, everything"
+  ],
+  "lo": [
+   "lo",
+   "它/他（宾格）；(lo + 形容词) …的事",
+   "it, him; the ... thing"
+  ],
+  "hacen": [
+   "hacer",
+   "做（现在时，他们）",
+   "they make"
+  ],
+  "mano": [
+   "la mano",
+   "手",
+   "hand"
+  ],
+  "le": [
+   "le",
+   "给他/她（间接宾语）",
+   "to him/her"
+  ],
+  "voy": [
+   "ir",
+   "(voy a) 我将要",
+   "I'm going to"
+  ],
+  "comprar": [
+   "comprar",
+   "买",
+   "to buy"
+  ],
+  "una": [
+   "una",
+   "一个（阴性）",
+   "a, one"
+  ],
+  "máscara": [
+   "la máscara",
+   "面具",
+   "mask"
+  ],
+  "mi": [
+   "mi",
+   "我的",
+   "my"
+  ],
+  "mamá": [
+   "la mamá",
+   "妈妈",
+   "mom"
+  ],
+  "cómprala": [
+   "comprar",
+   "买下它（命令式 tú + la）",
+   "buy it"
+  ],
+  "ahora": [
+   "ahora",
+   "现在",
+   "now"
+  ],
+  "porque": [
+   "porque",
+   "因为",
+   "because"
+  ],
+  "noche": [
+   "la noche",
+   "夜晚",
+   "night"
+  ],
+  "vas": [
+   "ir",
+   "(vas a) 你将要",
+   "you're going to"
+  ],
+  "poder": [
+   "poder",
+   "能够",
+   "to be able"
+  ],
+  "caminar": [
+   "caminar",
+   "走路",
+   "to walk"
+  ],
+  "pasa": [
+   "pasar",
+   "发生（现在时）",
+   "happens"
+  ],
+  "hay": [
+   "haber",
+   "有（无人称）",
+   "there is/are"
+  ],
+  "música": [
+   "la música",
+   "音乐",
+   "music"
+  ],
+  "todas": [
+   "todo",
+   "所有的（阴性复数）",
+   "all"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "plazas": [
+   "la plaza",
+   "广场（复数）",
+   "squares"
+  ],
+  "baila": [
+   "bailar",
+   "跳舞（现在时，他/她）",
+   "dances"
+  ],
+  "canta": [
+   "cantar",
+   "唱（现在时，他/她）",
+   "sings"
+  ],
+  "hasta": [
+   "hasta",
+   "直到；甚至",
+   "until; even"
+  ],
+  "tarde": [
+   "tarde",
+   "晚；迟",
+   "late"
+  ],
+  "entonces": [
+   "entonces",
+   "那么",
+   "then, so"
+  ],
+  "compro": [
+   "comprar",
+   "买（现在时，我）",
+   "I buy"
+  ],
+  "comemos": [
+   "comer",
+   "吃（现在时，我们）",
+   "we eat"
+  ],
+  "algo": [
+   "algo",
+   "某物；一点东西",
+   "something"
+  ],
+  "nos": [
+   "nos",
+   "我们（宾格/自反）",
+   "us, ourselves"
+  ],
+  "quedamos": [
+   "quedarse",
+   "(nos quedamos) 留下（现在时，我们）",
+   "we stay"
+  ],
+  "así": [
+   "así",
+   "这样",
+   "like that"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "habla": [
+   "hablar",
+   "说（现在时；así se habla 说得好）",
+   "speaks"
+  ],
+  "sueltes": [
+   "soltar",
+   "松开（否定命令式，tú）",
+   "(don't) let go"
+  ],
+  "pierdo": [
+   "perder",
+   "弄丢（现在时，我）",
+   "I lose"
+  ],
+  "otra": [
+   "otro",
+   "另一个（阴性）；(otra vez) 再次",
+   "another"
+  ],
+  "vez": [
+   "la vez",
+   "次",
+   "time"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Por qué Ana no veía a Diego?",
+   "options": [
+    "Porque era de noche",
+    "Porque estaba en otra ciudad",
+    "Porque había mucha gente",
+    "Porque llevaba una máscara"
+   ],
+   "answer": 2,
+   "why": "con tanta gente no te veía：人太多了，她看不见他。"
+  },
+  {
+   "q": "¿Qué son los cabezudos?",
+   "options": [
+    "Unos dulces típicos",
+    "Muñecos con la cabeza enorme",
+    "Artesanos de Loíza",
+    "Tambores de plena"
+   ],
+   "answer": 1,
+   "why": "迭戈说 esos muñecos con la cabeza enorme，就是脑袋巨大的游行人偶。"
+  },
+  {
+   "q": "¿Qué va a comprar Diego?",
+   "options": [
+    "Una pintura para Ana",
+    "Un santo de madera",
+    "Una cerveza",
+    "Una máscara para su mamá"
+   ],
+   "answer": 3,
+   "why": "Le voy a comprar una máscara a mi mamá：他要给妈妈买面具。"
+  }
+ ]
+}

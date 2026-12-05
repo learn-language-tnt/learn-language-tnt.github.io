@@ -1,0 +1,409 @@
+{
+  "id": "core-tiempo",
+  "title_zh": "时间与数量",
+  "icon": "⏰",
+  "words": [
+    {
+      "es": "ahora",
+      "zh": "现在",
+      "en": "now",
+      "pos": "adv",
+      "ex": "Ahora no puedo.",
+      "ex_zh": "我现在不行。"
+    },
+    {
+      "es": "ahora mismo",
+      "zh": "马上；此刻",
+      "en": "right now",
+      "pos": "phrase",
+      "ex": "Voy ahora mismo.",
+      "ex_zh": "我马上去。"
+    },
+    {
+      "es": "ahorita",
+      "zh": "过一会儿；待会儿（在波多黎各多指“稍后”）",
+      "en": "in a little while (PR)",
+      "pos": "adv",
+      "pr": true,
+      "ex": "Ahorita te llamo.",
+      "ex_zh": "我待会儿给你打电话。"
+    },
+    {
+      "es": "hoy",
+      "zh": "今天",
+      "en": "today",
+      "pos": "adv",
+      "ex": "Hoy vamos a Culebra.",
+      "ex_zh": "今天我们去库莱布拉岛。"
+    },
+    {
+      "es": "mañana",
+      "zh": "明天",
+      "en": "tomorrow",
+      "pos": "adv",
+      "ex": "Mañana salimos temprano.",
+      "ex_zh": "我们明天一早出发。"
+    },
+    {
+      "es": "ayer",
+      "zh": "昨天",
+      "en": "yesterday",
+      "pos": "adv",
+      "ex": "Ayer llovió todo el día.",
+      "ex_zh": "昨天下了一整天雨。"
+    },
+    {
+      "es": "anteayer",
+      "zh": "前天",
+      "en": "the day before yesterday",
+      "pos": "adv",
+      "ex": "Llegamos anteayer.",
+      "ex_zh": "我们是前天到的。"
+    },
+    {
+      "es": "anoche",
+      "zh": "昨晚",
+      "en": "last night",
+      "pos": "adv",
+      "ex": "Anoche fuimos a bailar.",
+      "ex_zh": "昨晚我们去跳舞了。"
+    },
+    {
+      "es": "pasado mañana",
+      "zh": "后天",
+      "en": "the day after tomorrow",
+      "pos": "phrase",
+      "ex": "Me voy pasado mañana.",
+      "ex_zh": "我后天走。"
+    },
+    {
+      "es": "la tarde",
+      "zh": "下午；傍晚",
+      "en": "afternoon, evening",
+      "pos": "n",
+      "ex": "Nos vemos por la tarde.",
+      "ex_zh": "我们下午见。"
+    },
+    {
+      "es": "la noche",
+      "zh": "晚上；夜里",
+      "en": "night",
+      "pos": "n",
+      "ex": "Esta noche hay música en vivo.",
+      "ex_zh": "今晚有现场音乐。"
+    },
+    {
+      "es": "la madrugada",
+      "zh": "凌晨",
+      "en": "early morning hours",
+      "pos": "n",
+      "ex": "Llegamos a las tres de la madrugada.",
+      "ex_zh": "我们凌晨三点到的。"
+    },
+    {
+      "es": "el mediodía",
+      "zh": "中午",
+      "en": "noon",
+      "pos": "n",
+      "ex": "Almorzamos al mediodía.",
+      "ex_zh": "我们中午吃午饭。"
+    },
+    {
+      "es": "la medianoche",
+      "zh": "午夜",
+      "en": "midnight",
+      "pos": "n",
+      "ex": "El bar cierra a medianoche.",
+      "ex_zh": "酒吧午夜关门。"
+    },
+    {
+      "es": "temprano",
+      "zh": "早",
+      "en": "early",
+      "pos": "adv",
+      "ex": "Hay que llegar temprano.",
+      "ex_zh": "得早点到。"
+    },
+    {
+      "es": "tarde",
+      "zh": "晚；迟",
+      "en": "late",
+      "pos": "adv",
+      "ex": "Perdón, llegué tarde.",
+      "ex_zh": "对不起，我来晚了。"
+    },
+    {
+      "es": "siempre",
+      "zh": "总是；一直",
+      "en": "always",
+      "pos": "adv",
+      "ex": "Siempre pido lo mismo.",
+      "ex_zh": "我总是点一样的东西。"
+    },
+    {
+      "es": "nunca",
+      "zh": "从不；从来没有",
+      "en": "never",
+      "pos": "adv",
+      "ex": "Nunca he estado en Vieques.",
+      "ex_zh": "我从来没去过别克斯岛。"
+    },
+    {
+      "es": "a veces",
+      "zh": "有时候",
+      "en": "sometimes",
+      "pos": "phrase",
+      "ex": "A veces se va la luz.",
+      "ex_zh": "有时候会停电。"
+    },
+    {
+      "es": "de vez en cuando",
+      "zh": "偶尔",
+      "en": "once in a while",
+      "pos": "phrase",
+      "ex": "Voy al cine de vez en cuando.",
+      "ex_zh": "我偶尔去看电影。"
+    },
+    {
+      "es": "antes",
+      "zh": "以前；之前",
+      "en": "before",
+      "pos": "adv",
+      "ex": "Antes vivía en Nueva York.",
+      "ex_zh": "我以前住在纽约。"
+    },
+    {
+      "es": "después",
+      "zh": "以后；之后",
+      "en": "after, afterwards",
+      "pos": "adv",
+      "ex": "Después vamos a la playa.",
+      "ex_zh": "然后我们去海滩。"
+    },
+    {
+      "es": "luego",
+      "zh": "然后；稍后",
+      "en": "later, then",
+      "pos": "adv",
+      "ex": "Hasta luego.",
+      "ex_zh": "回头见。"
+    },
+    {
+      "es": "pronto",
+      "zh": "很快；不久",
+      "en": "soon",
+      "pos": "adv",
+      "ex": "Vuelve pronto.",
+      "ex_zh": "早点回来。"
+    },
+    {
+      "es": "enseguida",
+      "zh": "马上；立刻",
+      "en": "right away",
+      "pos": "adv",
+      "ex": "Enseguida le traigo el menú.",
+      "ex_zh": "我马上给您拿菜单。"
+    },
+    {
+      "es": "el rato",
+      "zh": "一会儿",
+      "en": "a while",
+      "pos": "n",
+      "ex": "Espera un rato.",
+      "ex_zh": "等一会儿。"
+    },
+    {
+      "es": "el día",
+      "zh": "天；白天",
+      "en": "day",
+      "pos": "n",
+      "ex": "Nos quedamos cinco días.",
+      "ex_zh": "我们待五天。"
+    },
+    {
+      "es": "la semana",
+      "zh": "星期；周",
+      "en": "week",
+      "pos": "n",
+      "ex": "Vuelvo la semana que viene.",
+      "ex_zh": "我下周回来。"
+    },
+    {
+      "es": "el fin de semana",
+      "zh": "周末",
+      "en": "weekend",
+      "pos": "n",
+      "ex": "¿Qué haces este fin de semana?",
+      "ex_zh": "这个周末你做什么？"
+    },
+    {
+      "es": "el mes",
+      "zh": "月",
+      "en": "month",
+      "pos": "n",
+      "ex": "Llevo un mes aquí.",
+      "ex_zh": "我在这里一个月了。"
+    },
+    {
+      "es": "el año",
+      "zh": "年",
+      "en": "year",
+      "pos": "n",
+      "ex": "Vengo todos los años.",
+      "ex_zh": "我每年都来。"
+    },
+    {
+      "es": "la quincena",
+      "zh": "半个月；半月工资",
+      "en": "fortnight; biweekly pay",
+      "pos": "n",
+      "ex": "Cobro cada quincena.",
+      "ex_zh": "我每半个月领一次工资。"
+    },
+    {
+      "es": "la hora",
+      "zh": "小时；钟点",
+      "en": "hour, time",
+      "pos": "n",
+      "ex": "¿Qué hora es?",
+      "ex_zh": "现在几点？"
+    },
+    {
+      "es": "el minuto",
+      "zh": "分钟",
+      "en": "minute",
+      "pos": "n",
+      "ex": "Dame cinco minutos.",
+      "ex_zh": "给我五分钟。"
+    },
+    {
+      "es": "un montón",
+      "zh": "一大堆；很多",
+      "en": "a lot, a bunch",
+      "pos": "phrase",
+      "ex": "Hay un montón de gente.",
+      "ex_zh": "人特别多。"
+    },
+    {
+      "es": "bastante",
+      "zh": "相当；足够多",
+      "en": "quite, enough",
+      "pos": "adv",
+      "ex": "Hace bastante calor hoy.",
+      "ex_zh": "今天相当热。"
+    },
+    {
+      "es": "demasiado",
+      "zh": "太；过于",
+      "en": "too, too much",
+      "pos": "adv",
+      "ex": "Es demasiado caro.",
+      "ex_zh": "太贵了。"
+    },
+    {
+      "es": "medio",
+      "zh": "半个；有点儿",
+      "en": "half; kind of",
+      "pos": "adj",
+      "ex": "Quiero media libra de queso.",
+      "ex_zh": "我要半磅奶酪。"
+    },
+    {
+      "es": "el par",
+      "zh": "一对；两三个",
+      "en": "pair, a couple",
+      "pos": "n",
+      "ex": "Dame un par de minutos.",
+      "ex_zh": "给我两三分钟。"
+    },
+    {
+      "es": "la mitad",
+      "zh": "一半",
+      "en": "half",
+      "pos": "n",
+      "ex": "Solo me comí la mitad.",
+      "ex_zh": "我只吃了一半。"
+    },
+    {
+      "es": "varios",
+      "zh": "好几个",
+      "en": "several",
+      "pos": "adj",
+      "ex": "Fuimos a varias playas.",
+      "ex_zh": "我们去了好几个海滩。"
+    },
+    {
+      "es": "alguno",
+      "zh": "某个；一些",
+      "en": "some, any",
+      "pos": "adj",
+      "ex": "¿Tienes alguna pregunta?",
+      "ex_zh": "你有什么问题吗？"
+    },
+    {
+      "es": "ninguno",
+      "zh": "没有一个",
+      "en": "none, not any",
+      "pos": "adj",
+      "ex": "No tengo ninguna prisa.",
+      "ex_zh": "我一点儿也不急。"
+    },
+    {
+      "es": "cada",
+      "zh": "每；每个",
+      "en": "each, every",
+      "pos": "adj",
+      "ex": "La guagua pasa cada media hora.",
+      "ex_zh": "公交车每半小时一班。"
+    },
+    {
+      "es": "un chin",
+      "zh": "一点点（加勒比口语）",
+      "en": "a little bit",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Dame un chin de arroz.",
+      "ex_zh": "给我一点点米饭。"
+    },
+    {
+      "es": "la docena",
+      "zh": "一打（十二个）",
+      "en": "dozen",
+      "pos": "n",
+      "ex": "Una docena de huevos, por favor.",
+      "ex_zh": "请给我一打鸡蛋。"
+    },
+    {
+      "es": "suficiente",
+      "zh": "足够的",
+      "en": "enough",
+      "pos": "adj",
+      "ex": "No tengo suficiente dinero.",
+      "ex_zh": "我的钱不够。"
+    },
+    {
+      "es": "tanto",
+      "zh": "这么多；那么多",
+      "en": "so much, so many",
+      "pos": "adj",
+      "ex": "¡No comas tanto!",
+      "ex_zh": "别吃那么多！"
+    },
+    {
+      "es": "nada",
+      "zh": "什么都没有；一点也不",
+      "en": "nothing, not at all",
+      "pos": "pron",
+      "ex": "No quiero nada, gracias.",
+      "ex_zh": "我什么都不要，谢谢。"
+    },
+    {
+      "es": "algo",
+      "zh": "某事物；有点儿",
+      "en": "something; somewhat",
+      "pos": "pron",
+      "ex": "¿Quieres algo de tomar?",
+      "ex_zh": "你想喝点什么吗？"
+    }
+  ]
+}

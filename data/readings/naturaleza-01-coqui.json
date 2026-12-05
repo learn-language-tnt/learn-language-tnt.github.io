@@ -1,0 +1,550 @@
+{
+  "id": "naturaleza-01-coqui",
+  "topic": "naturaleza",
+  "level": 1,
+  "type": "story",
+  "title": "El coquí",
+  "title_zh": "科奇蛙",
+  "intro_zh": "波多黎各的夜晚从不安静——一只比你手掌还小的青蛙，整夜都在喊自己的名字。",
+  "sentences": [
+    {
+      "es": "En Puerto Rico vive una rana muy pequeña: el coquí.",
+      "zh": "波多黎各住着一种非常小的青蛙：科奇蛙。",
+      "note": "vive 是 vivir（生活、居住）的现在时第三人称单数。coquí 重音在最后的 í 上，读作 ko-KÍ。"
+    },
+    {
+      "es": "Es tan pequeño que cabe en tu mano.",
+      "zh": "它小到可以放在你的手里。",
+      "note": "tan + 形容词 + que 表示“如此…以至于…”。cabe 来自 caber（装得下），是个不规则动词（yo quepo）。"
+    },
+    {
+      "es": "Durante el día duerme debajo de las hojas.",
+      "zh": "白天它在叶子下面睡觉。",
+      "note": "duerme 来自 dormir，现在时词干 o→ue 变化。debajo de 是“在…下面”。"
+    },
+    {
+      "es": "Cuando llega la noche, sale y empieza a cantar.",
+      "zh": "夜晚来临时，它出来开始唱歌。",
+      "note": "empezar a + 动词原形 = 开始做某事；empieza 有 e→ie 的词干变化。sale 来自 salir（出来）。"
+    },
+    {
+      "es": "Su canción es su nombre: «¡co-quí, co-quí!».",
+      "zh": "它的歌声就是它的名字：“科—奇，科—奇！”",
+      "note": "coquí 是拟声词：这种蛙因叫声而得名。西班牙语的引号常写作 « »。"
+    },
+    {
+      "es": "Solo los machos cantan.",
+      "zh": "只有雄蛙唱歌。",
+      "note": "el macho 指雄性动物，la hembra 指雌性动物。solo 在这里是副词“只有”。"
+    },
+    {
+      "es": "Con el «co» dicen a otros machos: «¡Este lugar es mío!».",
+      "zh": "它们用“科”对别的雄蛙说：“这个地方是我的！”",
+      "note": "dicen 来自 decir（说），不规则动词。mío 是重读物主代词“我的”，放在 ser 后面。"
+    },
+    {
+      "es": "Con el «quí» llaman a las hembras.",
+      "zh": "它们用“奇”来呼唤雌蛙。",
+      "note": "llamar a alguien = 呼唤、叫某人；宾语是有生命的对象时前面要加 a。"
+    },
+    {
+      "es": "El coquí bebé no vive en el agua: sale del huevo como una rana pequeñita.",
+      "zh": "科奇蛙宝宝不生活在水里：它从蛋里出来时就是一只小小的青蛙。",
+      "note": "大多数青蛙先是蝌蚪（el renacuajo），科奇蛙却没有蝌蚪阶段。-ita 是指小词尾：pequeña → pequeñita“小小的”。"
+    },
+    {
+      "es": "El papá cuida los huevos.",
+      "zh": "蛙爸爸照看蛙卵。",
+      "note": "cuidar = 照顾、看护。在科奇蛙的世界里，守护蛙卵的是爸爸，不是妈妈。"
+    },
+    {
+      "es": "A veces los turistas no pueden dormir la primera noche por tanto ruido.",
+      "zh": "有时候游客第一晚会因为太吵而睡不着。",
+      "note": "a veces = 有时候。pueden 来自 poder（能），o→ue。por 在这里表示原因；tanto ruido =“这么多噪音”。"
+    },
+    {
+      "es": "Pero los puertorriqueños duermen mejor con ese canto.",
+      "zh": "但是波多黎各人听着这歌声反而睡得更好。",
+      "note": "mejor 是 bien 的比较级“更好”。el canto 是“歌声、鸣叫”，和动词 cantar 同根。"
+    },
+    {
+      "es": "Muchos dicen: «Soy de aquí como el coquí».",
+      "zh": "很多人说：“我是本地人，就像科奇蛙一样。”",
+      "note": "这是波多黎各人表达身份认同的一句名言，aquí 和 coquí 押韵。ser de + 地方 = 是某地人。"
+    },
+    {
+      "es": "Si escuchas «co-quí» esta noche, ya sabes quién te saluda.",
+      "zh": "如果今晚你听到“科—奇”，你就知道是谁在跟你打招呼了。",
+      "note": "escuchar = 听；saludar = 打招呼。ya sabes =“你已经知道了”，sabes 来自 saber。"
+    }
+  ],
+  "phrases": {
+    "tan pequeño que": "如此小以至于…",
+    "empieza a": "开始（做某事）",
+    "a veces": "有时候",
+    "debajo de": "在…下面",
+    "soy de aquí": "我是这里人"
+  },
+  "gloss": {
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "vive": [
+      "vivir",
+      "生活；居住（现在时，它）",
+      "lives"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "rana": [
+      "la rana",
+      "青蛙",
+      "frog"
+    ],
+    "muy": [
+      "muy",
+      "非常",
+      "very"
+    ],
+    "pequeña": [
+      "pequeño",
+      "小的（阴性）",
+      "small"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "coquí": [
+      "el coquí",
+      "科奇蛙（波多黎各特有的小树蛙）",
+      "coquí frog"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "tan": [
+      "tan",
+      "这么；如此",
+      "so"
+    ],
+    "pequeño": [
+      "pequeño",
+      "小的",
+      "small"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "cabe": [
+      "caber",
+      "装得下（现在时，它）",
+      "fits"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "mano": [
+      "la mano",
+      "手",
+      "hand"
+    ],
+    "durante": [
+      "durante",
+      "在…期间",
+      "during, for"
+    ],
+    "día": [
+      "el día",
+      "白天；天",
+      "day"
+    ],
+    "duerme": [
+      "dormir",
+      "睡觉（现在时，它）",
+      "sleeps"
+    ],
+    "debajo": [
+      "debajo",
+      "在下面",
+      "under"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "hojas": [
+      "la hoja",
+      "叶子",
+      "leaves"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "llega": [
+      "llegar",
+      "到来（现在时，它）",
+      "arrives"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "sale": [
+      "salir",
+      "出来（现在时，它）",
+      "comes out"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "empieza": [
+      "empezar",
+      "开始（现在时，它）",
+      "begins"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "cantar": [
+      "cantar",
+      "唱歌",
+      "to sing"
+    ],
+    "su": [
+      "su",
+      "他/她/它/他们的",
+      "his, her, its, their"
+    ],
+    "canción": [
+      "la canción",
+      "歌",
+      "song"
+    ],
+    "nombre": [
+      "el nombre",
+      "名字",
+      "name"
+    ],
+    "co": [
+      "co-quí",
+      "“科”（科奇蛙叫声的前半）",
+      "'co' (first note of the call)"
+    ],
+    "quí": [
+      "co-quí",
+      "“奇”（科奇蛙叫声的后半）",
+      "'quí' (second note of the call)"
+    ],
+    "solo": [
+      "solo",
+      "只；独自的",
+      "only; alone"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "machos": [
+      "el macho",
+      "雄性动物",
+      "males"
+    ],
+    "cantan": [
+      "cantar",
+      "唱歌（现在时，它们）",
+      "they sing"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "dicen": [
+      "decir",
+      "说（现在时，他们）",
+      "they say"
+    ],
+    "otros": [
+      "otro",
+      "其他的",
+      "other"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）；东部",
+      "this; east"
+    ],
+    "lugar": [
+      "el lugar",
+      "地方",
+      "place"
+    ],
+    "mío": [
+      "mío",
+      "我的",
+      "mine"
+    ],
+    "llaman": [
+      "llamar",
+      "呼唤（现在时，它们）",
+      "they call"
+    ],
+    "hembras": [
+      "la hembra",
+      "雌性动物",
+      "females"
+    ],
+    "bebé": [
+      "el bebé",
+      "宝宝",
+      "baby"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "huevo": [
+      "el huevo",
+      "蛋；卵",
+      "egg"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "pequeñita": [
+      "pequeñito",
+      "小小的（pequeña 的指小形式）",
+      "tiny"
+    ],
+    "papá": [
+      "el papá",
+      "爸爸",
+      "dad"
+    ],
+    "cuida": [
+      "cuidar",
+      "照看（现在时，他）",
+      "takes care of"
+    ],
+    "huevos": [
+      "el huevo",
+      "蛋；卵",
+      "eggs"
+    ],
+    "veces": [
+      "la vez",
+      "次",
+      "times"
+    ],
+    "turistas": [
+      "el turista",
+      "游客",
+      "tourists"
+    ],
+    "pueden": [
+      "poder",
+      "能（现在时，他们）",
+      "they can"
+    ],
+    "dormir": [
+      "dormir",
+      "睡觉",
+      "to sleep"
+    ],
+    "primera": [
+      "primero",
+      "第一（阴性）",
+      "first"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "tanto": [
+      "tanto",
+      "这么多的",
+      "so much"
+    ],
+    "ruido": [
+      "el ruido",
+      "噪音",
+      "noise"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "puertorriqueños": [
+      "el puertorriqueño",
+      "波多黎各人",
+      "Puerto Ricans"
+    ],
+    "duermen": [
+      "dormir",
+      "睡觉（现在时，他们）",
+      "they sleep"
+    ],
+    "mejor": [
+      "mejor",
+      "更好",
+      "better"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "canto": [
+      "el canto",
+      "歌声；鸣叫",
+      "song, singing"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（复数）",
+      "many"
+    ],
+    "soy": [
+      "ser",
+      "是（现在时，我）",
+      "I am"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "escuchas": [
+      "escuchar",
+      "听（现在时，你）",
+      "you hear"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在就",
+      "already, now"
+    ],
+    "sabes": [
+      "saber",
+      "知道（现在时，你）",
+      "you know"
+    ],
+    "quién": [
+      "quién",
+      "谁",
+      "who"
+    ],
+    "te": [
+      "te",
+      "你（宾格/自复）",
+      "you, yourself"
+    ],
+    "saluda": [
+      "saludar",
+      "打招呼（现在时，它）",
+      "greets"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cuándo canta el coquí?",
+      "options": [
+        "Por la mañana",
+        "Solo cuando llueve",
+        "Por la noche",
+        "Nunca"
+      ],
+      "answer": 2,
+      "why": "文中说 Cuando llega la noche, sale y empieza a cantar——夜晚来临时它出来唱歌。"
+    },
+    {
+      "q": "¿Quién cuida los huevos?",
+      "options": [
+        "El papá",
+        "La mamá",
+        "Los turistas",
+        "Nadie"
+      ],
+      "answer": 0,
+      "why": "El papá cuida los huevos：照看蛙卵的是蛙爸爸。"
+    },
+    {
+      "q": "¿Por qué algunos turistas no pueden dormir?",
+      "options": [
+        "Porque hace calor",
+        "Porque tienen hambre",
+        "Porque la cama es pequeña",
+        "Porque los coquís hacen mucho ruido"
+      ],
+      "answer": 3,
+      "why": "游客睡不着是 por tanto ruido（因为太吵），也就是科奇蛙的叫声。"
+    }
+  ]
+}

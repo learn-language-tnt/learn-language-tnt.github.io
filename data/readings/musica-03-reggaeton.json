@@ -1,0 +1,577 @@
+{
+ "id": "musica-03-reggaeton",
+ "topic": "musica",
+ "level": 1,
+ "type": "story",
+ "title": "¿Qué es el reguetón?",
+ "title_zh": "什么是雷鬼顿？",
+ "intro_zh": "从街头偷偷卖的磁带，到全世界都在跳的节奏——雷鬼顿是怎么来的？",
+ "sentences": [
+  {
+   "es": "El reguetón es la música más famosa de Puerto Rico hoy.",
+   "zh": "雷鬼顿是如今波多黎各最有名的音乐。",
+   "note": "la más famosa de... =“…中最有名的”（最高级）。这个词也常写作 reggaetón，发音一样。"
+  },
+  {
+   "es": "Pero su historia no empieza en la isla.",
+   "zh": "但它的故事并不是从岛上开始的。",
+   "note": "empieza 来自 empezar（开始），e 变 ie。la isla 在波多黎各人口中往往就指波多黎各本身。"
+  },
+  {
+   "es": "Empieza en Panamá, con el reggae en español, y en Jamaica, con el dancehall.",
+   "zh": "它始于巴拿马的西班牙语雷鬼，以及牙买加的 dancehall。",
+   "note": "巴拿马歌手最早用西班牙语唱雷鬼；dancehall 是牙买加的一种快节奏舞曲。en español =“用西班牙语”。"
+  },
+  {
+   "es": "En los años noventa, los jóvenes de San Juan mezclan esa música con el rap.",
+   "zh": "九十年代，圣胡安的年轻人把这种音乐和说唱混在一起。",
+   "note": "los años noventa =“九十年代”，年代用复数冠词 los，数字不变复数。这里用现在时讲历史，更生动。"
+  },
+  {
+   "es": "Muchos viven en los caseríos, los barrios pobres de la ciudad.",
+   "zh": "他们很多人住在 caseríos，也就是城里的贫困街区。",
+   "note": "caserío 在波多黎各特指政府建的公共住宅区（residencial），很多雷鬼顿歌手都来自那里。"
+  },
+  {
+   "es": "Graban canciones en casa y venden casetes en la calle.",
+   "zh": "他们在家里录歌，在街上卖磁带。",
+   "note": "graban 来自 grabar（录音）。casete 是“盒式磁带”，当时这些音乐就靠磁带一手传一手。"
+  },
+  {
+   "es": "La gente llama a esta música «underground».",
+   "zh": "人们把这种音乐叫作“underground”（地下音乐）。",
+   "note": "llamar a... + 名称 =“把…叫作…”。波多黎各人直接用英语词 underground，当时还没有“reguetón”这个名字。"
+  },
+  {
+   "es": "Las letras hablan de la vida en el barrio: la calle, la fiesta, el amor.",
+   "zh": "歌词讲的是街区里的生活：街头、派对、爱情。",
+   "note": "la letra 本义是“字母”，复数 las letras 指“歌词”。hablar de =“谈论、讲到”。"
+  },
+  {
+   "es": "Al gobierno no le gusta, y la policía se lleva los casetes de las tiendas.",
+   "zh": "政府不喜欢它，警察把磁带从店里收走。",
+   "note": "Al gobierno no le gusta：gustar 句型，“政府”是间接宾语所以用 a + le。llevarse =“拿走、带走”。"
+  },
+  {
+   "es": "Pero los jóvenes escuchan más y más.",
+   "zh": "可是年轻人却越听越多。",
+   "note": "más y más =“越来越多”。越禁越红——这种音乐反而因此出了名。"
+  },
+  {
+   "es": "El secreto es el ritmo: se llama dembow.",
+   "zh": "秘密在于节奏：它叫 dembow。",
+   "note": "se llama =“（它）叫作”。dembow 这个名字来自一首牙买加歌曲，后来成了雷鬼顿鼓点的名称。"
+  },
+  {
+   "es": "Suena así: bum-cha-bum-cha, y nunca para.",
+   "zh": "它听起来是这样的：咚—嚓—咚—嚓，而且永远不停。",
+   "note": "suena 来自 sonar（响、听起来），o 变 ue。这里的 para 是动词 parar（停）的变位，不是介词“为了”。"
+  },
+  {
+   "es": "Hoy todo el mundo baila con ese ritmo, de Tokio a Madrid.",
+   "zh": "今天全世界都跟着这个节奏跳舞，从东京到马德里。",
+   "note": "de ... a ... =“从…到…”。todo el mundo 既可以是“所有人”，这里也真的是“全世界”。"
+  },
+  {
+   "es": "Y muchos de sus grandes artistas son boricuas, como Daddy Yankee.",
+   "zh": "而它的许多大牌歌手都是波多黎各人，比如 Daddy Yankee。",
+   "note": "boricua 是波多黎各人的自称，来自岛的泰诺语名字 Borikén。Daddy Yankee 的《Gasolina》让雷鬼顿红遍全球。"
+  }
+ ],
+ "phrases": {
+  "en español": "用西班牙语",
+  "los años noventa": "九十年代",
+  "se lleva": "拿走、收走",
+  "más y más": "越来越多",
+  "se llama": "叫作",
+  "todo el mundo": "所有人；全世界",
+  "hablan de": "讲到、谈论"
+ },
+ "gloss": {
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "reguetón": [
+   "el reguetón",
+   "雷鬼顿（也写作 reggaetón）",
+   "reggaeton"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "música": [
+   "la música",
+   "音乐",
+   "music"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "famosa": [
+   "famoso",
+   "有名的（阴性）",
+   "famous"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "puerto": [
+   "Puerto Rico",
+   "波多黎各（Puerto 本义“港口”）",
+   "Puerto (Rico)"
+  ],
+  "rico": [
+   "Puerto Rico",
+   "波多黎各（Rico 本义“富饶的”）",
+   "(Puerto) Rico"
+  ],
+  "hoy": [
+   "hoy",
+   "今天；如今",
+   "today"
+  ],
+  "pero": [
+   "pero",
+   "但是",
+   "but"
+  ],
+  "su": [
+   "su",
+   "他/她/他们的",
+   "his, her, their"
+  ],
+  "historia": [
+   "la historia",
+   "历史；故事",
+   "history, story"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "empieza": [
+   "empezar",
+   "开始（现在时，它）",
+   "begins"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "isla": [
+   "la isla",
+   "岛",
+   "island"
+  ],
+  "panamá": [
+   "Panamá",
+   "巴拿马",
+   "Panama"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "reggae": [
+   "el reggae",
+   "雷鬼音乐",
+   "reggae"
+  ],
+  "español": [
+   "el español",
+   "西班牙语",
+   "Spanish"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "jamaica": [
+   "Jamaica",
+   "牙买加",
+   "Jamaica"
+  ],
+  "dancehall": [
+   "el dancehall",
+   "dancehall（牙买加舞曲）",
+   "dancehall"
+  ],
+  "los": [
+   "el",
+   "（阳性复数定冠词）",
+   "the (pl.)"
+  ],
+  "años": [
+   "el año",
+   "年（复数）",
+   "years"
+  ],
+  "noventa": [
+   "noventa",
+   "九十",
+   "ninety"
+  ],
+  "jóvenes": [
+   "el joven",
+   "年轻人（复数）",
+   "young people"
+  ],
+  "san": [
+   "San Juan",
+   "圣胡安（San 即“圣”）",
+   "San (Juan)"
+  ],
+  "juan": [
+   "San Juan",
+   "圣胡安（波多黎各首府）",
+   "(San) Juan"
+  ],
+  "mezclan": [
+   "mezclar",
+   "混合（现在时，他们）",
+   "they mix"
+  ],
+  "esa": [
+   "ese",
+   "那个（阴性）",
+   "that"
+  ],
+  "rap": [
+   "el rap",
+   "说唱",
+   "rap"
+  ],
+  "muchos": [
+   "mucho",
+   "很多（人/的）",
+   "many"
+  ],
+  "viven": [
+   "vivir",
+   "居住（现在时，他们）",
+   "they live"
+  ],
+  "caseríos": [
+   "el caserío",
+   "公共住宅区（波多黎各用法）",
+   "public housing projects"
+  ],
+  "barrios": [
+   "el barrio",
+   "街区（复数）",
+   "neighbourhoods"
+  ],
+  "pobres": [
+   "pobre",
+   "贫穷的（复数）",
+   "poor"
+  ],
+  "ciudad": [
+   "la ciudad",
+   "城市",
+   "city"
+  ],
+  "graban": [
+   "grabar",
+   "录制（现在时，他们）",
+   "they record"
+  ],
+  "canciones": [
+   "la canción",
+   "歌曲（复数）",
+   "songs"
+  ],
+  "casa": [
+   "la casa",
+   "家；房子",
+   "house, home"
+  ],
+  "venden": [
+   "vender",
+   "卖（现在时，他们）",
+   "they sell"
+  ],
+  "casetes": [
+   "el casete",
+   "盒式磁带（复数）",
+   "cassettes"
+  ],
+  "calle": [
+   "la calle",
+   "街道",
+   "street"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "llama": [
+   "llamar",
+   "称呼；(se llama) 叫作",
+   "calls; is called"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "esta": [
+   "este",
+   "这个（阴性）",
+   "this"
+  ],
+  "underground": [
+   "underground",
+   "地下音乐（英语借词，雷鬼顿的早期名称）",
+   "underground"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "letras": [
+   "la letra",
+   "歌词（复数）",
+   "lyrics"
+  ],
+  "hablan": [
+   "hablar",
+   "讲、谈（现在时，它们）",
+   "they talk"
+  ],
+  "vida": [
+   "la vida",
+   "生活",
+   "life"
+  ],
+  "barrio": [
+   "el barrio",
+   "街区；社区",
+   "neighbourhood"
+  ],
+  "fiesta": [
+   "la fiesta",
+   "聚会；节日",
+   "party, festival"
+  ],
+  "amor": [
+   "el amor",
+   "爱情",
+   "love"
+  ],
+  "al": [
+   "a + el",
+   "到…；向…（a+el 缩合）",
+   "to the"
+  ],
+  "gobierno": [
+   "el gobierno",
+   "政府",
+   "government"
+  ],
+  "le": [
+   "le",
+   "给他/她（间接宾语）",
+   "to him/her"
+  ],
+  "gusta": [
+   "gustar",
+   "使喜欢（现在时）",
+   "is pleasing"
+  ],
+  "policía": [
+   "la policía",
+   "警察",
+   "police"
+  ],
+  "se": [
+   "se",
+   "（自反/无人称代词）",
+   "oneself; (impersonal)"
+  ],
+  "lleva": [
+   "llevarse",
+   "(se lleva) 拿走（现在时，她）",
+   "takes away"
+  ],
+  "tiendas": [
+   "la tienda",
+   "商店（复数）",
+   "shops"
+  ],
+  "escuchan": [
+   "escuchar",
+   "听（现在时，他们）",
+   "they listen"
+  ],
+  "secreto": [
+   "el secreto",
+   "秘密",
+   "secret"
+  ],
+  "ritmo": [
+   "el ritmo",
+   "节奏",
+   "rhythm"
+  ],
+  "dembow": [
+   "el dembow",
+   "dembow（雷鬼顿的基本鼓点）",
+   "dembow beat"
+  ],
+  "suena": [
+   "sonar",
+   "听起来（现在时，它）",
+   "sounds"
+  ],
+  "así": [
+   "así",
+   "这样",
+   "like this"
+  ],
+  "bum": [
+   "bum",
+   "咚（拟声）",
+   "boom"
+  ],
+  "cha": [
+   "cha",
+   "嚓（拟声）",
+   "cha"
+  ],
+  "nunca": [
+   "nunca",
+   "从不",
+   "never"
+  ],
+  "para": [
+   "parar",
+   "停（现在时，它）",
+   "stops"
+  ],
+  "todo": [
+   "todo",
+   "一切；全部",
+   "all, everything"
+  ],
+  "mundo": [
+   "el mundo",
+   "世界",
+   "world"
+  ],
+  "baila": [
+   "bailar",
+   "跳舞（现在时，他/她）",
+   "dances"
+  ],
+  "ese": [
+   "ese",
+   "那个（阳性）",
+   "that"
+  ],
+  "tokio": [
+   "Tokio",
+   "东京",
+   "Tokyo"
+  ],
+  "madrid": [
+   "Madrid",
+   "马德里",
+   "Madrid"
+  ],
+  "sus": [
+   "su",
+   "他/她/他们的（复数）",
+   "his, her, their"
+  ],
+  "grandes": [
+   "grande",
+   "伟大的；大的（复数）",
+   "great, big"
+  ],
+  "artistas": [
+   "el artista",
+   "艺人（复数）",
+   "artists"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "boricuas": [
+   "boricua",
+   "波多黎各人（复数）",
+   "Puerto Ricans"
+  ],
+  "como": [
+   "como",
+   "像；如同",
+   "like, as"
+  ],
+  "daddy": [
+   "Daddy Yankee",
+   "Daddy Yankee（波多黎各雷鬼顿歌手）",
+   "Daddy Yankee"
+  ],
+  "yankee": [
+   "Daddy Yankee",
+   "Daddy Yankee（波多黎各雷鬼顿歌手）",
+   "Daddy Yankee"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Dónde viven muchos de los primeros artistas?",
+   "options": [
+    "En Madrid",
+    "En hoteles",
+    "En los caseríos",
+    "En Jamaica"
+   ],
+   "answer": 2,
+   "why": "Muchos viven en los caseríos：很多人住在城里的公共住宅区。"
+  },
+  {
+   "q": "¿Cómo se llama el ritmo del reguetón?",
+   "options": [
+    "Clave",
+    "Dembow",
+    "Plena",
+    "Merengue"
+   ],
+   "answer": 1,
+   "why": "El secreto es el ritmo: se llama dembow。"
+  },
+  {
+   "q": "¿Qué hace la policía?",
+   "options": [
+    "Baila en la calle",
+    "Vende casetes",
+    "Graba canciones",
+    "Se lleva los casetes de las tiendas"
+   ],
+   "answer": 3,
+   "why": "政府不喜欢这种音乐，la policía se lleva los casetes de las tiendas。"
+  }
+ ]
+}

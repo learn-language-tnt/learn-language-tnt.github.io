@@ -1,0 +1,469 @@
+{
+  "id": "vida-03-colmado",
+  "topic": "vida",
+  "level": 1,
+  "type": "dialogue",
+  "title": "En el colmado",
+  "title_zh": "在街角小店",
+  "intro_zh": "明明用的是美元，为什么老板娘说“两比索”？去小店买一次东西你就懂了。",
+  "sentences": [
+    {
+      "sp": "Doña Carmen",
+      "es": "¡Buenos días, mi amor! ¿Qué necesitas?",
+      "zh": "早上好，亲爱的！你需要什么？",
+      "note": "colmado 是波多黎各的街角杂货店。店主叫陌生顾客 mi amor 很正常，只是表示亲切。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Buenos días. Necesito agua y pan, por favor.",
+      "zh": "早上好。我需要水和面包，谢谢。",
+      "note": "necesito 是 necesitar（需要）的“我”形式。买东西时用 Necesito... 或 Quiero... 都可以。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "El agua está en la nevera. El pan está aquí, calientito.",
+      "zh": "水在冰箱里。面包在这儿，还热乎着呢。",
+      "note": "nevera 是“冰箱”。calientito 是 caliente（热）加上小称 -ito，听起来更亲切。agua 是阴性名词，但单数用 el。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "¡Qué bien huele! ¿Cuánto cuesta el pan?",
+      "zh": "真香啊！面包多少钱？",
+      "note": "huele 来自 oler（闻起来），是不规则变位。¿Cuánto cuesta? 是问价格最常用的句子。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Dos pesos. Aquí decimos \"pesos\", pero son dólares.",
+      "zh": "两比索。我们这儿说“比索”，其实就是美元。",
+      "note": "波多黎各用美元，但口语里常把 dólar 叫 peso。decimos 是 decir（说）的“我们”形式。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Ah, entiendo. ¿Y tiene chinas?",
+      "zh": "啊，明白了。您有橙子吗？",
+      "note": "在波多黎各 china 是“橙子”（别处叫 naranja）。对店主用 usted，所以是 tiene。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Sí, tengo chinas dulces, a tres por un peso.",
+      "zh": "有，我有很甜的橙子，一比索三个。",
+      "note": "a tres por un peso 表示“三个卖一比索”。dulces 是 dulce（甜）的复数。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Quiero seis chinas, entonces.",
+      "zh": "那我要六个橙子。",
+      "note": "quiero 是 querer 的“我”形式。entonces 是“那么”。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Muy bien. ¿Algo más?",
+      "zh": "好的。还要别的吗？",
+      "note": "¿Algo más? 是每个店员都会问的话。回答可以是 Sí, ... 或 No, nada más（不要了）。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Sí, un café con leche para llevar.",
+      "zh": "要，一杯牛奶咖啡，带走。",
+      "note": "para llevar 是“外带”；在店里吃喝是 para aquí。"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Son seis pesos con cincuenta chavos en total.",
+      "zh": "一共六比索五十分。",
+      "note": "说总价用 Son...。chavos 在这里是“分”（美分）。con 连接整数和零头。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Perdón, ¿qué son \"chavos\"?",
+      "zh": "不好意思，“chavos”是什么？",
+      "note": "perdón 用来礼貌地打断或道歉。遇到不懂的词直接问 ¿Qué son...? / ¿Qué es...?"
+    },
+    {
+      "sp": "Doña Carmen",
+      "es": "Los chavos son el dinero, y también los centavos. ¡Sin chavos no hay café!",
+      "zh": "Chavos 就是钱，也指分币。没钱就没咖啡！",
+      "note": "chavos 是波多黎各口语里的“钱”，一个 chavo 也是一分钱。no hay 是“没有”。"
+    },
+    {
+      "sp": "Cliente",
+      "es": "Aquí tiene. ¡Gracias, hasta mañana!",
+      "zh": "给您。谢谢，明天见！",
+      "note": "Aquí tiene 是递钱或递东西时说的“给您”。hasta mañana 是“明天见”。"
+    }
+  ],
+  "phrases": {
+    "buenos días": "早上好",
+    "mi amor": "亲爱的（亲切称呼）",
+    "por favor": "请",
+    "cuánto cuesta": "多少钱",
+    "algo más": "还要别的吗",
+    "para llevar": "外带",
+    "en total": "一共",
+    "no hay": "没有",
+    "aquí tiene": "给您",
+    "hasta mañana": "明天见"
+  },
+  "gloss": {
+    "buenos": [
+      "bueno",
+      "好的（阳性复数）；(buenos días) 早上好",
+      "good"
+    ],
+    "días": [
+      "el día",
+      "天，日子（复数）",
+      "days"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amor": [
+      "el amor",
+      "爱；(mi amor) 亲爱的",
+      "love; dear"
+    ],
+    "qué": [
+      "qué",
+      "什么；(qué bien) 多么",
+      "what; how"
+    ],
+    "necesitas": [
+      "necesitar",
+      "需要（现在时，你）",
+      "you need"
+    ],
+    "necesito": [
+      "necesitar",
+      "需要（现在时，我）",
+      "I need"
+    ],
+    "agua": [
+      "el agua",
+      "水（阴性名词，单数用 el）",
+      "water"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "pan": [
+      "el pan",
+      "面包",
+      "bread"
+    ],
+    "por": [
+      "por",
+      "(por favor) 请；(tres por un peso) 换，每",
+      "for, per"
+    ],
+    "favor": [
+      "por favor",
+      "(por favor) 请",
+      "please"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "está": [
+      "estar",
+      "在（现在时，它）",
+      "is (located)"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "nevera": [
+      "la nevera",
+      "冰箱",
+      "fridge"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "calientito": [
+      "caliente",
+      "热乎乎的（caliente 的小称）",
+      "nice and warm"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 很",
+      "well; very"
+    ],
+    "huele": [
+      "oler",
+      "闻起来（现在时，它）",
+      "smells"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "cuesta": [
+      "costar",
+      "花费，值（现在时，它）",
+      "costs"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "pesos": [
+      "el peso",
+      "比索；美元（波多黎各口语，复数）",
+      "pesos; dollars (PR)"
+    ],
+    "decimos": [
+      "decir",
+      "说（现在时，我们）",
+      "we say"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "son": [
+      "ser",
+      "是；(Son... pesos) 一共…",
+      "are; it comes to"
+    ],
+    "dólares": [
+      "el dólar",
+      "美元（复数）",
+      "dollars"
+    ],
+    "ah": [
+      "ah",
+      "啊（感叹词）",
+      "ah"
+    ],
+    "entiendo": [
+      "entender",
+      "明白（现在时，我）",
+      "I understand"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，您）；(aquí tiene) 给您",
+      "you have (formal)"
+    ],
+    "chinas": [
+      "la china",
+      "橙子（波多黎各用法，复数）",
+      "oranges (PR)"
+    ],
+    "sí": [
+      "sí",
+      "是的；(claro que sí) 当然",
+      "yes"
+    ],
+    "tengo": [
+      "tener",
+      "有（现在时，我）",
+      "I have"
+    ],
+    "dulces": [
+      "dulce",
+      "甜的（复数）",
+      "sweet"
+    ],
+    "a": [
+      "a",
+      "(a tres por un peso) 按…的价格",
+      "at (a price)"
+    ],
+    "tres": [
+      "tres",
+      "三",
+      "three"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "peso": [
+      "el peso",
+      "比索；美元（波多黎各口语）",
+      "peso; dollar (PR)"
+    ],
+    "quiero": [
+      "querer",
+      "想要；爱（现在时，我）",
+      "I want; I love"
+    ],
+    "seis": [
+      "seis",
+      "六",
+      "six"
+    ],
+    "entonces": [
+      "entonces",
+      "那么",
+      "then"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "algo": [
+      "algo",
+      "某物，什么东西",
+      "something"
+    ],
+    "más": [
+      "más",
+      "更多；(algo más) 还要别的",
+      "more, else"
+    ],
+    "café": [
+      "el café",
+      "咖啡",
+      "coffee"
+    ],
+    "con": [
+      "con",
+      "加，和",
+      "with, and"
+    ],
+    "leche": [
+      "la leche",
+      "牛奶",
+      "milk"
+    ],
+    "para": [
+      "para",
+      "(para llevar) 外带",
+      "to (go)"
+    ],
+    "llevar": [
+      "llevar",
+      "带走；(para llevar) 外带",
+      "to take, to carry"
+    ],
+    "cincuenta": [
+      "cincuenta",
+      "五十",
+      "fifty"
+    ],
+    "chavos": [
+      "los chavos",
+      "钱；分币（波多黎各用法）",
+      "money; cents (PR)"
+    ],
+    "total": [
+      "el total",
+      "总数；(en total) 一共",
+      "total"
+    ],
+    "perdón": [
+      "perdón",
+      "对不起，不好意思",
+      "sorry, excuse me"
+    ],
+    "los": [
+      "los",
+      "阳性复数定冠词",
+      "the"
+    ],
+    "dinero": [
+      "el dinero",
+      "钱",
+      "money"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "centavos": [
+      "el centavo",
+      "分（钱，复数）",
+      "cents"
+    ],
+    "sin": [
+      "sin",
+      "没有",
+      "without"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thank you"
+    ],
+    "hasta": [
+      "hasta",
+      "直到；(hasta mañana) 明天见",
+      "until"
+    ],
+    "mañana": [
+      "mañana",
+      "明天",
+      "tomorrow"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué son las \"chinas\" en Puerto Rico?",
+      "options": [
+        "Personas de China",
+        "Monedas",
+        "Naranjas",
+        "Panes dulces"
+      ],
+      "answer": 2,
+      "why": "在波多黎各 china 是橙子；顾客买了六个 chinas dulces。"
+    },
+    {
+      "q": "¿Cuánto cuesta el pan?",
+      "options": [
+        "Un peso",
+        "Dos pesos",
+        "Seis pesos",
+        "Cincuenta chavos"
+      ],
+      "answer": 1,
+      "why": "Doña Carmen 说 Dos pesos，也就是两美元。"
+    },
+    {
+      "q": "¿Qué significa \"chavos\"?",
+      "options": [
+        "Amigos",
+        "Frutas",
+        "Tiendas",
+        "Dinero"
+      ],
+      "answer": 3,
+      "why": "Los chavos son el dinero, y también los centavos：chavos 是钱，也指分币。"
+    }
+  ]
+}

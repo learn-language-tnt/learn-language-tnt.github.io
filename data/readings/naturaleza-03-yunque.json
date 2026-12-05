@@ -1,0 +1,610 @@
+{
+  "id": "naturaleza-03-yunque",
+  "topic": "naturaleza",
+  "level": 1,
+  "type": "story",
+  "title": "Una caminata en El Yunque",
+  "title_zh": "云盖雨林徒步",
+  "intro_zh": "在云盖雨林里，雨说来就来，路说滑就滑——带上旧鞋子，跟我们去找瀑布。",
+  "sentences": [
+    {
+      "es": "Hoy vamos a El Yunque, el bosque lluvioso de Puerto Rico.",
+      "zh": "今天我们去云盖雨林，波多黎各的热带雨林。",
+      "note": "vamos 是 ir 的 nosotros 形式。bosque lluvioso 字面是“多雨的森林”，也就是雨林。Yunque 的 y 读得像英语的 j。"
+    },
+    {
+      "es": "Está en las montañas del este de la isla, cerca de Río Grande.",
+      "zh": "它在岛东部的山里，离里奥格兰德很近。",
+      "note": "表示位置用 estar。el este = 东部，注意它和指示词 este（这个）同形。Río Grande 是雨林脚下的小镇。"
+    },
+    {
+      "es": "Llevo zapatos viejos, una botella de agua y una capa de lluvia.",
+      "zh": "我带了旧鞋子、一瓶水和一件雨衣。",
+      "note": "llevar = 带着、穿着。雨衣在波多黎各常说 capa（de lluvia），别的地方多说 impermeable。"
+    },
+    {
+      "es": "El camino sube entre árboles altos y helechos enormes.",
+      "zh": "小路在高大的树木和巨大的蕨类之间向上延伸。",
+      "note": "subir = 上升、往上走。el helecho（蕨）的 h 不发音。雨林里有长得像树一样高的蕨。"
+    },
+    {
+      "es": "Todo es verde y el aire huele a tierra mojada.",
+      "zh": "到处都是绿色，空气里有湿土的味道。",
+      "note": "huele 来自 oler（闻起来），不规则：huelo, hueles, huele。oler a + 名词 = 有…的味道。"
+    },
+    {
+      "es": "De repente empieza a llover muy fuerte.",
+      "zh": "突然下起了大雨。",
+      "note": "de repente = 突然。llover（下雨）只用第三人称单数：llueve。fuerte 在这里作副词，“猛烈地”。"
+    },
+    {
+      "es": "Aquí llueve casi todos los días; por eso el bosque está tan verde.",
+      "zh": "这里几乎每天都下雨，所以森林才这么绿。",
+      "note": "por eso = 所以、因此。todos los días = 每天。tan verde =“这么绿”。"
+    },
+    {
+      "es": "Diez minutos después, sale el sol otra vez.",
+      "zh": "十分钟后，太阳又出来了。",
+      "note": "salir el sol = 太阳出来。otra vez = 再一次。热带的阵雨来得快去得也快。"
+    },
+    {
+      "es": "El camino tiene mucho fango y mi amigo se resbala.",
+      "zh": "路上有很多泥，我朋友滑了一跤。",
+      "note": "fango 是波多黎各常用的“泥巴”（别处多说 lodo 或 barro）。resbalarse = 滑倒，自复动词。"
+    },
+    {
+      "es": "¡Ahora tiene los pantalones marrones!",
+      "zh": "现在他的裤子变成棕色的了！",
+      "note": "西语说身上穿的东西常用定冠词 los 而不是 sus。marrón 的复数是 marrones，重音符号消失。"
+    },
+    {
+      "es": "Al final del camino hay una cascada.",
+      "zh": "路的尽头有一个瀑布。",
+      "note": "al final de = 在…的尽头。la cascada = 瀑布，在波多黎各也常听到 el salto 或 el charco（水潭）。"
+    },
+    {
+      "es": "El agua está fría, pero nos metemos de todos modos.",
+      "zh": "水很凉，但我们还是下水了。",
+      "note": "meterse = 进入、钻进（水里），自复动词。de todos modos = 无论如何、还是。"
+    },
+    {
+      "es": "No vemos la cotorra puertorriqueña, porque quedan muy pocas.",
+      "zh": "我们没看到波多黎各鹦鹉，因为它们已经所剩无几了。",
+      "note": "la cotorra = 鹦鹉；波多黎各鹦鹉是濒危鸟类。quedar = 剩下：quedan muy pocas“只剩很少几只”。"
+    },
+    {
+      "es": "Pero escuchamos muchos coquís, ¡y todavía es de día!",
+      "zh": "不过我们听到了很多科奇蛙的叫声，而现在还是白天呢！",
+      "note": "es de día = 是白天（es de noche = 是晚上）。雨林里又湿又暗，科奇蛙白天也会叫。"
+    }
+  ],
+  "phrases": {
+    "bosque lluvioso": "雨林",
+    "cerca de": "在…附近",
+    "huele a": "闻起来有…味",
+    "de repente": "突然",
+    "por eso": "所以",
+    "otra vez": "再一次",
+    "al final de": "在…的尽头",
+    "de todos modos": "无论如何；还是",
+    "es de día": "是白天",
+    "empieza a": "开始（做某事）"
+  },
+  "gloss": {
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "vamos": [
+      "ir",
+      "去（现在时，我们）",
+      "we go"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）；El Yunque 的一部分",
+      "the"
+    ],
+    "yunque": [
+      "El Yunque",
+      "云盖雨林（波多黎各的热带雨林）",
+      "El Yunque rainforest"
+    ],
+    "bosque": [
+      "el bosque",
+      "森林",
+      "forest"
+    ],
+    "lluvioso": [
+      "lluvioso",
+      "多雨的",
+      "rainy"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "montañas": [
+      "la montaña",
+      "山",
+      "mountains"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）；东部",
+      "this; east"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "cerca": [
+      "cerca",
+      "近；附近",
+      "near"
+    ],
+    "río": [
+      "Río Grande",
+      "里奥格兰德（雨林脚下的小镇）；河",
+      "Río Grande (town); river"
+    ],
+    "grande": [
+      "Río Grande",
+      "里奥格兰德（镇名）；大的",
+      "Río Grande (town); big"
+    ],
+    "llevo": [
+      "llevar",
+      "带着（现在时，我）",
+      "I carry, I wear"
+    ],
+    "zapatos": [
+      "el zapato",
+      "鞋子",
+      "shoes"
+    ],
+    "viejos": [
+      "viejo",
+      "旧的",
+      "old"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "botella": [
+      "la botella",
+      "瓶子",
+      "bottle"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "capa": [
+      "la capa",
+      "雨衣；披风",
+      "rain cape"
+    ],
+    "lluvia": [
+      "la lluvia",
+      "雨",
+      "rain"
+    ],
+    "camino": [
+      "el camino",
+      "路；小径",
+      "path, way"
+    ],
+    "sube": [
+      "subir",
+      "上升（现在时，它）",
+      "goes up"
+    ],
+    "entre": [
+      "entre",
+      "在…之间",
+      "between, among"
+    ],
+    "árboles": [
+      "el árbol",
+      "树",
+      "trees"
+    ],
+    "altos": [
+      "alto",
+      "高的",
+      "tall"
+    ],
+    "helechos": [
+      "el helecho",
+      "蕨类植物",
+      "ferns"
+    ],
+    "enormes": [
+      "enorme",
+      "巨大的",
+      "huge"
+    ],
+    "todo": [
+      "todo",
+      "一切；整个",
+      "all, everything"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "verde": [
+      "verde",
+      "绿色的",
+      "green"
+    ],
+    "aire": [
+      "el aire",
+      "空气",
+      "air"
+    ],
+    "huele": [
+      "oler",
+      "闻起来（现在时，它）",
+      "smells"
+    ],
+    "tierra": [
+      "la tierra",
+      "土地；泥土；陆地",
+      "land, earth"
+    ],
+    "mojada": [
+      "mojado",
+      "湿的",
+      "wet"
+    ],
+    "repente": [
+      "de repente",
+      "突然（de repente）",
+      "suddenly"
+    ],
+    "empieza": [
+      "empezar",
+      "开始（现在时，它）",
+      "begins"
+    ],
+    "llover": [
+      "llover",
+      "下雨",
+      "to rain"
+    ],
+    "muy": [
+      "muy",
+      "非常",
+      "very"
+    ],
+    "fuerte": [
+      "fuerte",
+      "强的；猛烈的",
+      "strong"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "llueve": [
+      "llover",
+      "下雨（现在时）",
+      "it rains"
+    ],
+    "casi": [
+      "casi",
+      "几乎",
+      "almost"
+    ],
+    "todos": [
+      "todo",
+      "所有的；每",
+      "all, every"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "días": [
+      "el día",
+      "天；日子",
+      "days"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "eso": [
+      "eso",
+      "那个（中性）",
+      "that"
+    ],
+    "tan": [
+      "tan",
+      "这么；如此",
+      "so"
+    ],
+    "diez": [
+      "diez",
+      "十",
+      "ten"
+    ],
+    "minutos": [
+      "el minuto",
+      "分钟",
+      "minutes"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "after, later"
+    ],
+    "sale": [
+      "salir",
+      "出来（现在时，它）",
+      "comes out"
+    ],
+    "sol": [
+      "el sol",
+      "太阳",
+      "sun"
+    ],
+    "otra": [
+      "otro",
+      "另一个（阴性）",
+      "another, other"
+    ],
+    "vez": [
+      "la vez",
+      "次",
+      "time"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它）",
+      "has"
+    ],
+    "mucho": [
+      "mucho",
+      "很多",
+      "much, a lot"
+    ],
+    "fango": [
+      "el fango",
+      "泥巴",
+      "mud"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amigo": [
+      "el amigo",
+      "朋友",
+      "friend"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "resbala": [
+      "resbalarse",
+      "滑倒（现在时，他）",
+      "slips"
+    ],
+    "ahora": [
+      "ahora",
+      "现在",
+      "now"
+    ],
+    "pantalones": [
+      "los pantalones",
+      "裤子",
+      "pants"
+    ],
+    "marrones": [
+      "marrón",
+      "棕色的",
+      "brown"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "final": [
+      "el final",
+      "尽头；结尾",
+      "end"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is/are"
+    ],
+    "cascada": [
+      "la cascada",
+      "瀑布",
+      "waterfall"
+    ],
+    "fría": [
+      "frío",
+      "冷的；凉的",
+      "cold"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾格/自复）",
+      "us, ourselves"
+    ],
+    "metemos": [
+      "meterse",
+      "进入；下水（现在时，我们）",
+      "we get in"
+    ],
+    "modos": [
+      "de todos modos",
+      "无论如何（de todos modos）",
+      "anyway"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "vemos": [
+      "ver",
+      "看见（现在时，我们）",
+      "we see"
+    ],
+    "cotorra": [
+      "la cotorra",
+      "鹦鹉",
+      "parrot"
+    ],
+    "puertorriqueña": [
+      "puertorriqueño",
+      "波多黎各的",
+      "Puerto Rican"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "quedan": [
+      "quedar",
+      "剩下（现在时，它们）",
+      "remain"
+    ],
+    "pocas": [
+      "poco",
+      "很少的（阴性）",
+      "few"
+    ],
+    "escuchamos": [
+      "escuchar",
+      "听到（现在时，我们）",
+      "we hear"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（复数）",
+      "many"
+    ],
+    "coquís": [
+      "el coquí",
+      "科奇蛙（波多黎各特有的小树蛙）",
+      "coquí frogs"
+    ],
+    "todavía": [
+      "todavía",
+      "还；仍然",
+      "still"
+    ],
+    "día": [
+      "el día",
+      "白天；天",
+      "day"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué pasa de repente en el camino?",
+      "options": [
+        "Sale un animal grande",
+        "Se hace de noche",
+        "Empieza a llover muy fuerte",
+        "El camino termina"
+      ],
+      "answer": 2,
+      "why": "De repente empieza a llover muy fuerte：突然下起了大雨。"
+    },
+    {
+      "q": "¿Por qué tiene el amigo los pantalones marrones?",
+      "options": [
+        "Porque se resbala en el fango",
+        "Porque son nuevos",
+        "Porque se mete en la cascada",
+        "Porque le gusta ese color"
+      ],
+      "answer": 0,
+      "why": "路上有很多 fango（泥），朋友 se resbala（滑倒），裤子就沾满泥变成棕色了。"
+    },
+    {
+      "q": "¿Qué hay al final del camino?",
+      "options": [
+        "Una playa",
+        "Un restaurante",
+        "Una cotorra",
+        "Una cascada"
+      ],
+      "answer": 3,
+      "why": "Al final del camino hay una cascada：路的尽头有一个瀑布。"
+    }
+  ]
+}

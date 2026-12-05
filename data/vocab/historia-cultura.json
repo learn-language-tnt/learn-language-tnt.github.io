@@ -1,0 +1,408 @@
+{
+  "id": "historia-cultura",
+  "title_zh": "历史、文化与社会",
+  "icon": "🏰",
+  "words": [
+    {
+      "es": "la isla",
+      "zh": "岛",
+      "en": "island",
+      "pos": "n",
+      "ex": "Puerto Rico es una isla del Caribe.",
+      "ex_zh": "波多黎各是加勒比海的一个岛。"
+    },
+    {
+      "es": "el pueblo",
+      "zh": "镇子；人民",
+      "en": "town; people",
+      "pos": "n",
+      "ex": "Cada pueblo tiene su plaza.",
+      "ex_zh": "每个镇子都有自己的广场。"
+    },
+    {
+      "es": "la gente",
+      "zh": "人们",
+      "en": "people",
+      "pos": "n",
+      "ex": "La gente aquí es muy amable.",
+      "ex_zh": "这里的人很友善。"
+    },
+    {
+      "es": "el país",
+      "zh": "国家",
+      "en": "country",
+      "pos": "n",
+      "ex": "¿De qué país eres?",
+      "ex_zh": "你是哪个国家的人？"
+    },
+    {
+      "es": "la historia",
+      "zh": "历史；故事",
+      "en": "history; story",
+      "pos": "n",
+      "ex": "Me interesa la historia de la isla.",
+      "ex_zh": "我对这个岛的历史感兴趣。"
+    },
+    {
+      "es": "la cultura",
+      "zh": "文化",
+      "en": "culture",
+      "pos": "n",
+      "ex": "La cultura boricua es muy rica.",
+      "ex_zh": "波多黎各文化非常丰富。"
+    },
+    {
+      "es": "el gobierno",
+      "zh": "政府",
+      "en": "government",
+      "pos": "n",
+      "ex": "El gobierno cerró las escuelas hoy.",
+      "ex_zh": "政府今天关闭了学校。"
+    },
+    {
+      "es": "la bandera",
+      "zh": "旗帜，国旗",
+      "en": "flag",
+      "pos": "n",
+      "ex": "La bandera tiene una estrella blanca.",
+      "ex_zh": "旗子上有一颗白色的星。"
+    },
+    {
+      "es": "el siglo",
+      "zh": "世纪",
+      "en": "century",
+      "pos": "n",
+      "ex": "El fuerte es del siglo dieciséis.",
+      "ex_zh": "这座堡垒是十六世纪的。"
+    },
+    {
+      "es": "el orgullo",
+      "zh": "骄傲，自豪",
+      "en": "pride",
+      "pos": "n",
+      "ex": "Hablan de su isla con orgullo.",
+      "ex_zh": "他们自豪地谈起自己的岛。"
+    },
+    {
+      "es": "la costumbre",
+      "zh": "习俗，习惯",
+      "en": "custom, habit",
+      "pos": "n",
+      "ex": "Es una costumbre de Navidad.",
+      "ex_zh": "这是圣诞节的习俗。"
+    },
+    {
+      "es": "la tradición",
+      "zh": "传统",
+      "en": "tradition",
+      "pos": "n",
+      "ex": "Es una tradición muy antigua.",
+      "ex_zh": "这是一个很古老的传统。"
+    },
+    {
+      "es": "el barrio",
+      "zh": "街区，社区",
+      "en": "neighborhood",
+      "pos": "n",
+      "ex": "Vivo en un barrio tranquilo.",
+      "ex_zh": "我住在一个安静的街区。"
+    },
+    {
+      "es": "la capital",
+      "zh": "首都，首府",
+      "en": "capital",
+      "pos": "n",
+      "ex": "San Juan es la capital.",
+      "ex_zh": "圣胡安是首府。"
+    },
+    {
+      "es": "el municipio",
+      "zh": "市镇（波多黎各的行政区划）",
+      "en": "municipality",
+      "pos": "n",
+      "ex": "Puerto Rico tiene muchos municipios.",
+      "ex_zh": "波多黎各有很多市镇。"
+    },
+    {
+      "es": "el alcalde",
+      "zh": "市长，镇长",
+      "en": "mayor",
+      "pos": "n",
+      "ex": "El alcalde habló en la plaza.",
+      "ex_zh": "市长在广场上讲了话。"
+    },
+    {
+      "es": "el gobernador",
+      "zh": "总督，州长",
+      "en": "governor",
+      "pos": "n",
+      "ex": "La gente votó por un nuevo gobernador.",
+      "ex_zh": "人们投票选了新总督。"
+    },
+    {
+      "es": "la ley",
+      "zh": "法律",
+      "en": "law",
+      "pos": "n",
+      "ex": "Esa ley es nueva.",
+      "ex_zh": "那条法律是新的。"
+    },
+    {
+      "es": "el ciudadano",
+      "zh": "公民",
+      "en": "citizen",
+      "pos": "n",
+      "ex": "Los puertorriqueños son ciudadanos de Estados Unidos.",
+      "ex_zh": "波多黎各人是美国公民。"
+    },
+    {
+      "es": "las elecciones",
+      "zh": "选举",
+      "en": "elections",
+      "pos": "n",
+      "ex": "Las elecciones son en noviembre.",
+      "ex_zh": "选举在十一月。"
+    },
+    {
+      "es": "votar",
+      "zh": "投票",
+      "en": "to vote",
+      "pos": "v",
+      "ex": "Mañana vamos a votar.",
+      "ex_zh": "我们明天去投票。"
+    },
+    {
+      "es": "el estado",
+      "zh": "州；国家；状态",
+      "en": "state",
+      "pos": "n",
+      "ex": "Algunos quieren que la isla sea un estado.",
+      "ex_zh": "有些人希望这个岛成为一个州。"
+    },
+    {
+      "es": "la independencia",
+      "zh": "独立",
+      "en": "independence",
+      "pos": "n",
+      "ex": "Otros prefieren la independencia.",
+      "ex_zh": "另一些人更希望独立。"
+    },
+    {
+      "es": "la libertad",
+      "zh": "自由",
+      "en": "freedom",
+      "pos": "n",
+      "ex": "Lucharon por su libertad.",
+      "ex_zh": "他们为自由而斗争。"
+    },
+    {
+      "es": "el derecho",
+      "zh": "权利；法律（学科）",
+      "en": "right; law",
+      "pos": "n",
+      "ex": "Todos tenemos derecho a votar.",
+      "ex_zh": "我们都有投票的权利。"
+    },
+    {
+      "es": "el taíno",
+      "zh": "泰诺人（岛上的原住民）",
+      "en": "Taíno (indigenous people)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Los taínos llamaban a la isla Borikén.",
+      "ex_zh": "泰诺人把这个岛叫作波里肯。"
+    },
+    {
+      "es": "el esclavo",
+      "zh": "奴隶",
+      "en": "slave",
+      "pos": "n",
+      "ex": "Trajeron esclavos de África.",
+      "ex_zh": "他们从非洲运来了奴隶。"
+    },
+    {
+      "es": "los españoles",
+      "zh": "西班牙人",
+      "en": "the Spanish",
+      "pos": "n",
+      "ex": "Los españoles construyeron los fuertes.",
+      "ex_zh": "西班牙人修建了这些堡垒。"
+    },
+    {
+      "es": "la colonia",
+      "zh": "殖民地",
+      "en": "colony",
+      "pos": "n",
+      "ex": "La isla fue colonia de España.",
+      "ex_zh": "这个岛曾是西班牙的殖民地。"
+    },
+    {
+      "es": "la guerra",
+      "zh": "战争",
+      "en": "war",
+      "pos": "n",
+      "ex": "La guerra cambió la historia del país.",
+      "ex_zh": "战争改变了这个国家的历史。"
+    },
+    {
+      "es": "el rey",
+      "zh": "国王",
+      "en": "king",
+      "pos": "n",
+      "ex": "El rey de España mandaba en la isla.",
+      "ex_zh": "当时西班牙国王统治着这个岛。"
+    },
+    {
+      "es": "el barco",
+      "zh": "船",
+      "en": "ship, boat",
+      "pos": "n",
+      "ex": "Los barcos llegaban al puerto.",
+      "ex_zh": "船只曾抵达这个港口。"
+    },
+    {
+      "es": "la muralla",
+      "zh": "城墙",
+      "en": "city wall",
+      "pos": "n",
+      "ex": "La muralla rodea el Viejo San Juan.",
+      "ex_zh": "城墙环绕着圣胡安老城。"
+    },
+    {
+      "es": "el fuerte",
+      "zh": "堡垒，要塞",
+      "en": "fort",
+      "pos": "n",
+      "ex": "El fuerte protegía la ciudad.",
+      "ex_zh": "这座堡垒曾保卫着城市。"
+    },
+    {
+      "es": "el castillo",
+      "zh": "城堡",
+      "en": "castle",
+      "pos": "n",
+      "ex": "El castillo se llama San Felipe del Morro.",
+      "ex_zh": "这座城堡叫圣费利佩·德尔莫罗。"
+    },
+    {
+      "es": "el adoquín",
+      "zh": "铺路石（圣胡安老城著名的蓝色石砖）",
+      "en": "cobblestone, paving stone",
+      "pos": "n",
+      "ex": "Las calles tienen adoquines azules.",
+      "ex_zh": "街道上铺着蓝色的石砖。"
+    },
+    {
+      "es": "la iglesia",
+      "zh": "教堂",
+      "en": "church",
+      "pos": "n",
+      "ex": "La iglesia está frente a la plaza.",
+      "ex_zh": "教堂在广场对面。"
+    },
+    {
+      "es": "la plaza",
+      "zh": "广场",
+      "en": "square, plaza",
+      "pos": "n",
+      "ex": "Los domingos hay música en la plaza.",
+      "ex_zh": "星期天广场上有音乐。"
+    },
+    {
+      "es": "el museo",
+      "zh": "博物馆",
+      "en": "museum",
+      "pos": "n",
+      "ex": "El museo abre a las nueve.",
+      "ex_zh": "博物馆九点开门。"
+    },
+    {
+      "es": "antiguo",
+      "zh": "古老的",
+      "en": "old, ancient",
+      "pos": "adj",
+      "ex": "Es un edificio muy antiguo.",
+      "ex_zh": "这是一座非常古老的建筑。"
+    },
+    {
+      "es": "la época",
+      "zh": "时代，时期",
+      "en": "era, period",
+      "pos": "n",
+      "ex": "En esa época no había carros.",
+      "ex_zh": "那个时代没有汽车。"
+    },
+    {
+      "es": "las raíces",
+      "zh": "根；根源",
+      "en": "roots",
+      "pos": "n",
+      "ex": "La música tiene raíces africanas.",
+      "ex_zh": "这种音乐有非洲的根源。"
+    },
+    {
+      "es": "la herencia",
+      "zh": "遗产，传承",
+      "en": "heritage, inheritance",
+      "pos": "n",
+      "ex": "La comida es parte de nuestra herencia.",
+      "ex_zh": "饮食是我们传承的一部分。"
+    },
+    {
+      "es": "la caña",
+      "zh": "甘蔗",
+      "en": "sugar cane",
+      "pos": "n",
+      "ex": "Antes se sembraba mucha caña aquí.",
+      "ex_zh": "以前这里种很多甘蔗。"
+    },
+    {
+      "es": "el huracán",
+      "zh": "飓风",
+      "en": "hurricane",
+      "pos": "n",
+      "ex": "El huracán María destruyó muchas casas.",
+      "ex_zh": "飓风玛丽亚摧毁了很多房屋。"
+    },
+    {
+      "es": "la noticia",
+      "zh": "新闻，消息",
+      "en": "news",
+      "pos": "n",
+      "ex": "¿Viste la noticia de hoy?",
+      "ex_zh": "你看今天的新闻了吗？"
+    },
+    {
+      "es": "el periódico",
+      "zh": "报纸",
+      "en": "newspaper",
+      "pos": "n",
+      "ex": "Leo el periódico con el café.",
+      "ex_zh": "我边喝咖啡边看报纸。"
+    },
+    {
+      "es": "el idioma",
+      "zh": "语言",
+      "en": "language",
+      "pos": "n",
+      "ex": "Aquí se hablan dos idiomas.",
+      "ex_zh": "这里使用两种语言。"
+    },
+    {
+      "es": "construir",
+      "zh": "建造",
+      "en": "to build",
+      "pos": "v",
+      "ex": "Construyeron la muralla para defender la ciudad.",
+      "ex_zh": "他们修建城墙来保卫城市。"
+    },
+    {
+      "es": "luchar",
+      "zh": "斗争，奋斗",
+      "en": "to fight, to struggle",
+      "pos": "v",
+      "ex": "La gente lucha por un futuro mejor.",
+      "ex_zh": "人们为更好的未来而奋斗。"
+    }
+  ]
+}

@@ -1,0 +1,457 @@
+{
+  "id": "boricua-jerga",
+  "title_zh": "波多黎各俚语",
+  "icon": "🇵🇷",
+  "words": [
+    {
+      "es": "wepa",
+      "zh": "哇！太棒了！（表示高兴、庆祝的欢呼）",
+      "en": "yay! / all right!",
+      "pos": "interj",
+      "pr": true,
+      "ex": "¡Wepa! ¡Ganamos el juego!",
+      "ex_zh": "太棒了！我们赢了比赛！"
+    },
+    {
+      "es": "chévere",
+      "zh": "很棒的，很酷的",
+      "en": "cool, great",
+      "pos": "adj",
+      "pr": true,
+      "ex": "La playa está bien chévere.",
+      "ex_zh": "这个海滩真不错。"
+    },
+    {
+      "es": "brutal",
+      "zh": "超赞的（波多黎各是褒义）",
+      "en": "awesome",
+      "pos": "adj",
+      "pr": true,
+      "ex": "¡Ese concierto estuvo brutal!",
+      "ex_zh": "那场演唱会太赞了！"
+    },
+    {
+      "es": "nítido",
+      "zh": "很好的，很酷的",
+      "en": "neat, cool",
+      "pos": "adj",
+      "pr": true,
+      "ex": "¡Qué nítido tu carro nuevo!",
+      "ex_zh": "你的新车真酷！"
+    },
+    {
+      "es": "janguear",
+      "zh": "出去玩，和朋友混（来自 hang out）",
+      "en": "to hang out",
+      "pos": "v",
+      "pr": true,
+      "ex": "Vamos a janguear esta noche.",
+      "ex_zh": "我们今晚出去玩吧。"
+    },
+    {
+      "es": "el corillo",
+      "zh": "一帮朋友，小圈子",
+      "en": "group of friends, crew",
+      "pos": "n",
+      "pr": true,
+      "ex": "Voy a la playa con mi corillo.",
+      "ex_zh": "我和我那帮朋友去海滩。"
+    },
+    {
+      "es": "el pana",
+      "zh": "哥们儿，好朋友",
+      "en": "buddy, pal",
+      "pos": "n",
+      "pr": true,
+      "ex": "Él es mi pana desde la escuela.",
+      "ex_zh": "他从上学起就是我的哥们儿。"
+    },
+    {
+      "es": "ay bendito",
+      "zh": "哎呀，真可怜（表示同情、无奈）",
+      "en": "oh dear, poor thing",
+      "pos": "interj",
+      "pr": true,
+      "ex": "¡Ay bendito, se le perdió el perrito!",
+      "ex_zh": "哎呀可怜，他的小狗丢了！"
+    },
+    {
+      "es": "los chavos",
+      "zh": "钱（口语）",
+      "en": "money, cash",
+      "pos": "n",
+      "pr": true,
+      "ex": "No tengo chavos para salir hoy.",
+      "ex_zh": "我今天没钱出去玩。"
+    },
+    {
+      "es": "boricua",
+      "zh": "波多黎各人（的）",
+      "en": "Puerto Rican",
+      "pos": "adj",
+      "pr": true,
+      "ex": "Soy boricua, de pura cepa.",
+      "ex_zh": "我是地地道道的波多黎各人。"
+    },
+    {
+      "es": "la guagua",
+      "zh": "公交车；面包车",
+      "en": "bus, van",
+      "pos": "n",
+      "pr": true,
+      "ex": "La guagua pasa cada media hora.",
+      "ex_zh": "公交车每半小时一班。"
+    },
+    {
+      "es": "el tapón",
+      "zh": "堵车",
+      "en": "traffic jam",
+      "pos": "n",
+      "pr": true,
+      "ex": "Llegué tarde por el tapón.",
+      "ex_zh": "因为堵车我迟到了。"
+    },
+    {
+      "es": "el embuste",
+      "zh": "谎话",
+      "en": "lie, fib",
+      "pos": "n",
+      "pr": true,
+      "ex": "¡Eso es un embuste!",
+      "ex_zh": "那是瞎说！"
+    },
+    {
+      "es": "el bochinche",
+      "zh": "八卦，闲话",
+      "en": "gossip",
+      "pos": "n",
+      "pr": true,
+      "ex": "A ella le encanta el bochinche.",
+      "ex_zh": "她特别爱八卦。"
+    },
+    {
+      "es": "la china",
+      "zh": "橙子（波多黎各不说 naranja）",
+      "en": "orange (fruit)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Quiero un jugo de china, por favor.",
+      "ex_zh": "请给我一杯橙汁。"
+    },
+    {
+      "es": "el zafacón",
+      "zh": "垃圾桶",
+      "en": "trash can",
+      "pos": "n",
+      "pr": true,
+      "ex": "Bota eso en el zafacón.",
+      "ex_zh": "把那个扔进垃圾桶。"
+    },
+    {
+      "es": "mano",
+      "zh": "兄弟，老兄（hermano 的缩略）",
+      "en": "bro, man",
+      "pos": "interj",
+      "pr": true,
+      "ex": "Mano, ¿qué tú haces aquí?",
+      "ex_zh": "兄弟，你在这儿干嘛？"
+    },
+    {
+      "es": "acho",
+      "zh": "哎，嘿（muchacho 的缩略，句首口头禅）",
+      "en": "man, hey",
+      "pos": "interj",
+      "pr": true,
+      "ex": "Acho, qué calor hace hoy.",
+      "ex_zh": "哎，今天真热。"
+    },
+    {
+      "es": "dale",
+      "zh": "好的，行，走吧",
+      "en": "okay, go ahead",
+      "pos": "interj",
+      "pr": true,
+      "ex": "—¿Nos vemos a las ocho? —¡Dale!",
+      "ex_zh": "——八点见？——好！"
+    },
+    {
+      "es": "al garete",
+      "zh": "乱七八糟，失控",
+      "en": "out of control, a mess",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Este país está al garete.",
+      "ex_zh": "这个国家乱套了。"
+    },
+    {
+      "es": "el revolú",
+      "zh": "混乱，一团糟",
+      "en": "mess, commotion",
+      "pos": "n",
+      "pr": true,
+      "ex": "¡Qué revolú hay en esta casa!",
+      "ex_zh": "这屋里真是一团糟！"
+    },
+    {
+      "es": "el jíbaro",
+      "zh": "山区农民（波多黎各乡村文化的象征）",
+      "en": "country person from the mountains",
+      "pos": "n",
+      "pr": true,
+      "ex": "Mi abuelo era un jíbaro de Utuado.",
+      "ex_zh": "我爷爷是乌图阿多的山里农民。"
+    },
+    {
+      "es": "el nene",
+      "zh": "小男孩，小孩（女孩是 la nena）",
+      "en": "little boy, kid",
+      "pos": "n",
+      "pr": true,
+      "ex": "El nene está durmiendo.",
+      "ex_zh": "小男孩在睡觉。"
+    },
+    {
+      "es": "bregar",
+      "zh": "处理，应付；干活",
+      "en": "to deal with, to handle",
+      "pos": "v",
+      "pr": true,
+      "ex": "Tranquilo, yo brego con eso.",
+      "ex_zh": "别急，这事我来处理。"
+    },
+    {
+      "es": "gufear",
+      "zh": "开玩笑，闹着玩（来自 goof）",
+      "en": "to joke around",
+      "pos": "v",
+      "pr": true,
+      "ex": "No te enojes, estoy gufeando.",
+      "ex_zh": "别生气，我在开玩笑。"
+    },
+    {
+      "es": "parquear",
+      "zh": "停车（来自 park）",
+      "en": "to park",
+      "pos": "v",
+      "pr": true,
+      "ex": "¿Dónde puedo parquear el carro?",
+      "ex_zh": "我可以把车停在哪儿？"
+    },
+    {
+      "es": "el pon",
+      "zh": "搭便车",
+      "en": "ride, lift",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Me das pon hasta Ponce?",
+      "ex_zh": "能顺路捎我到庞塞吗？"
+    },
+    {
+      "es": "el mahón",
+      "zh": "牛仔裤",
+      "en": "jeans",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me puse un mahón y una camiseta.",
+      "ex_zh": "我穿了牛仔裤和T恤。"
+    },
+    {
+      "es": "las chancletas",
+      "zh": "人字拖，拖鞋",
+      "en": "flip-flops",
+      "pos": "n",
+      "pr": true,
+      "ex": "Voy a la playa en chancletas.",
+      "ex_zh": "我穿人字拖去海滩。"
+    },
+    {
+      "es": "el colmado",
+      "zh": "街角小杂货店",
+      "en": "corner grocery store",
+      "pos": "n",
+      "pr": true,
+      "ex": "Compra pan en el colmado.",
+      "ex_zh": "去小杂货店买点面包。"
+    },
+    {
+      "es": "el chinchorro",
+      "zh": "路边小吃店兼小酒馆",
+      "en": "small roadside bar-eatery",
+      "pos": "n",
+      "pr": true,
+      "ex": "Paramos en un chinchorro a comer alcapurrias.",
+      "ex_zh": "我们在一家路边小店停下来吃炸卷。"
+    },
+    {
+      "es": "chinchorrear",
+      "zh": "一家接一家逛路边小店吃喝",
+      "en": "to hop between roadside eateries",
+      "pos": "v",
+      "pr": true,
+      "ex": "El domingo vamos a chinchorrear por Cayey.",
+      "ex_zh": "星期天我们去卡耶伊逛路边小吃店。"
+    },
+    {
+      "es": "el vacilón",
+      "zh": "好玩的事，热闹，玩笑",
+      "en": "fun, good time",
+      "pos": "n",
+      "pr": true,
+      "ex": "La fiesta fue un vacilón.",
+      "ex_zh": "那个派对特别好玩。"
+    },
+    {
+      "es": "la piragua",
+      "zh": "刨冰（浇糖浆，街头小吃）",
+      "en": "shaved ice with syrup",
+      "pos": "n",
+      "pr": true,
+      "ex": "Quiero una piragua de frambuesa.",
+      "ex_zh": "我要一份覆盆子味的刨冰。"
+    },
+    {
+      "es": "el coquí",
+      "zh": "科奇蛙（波多黎各特有的小树蛙，夜里叫“ko-kí”）",
+      "en": "coquí tree frog",
+      "pos": "n",
+      "pr": true,
+      "ex": "De noche se oye cantar al coquí.",
+      "ex_zh": "夜里能听到科奇蛙叫。"
+    },
+    {
+      "es": "enfogonado",
+      "zh": "气炸了的，非常生气的",
+      "en": "furious",
+      "pos": "adj",
+      "pr": true,
+      "ex": "Mi mamá está enfogonada conmigo.",
+      "ex_zh": "我妈妈对我非常生气。"
+    },
+    {
+      "es": "ajorado",
+      "zh": "很赶的，匆匆忙忙的",
+      "en": "in a rush",
+      "pos": "adj",
+      "pr": true,
+      "ex": "Ahora no puedo, estoy ajorado.",
+      "ex_zh": "现在不行，我很赶时间。"
+    },
+    {
+      "es": "afrentado",
+      "zh": "贪心的，贪吃的",
+      "en": "greedy",
+      "pos": "adj",
+      "pr": true,
+      "ex": "No seas afrentado, deja algo para mí.",
+      "ex_zh": "别那么贪心，给我留点。"
+    },
+    {
+      "es": "pelao",
+      "zh": "没钱的，身无分文（pelado 的口语发音）",
+      "en": "broke",
+      "pos": "adj",
+      "pr": true,
+      "ex": "No puedo ir, estoy pelao.",
+      "ex_zh": "我去不了，我没钱了。"
+    },
+    {
+      "es": "el peso",
+      "zh": "一美元（波多黎各口语称美元为 peso）",
+      "en": "dollar",
+      "pos": "n",
+      "pr": true,
+      "ex": "El café cuesta dos pesos.",
+      "ex_zh": "咖啡两美元。"
+    },
+    {
+      "es": "la peseta",
+      "zh": "25 美分硬币",
+      "en": "quarter (25 cents)",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Tienes una peseta para el parquímetro?",
+      "ex_zh": "你有25美分硬币投停车计时器吗？"
+    },
+    {
+      "es": "a fuego",
+      "zh": "太棒了，超赞（年轻人用语）",
+      "en": "awesome, fire",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Esa canción está a fuego.",
+      "ex_zh": "那首歌太赞了。"
+    },
+    {
+      "es": "diantre",
+      "zh": "天哪，见鬼（温和的感叹）",
+      "en": "darn, wow",
+      "pos": "interj",
+      "pr": true,
+      "ex": "¡Diantre, qué caro está todo!",
+      "ex_zh": "天哪，什么都这么贵！"
+    },
+    {
+      "es": "fo",
+      "zh": "好臭！真恶心！",
+      "en": "ew! yuck!",
+      "pos": "interj",
+      "pr": true,
+      "ex": "¡Fo! Aquí huele a pescado.",
+      "ex_zh": "好臭！这儿一股鱼腥味。"
+    },
+    {
+      "es": "chacho",
+      "zh": "哎呀，天哪（muchacho 的缩略）",
+      "en": "man! oh boy",
+      "pos": "interj",
+      "pr": true,
+      "ex": "¡Chacho, qué susto me diste!",
+      "ex_zh": "哎呀，你吓死我了！"
+    },
+    {
+      "es": "cañón",
+      "zh": "很难的，很厉害的（está cañón）",
+      "en": "tough, intense",
+      "pos": "adj",
+      "pr": true,
+      "ex": "El examen estuvo cañón.",
+      "ex_zh": "考试特别难。"
+    },
+    {
+      "es": "un mamey",
+      "zh": "很容易的事，小菜一碟",
+      "en": "a piece of cake",
+      "pos": "phrase",
+      "pr": true,
+      "ex": "Tranquilo, eso es un mamey.",
+      "ex_zh": "别担心，那是小菜一碟。"
+    },
+    {
+      "es": "el guineo",
+      "zh": "香蕉",
+      "en": "banana",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me comí un guineo en el desayuno.",
+      "ex_zh": "我早餐吃了一根香蕉。"
+    },
+    {
+      "es": "la monga",
+      "zh": "流感，重感冒（口语）",
+      "en": "flu, bad cold",
+      "pos": "n",
+      "pr": true,
+      "ex": "No fui a trabajar porque tengo monga.",
+      "ex_zh": "我没去上班，因为得了流感。"
+    },
+    {
+      "es": "pichear",
+      "zh": "不理会，算了（来自 pitch）",
+      "en": "to ignore, to let it go",
+      "pos": "v",
+      "pr": true,
+      "ex": "Pichea eso y vámonos.",
+      "ex_zh": "别管那个了，我们走吧。"
+    }
+  ]
+}

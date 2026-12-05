@@ -1,0 +1,407 @@
+{
+  "id": "core-conectores",
+  "title_zh": "副词与连接词",
+  "icon": "🔗",
+  "words": [
+    {
+      "es": "pero",
+      "zh": "但是",
+      "en": "but",
+      "pos": "conj",
+      "ex": "Es caro, pero vale la pena.",
+      "ex_zh": "很贵，但是值得。"
+    },
+    {
+      "es": "porque",
+      "zh": "因为",
+      "en": "because",
+      "pos": "conj",
+      "ex": "No salgo porque está lloviendo.",
+      "ex_zh": "我不出门，因为在下雨。"
+    },
+    {
+      "es": "también",
+      "zh": "也",
+      "en": "also, too",
+      "pos": "adv",
+      "ex": "Yo también quiero ir.",
+      "ex_zh": "我也想去。"
+    },
+    {
+      "es": "tampoco",
+      "zh": "也不",
+      "en": "neither, not either",
+      "pos": "adv",
+      "ex": "Yo tampoco lo sé.",
+      "ex_zh": "我也不知道。"
+    },
+    {
+      "es": "todavía",
+      "zh": "还；仍然",
+      "en": "still, yet",
+      "pos": "adv",
+      "ex": "Todavía no ha llegado.",
+      "ex_zh": "他还没到。"
+    },
+    {
+      "es": "ya",
+      "zh": "已经；马上；好了",
+      "en": "already, now",
+      "pos": "adv",
+      "ex": "Ya comí, gracias.",
+      "ex_zh": "我已经吃过了，谢谢。"
+    },
+    {
+      "es": "entonces",
+      "zh": "那么；然后；那时",
+      "en": "then, so",
+      "pos": "adv",
+      "ex": "Entonces, ¿qué hacemos?",
+      "ex_zh": "那我们怎么办？"
+    },
+    {
+      "es": "aunque",
+      "zh": "虽然；即使",
+      "en": "although, even if",
+      "pos": "conj",
+      "ex": "Voy a ir aunque llueva.",
+      "ex_zh": "即使下雨我也要去。"
+    },
+    {
+      "es": "sin embargo",
+      "zh": "然而；不过",
+      "en": "however",
+      "pos": "phrase",
+      "ex": "Es pequeño; sin embargo, es cómodo.",
+      "ex_zh": "虽然小，不过很舒服。"
+    },
+    {
+      "es": "casi",
+      "zh": "几乎；差点",
+      "en": "almost",
+      "pos": "adv",
+      "ex": "Casi perdemos el vuelo.",
+      "ex_zh": "我们差点误了航班。"
+    },
+    {
+      "es": "quizás",
+      "zh": "也许",
+      "en": "maybe",
+      "pos": "adv",
+      "ex": "Quizás llueva esta tarde.",
+      "ex_zh": "今天下午也许会下雨。"
+    },
+    {
+      "es": "de repente",
+      "zh": "突然；（波多黎各口语）说不定",
+      "en": "suddenly; maybe (PR)",
+      "pos": "phrase",
+      "ex": "De repente empezó a llover.",
+      "ex_zh": "突然下起雨来了。"
+    },
+    {
+      "es": "o sea",
+      "zh": "也就是说；我的意思是",
+      "en": "I mean, that is",
+      "pos": "phrase",
+      "ex": "Está cerrado, o sea, no podemos entrar.",
+      "ex_zh": "关门了，也就是说我们进不去。"
+    },
+    {
+      "es": "además",
+      "zh": "而且；另外",
+      "en": "besides, also",
+      "pos": "adv",
+      "ex": "Es barato y además está cerca.",
+      "ex_zh": "又便宜，而且还近。"
+    },
+    {
+      "es": "pues",
+      "zh": "嗯；那么；因为",
+      "en": "well, so",
+      "pos": "conj",
+      "ex": "Pues, no sé qué decirte.",
+      "ex_zh": "嗯，我不知道该跟你说什么。"
+    },
+    {
+      "es": "así",
+      "zh": "这样；那样",
+      "en": "like this, so",
+      "pos": "adv",
+      "ex": "Hazlo así.",
+      "ex_zh": "这样做。"
+    },
+    {
+      "es": "así que",
+      "zh": "所以；因此",
+      "en": "so, therefore",
+      "pos": "conj",
+      "ex": "Estoy cansado, así que me voy.",
+      "ex_zh": "我累了，所以我走了。"
+    },
+    {
+      "es": "como",
+      "zh": "像；作为；由于",
+      "en": "like, as, since",
+      "pos": "conj",
+      "ex": "Como llovía, nos quedamos en casa.",
+      "ex_zh": "因为下雨，我们就待在家里了。"
+    },
+    {
+      "es": "si",
+      "zh": "如果；是否",
+      "en": "if, whether",
+      "pos": "conj",
+      "ex": "Si quieres, vamos juntos.",
+      "ex_zh": "你愿意的话，我们一起去。"
+    },
+    {
+      "es": "mientras",
+      "zh": "当…的时候；与此同时",
+      "en": "while",
+      "pos": "conj",
+      "ex": "Espérame mientras pago.",
+      "ex_zh": "我付钱的时候你等我一下。"
+    },
+    {
+      "es": "por eso",
+      "zh": "所以；因此",
+      "en": "that's why",
+      "pos": "phrase",
+      "ex": "Llovió mucho; por eso llegué tarde.",
+      "ex_zh": "雨下得很大，所以我迟到了。"
+    },
+    {
+      "es": "por supuesto",
+      "zh": "当然",
+      "en": "of course",
+      "pos": "phrase",
+      "ex": "Por supuesto, pasa.",
+      "ex_zh": "当然可以，请进。"
+    },
+    {
+      "es": "tal vez",
+      "zh": "也许；可能",
+      "en": "perhaps",
+      "pos": "phrase",
+      "ex": "Tal vez vamos el sábado.",
+      "ex_zh": "我们也许星期六去。"
+    },
+    {
+      "es": "a lo mejor",
+      "zh": "说不定；可能",
+      "en": "maybe, probably",
+      "pos": "phrase",
+      "ex": "A lo mejor está en el carro.",
+      "ex_zh": "说不定在车里。"
+    },
+    {
+      "es": "de verdad",
+      "zh": "真的",
+      "en": "really, truly",
+      "pos": "phrase",
+      "ex": "¿De verdad te gusta?",
+      "ex_zh": "你真的喜欢吗？"
+    },
+    {
+      "es": "en serio",
+      "zh": "说真的；认真地",
+      "en": "seriously",
+      "pos": "phrase",
+      "ex": "¿En serio? No lo sabía.",
+      "ex_zh": "真的吗？我不知道。"
+    },
+    {
+      "es": "de hecho",
+      "zh": "事实上",
+      "en": "in fact",
+      "pos": "phrase",
+      "ex": "De hecho, nací aquí.",
+      "ex_zh": "事实上，我就出生在这里。"
+    },
+    {
+      "es": "por lo menos",
+      "zh": "至少",
+      "en": "at least",
+      "pos": "phrase",
+      "ex": "Tómate por lo menos un café.",
+      "ex_zh": "至少喝杯咖啡吧。"
+    },
+    {
+      "es": "en realidad",
+      "zh": "实际上；其实",
+      "en": "actually",
+      "pos": "phrase",
+      "ex": "En realidad, no tengo hambre.",
+      "ex_zh": "其实我不饿。"
+    },
+    {
+      "es": "sobre todo",
+      "zh": "尤其是；特别是",
+      "en": "above all, especially",
+      "pos": "phrase",
+      "ex": "Me gusta la isla, sobre todo la comida.",
+      "ex_zh": "我喜欢这座岛，尤其是吃的。"
+    },
+    {
+      "es": "por ejemplo",
+      "zh": "例如",
+      "en": "for example",
+      "pos": "phrase",
+      "ex": "Prueba algo típico, por ejemplo, mofongo.",
+      "ex_zh": "尝点当地特色，比如蒙凤果。"
+    },
+    {
+      "es": "es que",
+      "zh": "是因为…；其实是…（用来解释）",
+      "en": "the thing is",
+      "pos": "phrase",
+      "ex": "Es que no tengo efectivo.",
+      "ex_zh": "主要是我没带现金。"
+    },
+    {
+      "es": "muy",
+      "zh": "很；非常",
+      "en": "very",
+      "pos": "adv",
+      "ex": "La playa está muy cerca.",
+      "ex_zh": "海滩很近。"
+    },
+    {
+      "es": "tan",
+      "zh": "这么；那么",
+      "en": "so, such",
+      "pos": "adv",
+      "ex": "¡Está tan rico!",
+      "ex_zh": "太好吃了！"
+    },
+    {
+      "es": "más",
+      "zh": "更；更多",
+      "en": "more",
+      "pos": "adv",
+      "ex": "Habla más despacio, por favor.",
+      "ex_zh": "请说慢一点。"
+    },
+    {
+      "es": "menos",
+      "zh": "更少；除了",
+      "en": "less, minus",
+      "pos": "adv",
+      "ex": "Hoy hace menos calor.",
+      "ex_zh": "今天没那么热。"
+    },
+    {
+      "es": "solamente",
+      "zh": "只；仅仅",
+      "en": "only",
+      "pos": "adv",
+      "ex": "Solamente tengo veinte dólares.",
+      "ex_zh": "我只有二十美元。"
+    },
+    {
+      "es": "apenas",
+      "zh": "几乎不；刚刚；才",
+      "en": "barely, just",
+      "pos": "adv",
+      "ex": "Apenas son las seis.",
+      "ex_zh": "现在才六点。"
+    },
+    {
+      "es": "incluso",
+      "zh": "甚至；连",
+      "en": "even",
+      "pos": "adv",
+      "ex": "Abren todos los días, incluso los domingos.",
+      "ex_zh": "他们每天都开门，连星期天也开。"
+    },
+    {
+      "es": "sino",
+      "zh": "而是",
+      "en": "but rather",
+      "pos": "conj",
+      "ex": "No es hoy, sino mañana.",
+      "ex_zh": "不是今天，而是明天。"
+    },
+    {
+      "es": "ni",
+      "zh": "也不；连…也不",
+      "en": "nor, not even",
+      "pos": "conj",
+      "ex": "No tengo ni un peso.",
+      "ex_zh": "我一分钱都没有。"
+    },
+    {
+      "es": "aquí",
+      "zh": "这里",
+      "en": "here",
+      "pos": "adv",
+      "ex": "Aquí tiene su cambio.",
+      "ex_zh": "这是找您的零钱。"
+    },
+    {
+      "es": "allá",
+      "zh": "那边；那里（较远）",
+      "en": "over there",
+      "pos": "adv",
+      "ex": "Mi familia vive allá en Mayagüez.",
+      "ex_zh": "我家人住在马亚圭斯那边。"
+    },
+    {
+      "es": "ahí",
+      "zh": "那儿（离听话人近）",
+      "en": "there",
+      "pos": "adv",
+      "ex": "Ahí está tu mochila.",
+      "ex_zh": "你的背包在那儿。"
+    },
+    {
+      "es": "bien",
+      "zh": "好；很",
+      "en": "well; quite",
+      "pos": "adv",
+      "ex": "Todo salió bien.",
+      "ex_zh": "一切都很顺利。"
+    },
+    {
+      "es": "mal",
+      "zh": "不好；糟糕地",
+      "en": "badly",
+      "pos": "adv",
+      "ex": "Me siento mal.",
+      "ex_zh": "我不舒服。"
+    },
+    {
+      "es": "despacio",
+      "zh": "慢慢地",
+      "en": "slowly",
+      "pos": "adv",
+      "ex": "Maneja despacio, hay hoyos.",
+      "ex_zh": "开慢点，路上有坑。"
+    },
+    {
+      "es": "por cierto",
+      "zh": "顺便说一下；对了",
+      "en": "by the way",
+      "pos": "phrase",
+      "ex": "Por cierto, ¿cómo te llamas?",
+      "ex_zh": "对了，你叫什么名字？"
+    },
+    {
+      "es": "en cambio",
+      "zh": "相反；而",
+      "en": "on the other hand",
+      "pos": "phrase",
+      "ex": "Ella madruga; yo, en cambio, no.",
+      "ex_zh": "她起得早，我呢，正相反。"
+    },
+    {
+      "es": "por fin",
+      "zh": "终于",
+      "en": "finally, at last",
+      "pos": "phrase",
+      "ex": "¡Por fin llegamos!",
+      "ex_zh": "我们终于到了！"
+    }
+  ]
+}

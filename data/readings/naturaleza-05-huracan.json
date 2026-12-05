@@ -1,0 +1,755 @@
+{
+  "id": "naturaleza-05-huracan",
+  "topic": "naturaleza",
+  "level": 2,
+  "type": "story",
+  "title": "Después de María",
+  "title_zh": "飓风玛丽亚之后",
+  "intro_zh": "没有电、没有水、没有信号——飓风玛丽亚过后的几个月里，一条山里的小街是怎么撑过来的？",
+  "sentences": [
+    {
+      "es": "En Puerto Rico, la temporada de huracanes va de junio a noviembre.",
+      "zh": "在波多黎各，飓风季从六月持续到十一月。",
+      "note": "va 是 ir 的现在时；ir de… a… = 从…到…。西班牙语的月份不大写。huracán 的复数 huracanes 没有重音符号。"
+    },
+    {
+      "es": "Cada año compramos agua, comida enlatada y baterías, por si acaso.",
+      "zh": "每年我们都会买水、罐头食品和电池，以防万一。",
+      "note": "por si acaso = 以防万一，非常实用的短语。enlatado 来自 la lata（罐头）。波多黎各人把电池叫 baterías。"
+    },
+    {
+      "es": "En septiembre de 2017 llegó el huracán María.",
+      "zh": "2017年9月，飓风玛丽亚来了。",
+      "note": "llegó 是 llegar 的简单过去时，讲一个确定时间点发生的事。飓风的名字前用 el huracán，即使名字是女性的。"
+    },
+    {
+      "es": "Yo vivía con mi abuela en un pueblo de la montaña.",
+      "zh": "那时我和外婆住在山里的一个小镇上。",
+      "note": "vivía 是 vivir 的过去未完成时，交代当时的背景状态。el pueblo = 小镇、村镇。"
+    },
+    {
+      "es": "Esa noche el viento sonaba como un tren que nunca terminaba de pasar.",
+      "zh": "那天夜里，风声听起来像一列永远开不完的火车。",
+      "note": "sonaba（sonar，发出声音）用过去未完成时描写持续的情景。terminar de + 动词原形 = 做完某事。"
+    },
+    {
+      "es": "Por la mañana abrimos la puerta y no reconocimos nuestra calle.",
+      "zh": "早上我们打开门，却认不出自己住的街了。",
+      "note": "abrimos、reconocimos 是简单过去时 nosotros 形式（-ir/-er 动词词尾 -imos）。reconocer = 认出。"
+    },
+    {
+      "es": "Los árboles estaban en el suelo y no les quedaba ni una hoja.",
+      "zh": "树都倒在地上，连一片叶子都没剩下。",
+      "note": "no… ni una = 连一个都没有。quedarle algo a alguien = 某人还剩下某物；les 指那些树。"
+    },
+    {
+      "es": "No había luz, ni agua, ni señal en el celular.",
+      "zh": "没有电，没有水，手机也没有信号。",
+      "note": "在波多黎各，“电”口语里就叫 la luz：se fue la luz = 停电了。ni… ni… = 既没有…也没有…。"
+    },
+    {
+      "es": "Estuvimos sin luz durante meses.",
+      "zh": "我们好几个月都没有电。",
+      "note": "estuvimos 是 estar 的简单过去时（不规则词干 estuv-），表示一段已经结束的时期。"
+    },
+    {
+      "es": "Pero los vecinos empezaron a ayudarse desde el primer día.",
+      "zh": "但是邻居们从第一天起就开始互相帮助。",
+      "note": "ayudarse 里的 se 表示“互相”。empezaron 是 empezar 的简单过去时（ellos）。"
+    },
+    {
+      "es": "Don Rafa tenía un generador y nos dejaba cargar los teléfonos.",
+      "zh": "拉法先生有一台发电机，他让我们给手机充电。",
+      "note": "don + 名字 是对年长男性的尊称（女性用 doña）。dejar + 动词原形 = 让、允许。cargar = 充电。"
+    },
+    {
+      "es": "Mi abuela cocinaba arroz con habichuelas en una estufa de gas para toda la calle.",
+      "zh": "我外婆用煤气灶煮米饭配豆子，给整条街的人吃。",
+      "note": "habichuelas 是波多黎各对豆子的叫法（别处说 frijoles）。arroz con habichuelas 是岛上最家常的一餐。"
+    },
+    {
+      "es": "Los jóvenes abrieron el camino con machetes porque nadie más venía.",
+      "zh": "年轻人用砍刀把路清了出来，因为没有别人来。",
+      "note": "abrieron 是 abrir 的简单过去时。nadie más = 没有别人。venía 是 venir 的过去未完成时。"
+    },
+    {
+      "es": "Por las noches, sin televisión, nos sentábamos afuera a hablar y a mirar las estrellas.",
+      "zh": "晚上没有电视，我们就坐在外面聊天、看星星。",
+      "note": "sentarse = 坐下；nos sentábamos 是过去未完成时，表示那段时间的习惯。afuera = 在外面（拉美用法）。"
+    },
+    {
+      "es": "Nunca había visto tantas estrellas en mi vida.",
+      "zh": "我这辈子从没见过那么多星星。",
+      "note": "había visto 是过去完成时（haber 的过去未完成时 + 过去分词）。visto 是 ver 的不规则过去分词。"
+    },
+    {
+      "es": "María nos quitó mucho, y mucha gente perdió la vida.",
+      "zh": "玛丽亚夺走了我们很多东西，也有很多人失去了生命。",
+      "note": "quitar = 拿走、夺走；nos 是“从我们这里”。perder la vida = 丧生。perdió 是简单过去时。"
+    },
+    {
+      "es": "Pero también aprendimos algo: aquí nadie se queda solo.",
+      "zh": "但我们也学到了一件事：在这里，没有人会被丢下。",
+      "note": "aprendimos 是 aprender 的简单过去时。quedarse solo = 落单、孤零零一个人。"
+    }
+  ],
+  "phrases": {
+    "por si acaso": "以防万一",
+    "terminaba de": "（做）完",
+    "por la mañana": "在早上",
+    "ni una": "连一个也没有",
+    "empezaron a": "开始（做某事）",
+    "nadie más": "没有别人",
+    "por las noches": "在晚上",
+    "había visto": "曾见过（过去完成时）",
+    "perdió la vida": "丧生",
+    "se queda solo": "落单；孤零零一个人"
+  },
+  "gloss": {
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "temporada": [
+      "la temporada",
+      "季节；时期",
+      "season"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "huracanes": [
+      "el huracán",
+      "飓风",
+      "hurricanes"
+    ],
+    "va": [
+      "ir",
+      "去；(va de… a…) 从…到…（现在时，它）",
+      "goes, runs"
+    ],
+    "junio": [
+      "junio",
+      "六月",
+      "June"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "noviembre": [
+      "noviembre",
+      "十一月",
+      "November"
+    ],
+    "cada": [
+      "cada",
+      "每",
+      "each, every"
+    ],
+    "año": [
+      "el año",
+      "年",
+      "year"
+    ],
+    "compramos": [
+      "comprar",
+      "买（现在时，我们）",
+      "we buy"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "comida": [
+      "la comida",
+      "食物",
+      "food"
+    ],
+    "enlatada": [
+      "enlatado",
+      "罐装的",
+      "canned"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "baterías": [
+      "la batería",
+      "电池",
+      "batteries"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "acaso": [
+      "por si acaso",
+      "以防万一（por si acaso）",
+      "just in case"
+    ],
+    "septiembre": [
+      "septiembre",
+      "九月",
+      "September"
+    ],
+    "llegó": [
+      "llegar",
+      "到达（简单过去时，他/它）",
+      "arrived"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "huracán": [
+      "el huracán",
+      "飓风",
+      "hurricane"
+    ],
+    "maría": [
+      "María",
+      "玛丽亚（2017年飓风的名字）",
+      "María"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "vivía": [
+      "vivir",
+      "住（过去未完成时，我）",
+      "I lived"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "abuela": [
+      "la abuela",
+      "外婆；奶奶",
+      "grandmother"
+    ],
+    "un": [
+      "un",
+      "一个（阳性）",
+      "a, one"
+    ],
+    "pueblo": [
+      "el pueblo",
+      "小镇",
+      "town"
+    ],
+    "montaña": [
+      "la montaña",
+      "山",
+      "mountain"
+    ],
+    "esa": [
+      "ese",
+      "那个（阴性）",
+      "that"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "viento": [
+      "el viento",
+      "风",
+      "wind"
+    ],
+    "sonaba": [
+      "sonar",
+      "听起来（过去未完成时，它）",
+      "sounded"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "tren": [
+      "el tren",
+      "火车",
+      "train"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "nunca": [
+      "nunca",
+      "从不；永远不",
+      "never"
+    ],
+    "terminaba": [
+      "terminar",
+      "结束；完成（过去未完成时，它）",
+      "finished"
+    ],
+    "pasar": [
+      "pasar",
+      "经过",
+      "to pass"
+    ],
+    "mañana": [
+      "la mañana",
+      "早上",
+      "morning"
+    ],
+    "abrimos": [
+      "abrir",
+      "打开（简单过去时，我们）",
+      "we opened"
+    ],
+    "puerta": [
+      "la puerta",
+      "门",
+      "door"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "reconocimos": [
+      "reconocer",
+      "认出（简单过去时，我们）",
+      "we recognized"
+    ],
+    "nuestra": [
+      "nuestro",
+      "我们的（阴性）",
+      "our"
+    ],
+    "calle": [
+      "la calle",
+      "街",
+      "street"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "árboles": [
+      "el árbol",
+      "树",
+      "trees"
+    ],
+    "estaban": [
+      "estar",
+      "在；处于（过去未完成时，他们）",
+      "were"
+    ],
+    "suelo": [
+      "el suelo",
+      "地面",
+      "ground"
+    ],
+    "les": [
+      "les",
+      "给他们（与格）",
+      "to them"
+    ],
+    "quedaba": [
+      "quedar",
+      "剩下（过去未完成时，它）",
+      "was left"
+    ],
+    "ni": [
+      "ni",
+      "也不；连…都没有",
+      "nor, not even"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "hoja": [
+      "la hoja",
+      "叶子",
+      "leaf"
+    ],
+    "había": [
+      "haber",
+      "有（过去未完成时）；（助动词，构成过去完成时）",
+      "there was/were; had"
+    ],
+    "luz": [
+      "la luz",
+      "光；电（波多黎各口语指电力）",
+      "light; electricity"
+    ],
+    "señal": [
+      "la señal",
+      "信号",
+      "signal"
+    ],
+    "celular": [
+      "el celular",
+      "手机",
+      "cell phone"
+    ],
+    "estuvimos": [
+      "estar",
+      "处于（简单过去时，我们）",
+      "we were"
+    ],
+    "sin": [
+      "sin",
+      "没有",
+      "without"
+    ],
+    "durante": [
+      "durante",
+      "在…期间",
+      "during, for"
+    ],
+    "meses": [
+      "el mes",
+      "月",
+      "months"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "vecinos": [
+      "el vecino",
+      "邻居",
+      "neighbours"
+    ],
+    "empezaron": [
+      "empezar",
+      "开始（简单过去时，他们）",
+      "they began"
+    ],
+    "ayudarse": [
+      "ayudarse",
+      "互相帮助",
+      "to help each other"
+    ],
+    "desde": [
+      "desde",
+      "从",
+      "from, since"
+    ],
+    "primer": [
+      "primero",
+      "第一（阳性名词前）",
+      "first"
+    ],
+    "día": [
+      "el día",
+      "白天；天",
+      "day"
+    ],
+    "don": [
+      "don",
+      "先生（对年长男性的尊称，用在名字前）",
+      "Mr. (respectful)"
+    ],
+    "rafa": [
+      "Rafa",
+      "拉法（Rafael 的昵称）",
+      "Rafa"
+    ],
+    "tenía": [
+      "tener",
+      "有（过去未完成时，他/我）",
+      "had"
+    ],
+    "generador": [
+      "el generador",
+      "发电机",
+      "generator"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾格/自复）",
+      "us, ourselves"
+    ],
+    "dejaba": [
+      "dejar",
+      "让；允许（过去未完成时，他）",
+      "let"
+    ],
+    "cargar": [
+      "cargar",
+      "充电",
+      "to charge"
+    ],
+    "teléfonos": [
+      "el teléfono",
+      "电话；手机",
+      "phones"
+    ],
+    "cocinaba": [
+      "cocinar",
+      "做饭（过去未完成时，她）",
+      "cooked"
+    ],
+    "arroz": [
+      "el arroz",
+      "米饭",
+      "rice"
+    ],
+    "habichuelas": [
+      "la habichuela",
+      "豆子（波多黎各用法）",
+      "beans (PR)"
+    ],
+    "estufa": [
+      "la estufa",
+      "炉灶",
+      "stove"
+    ],
+    "gas": [
+      "el gas",
+      "煤气",
+      "gas"
+    ],
+    "para": [
+      "para",
+      "为了；给",
+      "for, in order to"
+    ],
+    "toda": [
+      "todo",
+      "整个（阴性）",
+      "all, whole"
+    ],
+    "jóvenes": [
+      "el joven",
+      "年轻人",
+      "young people"
+    ],
+    "abrieron": [
+      "abrir",
+      "打开；开通（简单过去时，他们）",
+      "they opened"
+    ],
+    "camino": [
+      "el camino",
+      "路；小径",
+      "path, way"
+    ],
+    "machetes": [
+      "el machete",
+      "砍刀",
+      "machetes"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "más": [
+      "más",
+      "更；最；更多",
+      "more, most"
+    ],
+    "venía": [
+      "venir",
+      "来（过去未完成时，他）",
+      "came"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "noches": [
+      "la noche",
+      "夜晚",
+      "nights"
+    ],
+    "televisión": [
+      "la televisión",
+      "电视",
+      "television"
+    ],
+    "sentábamos": [
+      "sentarse",
+      "坐下（过去未完成时，我们）",
+      "we used to sit"
+    ],
+    "afuera": [
+      "afuera",
+      "在外面",
+      "outside"
+    ],
+    "hablar": [
+      "hablar",
+      "说话；聊天",
+      "to talk"
+    ],
+    "mirar": [
+      "mirar",
+      "看",
+      "to look at"
+    ],
+    "estrellas": [
+      "la estrella",
+      "星星",
+      "stars"
+    ],
+    "visto": [
+      "ver",
+      "看见（过去分词）",
+      "seen"
+    ],
+    "tantas": [
+      "tanto",
+      "这么多的（阴性复数）",
+      "so many"
+    ],
+    "vida": [
+      "la vida",
+      "生命；生活",
+      "life"
+    ],
+    "quitó": [
+      "quitar",
+      "夺走（简单过去时，它）",
+      "took away"
+    ],
+    "mucho": [
+      "mucho",
+      "很多",
+      "much, a lot"
+    ],
+    "mucha": [
+      "mucho",
+      "很多（阴性）",
+      "much, a lot of"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "perdió": [
+      "perder",
+      "失去（简单过去时，他）",
+      "lost"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "aprendimos": [
+      "aprender",
+      "学到（简单过去时，我们）",
+      "we learned"
+    ],
+    "algo": [
+      "algo",
+      "某事；某物",
+      "something"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "queda": [
+      "quedarse",
+      "留下；处于（现在时，他）",
+      "stays, is left"
+    ],
+    "solo": [
+      "solo",
+      "只；独自的",
+      "only; alone"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué compra la gente cada año, por si acaso?",
+      "options": [
+        "Machetes y generadores",
+        "Televisores",
+        "Agua, comida enlatada y baterías",
+        "Zapatos nuevos"
+      ],
+      "answer": 2,
+      "why": "Cada año compramos agua, comida enlatada y baterías, por si acaso——每年都备水、罐头和电池。"
+    },
+    {
+      "q": "¿Cómo ayudaba don Rafa a sus vecinos?",
+      "options": [
+        "Cocinaba arroz con habichuelas",
+        "Los dejaba cargar los teléfonos con su generador",
+        "Abría el camino con un machete",
+        "Les daba agua"
+      ],
+      "answer": 1,
+      "why": "Don Rafa tenía un generador y nos dejaba cargar los teléfonos：他用发电机让大家给手机充电。做饭的是外婆。"
+    },
+    {
+      "q": "¿Qué hacían por las noches sin televisión?",
+      "options": [
+        "Dormían temprano",
+        "Iban a la playa",
+        "Jugaban con el celular",
+        "Se sentaban afuera a hablar y a mirar las estrellas"
+      ],
+      "answer": 3,
+      "why": "nos sentábamos afuera a hablar y a mirar las estrellas：他们坐在外面聊天、看星星。"
+    }
+  ]
+}

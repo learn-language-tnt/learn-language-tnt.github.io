@@ -1,0 +1,994 @@
+{
+  "id": "viaje-08-problema",
+  "topic": "viaje",
+  "level": 3,
+  "type": "dialogue",
+  "title": "El ladrón de cuatro patas",
+  "title_zh": "四条腿的小偷",
+  "intro_zh": "林从海里上来，发现放在毛巾上的手机不见了。卖刨冰的大叔、警察都来帮忙，可“犯人”完全出乎意料。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "¡Disculpe! ¿Ha visto un celular negro por aquí? Lo dejé encima de mi toalla.",
+      "zh": "打扰一下！您在这附近看到过一部黑色手机吗？我把它放在我的毛巾上了。",
+      "note": "ha visto 是现在完成时（haber + visto，ver 的不规则过去分词）。encima de = 在…上面。"
+    },
+    {
+      "sp": "Vendedor",
+      "es": "No, papá, no he visto nada. ¿Hace cuánto que lo dejaste?",
+      "zh": "没有啊，老弟，我什么也没看见。你放那儿多久了？",
+      "note": "papá 在波多黎各可以用来亲切地称呼男性朋友甚至陌生人，不是真的“爸爸”。¿Hace cuánto que…? = “…多久了？”"
+    },
+    {
+      "sp": "Lin",
+      "es": "Hace como veinte minutos. Me metí al agua y, cuando volví, ya no estaba.",
+      "zh": "大概二十分钟前。我下了水，回来的时候就已经不在了。",
+      "note": "hace + 时间 = “…之前”。ya no estaba 用未完成时描述回来时看到的状态：“已经不在了”。"
+    },
+    {
+      "sp": "Vendedor",
+      "es": "Ay, bendito. No creo que se lo haya llevado el mar; la toalla está seca.",
+      "zh": "哎呀，可怜。我不觉得是被海水卷走的，毛巾是干的。",
+      "note": "no creo que + 虚拟式：haya llevado 是虚拟式现在完成时。llevarse = 带走、卷走，主语 el mar 放在了动词后面。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Ahí tengo todo: las fotos, el boleto de avión y el mapa para volver al hotel.",
+      "zh": "我所有的东西都在里面：照片、机票，还有回酒店的地图。",
+      "note": "ahí = 那里（指手机里）。la foto 是 fotografía 的缩写，所以是阴性。el mapa 以 -a 结尾却是阳性。"
+    },
+    {
+      "sp": "Vendedor",
+      "es": "Cálmate. Lo primero es que llames a tu número, a ver si suena. Toma, usa mi teléfono.",
+      "zh": "冷静点。首先你得打一下自己的号码，看看响不响。来，用我的电话。",
+      "note": "lo primero es que + 虚拟式（llames）= “首先要做的是…”。a ver si = 看看是否。toma 是递东西时说的“给、拿着”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Gracias... Suena, pero nadie contesta.",
+      "zh": "谢谢……响了，可是没人接。",
+      "note": "sonar（o→ue）= 响。contestar = 接（电话）、回答。nadie 放在动词前时不需要再加 no。"
+    },
+    {
+      "sp": "Vendedor",
+      "es": "Mira, allí viene un policía. Es mejor que le cuentes lo que pasó.",
+      "zh": "你看，那边来了个警察。你最好把发生的事告诉他。",
+      "note": "es mejor que + 虚拟式（cuentes，来自 contar）。lo que pasó = “发生的事情”。el policía 指警察个人，la policía 指警方。"
+    },
+    {
+      "sp": "Policía",
+      "es": "Buenas tardes. ¿Qué sucedió, caballero?",
+      "zh": "下午好。出什么事了，先生？",
+      "note": "suceder = 发生，比 pasar 正式。caballero 是波多黎各人对男性很常用的礼貌称呼。警察对林用 usted。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Se me perdió el celular, o me lo robaron. No estoy seguro.",
+      "zh": "我的手机丢了，或者是被人偷了。我不确定。",
+      "note": "se me perdió = “我把…弄丢了”（无意中发生的 se 结构）。me lo robaron 用第三人称复数表示“有人偷了”，不知道是谁。"
+    },
+    {
+      "sp": "Policía",
+      "es": "¿Puede describirlo? Marca, color, cualquier detalle que nos ayude a identificarlo.",
+      "zh": "您能描述一下吗？牌子、颜色，任何能帮我们辨认它的细节。",
+      "note": "cualquier detalle que nos ayude：先行词不确定（任何细节）时，定语从句用虚拟式 ayude。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Es negro, con una funda amarilla que tiene un coquí dibujado.",
+      "zh": "黑色的，套着一个黄色的手机壳，上面画着一只小树蛙。",
+      "note": "funda = 套子、手机壳。coquí 是波多黎各特有的小树蛙，叫声“ko-kí”，是岛上的象征。"
+    },
+    {
+      "sp": "Policía",
+      "es": "Voy a hacer un informe. Si alguien lo entrega, lo llamaremos al hotel. ¿Dónde se hospeda?",
+      "zh": "我来做一份报告。如果有人交来，我们会打电话到酒店找您。您住在哪儿？",
+      "note": "llamaremos 是将来时。第一个 lo 指手机，第二个 lo 是“您”（usted 的宾语）。hospedarse = 住宿。"
+    },
+    {
+      "sp": "Lin",
+      "es": "En una casa de huéspedes en el Condado. Ojalá que aparezca antes de que me vaya el domingo.",
+      "zh": "在孔达多的一家民宿。但愿在我星期天走之前能找到。",
+      "note": "ojalá (que) + 虚拟式表示愿望：aparezca（aparecer）。antes de que + 虚拟式：me vaya（irse，离开）。"
+    },
+    {
+      "sp": "Niña",
+      "es": "¡Señor, señor! ¿Este teléfono es suyo? Mi perro lo estaba enterrando en la arena.",
+      "zh": "先生，先生！这个电话是您的吗？我的狗刚才正把它往沙子里埋呢。",
+      "note": "suyo = “您的”。estaba enterrando 是过去进行时（estar 的未完成时 + 副动词），enterrar = 埋。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¡Sí, es el mío! No puedo creerlo. ¿Tu perro es un ladrón?",
+      "zh": "对，是我的！真不敢相信。你的狗是小偷吗？",
+      "note": "el mío = “我的那个”，物主代词前加冠词。creerlo = creer + lo。"
+    },
+    {
+      "sp": "Niña",
+      "es": "No, es que entierra todo lo que encuentra. Ayer enterró las chancletas de mi papá.",
+      "zh": "不是，它就是见什么埋什么。昨天它把我爸爸的拖鞋给埋了。",
+      "note": "es que… 用来解释原因。entierra 是现在时（e→ie），enterró 是过去时。chancletas 是加勒比说的“人字拖、拖鞋”。"
+    },
+    {
+      "sp": "Policía",
+      "es": "Pues caso resuelto. Me alegro de que haya aparecido, y sin necesidad de arrestar al perro.",
+      "zh": "那就结案了。很高兴它找到了，而且还不用逮捕这条狗。",
+      "note": "alegrarse de que + 虚拟式（haya aparecido）。resuelto 是 resolver 的不规则过去分词。警察也在开玩笑。"
+    },
+    {
+      "sp": "Vendedor",
+      "es": "Esto hay que celebrarlo. Te regalo una piragua, ¿de qué sabor la quieres?",
+      "zh": "这可得庆祝一下。我送你一份刨冰，你要什么口味的？",
+      "note": "hay que + 动词原形 = “必须、应该”（无人称）。piragua 是波多黎各的刨冰，堆成尖尖的金字塔形，淋上糖浆。"
+    },
+    {
+      "sp": "Lin",
+      "es": "De parcha, por favor. Y otra para la nena; al perro mejor no le damos nada.",
+      "zh": "百香果味的，谢谢。再给小姑娘一份；至于那条狗，咱们还是什么也别给了。",
+      "note": "parcha 是波多黎各对百香果的叫法（别处叫 maracuyá）。nena = 小女孩。no… nada 是西班牙语的双重否定。"
+    }
+  ],
+  "phrases": {
+    "por aquí": "在这附近",
+    "encima de": "在…上面",
+    "hace cuánto que": "…多久了",
+    "ay, bendito": "哎呀，真可怜（波多黎各常用感叹）",
+    "no creo que": "我不认为…",
+    "lo primero es que": "首先要…",
+    "a ver si": "看看是否",
+    "es mejor que": "最好…",
+    "lo que pasó": "发生的事",
+    "se me perdió": "我把…弄丢了",
+    "casa de huéspedes": "民宿；家庭旅馆",
+    "ojalá que": "但愿…",
+    "antes de que": "在…之前",
+    "es que": "是因为…；其实是",
+    "todo lo que": "所有…的东西",
+    "me alegro de que": "我很高兴…",
+    "hay que": "必须；应该",
+    "por favor": "请；麻烦",
+    "no puedo creerlo": "我真不敢相信"
+  },
+  "gloss": {
+    "disculpe": [
+      "disculpar",
+      "打扰一下、对不起（命令式，您）",
+      "excuse me"
+    ],
+    "ha": [
+      "haber",
+      "助动词（现在完成时，您）",
+      "have (aux.)"
+    ],
+    "visto": [
+      "ver",
+      "看见（过去分词）",
+      "seen"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "celular": [
+      "el celular",
+      "手机（拉美用法）",
+      "cell phone"
+    ],
+    "negro": [
+      "negro",
+      "黑色的",
+      "black"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "lo": [
+      "lo",
+      "它；他；您（直接宾语）；(lo que) …的事",
+      "it, him, you"
+    ],
+    "dejé": [
+      "dejar",
+      "留下、放（过去时，我）",
+      "I left"
+    ],
+    "encima": [
+      "encima",
+      "(encima de) 在…上面",
+      "on top (of)"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "toalla": [
+      "la toalla",
+      "毛巾",
+      "towel"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "papá": [
+      "el papá",
+      "爸爸；（波多黎各）对男性的亲切称呼",
+      "dad; buddy"
+    ],
+    "he": [
+      "haber",
+      "助动词（现在完成时，我）",
+      "have (aux.)"
+    ],
+    "nada": [
+      "nada",
+      "什么也没有；(para nada) 白费",
+      "nothing"
+    ],
+    "hace": [
+      "hacer",
+      "(hace + 时间) …之前；多久",
+      "ago"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；连词；因为（口语）",
+      "that, which, because"
+    ],
+    "dejaste": [
+      "dejar",
+      "留下、放（过去时，你）",
+      "you left"
+    ],
+    "como": [
+      "como",
+      "像；大约；(como si) 好像",
+      "like, about, as (if)"
+    ],
+    "veinte": [
+      "veinte",
+      "二十",
+      "twenty"
+    ],
+    "minutos": [
+      "el minuto",
+      "分钟（复数）",
+      "minutes"
+    ],
+    "me": [
+      "me",
+      "我（宾语/自反代词）",
+      "me, myself"
+    ],
+    "metí": [
+      "meterse",
+      "进入、下（水）（过去时，我）",
+      "I got in"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "volví": [
+      "volver",
+      "返回（过去时，我）",
+      "I came back"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在；(ya no) 不再",
+      "already, now"
+    ],
+    "estaba": [
+      "estar",
+      "在；正在（未完成过去时，它）",
+      "was"
+    ],
+    "ay": [
+      "ay",
+      "哎呀（感叹）",
+      "oh"
+    ],
+    "bendito": [
+      "bendito",
+      "(¡Ay, bendito!) 哎呀，真可怜",
+      "(oh dear!) blessed"
+    ],
+    "creo": [
+      "creer",
+      "认为；相信（现在时，我）",
+      "I think, believe"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "haya": [
+      "haber",
+      "助动词（虚拟式现在完成时）",
+      "has (aux., subj.)"
+    ],
+    "llevado": [
+      "llevarse",
+      "带走（过去分词）",
+      "taken away"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "mar": [
+      "el mar",
+      "海",
+      "sea"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "seca": [
+      "seco",
+      "干的（阴性）",
+      "dry"
+    ],
+    "ahí": [
+      "ahí",
+      "那里",
+      "there"
+    ],
+    "tengo": [
+      "tener",
+      "有；(tengo que) 必须（现在时，我）",
+      "I have"
+    ],
+    "todo": [
+      "todo",
+      "一切；全部；整个",
+      "everything, all"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "fotos": [
+      "la foto",
+      "照片（复数）",
+      "photos"
+    ],
+    "boleto": [
+      "el boleto",
+      "票",
+      "ticket"
+    ],
+    "avión": [
+      "el avión",
+      "飞机",
+      "plane"
+    ],
+    "mapa": [
+      "el mapa",
+      "地图",
+      "map"
+    ],
+    "para": [
+      "para",
+      "为了；给；去往",
+      "for, to"
+    ],
+    "volver": [
+      "volver",
+      "返回",
+      "to return"
+    ],
+    "hotel": [
+      "el hotel",
+      "酒店",
+      "hotel"
+    ],
+    "cálmate": [
+      "calmarse",
+      "冷静（命令式，你）",
+      "calm down"
+    ],
+    "primero": [
+      "primero",
+      "(lo primero) 第一件事；首先",
+      "first"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "llames": [
+      "llamar",
+      "打电话（虚拟式，你）",
+      "you call (subj.)"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间、距离）",
+      "to, at"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "número": [
+      "el número",
+      "号码；…号",
+      "number"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "si": [
+      "si",
+      "如果；是否",
+      "if, whether"
+    ],
+    "suena": [
+      "sonar",
+      "响（现在时，它）",
+      "rings"
+    ],
+    "toma": [
+      "tomar",
+      "拿着、给你（命令式，你）",
+      "here, take"
+    ],
+    "usa": [
+      "usar",
+      "用（命令式，你）",
+      "use"
+    ],
+    "teléfono": [
+      "el teléfono",
+      "电话；手机",
+      "phone"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thanks"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "contesta": [
+      "contestar",
+      "接（电话）；回答（现在时，他）",
+      "answers"
+    ],
+    "mira": [
+      "mirar",
+      "看；你看（命令式，你）",
+      "look"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "viene": [
+      "venir",
+      "来（现在时，他）",
+      "comes"
+    ],
+    "policía": [
+      "el policía",
+      "警察",
+      "police officer"
+    ],
+    "mejor": [
+      "mejor",
+      "更好；还是…为好",
+      "better"
+    ],
+    "le": [
+      "le",
+      "给他/她/您；对它（间接宾语）",
+      "to him/her/you/it"
+    ],
+    "cuentes": [
+      "contar",
+      "告诉、讲述（虚拟式，你）",
+      "you tell (subj.)"
+    ],
+    "pasó": [
+      "pasar",
+      "发生（过去时，它）",
+      "happened"
+    ],
+    "buenas": [
+      "bueno",
+      "(buenas tardes/noches) 下午好/晚上好；你好",
+      "good (afternoon/evening), hi"
+    ],
+    "tardes": [
+      "la tarde",
+      "(buenas tardes) 下午好",
+      "afternoon(s)"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "sucedió": [
+      "suceder",
+      "发生（过去时，它）",
+      "happened"
+    ],
+    "caballero": [
+      "el caballero",
+      "先生（礼貌称呼）",
+      "sir, gentleman"
+    ],
+    "perdió": [
+      "perderse",
+      "(se me perdió) 丢了（过去时，它）",
+      "got lost"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "robaron": [
+      "robar",
+      "偷（过去时，他们）",
+      "they stole"
+    ],
+    "estoy": [
+      "estar",
+      "在；处于（现在时，我）",
+      "I am"
+    ],
+    "seguro": [
+      "seguro",
+      "确定的",
+      "sure"
+    ],
+    "puede": [
+      "poder",
+      "能（现在时，您/它）",
+      "can"
+    ],
+    "describirlo": [
+      "describir",
+      "描述它（原形+lo）",
+      "to describe it"
+    ],
+    "marca": [
+      "la marca",
+      "牌子",
+      "brand"
+    ],
+    "color": [
+      "el color",
+      "颜色",
+      "color"
+    ],
+    "cualquier": [
+      "cualquiera",
+      "任何一个",
+      "any"
+    ],
+    "detalle": [
+      "el detalle",
+      "细节",
+      "detail"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾语）",
+      "us"
+    ],
+    "ayude": [
+      "ayudar",
+      "帮助（虚拟式，它）",
+      "helps (subj.)"
+    ],
+    "identificarlo": [
+      "identificar",
+      "辨认它（原形+lo）",
+      "to identify it"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "funda": [
+      "la funda",
+      "套子；手机壳",
+      "case, cover"
+    ],
+    "amarilla": [
+      "amarillo",
+      "黄色的（阴性）",
+      "yellow"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）",
+      "has"
+    ],
+    "coquí": [
+      "el coquí",
+      "科奎小树蛙（波多黎各的象征）",
+      "coquí (tree frog)"
+    ],
+    "dibujado": [
+      "dibujar",
+      "画着的（过去分词）",
+      "drawn"
+    ],
+    "voy": [
+      "ir",
+      "去；(voy a) 将要（现在时，我）",
+      "I go, am going to"
+    ],
+    "hacer": [
+      "hacer",
+      "做",
+      "to do, make"
+    ],
+    "informe": [
+      "el informe",
+      "报告",
+      "report"
+    ],
+    "alguien": [
+      "alguien",
+      "某人；有人",
+      "someone"
+    ],
+    "entrega": [
+      "entregar",
+      "交来、上交（现在时，他）",
+      "hands in"
+    ],
+    "llamaremos": [
+      "llamar",
+      "打电话（将来时，我们）",
+      "we will call"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "hospeda": [
+      "hospedarse",
+      "住宿（现在时，您）",
+      "you are staying"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "casa": [
+      "la casa",
+      "房子；(casa de huéspedes) 民宿",
+      "house"
+    ],
+    "huéspedes": [
+      "el huésped",
+      "客人；(casa de huéspedes) 民宿",
+      "guests"
+    ],
+    "condado": [
+      "el Condado",
+      "孔达多（圣胡安的海滨酒店区）",
+      "Condado (San Juan district)"
+    ],
+    "ojalá": [
+      "ojalá",
+      "但愿",
+      "hopefully, I hope"
+    ],
+    "aparezca": [
+      "aparecer",
+      "出现、找到（虚拟式，它）",
+      "turns up (subj.)"
+    ],
+    "antes": [
+      "antes",
+      "之前；(antes de que) 在…之前",
+      "before"
+    ],
+    "vaya": [
+      "irse",
+      "离开（虚拟式，我）",
+      "I leave (subj.)"
+    ],
+    "domingo": [
+      "el domingo",
+      "星期天",
+      "Sunday"
+    ],
+    "señor": [
+      "el señor",
+      "先生",
+      "sir, mister"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）",
+      "this"
+    ],
+    "suyo": [
+      "suyo",
+      "您的",
+      "yours"
+    ],
+    "perro": [
+      "el perro",
+      "狗",
+      "dog"
+    ],
+    "enterrando": [
+      "enterrar",
+      "埋（副动词）",
+      "burying"
+    ],
+    "arena": [
+      "la arena",
+      "沙子",
+      "sand"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "mío": [
+      "mío",
+      "我的（那个）",
+      "mine"
+    ],
+    "puedo": [
+      "poder",
+      "能（现在时，我）",
+      "I can"
+    ],
+    "creerlo": [
+      "creer",
+      "相信它（原形+lo）",
+      "to believe it"
+    ],
+    "ladrón": [
+      "el ladrón",
+      "小偷",
+      "thief"
+    ],
+    "entierra": [
+      "enterrar",
+      "埋（现在时，它）",
+      "buries"
+    ],
+    "encuentra": [
+      "encontrar",
+      "找到、发现（现在时，它）",
+      "finds"
+    ],
+    "ayer": [
+      "ayer",
+      "昨天",
+      "yesterday"
+    ],
+    "enterró": [
+      "enterrar",
+      "埋（过去时，它）",
+      "buried"
+    ],
+    "chancletas": [
+      "la chancleta",
+      "人字拖；拖鞋",
+      "flip-flops"
+    ],
+    "pues": [
+      "pues",
+      "那么；那就",
+      "well, so"
+    ],
+    "caso": [
+      "el caso",
+      "案子；情况",
+      "case"
+    ],
+    "resuelto": [
+      "resolver",
+      "解决了的（过去分词）",
+      "solved"
+    ],
+    "alegro": [
+      "alegrarse",
+      "高兴（现在时，我）",
+      "I am glad"
+    ],
+    "aparecido": [
+      "aparecer",
+      "出现（过去分词）",
+      "appeared"
+    ],
+    "sin": [
+      "sin",
+      "没有；不带",
+      "without"
+    ],
+    "necesidad": [
+      "la necesidad",
+      "必要；需要",
+      "need"
+    ],
+    "arrestar": [
+      "arrestar",
+      "逮捕",
+      "to arrest"
+    ],
+    "esto": [
+      "esto",
+      "这个；这件事（中性）",
+      "this"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "celebrarlo": [
+      "celebrar",
+      "庆祝它（原形+lo）",
+      "to celebrate it"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "regalo": [
+      "regalar",
+      "送（礼物）（现在时，我）",
+      "I give (as a gift)"
+    ],
+    "piragua": [
+      "la piragua",
+      "波多黎各刨冰",
+      "shaved ice"
+    ],
+    "sabor": [
+      "el sabor",
+      "口味",
+      "flavor"
+    ],
+    "quieres": [
+      "querer",
+      "想要（现在时，你）",
+      "you want"
+    ],
+    "parcha": [
+      "la parcha",
+      "百香果（波多黎各用法）",
+      "passion fruit"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please) favor"
+    ],
+    "otra": [
+      "otro",
+      "另一个（阴性）",
+      "another"
+    ],
+    "nena": [
+      "la nena",
+      "小女孩（波多黎各常用）",
+      "little girl"
+    ],
+    "damos": [
+      "dar",
+      "给（现在时，我们）",
+      "we give"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Dónde estaba el celular de Lin?",
+      "options": [
+        "En el mar",
+        "En el hotel",
+        "Enterrado en la arena",
+        "En el carro del policía"
+      ],
+      "answer": 2,
+      "why": "小女孩说：Mi perro lo estaba enterrando en la arena（我的狗正把它埋进沙子里）。"
+    },
+    {
+      "q": "¿Quién se llevó el celular?",
+      "options": [
+        "Un perro",
+        "Un ladrón",
+        "El vendedor de piraguas",
+        "El mar"
+      ],
+      "answer": 0,
+      "why": "是小女孩的狗，它 entierra todo lo que encuentra（见什么埋什么）。"
+    },
+    {
+      "q": "¿Qué le regala el vendedor a Lin?",
+      "options": [
+        "Unas chancletas",
+        "Una piragua",
+        "Una toalla seca",
+        "Un teléfono nuevo"
+      ],
+      "answer": 1,
+      "why": "Te regalo una piragua —— 卖刨冰的大叔送了他一份刨冰，林选了百香果味。"
+    }
+  ]
+}

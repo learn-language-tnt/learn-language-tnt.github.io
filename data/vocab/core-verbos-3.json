@@ -1,0 +1,410 @@
+{
+  "id": "core-verbos-3",
+  "title_zh": "核心动词 3",
+  "icon": "🧗",
+  "words": [
+    {
+      "es": "dejar",
+      "zh": "留下；让；停止（dejar de）",
+      "en": "to leave, to let, to stop",
+      "pos": "v",
+      "ex": "Déjalo ahí.",
+      "ex_zh": "把它放那儿吧。"
+    },
+    {
+      "es": "tratar",
+      "zh": "试图（tratar de）；对待",
+      "en": "to try, to treat",
+      "pos": "v",
+      "ex": "Trato de hablar español.",
+      "ex_zh": "我尽量说西班牙语。"
+    },
+    {
+      "es": "quitar",
+      "zh": "拿走；脱掉；去掉",
+      "en": "to remove, to take off",
+      "pos": "v",
+      "ex": "Quítate los zapatos.",
+      "ex_zh": "把鞋脱了。"
+    },
+    {
+      "es": "meter",
+      "zh": "放进；塞进",
+      "en": "to put in",
+      "pos": "v",
+      "ex": "Mete las llaves en la cartera.",
+      "ex_zh": "把钥匙放进包里。"
+    },
+    {
+      "es": "botar",
+      "zh": "扔掉；丢弃",
+      "en": "to throw away",
+      "pos": "v",
+      "pr": true,
+      "ex": "Bota eso en el zafacón.",
+      "ex_zh": "把那个扔进垃圾桶。"
+    },
+    {
+      "es": "prender",
+      "zh": "打开（灯、电器）；点燃",
+      "en": "to turn on, to light",
+      "pos": "v",
+      "ex": "Prende el aire, por favor.",
+      "ex_zh": "请把空调打开。"
+    },
+    {
+      "es": "apagar",
+      "zh": "关掉（灯、电器）；熄灭",
+      "en": "to turn off",
+      "pos": "v",
+      "ex": "Apaga la luz.",
+      "ex_zh": "把灯关了。"
+    },
+    {
+      "es": "sacar",
+      "zh": "取出；拿出；拍（照）",
+      "en": "to take out",
+      "pos": "v",
+      "ex": "Voy a sacar dinero del cajero.",
+      "ex_zh": "我去取款机取钱。"
+    },
+    {
+      "es": "coger",
+      "zh": "拿；抓；乘（车）",
+      "en": "to take, to grab, to catch",
+      "pos": "v",
+      "ex": "Coge la primera calle a la derecha.",
+      "ex_zh": "第一条街右转。"
+    },
+    {
+      "es": "tirar",
+      "zh": "扔；拉；拍（照片）",
+      "en": "to throw, to pull",
+      "pos": "v",
+      "ex": "¿Nos tiras una foto?",
+      "ex_zh": "能帮我们拍张照吗？"
+    },
+    {
+      "es": "guardar",
+      "zh": "保存；收起来",
+      "en": "to keep, to put away",
+      "pos": "v",
+      "ex": "Guarda el recibo.",
+      "ex_zh": "把收据收好。"
+    },
+    {
+      "es": "romper",
+      "zh": "打破；弄坏",
+      "en": "to break",
+      "pos": "v",
+      "ex": "Rompí un vaso sin querer.",
+      "ex_zh": "我不小心打碎了一个杯子。"
+    },
+    {
+      "es": "arreglar",
+      "zh": "修理；整理",
+      "en": "to fix, to tidy",
+      "pos": "v",
+      "ex": "¿Puede arreglar el aire acondicionado?",
+      "ex_zh": "您能修一下空调吗？"
+    },
+    {
+      "es": "dañarse",
+      "zh": "坏掉；变质",
+      "en": "to break down, to go bad",
+      "pos": "v",
+      "ex": "Se dañó el carro.",
+      "ex_zh": "车坏了。"
+    },
+    {
+      "es": "faltar",
+      "zh": "缺少；还差",
+      "en": "to be missing, to lack",
+      "pos": "v",
+      "ex": "Falta una toalla.",
+      "ex_zh": "少了一条毛巾。"
+    },
+    {
+      "es": "caber",
+      "zh": "装得下；容得下",
+      "en": "to fit",
+      "pos": "v",
+      "ex": "No cabe todo en la maleta.",
+      "ex_zh": "行李箱装不下所有东西。"
+    },
+    {
+      "es": "caerse",
+      "zh": "摔倒；掉下来",
+      "en": "to fall down",
+      "pos": "v",
+      "ex": "Me caí en la calle.",
+      "ex_zh": "我在街上摔倒了。"
+    },
+    {
+      "es": "parar",
+      "zh": "停；停下",
+      "en": "to stop",
+      "pos": "v",
+      "ex": "Pare aquí, por favor.",
+      "ex_zh": "请在这儿停。"
+    },
+    {
+      "es": "mover",
+      "zh": "移动；挪动",
+      "en": "to move",
+      "pos": "v",
+      "ex": "¿Puedes mover el carro?",
+      "ex_zh": "你能把车挪一下吗？"
+    },
+    {
+      "es": "tocar",
+      "zh": "触摸；弹奏；轮到",
+      "en": "to touch, to play (music), to be one's turn",
+      "pos": "v",
+      "ex": "Ahora me toca a mí.",
+      "ex_zh": "现在轮到我了。"
+    },
+    {
+      "es": "probar",
+      "zh": "尝；试",
+      "en": "to try, to taste",
+      "pos": "v",
+      "ex": "Prueba este jugo de parcha.",
+      "ex_zh": "尝尝这个百香果汁。"
+    },
+    {
+      "es": "prestar",
+      "zh": "借给",
+      "en": "to lend",
+      "pos": "v",
+      "ex": "¿Me prestas tu cargador?",
+      "ex_zh": "能把充电器借我用一下吗？"
+    },
+    {
+      "es": "devolver",
+      "zh": "归还；退货",
+      "en": "to return (something)",
+      "pos": "v",
+      "ex": "Tengo que devolver el carro mañana.",
+      "ex_zh": "我明天得还车。"
+    },
+    {
+      "es": "cobrar",
+      "zh": "收费；收钱",
+      "en": "to charge",
+      "pos": "v",
+      "ex": "¿Cuánto cobran por la entrada?",
+      "ex_zh": "门票收多少钱？"
+    },
+    {
+      "es": "gastar",
+      "zh": "花（钱）；消耗",
+      "en": "to spend",
+      "pos": "v",
+      "ex": "Gasté mucho en este viaje.",
+      "ex_zh": "这趟旅行我花了很多钱。"
+    },
+    {
+      "es": "alquilar",
+      "zh": "租",
+      "en": "to rent",
+      "pos": "v",
+      "ex": "Vamos a alquilar un carro.",
+      "ex_zh": "我们要租一辆车。"
+    },
+    {
+      "es": "reservar",
+      "zh": "预订",
+      "en": "to book, to reserve",
+      "pos": "v",
+      "ex": "Reservé una mesa para cuatro.",
+      "ex_zh": "我订了一张四人桌。"
+    },
+    {
+      "es": "recoger",
+      "zh": "接（人）；捡起；收拾",
+      "en": "to pick up",
+      "pos": "v",
+      "ex": "Te recojo en el aeropuerto.",
+      "ex_zh": "我去机场接你。"
+    },
+    {
+      "es": "doblar",
+      "zh": "转弯；折叠",
+      "en": "to turn, to fold",
+      "pos": "v",
+      "ex": "Dobla a la izquierda en el semáforo.",
+      "ex_zh": "在红绿灯处左转。"
+    },
+    {
+      "es": "cruzar",
+      "zh": "穿过；过（马路）",
+      "en": "to cross",
+      "pos": "v",
+      "ex": "Cruza la calle con cuidado.",
+      "ex_zh": "过马路小心点。"
+    },
+    {
+      "es": "parquear",
+      "zh": "停车",
+      "en": "to park",
+      "pos": "v",
+      "pr": true,
+      "ex": "¿Dónde puedo parquear?",
+      "ex_zh": "我可以把车停在哪儿？"
+    },
+    {
+      "es": "apurarse",
+      "zh": "赶快；抓紧",
+      "en": "to hurry up",
+      "pos": "v",
+      "ex": "¡Apúrate, que llegamos tarde!",
+      "ex_zh": "快点，我们要迟到了！"
+    },
+    {
+      "es": "tardar",
+      "zh": "花（时间）；耽搁",
+      "en": "to take (time)",
+      "pos": "v",
+      "ex": "¿Cuánto tarda el ferry?",
+      "ex_zh": "渡轮要多长时间？"
+    },
+    {
+      "es": "durar",
+      "zh": "持续",
+      "en": "to last",
+      "pos": "v",
+      "ex": "La excursión dura tres horas.",
+      "ex_zh": "这趟游览持续三个小时。"
+    },
+    {
+      "es": "aguantar",
+      "zh": "忍受；撑住；拿着",
+      "en": "to stand, to hold",
+      "pos": "v",
+      "ex": "No aguanto este calor.",
+      "ex_zh": "我受不了这么热。"
+    },
+    {
+      "es": "molestar",
+      "zh": "打扰；使烦恼",
+      "en": "to bother",
+      "pos": "v",
+      "ex": "¿Te molesta la música?",
+      "ex_zh": "音乐吵到你了吗？"
+    },
+    {
+      "es": "importar",
+      "zh": "要紧；在乎",
+      "en": "to matter",
+      "pos": "v",
+      "ex": "No importa, tranquilo.",
+      "ex_zh": "没关系，别紧张。"
+    },
+    {
+      "es": "doler",
+      "zh": "疼",
+      "en": "to hurt",
+      "pos": "v",
+      "ex": "Me duele la cabeza.",
+      "ex_zh": "我头疼。"
+    },
+    {
+      "es": "encantar",
+      "zh": "使非常喜欢",
+      "en": "to love (be delighted by)",
+      "pos": "v",
+      "ex": "Me encanta la comida de aquí.",
+      "ex_zh": "我特别喜欢这儿的菜。"
+    },
+    {
+      "es": "avisar",
+      "zh": "通知；告诉一声",
+      "en": "to let know, to warn",
+      "pos": "v",
+      "ex": "Avísame cuando llegues.",
+      "ex_zh": "你到了告诉我一声。"
+    },
+    {
+      "es": "averiguar",
+      "zh": "查明；打听",
+      "en": "to find out",
+      "pos": "v",
+      "ex": "Voy a averiguar el horario.",
+      "ex_zh": "我去打听一下时间表。"
+    },
+    {
+      "es": "chequear",
+      "zh": "检查；查看",
+      "en": "to check",
+      "pos": "v",
+      "ex": "Déjame chequear el mapa.",
+      "ex_zh": "让我看一下地图。"
+    },
+    {
+      "es": "janguear",
+      "zh": "出去玩；闲逛（来自英语 hang out）",
+      "en": "to hang out",
+      "pos": "v",
+      "pr": true,
+      "ex": "Vamos a janguear esta noche.",
+      "ex_zh": "今晚我们出去玩吧。"
+    },
+    {
+      "es": "gozar",
+      "zh": "享受；尽情玩",
+      "en": "to enjoy",
+      "pos": "v",
+      "ex": "¡A gozar, que es viernes!",
+      "ex_zh": "尽情玩吧，今天星期五！"
+    },
+    {
+      "es": "pelear",
+      "zh": "吵架；打架",
+      "en": "to fight, to argue",
+      "pos": "v",
+      "ex": "Los hermanos siempre pelean.",
+      "ex_zh": "兄弟俩总是吵架。"
+    },
+    {
+      "es": "quejarse",
+      "zh": "抱怨；投诉",
+      "en": "to complain",
+      "pos": "v",
+      "ex": "El cliente se quejó del ruido.",
+      "ex_zh": "那位客人投诉太吵了。"
+    },
+    {
+      "es": "escoger",
+      "zh": "选择；挑选",
+      "en": "to choose",
+      "pos": "v",
+      "ex": "Escoge el sabor que quieras.",
+      "ex_zh": "挑一个你喜欢的口味。"
+    },
+    {
+      "es": "explicar",
+      "zh": "解释",
+      "en": "to explain",
+      "pos": "v",
+      "ex": "¿Me lo explicas otra vez?",
+      "ex_zh": "你能再给我解释一遍吗？"
+    },
+    {
+      "es": "acabar",
+      "zh": "结束；用完；刚刚（acabar de）",
+      "en": "to finish; to have just",
+      "pos": "v",
+      "ex": "Acabo de llegar.",
+      "ex_zh": "我刚到。"
+    },
+    {
+      "es": "aprovechar",
+      "zh": "利用；趁机",
+      "en": "to take advantage of",
+      "pos": "v",
+      "ex": "Aprovecha que hoy hay sol.",
+      "ex_zh": "趁今天有太阳好好玩。"
+    }
+  ]
+}

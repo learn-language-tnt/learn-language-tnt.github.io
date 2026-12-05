@@ -1,0 +1,415 @@
+{
+  "id": "ciudad-lugares",
+  "title_zh": "城市与地点",
+  "icon": "🏙️",
+  "words": [
+    {
+      "es": "la calle",
+      "zh": "街道",
+      "en": "street",
+      "pos": "n",
+      "ex": "Vivo en esta calle.",
+      "ex_zh": "我住在这条街上。"
+    },
+    {
+      "es": "la plaza",
+      "zh": "广场",
+      "en": "square, plaza",
+      "pos": "n",
+      "ex": "Nos vemos en la plaza del pueblo.",
+      "ex_zh": "我们在镇广场见。"
+    },
+    {
+      "es": "la esquina",
+      "zh": "街角",
+      "en": "corner",
+      "pos": "n",
+      "ex": "La farmacia está en la esquina.",
+      "ex_zh": "药店在街角。"
+    },
+    {
+      "es": "el pueblo",
+      "zh": "镇；城镇",
+      "en": "town",
+      "pos": "n",
+      "ex": "Mi pueblo es pequeño.",
+      "ex_zh": "我的家乡小镇很小。"
+    },
+    {
+      "es": "la ciudad",
+      "zh": "城市",
+      "en": "city",
+      "pos": "n",
+      "ex": "San Juan es la ciudad más grande.",
+      "ex_zh": "圣胡安是最大的城市。"
+    },
+    {
+      "es": "el centro",
+      "zh": "市中心；中心",
+      "en": "downtown, center",
+      "pos": "n",
+      "ex": "El hotel queda en el centro.",
+      "ex_zh": "酒店在市中心。"
+    },
+    {
+      "es": "el barrio",
+      "zh": "街区；社区",
+      "en": "neighborhood",
+      "pos": "n",
+      "ex": "Este barrio es muy tranquilo.",
+      "ex_zh": "这个街区很安静。"
+    },
+    {
+      "es": "la avenida",
+      "zh": "大道",
+      "en": "avenue",
+      "pos": "n",
+      "ex": "Sigue por la avenida principal.",
+      "ex_zh": "沿着主大道一直走。"
+    },
+    {
+      "es": "la tienda",
+      "zh": "商店",
+      "en": "store",
+      "pos": "n",
+      "ex": "La tienda cierra a las seis.",
+      "ex_zh": "商店六点关门。"
+    },
+    {
+      "es": "el colmado",
+      "zh": "街坊小杂货店（波多黎各用法）",
+      "en": "corner grocery store",
+      "pos": "n",
+      "pr": true,
+      "ex": "Voy al colmado a comprar hielo.",
+      "ex_zh": "我去小卖部买冰。"
+    },
+    {
+      "es": "la panadería",
+      "zh": "面包店",
+      "en": "bakery",
+      "pos": "n",
+      "ex": "Desayunamos en la panadería.",
+      "ex_zh": "我们在面包店吃早餐。"
+    },
+    {
+      "es": "la farmacia",
+      "zh": "药店",
+      "en": "pharmacy",
+      "pos": "n",
+      "ex": "¿Hay una farmacia por aquí?",
+      "ex_zh": "这附近有药店吗？"
+    },
+    {
+      "es": "el supermercado",
+      "zh": "超市",
+      "en": "supermarket",
+      "pos": "n",
+      "ex": "El supermercado abre los domingos.",
+      "ex_zh": "超市星期天营业。"
+    },
+    {
+      "es": "el banco",
+      "zh": "银行",
+      "en": "bank",
+      "pos": "n",
+      "ex": "El banco ya cerró.",
+      "ex_zh": "银行已经关门了。"
+    },
+    {
+      "es": "el cajero automático",
+      "zh": "自动取款机",
+      "en": "ATM",
+      "pos": "n",
+      "ex": "Busco un cajero automático.",
+      "ex_zh": "我在找自动取款机。"
+    },
+    {
+      "es": "el correo",
+      "zh": "邮局；邮件",
+      "en": "post office; mail",
+      "pos": "n",
+      "ex": "El correo está al lado del banco.",
+      "ex_zh": "邮局在银行旁边。"
+    },
+    {
+      "es": "la gasolinera",
+      "zh": "加油站",
+      "en": "gas station",
+      "pos": "n",
+      "ex": "Para en la próxima gasolinera.",
+      "ex_zh": "在下一个加油站停一下。"
+    },
+    {
+      "es": "el estacionamiento",
+      "zh": "停车场",
+      "en": "parking lot",
+      "pos": "n",
+      "ex": "El estacionamiento cuesta cinco dólares.",
+      "ex_zh": "停车场收费五美元。"
+    },
+    {
+      "es": "el semáforo",
+      "zh": "红绿灯",
+      "en": "traffic light",
+      "pos": "n",
+      "ex": "Dobla a la derecha en el semáforo.",
+      "ex_zh": "在红绿灯右转。"
+    },
+    {
+      "es": "el puente",
+      "zh": "桥",
+      "en": "bridge",
+      "pos": "n",
+      "ex": "Cruza el puente y sigue derecho.",
+      "ex_zh": "过了桥一直走。"
+    },
+    {
+      "es": "la carretera",
+      "zh": "公路",
+      "en": "road, highway",
+      "pos": "n",
+      "ex": "Esa carretera tiene muchas curvas.",
+      "ex_zh": "那条公路弯道很多。"
+    },
+    {
+      "es": "el expreso",
+      "zh": "高速公路（波多黎各用法）",
+      "en": "expressway",
+      "pos": "n",
+      "pr": true,
+      "ex": "Coge el expreso hasta Ponce.",
+      "ex_zh": "走高速公路到庞塞。"
+    },
+    {
+      "es": "el peaje",
+      "zh": "收费站；过路费",
+      "en": "toll",
+      "pos": "n",
+      "ex": "Este expreso tiene tres peajes.",
+      "ex_zh": "这条高速有三个收费站。"
+    },
+    {
+      "es": "el tapón",
+      "zh": "堵车（波多黎各用法）",
+      "en": "traffic jam",
+      "pos": "n",
+      "pr": true,
+      "ex": "Llegué tarde por el tapón.",
+      "ex_zh": "因为堵车我迟到了。"
+    },
+    {
+      "es": "la acera",
+      "zh": "人行道",
+      "en": "sidewalk",
+      "pos": "n",
+      "ex": "Camina por la acera.",
+      "ex_zh": "走人行道。"
+    },
+    {
+      "es": "el edificio",
+      "zh": "大楼；建筑",
+      "en": "building",
+      "pos": "n",
+      "ex": "Vivo en ese edificio azul.",
+      "ex_zh": "我住在那栋蓝色的楼里。"
+    },
+    {
+      "es": "la urbanización",
+      "zh": "住宅小区（波多黎各常用）",
+      "en": "residential subdivision",
+      "pos": "n",
+      "pr": true,
+      "ex": "Ellos viven en una urbanización cerrada.",
+      "ex_zh": "他们住在一个封闭式小区。"
+    },
+    {
+      "es": "el condominio",
+      "zh": "公寓楼",
+      "en": "condo building",
+      "pos": "n",
+      "ex": "El condominio tiene piscina.",
+      "ex_zh": "公寓楼有游泳池。"
+    },
+    {
+      "es": "el caserío",
+      "zh": "公共住房社区（波多黎各用法）",
+      "en": "public housing project",
+      "pos": "n",
+      "pr": true,
+      "ex": "Él se crió en un caserío.",
+      "ex_zh": "他在公共住房社区长大。"
+    },
+    {
+      "es": "el museo",
+      "zh": "博物馆",
+      "en": "museum",
+      "pos": "n",
+      "ex": "El museo es gratis los domingos.",
+      "ex_zh": "博物馆星期天免费。"
+    },
+    {
+      "es": "el parque",
+      "zh": "公园",
+      "en": "park",
+      "pos": "n",
+      "ex": "Los nenes juegan en el parque.",
+      "ex_zh": "孩子们在公园玩。"
+    },
+    {
+      "es": "la plaza del mercado",
+      "zh": "菜市场",
+      "en": "market hall",
+      "pos": "n",
+      "ex": "Compramos frutas en la plaza del mercado.",
+      "ex_zh": "我们在菜市场买水果。"
+    },
+    {
+      "es": "el centro comercial",
+      "zh": "购物中心",
+      "en": "shopping mall",
+      "pos": "n",
+      "ex": "Plaza Las Américas es un centro comercial enorme.",
+      "ex_zh": "美洲广场是一个巨大的购物中心。"
+    },
+    {
+      "es": "el chinchorro",
+      "zh": "路边小酒馆兼小吃店（波多黎各用法）",
+      "en": "small roadside bar-eatery",
+      "pos": "n",
+      "pr": true,
+      "ex": "Paramos en un chinchorro a comer.",
+      "ex_zh": "我们在一家路边小店停下来吃东西。"
+    },
+    {
+      "es": "la barra",
+      "zh": "酒吧（波多黎各用法）；吧台",
+      "en": "bar",
+      "pos": "n",
+      "pr": true,
+      "ex": "Esa barra pone buena música.",
+      "ex_zh": "那家酒吧放的音乐不错。"
+    },
+    {
+      "es": "el kiosko",
+      "zh": "小吃摊；售货亭",
+      "en": "food stand, kiosk",
+      "pos": "n",
+      "ex": "Los kioskos de Luquillo son famosos.",
+      "ex_zh": "卢基约的小吃摊很有名。"
+    },
+    {
+      "es": "la alcaldía",
+      "zh": "市政厅",
+      "en": "city hall",
+      "pos": "n",
+      "ex": "La alcaldía está frente a la plaza.",
+      "ex_zh": "市政厅在广场对面。"
+    },
+    {
+      "es": "el cuartel",
+      "zh": "警察局（波多黎各用法）；营房",
+      "en": "police station",
+      "pos": "n",
+      "pr": true,
+      "ex": "El cuartel queda a dos calles.",
+      "ex_zh": "警察局隔两条街。"
+    },
+    {
+      "es": "la escuela",
+      "zh": "学校",
+      "en": "school",
+      "pos": "n",
+      "ex": "Hay una escuela cerca de aquí.",
+      "ex_zh": "这附近有一所学校。"
+    },
+    {
+      "es": "la universidad",
+      "zh": "大学",
+      "en": "university",
+      "pos": "n",
+      "ex": "Ella estudia en la universidad.",
+      "ex_zh": "她在大学读书。"
+    },
+    {
+      "es": "la iglesia",
+      "zh": "教堂",
+      "en": "church",
+      "pos": "n",
+      "ex": "La iglesia está en la plaza.",
+      "ex_zh": "教堂在广场上。"
+    },
+    {
+      "es": "el fuerte",
+      "zh": "堡垒",
+      "en": "fort",
+      "pos": "n",
+      "ex": "El fuerte tiene una vista increíble.",
+      "ex_zh": "堡垒上的景色美极了。"
+    },
+    {
+      "es": "la muralla",
+      "zh": "城墙",
+      "en": "city wall",
+      "pos": "n",
+      "ex": "Caminamos por la muralla.",
+      "ex_zh": "我们沿着城墙散步。"
+    },
+    {
+      "es": "el adoquín",
+      "zh": "铺路石（老圣胡安的蓝色石砖）",
+      "en": "cobblestone",
+      "pos": "n",
+      "ex": "Los adoquines del Viejo San Juan son azules.",
+      "ex_zh": "老圣胡安的铺路石是蓝色的。"
+    },
+    {
+      "es": "el faro",
+      "zh": "灯塔",
+      "en": "lighthouse",
+      "pos": "n",
+      "ex": "Subimos al faro de Cabo Rojo.",
+      "ex_zh": "我们登上了卡沃罗霍的灯塔。"
+    },
+    {
+      "es": "el letrero",
+      "zh": "招牌；指示牌",
+      "en": "sign",
+      "pos": "n",
+      "ex": "No vi el letrero.",
+      "ex_zh": "我没看到那个牌子。"
+    },
+    {
+      "es": "la entrada",
+      "zh": "入口；门票",
+      "en": "entrance; ticket",
+      "pos": "n",
+      "ex": "La entrada está por el otro lado.",
+      "ex_zh": "入口在另一边。"
+    },
+    {
+      "es": "la salida",
+      "zh": "出口",
+      "en": "exit",
+      "pos": "n",
+      "ex": "Coge la próxima salida.",
+      "ex_zh": "从下一个出口出去。"
+    },
+    {
+      "es": "la barbería",
+      "zh": "理发店",
+      "en": "barbershop",
+      "pos": "n",
+      "ex": "La barbería está llena los sábados.",
+      "ex_zh": "理发店星期六人很多。"
+    },
+    {
+      "es": "la parada",
+      "zh": "车站；停靠站",
+      "en": "bus stop",
+      "pos": "n",
+      "ex": "La parada está frente al banco.",
+      "ex_zh": "车站在银行对面。"
+    }
+  ]
+}

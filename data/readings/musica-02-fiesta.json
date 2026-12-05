@@ -1,0 +1,504 @@
+{
+ "id": "musica-02-fiesta",
+ "topic": "musica",
+ "level": 1,
+ "type": "dialogue",
+ "title": "¿Qué hacemos esta noche?",
+ "title_zh": "今晚干什么？",
+ "intro_zh": "白天是菜市场，晚上变成全城最热闹的露天派对——卡拉约路易斯今晚去 La Placita。",
+ "sentences": [
+  {
+   "sp": "Carla",
+   "es": "¡Oye, Luis! ¿Qué haces esta noche?",
+   "zh": "喂，路易斯！你今晚干什么？",
+   "note": "¡Oye! 来自 oír（听），是朋友之间打招呼、引起注意的常用语。haces 是 hacer 的 tú 形式。"
+  },
+  {
+   "sp": "Luis",
+   "es": "Nada. Estoy en casa, aburrido.",
+   "zh": "没什么。我在家，无聊着呢。",
+   "note": "estar aburrido 是“感到无聊”；如果说 ser aburrido 就变成“是个无趣的人”了。"
+  },
+  {
+   "sp": "Carla",
+   "es": "Pues vamos a La Placita de Santurce.",
+   "zh": "那我们去桑图尔塞的 La Placita 吧。",
+   "note": "vamos a + 地点 =“我们去…吧”。Santurce 是圣胡安的一个区，La Placita 是那里最有名的夜生活地点。"
+  },
+  {
+   "sp": "Luis",
+   "es": "¿La Placita? ¿No es un mercado?",
+   "zh": "La Placita？那不是个市场吗？",
+   "note": "La Placita 字面是“小广场”，指的是 Santurce 的市场广场（plaza del mercado）及周边的街道。"
+  },
+  {
+   "sp": "Carla",
+   "es": "De día, sí. Venden frutas y verduras.",
+   "zh": "白天是的。那里卖水果和蔬菜。",
+   "note": "de día =“在白天”，de noche =“在晚上”。venden 是 vender（卖）的第三人称复数，泛指“人们卖”。"
+  },
+  {
+   "sp": "Carla",
+   "es": "Pero de noche, la gente bebe y baila en la calle.",
+   "zh": "但是到了晚上，大家就在街上喝酒跳舞。",
+   "note": "la gente 是单数名词，所以动词用单数 bebe、baila，虽然意思是“人们”。"
+  },
+  {
+   "sp": "Luis",
+   "es": "¡Qué chévere! ¿A qué hora vamos?",
+   "zh": "太棒了！我们几点去？",
+   "note": "chévere 是加勒比地区常用的“很棒、很酷”。¿A qué hora...? 问“几点”，注意前面要有介词 a。"
+  },
+  {
+   "sp": "Carla",
+   "es": "A las nueve. Antes no hay nadie.",
+   "zh": "九点。再早就没人。",
+   "note": "no hay nadie：西班牙语用双重否定，no + nadie 仍然是“没有人”。"
+  },
+  {
+   "sp": "Luis",
+   "es": "¿Y cómo llegamos? Allí no hay parking.",
+   "zh": "那我们怎么去？那里没有停车位。",
+   "note": "波多黎各人受英语影响，常说 parking（也说 estacionamiento）。llegamos 来自 llegar（到达）。"
+  },
+  {
+   "sp": "Carla",
+   "es": "Tomamos un Uber. Es más fácil.",
+   "zh": "我们打个 Uber。比较方便。",
+   "note": "tomar 除了“喝”，还表示“乘坐”（tomar un taxi / una guagua）。más fácil =“更容易”。"
+  },
+  {
+   "sp": "Luis",
+   "es": "Está bien. ¿Hay que llevar mucho dinero?",
+   "zh": "好吧。需要带很多钱吗？",
+   "note": "hay que + 动词原形 =“必须、需要（做某事）”，没有具体主语。está bien =“好的、行”。"
+  },
+  {
+   "sp": "Carla",
+   "es": "No, las cervezas son baratas. Con veinte pesos estás bien.",
+   "zh": "不用，啤酒很便宜。带二十块就够了。",
+   "note": "波多黎各用美元，但口语里常把 dólares 叫 pesos（也说 chavos 指“钱”）。estás bien 这里是“你就够了”。"
+  },
+  {
+   "sp": "Luis",
+   "es": "Perfecto. Pero yo no sé bailar salsa...",
+   "zh": "太好了。可是我不会跳萨尔萨……",
+   "note": "sé 是 saber 的“我”形式，不规则，带重音符号以区别于代词 se。"
+  },
+  {
+   "sp": "Carla",
+   "es": "¡No importa! Después de dos cervezas, todo el mundo baila.",
+   "zh": "没关系！两瓶啤酒下肚，谁都会跳。",
+   "note": "no importa =“没关系”。después de + 名词 =“在…之后”；todo el mundo =“所有人”。"
+  }
+ ],
+ "phrases": {
+  "esta noche": "今晚",
+  "vamos a": "我们去…",
+  "de día": "在白天",
+  "de noche": "在晚上",
+  "a qué hora": "几点",
+  "hay que": "必须；需要",
+  "está bien": "好的；行",
+  "no importa": "没关系",
+  "después de": "在…之后",
+  "todo el mundo": "所有人"
+ },
+ "gloss": {
+  "oye": [
+   "oír",
+   "喂；听着（命令式，tú）",
+   "hey, listen"
+  ],
+  "luis": [
+   "Luis",
+   "路易斯（人名）",
+   "Luis (name)"
+  ],
+  "qué": [
+   "qué",
+   "什么；多么",
+   "what; how"
+  ],
+  "haces": [
+   "hacer",
+   "做（现在时，你）",
+   "you do"
+  ],
+  "esta": [
+   "este",
+   "这个（阴性）",
+   "this"
+  ],
+  "noche": [
+   "la noche",
+   "夜晚",
+   "night"
+  ],
+  "nada": [
+   "nada",
+   "没什么",
+   "nothing"
+  ],
+  "estoy": [
+   "estar",
+   "在（现在时，我）",
+   "I am"
+  ],
+  "en": [
+   "en",
+   "在…里/上",
+   "in, on, at"
+  ],
+  "casa": [
+   "la casa",
+   "家；房子",
+   "house, home"
+  ],
+  "aburrido": [
+   "aburrido",
+   "无聊的",
+   "bored"
+  ],
+  "pues": [
+   "pues",
+   "那么；嗯",
+   "well, then"
+  ],
+  "vamos": [
+   "ir",
+   "我们去（现在时）；走吧",
+   "we go, let's go"
+  ],
+  "a": [
+   "a",
+   "到；向；给",
+   "to, at"
+  ],
+  "la": [
+   "la",
+   "（阴性定冠词）；(宾格) 她/它",
+   "the; her/it"
+  ],
+  "placita": [
+   "La Placita",
+   "La Placita（桑图尔塞的市场广场，夜生活胜地）",
+   "La Placita (market square)"
+  ],
+  "de": [
+   "de",
+   "…的；从",
+   "of, from"
+  ],
+  "santurce": [
+   "Santurce",
+   "桑图尔塞（圣胡安的一个区）",
+   "Santurce (district)"
+  ],
+  "no": [
+   "no",
+   "不；没有",
+   "no, not"
+  ],
+  "es": [
+   "ser",
+   "是（现在时，他/她/它）",
+   "is"
+  ],
+  "un": [
+   "un",
+   "一个（阳性）",
+   "a, one"
+  ],
+  "mercado": [
+   "el mercado",
+   "市场",
+   "market"
+  ],
+  "día": [
+   "el día",
+   "白天；一天",
+   "day"
+  ],
+  "sí": [
+   "sí",
+   "是的",
+   "yes"
+  ],
+  "venden": [
+   "vender",
+   "卖（现在时，他们）",
+   "they sell"
+  ],
+  "frutas": [
+   "la fruta",
+   "水果（复数）",
+   "fruits"
+  ],
+  "y": [
+   "y",
+   "和；而且",
+   "and"
+  ],
+  "verduras": [
+   "la verdura",
+   "蔬菜（复数）",
+   "vegetables"
+  ],
+  "pero": [
+   "pero",
+   "但是",
+   "but"
+  ],
+  "gente": [
+   "la gente",
+   "人们",
+   "people"
+  ],
+  "bebe": [
+   "beber",
+   "喝（酒）（现在时，他/她）",
+   "drinks"
+  ],
+  "baila": [
+   "bailar",
+   "跳舞（现在时，他/她）",
+   "dances"
+  ],
+  "calle": [
+   "la calle",
+   "街道",
+   "street"
+  ],
+  "chévere": [
+   "chévere",
+   "很棒的；很酷的（加勒比用语）",
+   "cool, great"
+  ],
+  "hora": [
+   "la hora",
+   "小时；钟点",
+   "hour, time"
+  ],
+  "las": [
+   "la",
+   "（阴性复数定冠词）",
+   "the (pl.)"
+  ],
+  "nueve": [
+   "nueve",
+   "九",
+   "nine"
+  ],
+  "antes": [
+   "antes",
+   "以前；之前",
+   "before"
+  ],
+  "hay": [
+   "haber",
+   "有（无人称）",
+   "there is/are"
+  ],
+  "nadie": [
+   "nadie",
+   "没有人",
+   "nobody"
+  ],
+  "cómo": [
+   "cómo",
+   "怎么",
+   "how"
+  ],
+  "llegamos": [
+   "llegar",
+   "到达（现在时，我们）",
+   "we get there"
+  ],
+  "allí": [
+   "allí",
+   "那里",
+   "there"
+  ],
+  "parking": [
+   "el parking",
+   "停车位；停车场（波多黎各常用英语借词）",
+   "parking"
+  ],
+  "tomamos": [
+   "tomar",
+   "乘坐（现在时，我们）",
+   "we take"
+  ],
+  "uber": [
+   "Uber",
+   "优步（网约车）",
+   "Uber"
+  ],
+  "más": [
+   "más",
+   "更；最",
+   "more, most"
+  ],
+  "fácil": [
+   "fácil",
+   "容易的",
+   "easy"
+  ],
+  "está": [
+   "estar",
+   "在；处于（现在时，他/她）",
+   "is"
+  ],
+  "bien": [
+   "bien",
+   "好",
+   "fine, well"
+  ],
+  "que": [
+   "que",
+   "（连接词）…的；说/认为…",
+   "that, which"
+  ],
+  "llevar": [
+   "llevar",
+   "带",
+   "to bring, carry"
+  ],
+  "mucho": [
+   "mucho",
+   "很多",
+   "much, a lot"
+  ],
+  "dinero": [
+   "el dinero",
+   "钱",
+   "money"
+  ],
+  "cervezas": [
+   "la cerveza",
+   "啤酒（复数）",
+   "beers"
+  ],
+  "son": [
+   "ser",
+   "是（现在时，他们）",
+   "are"
+  ],
+  "baratas": [
+   "barato",
+   "便宜的（阴性复数）",
+   "cheap"
+  ],
+  "con": [
+   "con",
+   "和；带着；用",
+   "with"
+  ],
+  "veinte": [
+   "veinte",
+   "二十",
+   "twenty"
+  ],
+  "pesos": [
+   "el peso",
+   "块（波多黎各口语指美元）",
+   "bucks (dollars)"
+  ],
+  "estás": [
+   "estar",
+   "处于（现在时，你）",
+   "you are"
+  ],
+  "perfecto": [
+   "perfecto",
+   "完美；太好了",
+   "perfect"
+  ],
+  "yo": [
+   "yo",
+   "我",
+   "I"
+  ],
+  "sé": [
+   "saber",
+   "会；知道（现在时，我）",
+   "I know (how)"
+  ],
+  "bailar": [
+   "bailar",
+   "跳舞",
+   "to dance"
+  ],
+  "salsa": [
+   "la salsa",
+   "萨尔萨（音乐/舞蹈）",
+   "salsa"
+  ],
+  "importa": [
+   "importar",
+   "要紧（现在时，它）",
+   "it matters"
+  ],
+  "después": [
+   "después",
+   "之后",
+   "after"
+  ],
+  "dos": [
+   "dos",
+   "二",
+   "two"
+  ],
+  "todo": [
+   "todo",
+   "一切；全部",
+   "all, everything"
+  ],
+  "el": [
+   "el",
+   "（阳性定冠词）",
+   "the"
+  ],
+  "mundo": [
+   "el mundo",
+   "世界",
+   "world"
+  ]
+ },
+ "quiz": [
+  {
+   "q": "¿Qué es La Placita de día?",
+   "options": [
+    "Una discoteca",
+    "Un mercado",
+    "Una playa",
+    "Una iglesia"
+   ],
+   "answer": 1,
+   "why": "De día, sí：白天它是市场，卖水果和蔬菜。"
+  },
+  {
+   "q": "¿Cómo van a llegar los amigos?",
+   "options": [
+    "En guagua",
+    "A pie",
+    "En el carro de Luis",
+    "En Uber"
+   ],
+   "answer": 3,
+   "why": "那里没有停车位，所以 Tomamos un Uber。"
+  },
+  {
+   "q": "¿A qué hora van a ir?",
+   "options": [
+    "A las nueve",
+    "A las dos",
+    "A las siete",
+    "A las once"
+   ],
+   "answer": 0,
+   "why": "卡拉说 A las nueve，再早就没人。"
+  }
+ ]
+}

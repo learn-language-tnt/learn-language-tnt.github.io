@@ -1,0 +1,745 @@
+{
+  "id": "naturaleza-04-bahia",
+  "topic": "naturaleza",
+  "level": 2,
+  "type": "story",
+  "title": "La bahía que brilla",
+  "title_zh": "会发光的海湾",
+  "intro_zh": "没有月亮的夜里，把手伸进别克斯岛的海水——你的手会亮起蓝绿色的光。这不是魔法，是生物学。",
+  "sentences": [
+    {
+      "es": "Anoche fuimos a Vieques, una isla pequeña al este de Puerto Rico.",
+      "zh": "昨晚我们去了别克斯岛，波多黎各东边的一个小岛。",
+      "note": "fuimos 是 ir 的简单过去时（nosotros），和 ser 的过去时同形。anoche = 昨晚。去别克斯要坐渡轮或小飞机。"
+    },
+    {
+      "es": "Queríamos ver la bahía bioluminiscente, que la gente llama Bahía Mosquito.",
+      "zh": "我们想看那个生物发光海湾，人们叫它蚊子湾。",
+      "note": "queríamos 是 querer 的过去未完成时，描述当时的愿望。bioluminiscente 很长，但和英语 bioluminescent 几乎一样。"
+    },
+    {
+      "es": "El guía nos dio un chaleco salvavidas y un remo a cada uno.",
+      "zh": "向导给了我们每人一件救生衣和一支桨。",
+      "note": "dio 是 dar 的简单过去时（不带重音符号）。nos 是间接宾语“给我们”。salvavidas 字面是“救—命”。"
+    },
+    {
+      "es": "No había luna, y eso era bueno: mientras más oscura la noche, más brilla el agua.",
+      "zh": "那晚没有月亮，这是好事：夜越黑，水越亮。",
+      "note": "había 是 hay 的过去未完成时。mientras más…, más… = “越…越…”，这是拉美常用的说法。"
+    },
+    {
+      "es": "Al principio no vi nada especial y pensé: «¿Para esto pagué?».",
+      "zh": "一开始我没看到什么特别的，心想：“我花钱就为了这个？”",
+      "note": "vi（ver）、pensé（pensar）、pagué（pagar）都是简单过去时 yo 形式。pagué 加 u 是为了保持 g 的发音。"
+    },
+    {
+      "es": "Entonces metí la mano en el agua y la moví.",
+      "zh": "然后我把手伸进水里，搅了一下。",
+      "note": "metí 来自 meter（放进），moví 来自 mover（移动）。第二个 la 是宾格代词，指 la mano。"
+    },
+    {
+      "es": "¡Mi mano se encendió con una luz azul verdosa!",
+      "zh": "我的手亮起了蓝绿色的光！",
+      "note": "encenderse = 亮起来、点燃。verdoso = 带绿色的；-oso 词尾表示“略带…的”。"
+    },
+    {
+      "es": "Cada vez que el remo tocaba el agua, dejaba una línea de luz.",
+      "zh": "每次桨碰到水，都会留下一道光。",
+      "note": "cada vez que = 每当。tocaba、dejaba 用过去未完成时，因为是反复发生的动作。"
+    },
+    {
+      "es": "Los peces pasaban debajo del kayak como pequeñas estrellas fugaces.",
+      "zh": "鱼儿从皮划艇下面游过，像一颗颗小流星。",
+      "note": "el pez（复数 peces）指水里活着的鱼，做成菜的鱼叫 pescado。estrella fugaz = 流星，复数 fugaces。"
+    },
+    {
+      "es": "El guía nos explicó el secreto: en la bahía viven millones de organismos diminutos.",
+      "zh": "向导给我们解释了其中的秘密：海湾里生活着数以百万计的微小生物。",
+      "note": "explicó 是 explicar 的简单过去时。diminuto = 极小的，比 pequeño 还小。"
+    },
+    {
+      "es": "Se llaman dinoflagelados, y brillan cuando algo los mueve.",
+      "zh": "它们叫甲藻，有东西搅动它们时就会发光。",
+      "note": "los 是宾格代词，指这些生物。mueve 来自 mover（o→ue）。一般认为发光是它们受惊时的防御反应。"
+    },
+    {
+      "es": "Los mangles que rodean la bahía les dan alimento.",
+      "zh": "环绕海湾的红树林为它们提供养分。",
+      "note": "el mangle = 红树，el manglar = 红树林。les 是间接宾语“给它们”。rodear = 环绕。"
+    },
+    {
+      "es": "También nos dijo que está prohibido bañarse, para proteger a estos organismos.",
+      "zh": "他还告诉我们，为了保护这些生物，这里禁止下水游泳。",
+      "note": "dijo 是 decir 的简单过去时（不规则）。está prohibido + 动词原形 = 禁止做某事。bañarse 在这里指下水。"
+    },
+    {
+      "es": "Hay otra bahía así en Fajardo y otra en La Parguera, en el suroeste.",
+      "zh": "在法哈多还有一个这样的海湾，西南部的拉帕尔格拉也有一个。",
+      "note": "波多黎各一共有三个著名的发光海湾。Fajardo 在主岛东北角，从圣胡安开车就能到。"
+    },
+    {
+      "es": "Traté de tomar una foto con el celular, pero salió completamente negra.",
+      "zh": "我试着用手机拍张照片，可拍出来一片漆黑。",
+      "note": "tratar de + 动词原形 = 试图做某事。tomar una foto = 拍照。salir 在这里指“（照片）拍出来是…”。"
+    },
+    {
+      "es": "Algunas cosas hay que verlas con los propios ojos.",
+      "zh": "有些东西必须亲眼去看。",
+      "note": "hay que + 动词原形 = 必须、得（无人称）。verlas = ver + las。propio = 自己的。"
+    }
+  ],
+  "phrases": {
+    "chaleco salvavidas": "救生衣",
+    "cada uno": "每个人",
+    "mientras más": "越…（越…）",
+    "al principio": "一开始",
+    "cada vez que": "每当",
+    "estrellas fugaces": "流星",
+    "está prohibido": "禁止",
+    "traté de": "我试图…",
+    "tomar una foto": "拍照",
+    "hay que": "必须；得"
+  },
+  "gloss": {
+    "anoche": [
+      "anoche",
+      "昨晚",
+      "last night"
+    ],
+    "fuimos": [
+      "ir",
+      "去（简单过去时，我们）",
+      "we went"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "vieques": [
+      "Vieques",
+      "别克斯岛（波多黎各东边的小岛）",
+      "Vieques island"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "pequeña": [
+      "pequeño",
+      "小的（阴性）",
+      "small"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "este": [
+      "este",
+      "这个（阳性）；东部",
+      "this; east"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "queríamos": [
+      "querer",
+      "想要（过去未完成时，我们）",
+      "we wanted"
+    ],
+    "ver": [
+      "ver",
+      "看",
+      "to see"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "bahía": [
+      "la bahía",
+      "海湾",
+      "bay"
+    ],
+    "bioluminiscente": [
+      "bioluminiscente",
+      "生物发光的",
+      "bioluminescent"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "gente": [
+      "la gente",
+      "人们",
+      "people"
+    ],
+    "llama": [
+      "llamar",
+      "叫；称呼（现在时，他）",
+      "calls"
+    ],
+    "mosquito": [
+      "Bahía Mosquito",
+      "蚊子湾（别克斯岛的发光海湾）",
+      "Mosquito Bay"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "guía": [
+      "el guía",
+      "向导",
+      "guide"
+    ],
+    "nos": [
+      "nos",
+      "我们（宾格/自复）",
+      "us, ourselves"
+    ],
+    "dio": [
+      "dar",
+      "给（简单过去时，他）",
+      "gave"
+    ],
+    "un": [
+      "un",
+      "一个（阳性）",
+      "a, one"
+    ],
+    "chaleco": [
+      "el chaleco",
+      "背心",
+      "vest"
+    ],
+    "salvavidas": [
+      "el salvavidas",
+      "救生的；救生员",
+      "life-saving; lifeguard"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "remo": [
+      "el remo",
+      "桨",
+      "paddle"
+    ],
+    "cada": [
+      "cada",
+      "每",
+      "each, every"
+    ],
+    "uno": [
+      "uno",
+      "一个；(cada uno) 每个人",
+      "one; each one"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "había": [
+      "haber",
+      "有（过去未完成时）；（助动词，构成过去完成时）",
+      "there was/were; had"
+    ],
+    "luna": [
+      "la luna",
+      "月亮",
+      "moon"
+    ],
+    "eso": [
+      "eso",
+      "那个（中性）",
+      "that"
+    ],
+    "era": [
+      "ser",
+      "是（过去未完成时，他/它）",
+      "was"
+    ],
+    "bueno": [
+      "bueno",
+      "好的",
+      "good"
+    ],
+    "mientras": [
+      "mientras",
+      "当…时；（mientras más）越…",
+      "while"
+    ],
+    "más": [
+      "más",
+      "更；最；更多",
+      "more, most"
+    ],
+    "oscura": [
+      "oscuro",
+      "黑暗的",
+      "dark"
+    ],
+    "noche": [
+      "la noche",
+      "夜晚",
+      "night"
+    ],
+    "brilla": [
+      "brillar",
+      "发光（现在时，它）",
+      "shines"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "principio": [
+      "el principio",
+      "开始；(al principio) 一开始",
+      "beginning"
+    ],
+    "vi": [
+      "ver",
+      "看见（简单过去时，我）",
+      "I saw"
+    ],
+    "nada": [
+      "nada",
+      "什么都没有",
+      "nothing"
+    ],
+    "especial": [
+      "especial",
+      "特别的",
+      "special"
+    ],
+    "pensé": [
+      "pensar",
+      "想（简单过去时，我）",
+      "I thought"
+    ],
+    "para": [
+      "para",
+      "为了；给",
+      "for, in order to"
+    ],
+    "esto": [
+      "esto",
+      "这个（中性）",
+      "this"
+    ],
+    "pagué": [
+      "pagar",
+      "付钱（简单过去时，我）",
+      "I paid"
+    ],
+    "entonces": [
+      "entonces",
+      "于是；那时",
+      "then"
+    ],
+    "metí": [
+      "meter",
+      "放进（简单过去时，我）",
+      "I put in"
+    ],
+    "mano": [
+      "la mano",
+      "手",
+      "hand"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "moví": [
+      "mover",
+      "移动；搅动（简单过去时，我）",
+      "I moved"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "encendió": [
+      "encenderse",
+      "亮起来（简单过去时，它）",
+      "lit up"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "luz": [
+      "la luz",
+      "光；电（波多黎各口语指电力）",
+      "light; electricity"
+    ],
+    "azul": [
+      "azul",
+      "蓝色的",
+      "blue"
+    ],
+    "verdosa": [
+      "verdoso",
+      "带绿色的",
+      "greenish"
+    ],
+    "vez": [
+      "la vez",
+      "次",
+      "time"
+    ],
+    "tocaba": [
+      "tocar",
+      "碰（过去未完成时，它）",
+      "touched"
+    ],
+    "dejaba": [
+      "dejar",
+      "留下（过去未完成时，它）",
+      "left"
+    ],
+    "línea": [
+      "la línea",
+      "线",
+      "line"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "peces": [
+      "el pez",
+      "鱼（活的）",
+      "fish"
+    ],
+    "pasaban": [
+      "pasar",
+      "经过（过去未完成时，它们）",
+      "passed"
+    ],
+    "debajo": [
+      "debajo",
+      "在下面",
+      "under"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "kayak": [
+      "el kayak",
+      "皮划艇",
+      "kayak"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "pequeñas": [
+      "pequeño",
+      "小的（阴性复数）",
+      "small"
+    ],
+    "estrellas": [
+      "la estrella",
+      "星星",
+      "stars"
+    ],
+    "fugaces": [
+      "fugaz",
+      "转瞬即逝的；(estrella fugaz) 流星",
+      "fleeting; shooting (star)"
+    ],
+    "explicó": [
+      "explicar",
+      "解释（简单过去时，他）",
+      "explained"
+    ],
+    "secreto": [
+      "el secreto",
+      "秘密",
+      "secret"
+    ],
+    "viven": [
+      "vivir",
+      "生活（现在时，它们）",
+      "they live"
+    ],
+    "millones": [
+      "el millón",
+      "百万",
+      "millions"
+    ],
+    "organismos": [
+      "el organismo",
+      "生物；有机体",
+      "organisms"
+    ],
+    "diminutos": [
+      "diminuto",
+      "微小的",
+      "tiny"
+    ],
+    "llaman": [
+      "llamarse",
+      "名叫（现在时，它们）",
+      "they are called"
+    ],
+    "dinoflagelados": [
+      "el dinoflagelado",
+      "甲藻（一种会发光的单细胞生物）",
+      "dinoflagellates"
+    ],
+    "brillan": [
+      "brillar",
+      "发光（现在时，它们）",
+      "they glow"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "algo": [
+      "algo",
+      "某事；某物",
+      "something"
+    ],
+    "mueve": [
+      "mover",
+      "移动；搅动（现在时，它）",
+      "moves"
+    ],
+    "mangles": [
+      "el mangle",
+      "红树",
+      "mangroves"
+    ],
+    "rodean": [
+      "rodear",
+      "环绕（现在时，它们）",
+      "surround"
+    ],
+    "les": [
+      "les",
+      "给他们（与格）",
+      "to them"
+    ],
+    "dan": [
+      "dar",
+      "给（现在时，它们）",
+      "they give"
+    ],
+    "alimento": [
+      "el alimento",
+      "食物；养分",
+      "food, nourishment"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also"
+    ],
+    "dijo": [
+      "decir",
+      "说；告诉（简单过去时，他）",
+      "said, told"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "prohibido": [
+      "prohibido",
+      "被禁止的",
+      "forbidden"
+    ],
+    "bañarse": [
+      "bañarse",
+      "下水游泳；洗澡",
+      "to bathe, to swim"
+    ],
+    "proteger": [
+      "proteger",
+      "保护",
+      "to protect"
+    ],
+    "estos": [
+      "este",
+      "这些",
+      "these"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is/are"
+    ],
+    "otra": [
+      "otro",
+      "另一个（阴性）",
+      "another, other"
+    ],
+    "así": [
+      "así",
+      "这样",
+      "like this, so"
+    ],
+    "fajardo": [
+      "Fajardo",
+      "法哈多（波多黎各东北部城镇）",
+      "Fajardo"
+    ],
+    "parguera": [
+      "La Parguera",
+      "拉帕尔格拉（西南部海边小村）",
+      "La Parguera"
+    ],
+    "suroeste": [
+      "el suroeste",
+      "西南部",
+      "southwest"
+    ],
+    "traté": [
+      "tratar",
+      "试图（简单过去时，我）",
+      "I tried"
+    ],
+    "tomar": [
+      "tomar",
+      "拍（照）；拿",
+      "to take"
+    ],
+    "foto": [
+      "la foto",
+      "照片",
+      "photo"
+    ],
+    "celular": [
+      "el celular",
+      "手机",
+      "cell phone"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "salió": [
+      "salir",
+      "出来；结果是（简单过去时，它）",
+      "came out"
+    ],
+    "completamente": [
+      "completamente",
+      "完全地",
+      "completely"
+    ],
+    "negra": [
+      "negro",
+      "黑色的",
+      "black"
+    ],
+    "algunas": [
+      "alguno",
+      "一些（阴性）",
+      "some"
+    ],
+    "cosas": [
+      "la cosa",
+      "东西；事情",
+      "things"
+    ],
+    "verlas": [
+      "ver",
+      "看它们（ver + las）",
+      "to see them"
+    ],
+    "propios": [
+      "propio",
+      "自己的",
+      "own"
+    ],
+    "ojos": [
+      "el ojo",
+      "眼睛",
+      "eyes"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué era buena una noche sin luna?",
+      "options": [
+        "Porque hacía menos calor",
+        "Porque en la oscuridad el agua brilla más",
+        "Porque los peces duermen",
+        "Porque el kayak es más rápido"
+      ],
+      "answer": 1,
+      "why": "文中说 mientras más oscura la noche, más brilla el agua——夜越黑，水越亮。"
+    },
+    {
+      "q": "¿Por qué brilla el agua de la bahía?",
+      "options": [
+        "Por la luz de la luna",
+        "Por las luces del pueblo",
+        "Porque los peces son azules",
+        "Por millones de organismos diminutos que brillan cuando algo los mueve"
+      ],
+      "answer": 3,
+      "why": "向导解释说海湾里有数以百万计的甲藻（dinoflagelados），被搅动时就会发光。"
+    },
+    {
+      "q": "¿Qué pasó con la foto?",
+      "options": [
+        "Salió completamente negra",
+        "Salió muy bonita",
+        "El celular se cayó al agua",
+        "El guía no permitió tomarla"
+      ],
+      "answer": 0,
+      "why": "Traté de tomar una foto… pero salió completamente negra：照片拍出来一片漆黑。"
+    }
+  ]
+}

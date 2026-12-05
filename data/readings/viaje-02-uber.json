@@ -1,0 +1,614 @@
+{
+  "id": "viaje-02-uber",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Sin tapón, quince minutos",
+  "title_zh": "不堵车的话，十五分钟",
+  "intro_zh": "林坐上了去孔达多的网约车。司机很爱聊天，还顺便教了他一个波多黎各人天天挂在嘴边的词。",
+  "sentences": [
+    {
+      "sp": "Chofer",
+      "es": "¡Buenas! ¿Tú eres Lin?",
+      "zh": "你好！你是林吗？",
+      "note": "eres 是 ser 的 tú 形式。司机上来就用 tú，波多黎各人对年轻人、同龄人说话很随意。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Sí, soy yo. Voy al Condado, por favor.",
+      "zh": "对，是我。我去孔达多，麻烦了。",
+      "note": "soy yo = “是我”。Condado 是圣胡安海边的酒店区，当地人习惯加冠词说 el Condado，所以是 al (a + el) Condado。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "Perfecto. ¿Y tu maleta? ¿Solo tienes esa mochila?",
+      "zh": "好嘞。你的箱子呢？你只有那个背包？",
+      "note": "solo = 只有。esa mochila 的 esa 是“那个”（阴性）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Mi maleta está en Nueva York. Es una historia larga.",
+      "zh": "我的箱子在纽约。说来话长。",
+      "note": "表示位置用 estar（está en…），表示“是什么”用 ser（es una historia）。historia larga 字面是“很长的故事”。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "¡Ay, bendito! Bueno, así viajas más liviano.",
+      "zh": "哎呀，真倒霉！不过这样你出门更轻便。",
+      "note": "liviano 是“轻的”，拉美常用（西班牙多说 ligero）。así = 这样。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Cuánto tiempo tarda el viaje?",
+      "zh": "这一趟要多长时间？",
+      "note": "tardar 表示“花（时间）”：¿Cuánto tiempo tarda…? 是问时间长短的万能句型。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "Sin tapón, quince minutos. Con tapón... solo Dios sabe.",
+      "zh": "不堵车的话十五分钟。堵车的话……只有上帝知道。",
+      "note": "tapón 本义是“塞子”，在波多黎各指堵车，是每天都会听到的词。sabe 来自 saber（知道）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Qué es un tapón?",
+      "zh": "tapón 是什么？",
+      "note": "听不懂某个词时就问 ¿Qué es…?，简单又好用。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "Muchos carros y nadie se mueve. Aquí es normal.",
+      "zh": "很多车，谁也动不了。在这儿很正常。",
+      "note": "carro 是波多黎各说“汽车”的词（西班牙说 coche）。se mueve 来自自反动词 moverse（移动），o 变 ue。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Ah, ya entiendo. ¿Siempre hace tanto calor?",
+      "zh": "啊，我明白了。一直都这么热吗？",
+      "note": "hace calor = 天气热，天气用 hacer 表达。tanto calor = 这么热。ya entiendo = 我懂了。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "Todo el año, mi pana. Por eso pongo el aire bien frío.",
+      "zh": "一年到头都这样，兄弟。所以我把空调开得特别冷。",
+      "note": "mi pana 是波多黎各口语“哥们儿、朋友”。bien + 形容词 = “非常”，当地人用得比 muy 还多。el aire 是 aire acondicionado 的简称。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Dónde puedo comer algo bueno y barato?",
+      "zh": "哪里能吃到又好又便宜的东西？",
+      "note": "puedo + 动词原形 = “我可以…”。algo bueno y barato = 又好又便宜的东西。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "Cerca de tu hotel hay un chinchorro con las mejores alcapurrias.",
+      "zh": "你酒店附近有一家小馆子，那里的炸芋头肉卷是最好吃的。",
+      "note": "chinchorro 是波多黎各的路边小吃店/小酒馆，便宜又地道。alcapurria 是用芋头和青香蕉泥包肉馅油炸的小吃。"
+    },
+    {
+      "sp": "Chofer",
+      "es": "¡Llegamos! Disfruta la isla y no te olvides de las cinco estrellas.",
+      "zh": "到了！好好享受这座岛，别忘了给五星哦。",
+      "note": "no te olvides 是 olvidarse（忘记）的否定命令式。司机说的 cinco estrellas 是指打车软件里的五星好评。"
+    }
+  ],
+  "phrases": {
+    "por favor": "请；麻烦",
+    "ay, bendito": "哎呀，真可怜（波多黎各常用感叹）",
+    "sin tapón": "不堵车",
+    "ya entiendo": "我明白了",
+    "hace tanto calor": "天这么热",
+    "todo el año": "一年到头",
+    "mi pana": "哥们儿（波多黎各口语）",
+    "por eso": "所以",
+    "cerca de": "在…附近",
+    "no te olvides de": "别忘了…"
+  },
+  "gloss": {
+    "buenas": [
+      "bueno",
+      "(buenas tardes/noches) 下午好/晚上好；你好",
+      "good (afternoon/evening), hi"
+    ],
+    "tú": [
+      "tú",
+      "你",
+      "you"
+    ],
+    "eres": [
+      "ser",
+      "是（现在时，你）",
+      "you are"
+    ],
+    "lin": [
+      "Lin",
+      "林（人名）",
+      "Lin (name)"
+    ],
+    "sí": [
+      "sí",
+      "是的",
+      "yes"
+    ],
+    "soy": [
+      "ser",
+      "是（现在时，我）",
+      "I am"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "voy": [
+      "ir",
+      "去；(voy a) 将要（现在时，我）",
+      "I go, am going to"
+    ],
+    "al": [
+      "a + el",
+      "a 和 el 的缩合：到…；在…时",
+      "to the, at the"
+    ],
+    "condado": [
+      "el Condado",
+      "孔达多（圣胡安的海滨酒店区）",
+      "Condado (San Juan district)"
+    ],
+    "por": [
+      "por",
+      "通过；沿着；在（时段）；因为；每",
+      "by, through, along, per"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please) favor"
+    ],
+    "perfecto": [
+      "perfecto",
+      "太好了；完美",
+      "perfect"
+    ],
+    "y": [
+      "y",
+      "和；那么",
+      "and"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "maleta": [
+      "la maleta",
+      "行李箱",
+      "suitcase"
+    ],
+    "solo": [
+      "solo",
+      "只；仅仅",
+      "only"
+    ],
+    "tienes": [
+      "tener",
+      "有；(tienes que) 必须（现在时，你）",
+      "you have"
+    ],
+    "esa": [
+      "ese",
+      "那个（阴性）",
+      "that"
+    ],
+    "mochila": [
+      "la mochila",
+      "背包",
+      "backpack"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "está": [
+      "estar",
+      "在；处于（现在时，他/它）",
+      "is"
+    ],
+    "en": [
+      "en",
+      "在…里；在…上",
+      "in, on, at"
+    ],
+    "nueva": [
+      "Nueva York",
+      "纽约（Nueva = 新）",
+      "New (York)"
+    ],
+    "york": [
+      "Nueva York",
+      "纽约",
+      "(New) York"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/它/您）",
+      "is"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an, one"
+    ],
+    "historia": [
+      "la historia",
+      "故事",
+      "story"
+    ],
+    "larga": [
+      "largo",
+      "长的（阴性）",
+      "long"
+    ],
+    "ay": [
+      "ay",
+      "哎呀（感叹）",
+      "oh"
+    ],
+    "bendito": [
+      "bendito",
+      "(¡Ay, bendito!) 哎呀，真可怜",
+      "(oh dear!) blessed"
+    ],
+    "bueno": [
+      "bueno",
+      "好的；好吧（语气词）",
+      "good; well, OK"
+    ],
+    "así": [
+      "así",
+      "这样；(así que) 所以",
+      "like this, so"
+    ],
+    "viajas": [
+      "viajar",
+      "旅行（现在时，你）",
+      "you travel"
+    ],
+    "más": [
+      "más",
+      "更；更多",
+      "more"
+    ],
+    "liviano": [
+      "liviano",
+      "轻的；轻便的",
+      "light"
+    ],
+    "cuánto": [
+      "cuánto",
+      "多少",
+      "how much"
+    ],
+    "tiempo": [
+      "el tiempo",
+      "时间",
+      "time"
+    ],
+    "tarda": [
+      "tardar",
+      "花（时间）（现在时，它）",
+      "takes (time)"
+    ],
+    "el": [
+      "el",
+      "定冠词（阳性单数）；那个",
+      "the"
+    ],
+    "viaje": [
+      "el viaje",
+      "路程；班次；旅行",
+      "trip"
+    ],
+    "sin": [
+      "sin",
+      "没有；不带",
+      "without"
+    ],
+    "tapón": [
+      "el tapón",
+      "堵车（波多黎各用法）",
+      "traffic jam"
+    ],
+    "quince": [
+      "quince",
+      "十五",
+      "fifteen"
+    ],
+    "minutos": [
+      "el minuto",
+      "分钟（复数）",
+      "minutes"
+    ],
+    "con": [
+      "con",
+      "和；带着；用",
+      "with"
+    ],
+    "dios": [
+      "Dios",
+      "上帝；(Dios mío) 我的天",
+      "God"
+    ],
+    "sabe": [
+      "saber",
+      "知道（现在时，他）",
+      "knows"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what, how"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "muchos": [
+      "mucho",
+      "很多（阳性复数）；很多人",
+      "many"
+    ],
+    "carros": [
+      "el carro",
+      "汽车（复数）",
+      "cars"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "se": [
+      "se",
+      "自反代词；无人称/被动 se",
+      "oneself; (impersonal)"
+    ],
+    "mueve": [
+      "moverse",
+      "移动（现在时，他）",
+      "moves"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "normal": [
+      "normal",
+      "正常的",
+      "normal"
+    ],
+    "ah": [
+      "ah",
+      "啊（感叹）",
+      "ah"
+    ],
+    "ya": [
+      "ya",
+      "已经；现在；(ya no) 不再",
+      "already, now"
+    ],
+    "entiendo": [
+      "entender",
+      "明白（现在时，我）",
+      "I understand"
+    ],
+    "siempre": [
+      "siempre",
+      "总是",
+      "always"
+    ],
+    "hace": [
+      "hacer",
+      "(hace calor) 天气热（现在时）",
+      "(it is hot)"
+    ],
+    "tanto": [
+      "tanto",
+      "这么多",
+      "so much"
+    ],
+    "calor": [
+      "el calor",
+      "热；(hace calor) 天气热",
+      "heat"
+    ],
+    "todo": [
+      "todo",
+      "一切；全部；整个",
+      "everything, all"
+    ],
+    "año": [
+      "el año",
+      "年",
+      "year"
+    ],
+    "pana": [
+      "el pana",
+      "哥们儿、朋友（波多黎各口语）",
+      "buddy"
+    ],
+    "eso": [
+      "eso",
+      "那个；那件事（中性）",
+      "that"
+    ],
+    "pongo": [
+      "poner",
+      "开、放（现在时，我）",
+      "I put, turn on"
+    ],
+    "aire": [
+      "el aire",
+      "空调（aire acondicionado 的简称）；空气",
+      "air, A/C"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 非常",
+      "well, very"
+    ],
+    "frío": [
+      "frío",
+      "冷的",
+      "cold"
+    ],
+    "dónde": [
+      "dónde",
+      "哪里",
+      "where"
+    ],
+    "puedo": [
+      "poder",
+      "能（现在时，我）",
+      "I can"
+    ],
+    "comer": [
+      "comer",
+      "吃",
+      "to eat"
+    ],
+    "algo": [
+      "algo",
+      "某物；什么东西",
+      "something"
+    ],
+    "barato": [
+      "barato",
+      "便宜的",
+      "cheap"
+    ],
+    "cerca": [
+      "cerca",
+      "近；(cerca de) 在…附近",
+      "near"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "hotel": [
+      "el hotel",
+      "酒店",
+      "hotel"
+    ],
+    "hay": [
+      "haber",
+      "有；(hay que) 必须",
+      "there is/are"
+    ],
+    "chinchorro": [
+      "el chinchorro",
+      "路边小吃店、小酒馆（波多黎各）",
+      "small roadside eatery/bar"
+    ],
+    "las": [
+      "las",
+      "定冠词（阴性复数）；它们（宾语）",
+      "the; them"
+    ],
+    "mejores": [
+      "mejor",
+      "最好的（复数）",
+      "best"
+    ],
+    "alcapurrias": [
+      "la alcapurria",
+      "炸芋头肉卷（波多黎各小吃）",
+      "alcapurria (fritter)"
+    ],
+    "llegamos": [
+      "llegar",
+      "到达（我们）",
+      "we're here, we arrived"
+    ],
+    "disfruta": [
+      "disfrutar",
+      "享受（命令式，你）",
+      "enjoy"
+    ],
+    "la": [
+      "la",
+      "定冠词（阴性单数）；它（宾语）",
+      "the; it"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "te": [
+      "te",
+      "你（宾语/自反代词）",
+      "you, yourself"
+    ],
+    "olvides": [
+      "olvidarse",
+      "忘记（否定命令式，你）",
+      "(don't) forget"
+    ],
+    "cinco": [
+      "cinco",
+      "五",
+      "five"
+    ],
+    "estrellas": [
+      "la estrella",
+      "星星（复数）",
+      "stars"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué es un tapón en Puerto Rico?",
+      "options": [
+        "Una comida frita",
+        "Muchos carros que no se mueven",
+        "Un hotel barato",
+        "Una mochila pequeña"
+      ],
+      "answer": 1,
+      "why": "司机解释：Muchos carros y nadie se mueve，也就是堵车。"
+    },
+    {
+      "q": "¿A dónde va Lin?",
+      "options": [
+        "A Nueva York",
+        "Al aeropuerto",
+        "A la playa de Culebra",
+        "Al Condado"
+      ],
+      "answer": 3,
+      "why": "林上车就说：Voy al Condado, por favor。"
+    },
+    {
+      "q": "¿Por qué el chofer pone el aire bien frío?",
+      "options": [
+        "Porque hace calor todo el año",
+        "Porque Lin tiene frío",
+        "Porque hay tapón",
+        "Porque el carro es nuevo"
+      ],
+      "answer": 0,
+      "why": "司机说一年到头都热（Todo el año），Por eso pongo el aire bien frío。"
+    }
+  ]
+}

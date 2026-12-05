@@ -1,0 +1,458 @@
+{
+  "id": "comida-01-desayuno",
+  "topic": "comida",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Desayuno en la panadería",
+  "title_zh": "在面包店吃早餐",
+  "intro_zh": "波多黎各人的早晨从面包店开始：一杯牛奶咖啡，一个撒满糖粉的甜面包。安娜的减肥计划能撑过这顿早餐吗？",
+  "sentences": [
+    {
+      "sp": "Empleada",
+      "es": "¡Buenos días! ¿Qué desea?",
+      "zh": "早上好！您想要点什么？",
+      "note": "desea 是 desear（想要）的 usted 形式，店员对顾客的礼貌问法。在波多黎各，词尾的 s 常常发得很轻，听起来像“bueno día”。"
+    },
+    {
+      "sp": "Ana",
+      "es": "Buenos días. Quiero un café con leche, por favor.",
+      "zh": "早上好。请给我一杯牛奶咖啡。",
+      "note": "quiero 来自 querer（想要），点东西时最简单的说法就是 Quiero…。café con leche 是加了很多热牛奶的咖啡，是早餐的标配。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "¿Grande o pequeño?",
+      "zh": "大杯还是小杯？",
+      "note": "这里省略了名词 café，所以形容词用阳性。口语里问句常常只说关键词。"
+    },
+    {
+      "sp": "Ana",
+      "es": "Grande. ¡Tengo mucho sueño!",
+      "zh": "大杯。我困死了！",
+      "note": "tener sueño 字面是“有困意”，就是“困”。西班牙语很多感觉都用 tener：tener hambre（饿）、tener calor（热）。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "¿Y para comer? Tenemos mallorcas, quesitos y tostadas.",
+      "zh": "吃的呢？我们有马略卡甜面包、奶酪酥和烤吐司。",
+      "note": "para comer 意思是“吃的方面”。tostadas 在波多黎各是抹了黄油压烤的面包片，不是墨西哥那种脆玉米饼。"
+    },
+    {
+      "sp": "Ana",
+      "es": "¿Qué es una mallorca?",
+      "zh": "mallorca 是什么？",
+      "note": "遇到不认识的食物，就用 ¿Qué es…? 来问，这是旅行中最有用的句子之一。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Es un pan dulce y suave, con azúcar en polvo por encima.",
+      "zh": "是一种又甜又软的面包，上面撒着糖粉。",
+      "note": "azúcar en polvo 是“糖粉”（polvo = 粉末）。por encima 表示“在上面”。这种面包的名字来自西班牙的马略卡岛。"
+    },
+    {
+      "sp": "Ana",
+      "es": "¡Qué rico! Quiero una mallorca con jamón y queso.",
+      "zh": "听起来真好吃！我要一个夹火腿和奶酪的。",
+      "note": "¡Qué rico! 是夸食物好吃的万能感叹。甜面包夹咸火腿奶酪再压烤，是波多黎各的经典吃法，甜咸搭配出奇地好吃。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Muy bien. ¿Y un quesito? Están calientitos.",
+      "zh": "好的。要不要来个奶酪酥？刚出炉，还热乎着呢。",
+      "note": "calientitos 是 caliente（热）加指小词尾 -ito，带有“热乎乎、很诱人”的亲切语气。están 用 estar，因为“热”是暂时的状态。"
+    },
+    {
+      "sp": "Ana",
+      "es": "¿El quesito es dulce también?",
+      "zh": "奶酪酥也是甜的吗？",
+      "note": "quesito 字面是“小奶酪”（queso + -ito），但其实是一种甜点。también 是“也”。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "Sí, es un pastelito con queso crema por dentro.",
+      "zh": "对，是一种里面包着奶油奶酪的小酥点。",
+      "note": "queso crema 是奶油奶酪。por dentro 是“在里面”，和前面的 por encima（在上面）正好相对。"
+    },
+    {
+      "sp": "Ana",
+      "es": "Entonces quiero uno. La dieta empieza mañana.",
+      "zh": "那我要一个。减肥从明天开始。",
+      "note": "uno 代替 un quesito，名词省略时 un 要变成 uno。empieza 来自 empezar（开始），e 变 ie。"
+    },
+    {
+      "sp": "Empleada",
+      "es": "¡Siempre empieza mañana! Son siete dólares con cincuenta.",
+      "zh": "减肥永远是从明天开始！一共七块五。",
+      "note": "说价钱用 Son… dólares；“七块五”说 siete con cincuenta。波多黎各用美元，口语里也常把 dólares 叫 pesos。"
+    },
+    {
+      "sp": "Ana",
+      "es": "Aquí tiene. ¡Muchas gracias!",
+      "zh": "给您。非常感谢！",
+      "note": "Aquí tiene 是递东西（比如付钱）时的礼貌说法，字面是“您这里有”。"
+    }
+  ],
+  "phrases": {
+    "café con leche": "牛奶咖啡",
+    "por favor": "请",
+    "tengo mucho sueño": "我很困（tener sueño）",
+    "azúcar en polvo": "糖粉",
+    "por encima": "在上面",
+    "por dentro": "在里面",
+    "qué rico": "真好吃！",
+    "aquí tiene": "给您（递东西时说）",
+    "buenos días": "早上好"
+  },
+  "gloss": {
+    "buenos": [
+      "bueno",
+      "好的；(buenos días) 早上好",
+      "good; (good morning)"
+    ],
+    "días": [
+      "el día",
+      "天，日子；(buenos días) 早上好",
+      "days"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么（感叹）",
+      "what; how (exclamation)"
+    ],
+    "desea": [
+      "desear",
+      "想要（现在时，您）",
+      "you wish, would like"
+    ],
+    "quiero": [
+      "querer",
+      "想要（现在时，我）",
+      "I want"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "café": [
+      "el café",
+      "咖啡",
+      "coffee"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "leche": [
+      "la leche",
+      "牛奶，奶",
+      "milk"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "favor": [
+      "el favor",
+      "(por favor) 请",
+      "(please)"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big, large"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "pequeño": [
+      "pequeño",
+      "小的",
+      "small"
+    ],
+    "tengo": [
+      "tener",
+      "有（现在时，我）；(tengo sueño) 我困",
+      "I have"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot, much"
+    ],
+    "sueño": [
+      "el sueño",
+      "困意；(tener sueño) 困",
+      "sleepiness; (to be sleepy)"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "para": [
+      "para",
+      "为了；对……来说",
+      "for, in order to"
+    ],
+    "comer": [
+      "comer",
+      "吃",
+      "to eat"
+    ],
+    "tenemos": [
+      "tener",
+      "有（现在时，我们）",
+      "we have"
+    ],
+    "mallorcas": [
+      "la mallorca",
+      "马略卡甜面包",
+      "mallorcas (sweet buns)"
+    ],
+    "quesitos": [
+      "el quesito",
+      "奶酪酥",
+      "quesitos (cream cheese pastries)"
+    ],
+    "tostadas": [
+      "la tostada",
+      "烤面包片（抹黄油）",
+      "toast"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "mallorca": [
+      "la mallorca",
+      "马略卡甜面包（撒糖粉的软面包）",
+      "mallorca (sweet bun)"
+    ],
+    "pan": [
+      "el pan",
+      "面包",
+      "bread"
+    ],
+    "dulce": [
+      "dulce / el dulce",
+      "甜的；甜食",
+      "sweet"
+    ],
+    "suave": [
+      "suave",
+      "柔软的",
+      "soft"
+    ],
+    "azúcar": [
+      "el azúcar",
+      "糖",
+      "sugar"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "polvo": [
+      "el polvo",
+      "粉末；(azúcar en polvo) 糖粉",
+      "powder"
+    ],
+    "encima": [
+      "encima",
+      "上面；(por encima) 在上面",
+      "on top"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "jamón": [
+      "el jamón",
+      "火腿",
+      "ham"
+    ],
+    "queso": [
+      "el queso",
+      "奶酪",
+      "cheese"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "bien": [
+      "bien",
+      "好；（口语）很，非常",
+      "well; (colloquial) very"
+    ],
+    "quesito": [
+      "el quesito",
+      "奶酪酥（奶油奶酪馅的甜酥点）",
+      "quesito (cream cheese pastry)"
+    ],
+    "están": [
+      "estar",
+      "在；是（现在时，他们）",
+      "are"
+    ],
+    "calientitos": [
+      "calientito",
+      "热乎乎的（caliente 的指小形式）",
+      "nice and warm"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also, too"
+    ],
+    "sí": [
+      "sí",
+      "是的；确实（加强语气）",
+      "yes; indeed"
+    ],
+    "pastelito": [
+      "el pastelito",
+      "小酥点，小点心",
+      "little pastry"
+    ],
+    "crema": [
+      "la crema",
+      "奶油；(queso crema) 奶油奶酪",
+      "cream"
+    ],
+    "dentro": [
+      "dentro",
+      "里面；(por dentro) 在里面",
+      "inside"
+    ],
+    "entonces": [
+      "entonces",
+      "那么",
+      "then, so"
+    ],
+    "uno": [
+      "uno",
+      "一个",
+      "one"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "dieta": [
+      "la dieta",
+      "节食，减肥",
+      "diet"
+    ],
+    "empieza": [
+      "empezar",
+      "开始（现在时，它）",
+      "starts"
+    ],
+    "mañana": [
+      "mañana",
+      "明天",
+      "tomorrow"
+    ],
+    "siempre": [
+      "siempre",
+      "总是",
+      "always"
+    ],
+    "son": [
+      "ser",
+      "（价钱）一共是（现在时）",
+      "it is, that comes to"
+    ],
+    "siete": [
+      "siete",
+      "七",
+      "seven"
+    ],
+    "dólares": [
+      "el dólar",
+      "美元",
+      "dollars"
+    ],
+    "cincuenta": [
+      "cincuenta",
+      "五十",
+      "fifty"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）；(tiene razón) 说得对",
+      "has; you have"
+    ],
+    "muchas": [
+      "mucho",
+      "很多的",
+      "many"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢；(Acción de Gracias) 感恩节",
+      "thanks; (Thanksgiving)"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué bebe Ana?",
+      "options": [
+        "Un jugo de china",
+        "Un té",
+        "Un café con leche grande",
+        "Agua"
+      ],
+      "answer": 2,
+      "why": "安娜说 Quiero un café con leche，店员问大小时她回答 Grande。"
+    },
+    {
+      "q": "¿Qué tiene la mallorca por encima?",
+      "options": [
+        "Azúcar en polvo",
+        "Queso crema",
+        "Sal",
+        "Jamón"
+      ],
+      "answer": 0,
+      "why": "店员说 con azúcar en polvo por encima（上面撒着糖粉）。"
+    },
+    {
+      "q": "¿Cuándo empieza la dieta de Ana?",
+      "options": [
+        "Hoy",
+        "Nunca come dulces",
+        "Ayer",
+        "Mañana"
+      ],
+      "answer": 3,
+      "why": "安娜说 La dieta empieza mañana（减肥从明天开始），所以今天照吃不误。"
+    }
+  ]
+}

@@ -1,0 +1,537 @@
+{
+  "id": "comida-02-mofongo",
+  "topic": "comida",
+  "level": 1,
+  "type": "story",
+  "title": "El mofongo",
+  "title_zh": "蒙凤果",
+  "intro_zh": "波多黎各最有名的一道菜，是在木臼里“咚咚咚”捣出来的。不过第一次约会时要不要点它，可得想清楚。",
+  "sentences": [
+    {
+      "es": "El mofongo es el plato más famoso de Puerto Rico.",
+      "zh": "蒙凤果是波多黎各最有名的一道菜。",
+      "note": "el plato más famoso 是最高级结构：el + 名词 + más + 形容词 + de…。plato 既是“盘子”也是“一道菜”。"
+    },
+    {
+      "es": "El ingrediente principal es el plátano verde.",
+      "zh": "主要原料是青大蕉。",
+      "note": "plátano 在波多黎各指做菜用的大蕉，不是直接吃的香蕉（香蕉叫 guineo）。verde 这里指“没熟的、青的”。"
+    },
+    {
+      "es": "Primero, el cocinero corta el plátano y lo fríe en aceite.",
+      "zh": "首先，厨师把大蕉切开，放进油里炸。",
+      "note": "lo 是直接宾语代词，指 el plátano，放在动词前面。fríe 来自 freír（炸），e 变 í。"
+    },
+    {
+      "es": "Después, pone los pedazos en un pilón de madera.",
+      "zh": "然后，把这些大蕉块放进一个木臼里。",
+      "note": "pone 来自 poner（放）。pilón 是木头做的臼，波多黎各厨房的标志；pedazo 是“块”。"
+    },
+    {
+      "es": "El pilón es un mortero grande y muy típico de la isla.",
+      "zh": "pilón 是一种大大的研钵，在岛上非常有代表性。",
+      "note": "la isla（岛）在波多黎各人口中常常就是指波多黎各本身。很多餐厅直接用小木臼盛蒙凤果上桌。"
+    },
+    {
+      "es": "El cocinero maja el plátano con ajo, sal y chicharrón.",
+      "zh": "厨师把大蕉和大蒜、盐、炸猪皮一起捣碎。",
+      "note": "majar 是“捣、舂”。chicharrón 是炸得酥脆的猪皮，是蒙凤果香味的秘密。注意 sal 这里是名词“盐”。"
+    },
+    {
+      "es": "¡Pum, pum, pum! El ruido del pilón se oye en toda la cocina.",
+      "zh": "咚、咚、咚！整个厨房都听得到木臼的声音。",
+      "note": "se oye 是“被听到、听得见”，来自 oír（听）。del = de + el。pum 是拟声词。"
+    },
+    {
+      "es": "Al final, el mofongo tiene la forma de una pequeña montaña.",
+      "zh": "最后，蒙凤果的形状像一座小山。",
+      "note": "al final 是“最后”。tener la forma de… 表示“有……的形状”。"
+    },
+    {
+      "es": "Muchas personas lo comen con camarones, pollo o carne.",
+      "zh": "很多人配着虾、鸡肉或者肉一起吃。",
+      "note": "lo 还是指 el mofongo。菜单上常见 mofongo relleno de camarones，就是中间填满虾的蒙凤果。"
+    },
+    {
+      "es": "También puede venir con un caldo caliente al lado.",
+      "zh": "它旁边也可能配一碗热汤。",
+      "note": "puede venir = poder + 动词原形，“可能配着……来”。蒙凤果比较干，浇一点 caldo（清汤）会更好吃。al lado 是“在旁边”。"
+    },
+    {
+      "es": "El mofongo tiene mucho ajo, así que no es ideal para una primera cita.",
+      "zh": "蒙凤果里有很多大蒜，所以不太适合第一次约会。",
+      "note": "así que 是“所以”。cita 是“约会”。primera 是 primero 的阴性形式，修饰 cita。"
+    },
+    {
+      "es": "Pero si los dos lo comen, no hay problema.",
+      "zh": "不过要是两个人都吃，那就没问题了。",
+      "note": "los dos 是“两个人都”。no hay problema 是常用口语：“没问题”。problema 虽然以 a 结尾，却是阳性名词。"
+    },
+    {
+      "es": "Un consejo: el mofongo llena mucho. ¡Ven con hambre!",
+      "zh": "一个建议：蒙凤果非常顶饱。饿着肚子来吧！",
+      "note": "llenar 是“填满”，说食物 llena mucho 就是“很顶饱”。ven 是 venir 的 tú 命令式：“来！”"
+    }
+  ],
+  "phrases": {
+    "así que": "所以",
+    "al final": "最后",
+    "al lado": "在旁边",
+    "no hay problema": "没问题",
+    "se oye": "听得见",
+    "primera cita": "第一次约会",
+    "los dos": "两个人都"
+  },
+  "gloss": {
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "mofongo": [
+      "el mofongo",
+      "蒙凤果（捣碎的炸大蕉）",
+      "mofongo (mashed fried plantain)"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "plato": [
+      "el plato",
+      "一道菜；盘子",
+      "dish; plate"
+    ],
+    "más": [
+      "más",
+      "更；最；再",
+      "more, most"
+    ],
+    "famoso": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（字面“富饶的港口”）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "ingrediente": [
+      "el ingrediente",
+      "原料，配料",
+      "ingredient"
+    ],
+    "principal": [
+      "principal",
+      "主要的",
+      "main"
+    ],
+    "plátano": [
+      "el plátano",
+      "大蕉（做菜用的芭蕉）",
+      "plantain"
+    ],
+    "verde": [
+      "verde",
+      "绿的；没熟的，青的",
+      "green; unripe"
+    ],
+    "primero": [
+      "primero",
+      "首先",
+      "first"
+    ],
+    "cocinero": [
+      "el cocinero",
+      "厨师",
+      "cook"
+    ],
+    "corta": [
+      "cortar",
+      "切（现在时，他）",
+      "cuts"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "lo": [
+      "lo",
+      "它，他（直接宾语代词）；(lo + 形容词) ……的东西",
+      "it, him; the ... thing"
+    ],
+    "fríe": [
+      "freír",
+      "炸（现在时，他）",
+      "fries"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "aceite": [
+      "el aceite",
+      "油",
+      "oil"
+    ],
+    "después": [
+      "después",
+      "然后，之后",
+      "afterwards, then"
+    ],
+    "pone": [
+      "poner",
+      "放（现在时，他）",
+      "puts"
+    ],
+    "los": [
+      "los",
+      "这些（阳性复数定冠词）；它们（宾语代词）",
+      "the; them"
+    ],
+    "pedazos": [
+      "el pedazo",
+      "块",
+      "pieces"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "pilón": [
+      "el pilón",
+      "木臼（波多黎各厨房用具）",
+      "wooden mortar"
+    ],
+    "madera": [
+      "la madera",
+      "木头",
+      "wood"
+    ],
+    "mortero": [
+      "el mortero",
+      "研钵，臼",
+      "mortar"
+    ],
+    "grande": [
+      "grande",
+      "大的",
+      "big, large"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "típico": [
+      "típico",
+      "典型的，有代表性的",
+      "typical"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "maja": [
+      "majar",
+      "捣，舂（现在时，他）",
+      "mashes, pounds"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "ajo": [
+      "el ajo",
+      "大蒜",
+      "garlic"
+    ],
+    "sal": [
+      "la sal",
+      "盐",
+      "salt"
+    ],
+    "chicharrón": [
+      "el chicharrón",
+      "炸猪皮",
+      "fried pork rind"
+    ],
+    "pum": [
+      "pum",
+      "咚，砰（拟声词）",
+      "bang, thump"
+    ],
+    "ruido": [
+      "el ruido",
+      "声音，噪音",
+      "noise"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "oye": [
+      "oír",
+      "听（现在时；se oye 听得见）",
+      "is heard"
+    ],
+    "toda": [
+      "todo",
+      "整个，全部的",
+      "all, whole"
+    ],
+    "cocina": [
+      "la cocina",
+      "厨房",
+      "kitchen"
+    ],
+    "al": [
+      "a + el",
+      "到；在（a 和 el 的缩合）",
+      "to the, at the"
+    ],
+    "final": [
+      "el final",
+      "(al final) 最后",
+      "(in the end)"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）；(tiene razón) 说得对",
+      "has; you have"
+    ],
+    "forma": [
+      "la forma",
+      "形状",
+      "shape"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "pequeña": [
+      "pequeño",
+      "小的",
+      "small"
+    ],
+    "montaña": [
+      "la montaña",
+      "山",
+      "mountain"
+    ],
+    "muchas": [
+      "mucho",
+      "很多的",
+      "many"
+    ],
+    "personas": [
+      "la persona",
+      "人",
+      "people"
+    ],
+    "comen": [
+      "comer",
+      "吃（现在时，他们）；(se comen) 被吃",
+      "they eat; are eaten"
+    ],
+    "camarones": [
+      "el camarón",
+      "虾",
+      "shrimp"
+    ],
+    "pollo": [
+      "el pollo",
+      "鸡肉",
+      "chicken"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "carne": [
+      "la carne",
+      "肉",
+      "meat"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also, too"
+    ],
+    "puede": [
+      "poder",
+      "能，可以；可能（现在时，它）",
+      "can, may"
+    ],
+    "venir": [
+      "venir",
+      "来",
+      "to come"
+    ],
+    "caldo": [
+      "el caldo",
+      "清汤，肉汤",
+      "broth"
+    ],
+    "caliente": [
+      "caliente",
+      "热的，烫的",
+      "hot"
+    ],
+    "lado": [
+      "el lado",
+      "边，旁边；(al lado) 在旁边",
+      "side; (next to)"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot, much"
+    ],
+    "así": [
+      "así",
+      "这样；(así que) 所以",
+      "so, thus; (so)"
+    ],
+    "que": [
+      "que",
+      "（连词）……说/认为的内容；（关系代词）……的；(tan…que) 以至于；比",
+      "that, which, than"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "ideal": [
+      "ideal",
+      "理想的，合适的",
+      "ideal"
+    ],
+    "para": [
+      "para",
+      "为了；对……来说",
+      "for, in order to"
+    ],
+    "primera": [
+      "primero",
+      "第一个（阴性）",
+      "first"
+    ],
+    "cita": [
+      "la cita",
+      "约会",
+      "date, appointment"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is, there are"
+    ],
+    "problema": [
+      "el problema",
+      "问题",
+      "problem"
+    ],
+    "consejo": [
+      "el consejo",
+      "建议",
+      "piece of advice"
+    ],
+    "llena": [
+      "llenar",
+      "填饱，使饱（现在时，它）",
+      "fills (you) up"
+    ],
+    "ven": [
+      "venir",
+      "来（命令式，你）",
+      "come (imperative)"
+    ],
+    "hambre": [
+      "el hambre",
+      "饿，饥饿",
+      "hunger"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Cuál es el ingrediente principal del mofongo?",
+      "options": [
+        "El arroz",
+        "El plátano verde",
+        "El pollo",
+        "El queso"
+      ],
+      "answer": 1,
+      "why": "第二句说 El ingrediente principal es el plátano verde（主要原料是青大蕉）。"
+    },
+    {
+      "q": "¿Qué es un pilón?",
+      "options": [
+        "Un tipo de carne",
+        "Una sopa caliente",
+        "Un restaurante famoso",
+        "Un mortero de madera"
+      ],
+      "answer": 3,
+      "why": "文中说 un pilón de madera，并解释 El pilón es un mortero grande（一种大研钵）。"
+    },
+    {
+      "q": "¿Por qué el mofongo no es ideal para una primera cita?",
+      "options": [
+        "Porque tiene mucho ajo",
+        "Porque es muy caro",
+        "Porque es muy pequeño",
+        "Porque está frío"
+      ],
+      "answer": 0,
+      "why": "文中说 tiene mucho ajo（有很多大蒜），所以不适合第一次约会。"
+    }
+  ]
+}

@@ -1,0 +1,892 @@
+{
+  "id": "vida-07-abuela",
+  "topic": "vida",
+  "level": 3,
+  "type": "dialogue",
+  "title": "En casa de la abuela",
+  "title_zh": "在奶奶家",
+  "intro_zh": "去波多黎各朋友的奶奶家做客，有一条铁律：别想空着肚子（或空着手）离开。",
+  "sentences": [
+    {
+      "sp": "Diego",
+      "es": "Abuela, bendición. Te presento a mi amiga Lin.",
+      "zh": "奶奶，请祝福我。给您介绍一下我的朋友林。",
+      "note": "在波多黎各，晚辈见到长辈要说 Bendición（请赐福），这是很重要的礼节。te presento a... 是介绍人的固定说法。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Dios te bendiga, mijo. ¡Pasa, nena, que esta es tu casa!",
+      "zh": "上帝保佑你，孩子。快进来，姑娘，把这儿当自己家！",
+      "note": "Dios te bendiga 是对 Bendición 的固定回答，bendiga 是 bendecir 的虚拟式。mijo = mi hijo。nena 是对女孩的亲切称呼。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Muchas gracias, señora. ¡Qué bien huele aquí!",
+      "zh": "非常感谢，夫人。这儿真香啊！",
+      "note": "huele 来自 oler（闻起来），现在时 o 变成 hue。qué + 副词 + 动词 构成感叹句。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Hice arroz con gandules y pernil. Siéntate, que te voy a servir un plato.",
+      "zh": "我做了木豆饭和烤猪腿。坐下，我给你盛一盘。",
+      "note": "hice 是 hacer 的不规则过去时。arroz con gandules 和 pernil 是波多黎各的节日经典菜。siéntate 是 sentarse 的命令式。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Solo un poquito, por favor, que ya almorcé.",
+      "zh": "请只给我一点点，我已经吃过午饭了。",
+      "note": "poquito 是 poco 的小称。almorcé 是 almorzar 的过去时“我”形式，z 变成 c。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "¿Un poquito? ¡Pero si estás flaquita! Aquí nadie se va con hambre.",
+      "zh": "一点点？可你这么瘦！在这儿没人饿着肚子走。",
+      "note": "pero si... 用来表示惊讶和反驳：“可是明明…”。flaquita 是 flaca（瘦）的小称。se va 来自 irse（离开）。"
+    },
+    {
+      "sp": "Diego",
+      "es": "No discutas con ella, Lin. Es mejor que te lo comas todo.",
+      "zh": "别跟她争，林。你最好把它全吃完。",
+      "note": "no discutas 是否定命令式，用虚拟式。es mejor que + 虚拟式（comas）。comerse 加反身代词，强调“吃光”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Está riquísimo, de verdad. Ojalá yo supiera cocinar así.",
+      "zh": "真的太好吃了。要是我也会这样做饭就好了。",
+      "note": "riquísimo 是 rico 的最高级。ojalá + 过去虚拟式（supiera，来自 saber）表达难以实现的愿望。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Si vinieras más a menudo, yo te enseñaría. ¿Quieres más?",
+      "zh": "要是你常来，我就教你。还要吗？",
+      "note": "si + 过去虚拟式（vinieras）+ 条件式（enseñaría）：表示与现实相反的假设。a menudo 是“经常”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "No, gracias, ya no puedo más.",
+      "zh": "不了，谢谢，我实在吃不下了。",
+      "note": "ya no puedo más 是“我再也不行了”，吃撑了、累坏了都能用。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Toma, otro pedacito de pernil. Barriga llena, corazón contento.",
+      "zh": "来，再来一小块猪腿。肚子饱了，心就高兴。",
+      "note": "toma 是递东西时说的“拿着”。Barriga llena, corazón contento 是很有名的谚语。pedacito 是 pedazo 的小称。"
+    },
+    {
+      "sp": "Lin",
+      "es": "¿Qué quiere decir eso?",
+      "zh": "那是什么意思？",
+      "note": "querer decir 是“意思是”，和 significar 一样。问别人话的意思时很有用。"
+    },
+    {
+      "sp": "Diego",
+      "es": "Que cuando uno come bien, está feliz. Abuela tiene un refrán para todo.",
+      "zh": "就是说人吃好了就开心。奶奶什么事都有一句谚语。",
+      "note": "uno 在这里泛指“一个人、人们”。refrán 是“谚语”，复数 refranes。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Claro que sí. Y tú, Diego, ¿cuándo vas a buscar un trabajo mejor? Camarón que se duerme, se lo lleva la corriente.",
+      "zh": "那当然。你呢，迭戈，什么时候去找份好点的工作？睡着的虾会被水冲走。",
+      "note": "这句谚语的意思是：不抓紧、不留神的人会错过机会。se lo lleva：la corriente（水流）把它带走。"
+    },
+    {
+      "sp": "Diego",
+      "es": "Ay, abuela, ya empezaste...",
+      "zh": "哎呀，奶奶，您又开始了……",
+      "note": "empezaste 是 empezar 的过去时“你”形式。在家里对奶奶用 tú 很常见。ya 表示“又来了、已经”。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Te lo digo porque te quiero. Más sabe el diablo por viejo que por diablo.",
+      "zh": "我说你是因为我爱你。魔鬼懂得多，是因为他老，不是因为他是魔鬼。",
+      "note": "te lo digo：lo 指“这件事”。这句谚语的意思是经验比聪明更重要——“姜还是老的辣”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Mi abuela en China dice cosas parecidas. Creo que todas las abuelas del mundo son iguales.",
+      "zh": "我在中国的奶奶也说类似的话。我觉得全世界的奶奶都一样。",
+      "note": "parecidas 是“相似的”。creo que + 陈述式 表示“我认为”。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "¡Así mismo es! Antes de que se vayan, les voy a dar comida para que se la lleven.",
+      "zh": "一点没错！你们走之前，我给你们装点吃的带走。",
+      "note": "antes de que 和 para que 后面都要用虚拟式（se vayan、lleven）。se la lleven：se 是反身，la 指 comida。"
+    },
+    {
+      "sp": "Diego",
+      "es": "Te lo dije: de esta casa nadie sale con las manos vacías.",
+      "zh": "我跟你说过吧：从这个家出去，没人是空着手的。",
+      "note": "te lo dije 是“我早告诉过你”。con las manos vacías 是“两手空空”；mano 是阴性名词。"
+    },
+    {
+      "sp": "Abuela",
+      "es": "Y vuelvan pronto, que la casa se me queda muy callada.",
+      "zh": "你们要早点再来啊，不然这家里太安静了。",
+      "note": "vuelvan 是 volver 对 ustedes 的命令式。se me queda 里的 me 表示“对我来说”，带有感情色彩。"
+    }
+  ],
+  "phrases": {
+    "dios te bendiga": "上帝保佑你（回答 bendición）",
+    "te presento a": "给你介绍…",
+    "arroz con gandules": "木豆饭（波多黎各名菜）",
+    "por favor": "请",
+    "es mejor que": "最好…",
+    "de verdad": "真的",
+    "a menudo": "经常",
+    "ya no puedo más": "我实在不行了",
+    "barriga llena, corazón contento": "肚子饱了，心就高兴（谚语）",
+    "quiere decir": "意思是",
+    "claro que sí": "当然",
+    "camarón que se duerme, se lo lleva la corriente": "睡着的虾被水冲走（谚语：不留神就会错过机会）",
+    "más sabe el diablo por viejo que por diablo": "姜还是老的辣（谚语）",
+    "así mismo es": "一点没错",
+    "antes de que": "在…之前",
+    "para que": "为了让…",
+    "con las manos vacías": "两手空空"
+  },
+  "gloss": {
+    "abuela": [
+      "la abuela",
+      "奶奶，外婆",
+      "grandmother"
+    ],
+    "bendición": [
+      "la bendición",
+      "祝福；晚辈对长辈的问候语",
+      "blessing"
+    ],
+    "te": [
+      "te",
+      "你（宾语/反身代词）",
+      "you, yourself"
+    ],
+    "presento": [
+      "presentar",
+      "介绍（现在时，我）",
+      "I introduce"
+    ],
+    "a": [
+      "a",
+      "到；向；在（时间）；(人前的宾语标记)",
+      "to, at"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "amiga": [
+      "la amiga",
+      "女性朋友",
+      "friend (female)"
+    ],
+    "lin": [
+      "Lin",
+      "林（人名）",
+      "Lin"
+    ],
+    "dios": [
+      "Dios",
+      "上帝",
+      "God"
+    ],
+    "bendiga": [
+      "bendecir",
+      "保佑，祝福（虚拟式，他）",
+      "(may he) bless"
+    ],
+    "mijo": [
+      "mijo",
+      "孩子（mi hijo 的缩合，亲切称呼）",
+      "sonny, dear"
+    ],
+    "pasa": [
+      "pasar",
+      "进来（命令式，你）",
+      "come in!"
+    ],
+    "nena": [
+      "la nena",
+      "姑娘，小女孩（亲切称呼）",
+      "girl, dear"
+    ],
+    "que": [
+      "que",
+      "（连词）…；比；因为",
+      "that; than; because"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "casa": [
+      "la casa",
+      "家，房子",
+      "house, home"
+    ],
+    "muchas": [
+      "mucho",
+      "很多（阴性复数）",
+      "many"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢",
+      "thank you"
+    ],
+    "señora": [
+      "la señora",
+      "太太，女士",
+      "lady, ma'am"
+    ],
+    "qué": [
+      "qué",
+      "什么；多么",
+      "what; how"
+    ],
+    "bien": [
+      "bien",
+      "好；(bien + 形容词) 很",
+      "well; very"
+    ],
+    "huele": [
+      "oler",
+      "闻起来（现在时，它）",
+      "smells"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "hice": [
+      "hacer",
+      "做（过去时，我）",
+      "I made"
+    ],
+    "arroz": [
+      "el arroz",
+      "米饭",
+      "rice"
+    ],
+    "con": [
+      "con",
+      "和，用，带着",
+      "with"
+    ],
+    "gandules": [
+      "los gandules",
+      "木豆（复数）",
+      "pigeon peas"
+    ],
+    "y": [
+      "y",
+      "和；那么（…呢）",
+      "and"
+    ],
+    "pernil": [
+      "el pernil",
+      "烤猪腿肉（波多黎各节日菜）",
+      "roast pork shoulder"
+    ],
+    "siéntate": [
+      "sentarse",
+      "坐下（命令式，你）",
+      "sit down!"
+    ],
+    "voy": [
+      "ir",
+      "(voy a) 将要（现在时，我）",
+      "I am going to"
+    ],
+    "servir": [
+      "servir",
+      "盛（饭菜），端上",
+      "to serve"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "plato": [
+      "el plato",
+      "盘子；一盘菜",
+      "plate, dish"
+    ],
+    "solo": [
+      "solo",
+      "只，仅仅",
+      "only"
+    ],
+    "poquito": [
+      "poco",
+      "一点点（poco 的小称）",
+      "a little bit"
+    ],
+    "por": [
+      "por",
+      "因为；(por favor) 请",
+      "because of; (please)"
+    ],
+    "favor": [
+      "por favor",
+      "(por favor) 请",
+      "please"
+    ],
+    "ya": [
+      "ya",
+      "已经；(ya no) 不再",
+      "already"
+    ],
+    "almorcé": [
+      "almorzar",
+      "吃午饭（过去时，我）",
+      "I had lunch"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "si": [
+      "si",
+      "如果；(pero si) 可是明明",
+      "if; but"
+    ],
+    "estás": [
+      "estar",
+      "处于（现在时，你）",
+      "you are"
+    ],
+    "flaquita": [
+      "flaco",
+      "瘦瘦的（flaca 的小称）",
+      "skinny"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "se": [
+      "se",
+      "自己（反身代词）；互相；(无人称/被动)",
+      "oneself; each other"
+    ],
+    "va": [
+      "ir(se)",
+      "(se va) 离开（现在时，他）",
+      "leaves"
+    ],
+    "hambre": [
+      "el hambre",
+      "饥饿",
+      "hunger"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "discutas": [
+      "discutir",
+      "争论（否定命令式，你）",
+      "(don't) argue"
+    ],
+    "ella": [
+      "ella",
+      "她",
+      "she, her"
+    ],
+    "mejor": [
+      "mejor",
+      "更好的；(es mejor que) 最好…",
+      "better"
+    ],
+    "lo": [
+      "lo",
+      "它（直接宾语代词）",
+      "it"
+    ],
+    "comas": [
+      "comer(se)",
+      "吃掉（虚拟式，你）",
+      "(that) you eat"
+    ],
+    "todo": [
+      "todo",
+      "全部；一切",
+      "all, everything"
+    ],
+    "está": [
+      "estar",
+      "处于（现在时，它/他）",
+      "is"
+    ],
+    "riquísimo": [
+      "rico",
+      "非常好吃的（rico 的最高级）",
+      "delicious"
+    ],
+    "de": [
+      "de",
+      "…的；从；关于",
+      "of, from"
+    ],
+    "verdad": [
+      "la verdad",
+      "真相；(de verdad) 真的",
+      "truth"
+    ],
+    "ojalá": [
+      "ojalá",
+      "但愿，要是…就好了",
+      "I wish, hopefully"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "supiera": [
+      "saber",
+      "会（过去虚拟式，我）",
+      "(I wish) I knew"
+    ],
+    "cocinar": [
+      "cocinar",
+      "做饭",
+      "to cook"
+    ],
+    "así": [
+      "así",
+      "这样，如此",
+      "like this, so"
+    ],
+    "vinieras": [
+      "venir",
+      "来（过去虚拟式，你）",
+      "(if) you came"
+    ],
+    "más": [
+      "más",
+      "更多；更；(ya no puedo más) 不行了",
+      "more"
+    ],
+    "menudo": [
+      "a menudo",
+      "(a menudo) 经常",
+      "often"
+    ],
+    "enseñaría": [
+      "enseñar",
+      "教（条件式，我）",
+      "I would teach"
+    ],
+    "quieres": [
+      "querer",
+      "想要（现在时，你）",
+      "you want"
+    ],
+    "puedo": [
+      "poder",
+      "能（现在时，我）",
+      "I can"
+    ],
+    "toma": [
+      "tomar",
+      "拿着（命令式，你）",
+      "here, take it"
+    ],
+    "otro": [
+      "otro",
+      "另一个（阳性）",
+      "another"
+    ],
+    "pedacito": [
+      "el pedazo",
+      "一小块（pedazo 的小称）",
+      "little piece"
+    ],
+    "barriga": [
+      "la barriga",
+      "肚子",
+      "belly"
+    ],
+    "llena": [
+      "lleno",
+      "饱的，满的（阴性）",
+      "full"
+    ],
+    "corazón": [
+      "el corazón",
+      "心",
+      "heart"
+    ],
+    "contento": [
+      "contento",
+      "高兴的",
+      "happy"
+    ],
+    "quiere": [
+      "querer",
+      "(quiere decir) 意思是（现在时，它）",
+      "means"
+    ],
+    "decir": [
+      "decir",
+      "说；(quiere decir) 意思是",
+      "to say; (to mean)"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事（中性）",
+      "that"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "uno": [
+      "uno",
+      "一个人，人们（泛指）",
+      "one (people in general)"
+    ],
+    "come": [
+      "comer",
+      "吃（现在时，他）",
+      "eats"
+    ],
+    "feliz": [
+      "feliz",
+      "幸福的，开心的",
+      "happy"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/您）",
+      "has"
+    ],
+    "refrán": [
+      "el refrán",
+      "谚语",
+      "saying, proverb"
+    ],
+    "para": [
+      "para",
+      "给；为了；(para que) 为了让",
+      "for; so that"
+    ],
+    "claro": [
+      "claro",
+      "当然",
+      "of course"
+    ],
+    "sí": [
+      "sí",
+      "是的；(claro que sí) 当然",
+      "yes"
+    ],
+    "tú": [
+      "tú",
+      "你",
+      "you"
+    ],
+    "diego": [
+      "Diego",
+      "迭戈（人名）",
+      "Diego"
+    ],
+    "cuándo": [
+      "cuándo",
+      "什么时候",
+      "when"
+    ],
+    "vas": [
+      "ir",
+      "(vas a) 将要（现在时，你）",
+      "you are going to"
+    ],
+    "buscar": [
+      "buscar",
+      "寻找",
+      "to look for"
+    ],
+    "trabajo": [
+      "el trabajo",
+      "工作（名词）",
+      "job"
+    ],
+    "camarón": [
+      "el camarón",
+      "虾",
+      "shrimp"
+    ],
+    "duerme": [
+      "dormir(se)",
+      "(se duerme) 睡着（现在时，它）",
+      "falls asleep"
+    ],
+    "lleva": [
+      "llevar(se)",
+      "(se lo lleva) 把它带走（现在时，它）",
+      "carries away"
+    ],
+    "la": [
+      "la",
+      "阴性单数定冠词；它（宾语代词，指 comida）",
+      "the; it"
+    ],
+    "corriente": [
+      "la corriente",
+      "水流",
+      "current"
+    ],
+    "ay": [
+      "ay",
+      "哎呀（感叹词）",
+      "oh, ouch"
+    ],
+    "empezaste": [
+      "empezar",
+      "开始（过去时，你）",
+      "you started"
+    ],
+    "digo": [
+      "decir",
+      "说（现在时，我）",
+      "I say"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "quiero": [
+      "querer",
+      "想要；爱（现在时，我）",
+      "I want; I love"
+    ],
+    "sabe": [
+      "saber",
+      "懂得（现在时，他）",
+      "knows"
+    ],
+    "el": [
+      "el",
+      "阳性单数定冠词",
+      "the"
+    ],
+    "diablo": [
+      "el diablo",
+      "魔鬼",
+      "devil"
+    ],
+    "viejo": [
+      "viejo",
+      "老的；(por viejo) 因为老",
+      "old"
+    ],
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on, at"
+    ],
+    "china": [
+      "China",
+      "中国",
+      "China"
+    ],
+    "dice": [
+      "decir",
+      "说（现在时，他/她）",
+      "says"
+    ],
+    "cosas": [
+      "la cosa",
+      "东西，事情（复数）",
+      "things"
+    ],
+    "parecidas": [
+      "parecido",
+      "相似的（阴性复数）",
+      "similar"
+    ],
+    "creo": [
+      "creer",
+      "认为，相信（现在时，我）",
+      "I think"
+    ],
+    "todas": [
+      "todo",
+      "所有的（阴性复数）",
+      "all"
+    ],
+    "las": [
+      "las",
+      "阴性复数定冠词",
+      "the"
+    ],
+    "abuelas": [
+      "la abuela",
+      "奶奶们，外婆们",
+      "grandmothers"
+    ],
+    "del": [
+      "de + el",
+      "de 和 el 的缩合：…的；从…",
+      "of the, from the"
+    ],
+    "mundo": [
+      "el mundo",
+      "世界",
+      "world"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们/它们）",
+      "they are"
+    ],
+    "iguales": [
+      "igual",
+      "一样的（复数）",
+      "the same"
+    ],
+    "mismo": [
+      "mismo",
+      "同一个；(él mismo) 本人；(así mismo) 正是这样",
+      "same; himself"
+    ],
+    "antes": [
+      "antes",
+      "以前；(antes de que) 在…之前",
+      "before"
+    ],
+    "vayan": [
+      "ir(se)",
+      "(se vayan) 离开（虚拟式，你们）",
+      "(before) you leave"
+    ],
+    "les": [
+      "les",
+      "（对）他们/你们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "dar": [
+      "dar",
+      "给",
+      "to give"
+    ],
+    "comida": [
+      "la comida",
+      "食物，饭菜",
+      "food"
+    ],
+    "lleven": [
+      "llevar(se)",
+      "带走（虚拟式，你们）",
+      "(so that) you take"
+    ],
+    "dije": [
+      "decir",
+      "说（过去时，我）",
+      "I said"
+    ],
+    "sale": [
+      "salir",
+      "离开，出去（现在时，他）",
+      "leaves"
+    ],
+    "manos": [
+      "la mano",
+      "手（复数）",
+      "hands"
+    ],
+    "vacías": [
+      "vacío",
+      "空的（阴性复数）",
+      "empty"
+    ],
+    "vuelvan": [
+      "volver",
+      "再来，回来（命令式，你们）",
+      "come back!"
+    ],
+    "pronto": [
+      "pronto",
+      "很快，早点",
+      "soon"
+    ],
+    "me": [
+      "me",
+      "我（宾语/反身代词）",
+      "me, myself"
+    ],
+    "queda": [
+      "quedarse",
+      "(se me queda) 变得（现在时，它）",
+      "is left, becomes"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "callada": [
+      "callado",
+      "安静的（阴性）",
+      "quiet"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué dice Diego cuando saluda a su abuela?",
+      "options": [
+        "Wepa",
+        "Buenas noches",
+        "Bendición",
+        "Adiós"
+      ],
+      "answer": 2,
+      "why": "Diego 说 Abuela, bendición，这是波多黎各晚辈向长辈问候的传统方式。"
+    },
+    {
+      "q": "¿Qué significa \"Barriga llena, corazón contento\"?",
+      "options": [
+        "Cuando uno come bien, está feliz",
+        "Hay que comer poco",
+        "El corazón es más importante que la comida",
+        "Hay que trabajar más"
+      ],
+      "answer": 0,
+      "why": "Diego 解释说：cuando uno come bien, está feliz——吃好了就开心。"
+    },
+    {
+      "q": "¿Qué va a hacer la abuela antes de que se vayan?",
+      "options": [
+        "Enseñarles a bailar",
+        "Darles comida para llevar",
+        "Buscar un trabajo",
+        "Dormir un rato"
+      ],
+      "answer": 1,
+      "why": "她说 les voy a dar comida para que se la lleven：给他们装吃的带走。"
+    }
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "id": "compras-dinero",
+  "title_zh": "购物与钱",
+  "icon": "💵",
+  "words": [
+    {
+      "es": "el dinero",
+      "zh": "钱",
+      "en": "money",
+      "pos": "n",
+      "ex": "No traje suficiente dinero.",
+      "ex_zh": "我带的钱不够。"
+    },
+    {
+      "es": "los chavos",
+      "zh": "钱（波多黎各口语）",
+      "en": "money (slang)",
+      "pos": "n",
+      "pr": true,
+      "ex": "No tengo chavos ahora mismo.",
+      "ex_zh": "我现在没钱。"
+    },
+    {
+      "es": "el peso",
+      "zh": "美元（波多黎各人把 dólar 叫 peso）",
+      "en": "dollar (PR usage)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Son cinco pesos.",
+      "ex_zh": "五块钱。"
+    },
+    {
+      "es": "comprar",
+      "zh": "买",
+      "en": "to buy",
+      "pos": "v",
+      "ex": "Quiero comprar unos recuerdos.",
+      "ex_zh": "我想买点纪念品。"
+    },
+    {
+      "es": "costar",
+      "zh": "值（多少钱）",
+      "en": "to cost",
+      "pos": "v",
+      "ex": "¿Cuánto cuesta esto?",
+      "ex_zh": "这个多少钱？"
+    },
+    {
+      "es": "el precio",
+      "zh": "价格",
+      "en": "price",
+      "pos": "n",
+      "ex": "El precio no incluye el impuesto.",
+      "ex_zh": "价格不含税。"
+    },
+    {
+      "es": "caro",
+      "zh": "贵的",
+      "en": "expensive",
+      "pos": "adj",
+      "ex": "Está muy caro para mí.",
+      "ex_zh": "这对我来说太贵了。"
+    },
+    {
+      "es": "barato",
+      "zh": "便宜的",
+      "en": "cheap",
+      "pos": "adj",
+      "ex": "¿Tiene algo más barato?",
+      "ex_zh": "有便宜点的吗？"
+    },
+    {
+      "es": "la tienda",
+      "zh": "商店",
+      "en": "store, shop",
+      "pos": "n",
+      "ex": "La tienda cierra a las seis.",
+      "ex_zh": "商店六点关门。"
+    },
+    {
+      "es": "el efectivo",
+      "zh": "现金",
+      "en": "cash",
+      "pos": "n",
+      "ex": "Solo aceptamos efectivo.",
+      "ex_zh": "我们只收现金。"
+    },
+    {
+      "es": "la tarjeta de crédito",
+      "zh": "信用卡",
+      "en": "credit card",
+      "pos": "n",
+      "ex": "¿Aceptan tarjeta de crédito?",
+      "ex_zh": "可以刷信用卡吗？"
+    },
+    {
+      "es": "la ATH",
+      "zh": "借记卡（ATH 是波多黎各的借记网络；ATH Móvil 是手机转账）",
+      "en": "debit card (PR network)",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Va a pagar con ATH o crédito?",
+      "ex_zh": "您用借记卡还是信用卡？"
+    },
+    {
+      "es": "el cajero automático",
+      "zh": "自动取款机",
+      "en": "ATM",
+      "pos": "n",
+      "ex": "¿Hay un cajero automático cerca?",
+      "ex_zh": "附近有取款机吗？"
+    },
+    {
+      "es": "el recibo",
+      "zh": "收据，小票",
+      "en": "receipt",
+      "pos": "n",
+      "ex": "¿Quiere el recibo?",
+      "ex_zh": "要小票吗？"
+    },
+    {
+      "es": "el cambio",
+      "zh": "找零；零钱；兑换",
+      "en": "change",
+      "pos": "n",
+      "ex": "Aquí tiene su cambio.",
+      "ex_zh": "这是找您的钱。"
+    },
+    {
+      "es": "el menudo",
+      "zh": "零钱，硬币（波多黎各用法）",
+      "en": "loose change, coins",
+      "pos": "n",
+      "pr": true,
+      "ex": "¿Tienes menudo para el parquímetro?",
+      "ex_zh": "你有零钱投停车表吗？"
+    },
+    {
+      "es": "la peseta",
+      "zh": "二十五美分硬币",
+      "en": "quarter (25¢)",
+      "pos": "n",
+      "pr": true,
+      "ex": "La máquina solo coge pesetas.",
+      "ex_zh": "这机器只收二十五美分的硬币。"
+    },
+    {
+      "es": "el vellón",
+      "zh": "五美分硬币（有些地区也指十美分）",
+      "en": "nickel (5¢)",
+      "pos": "n",
+      "pr": true,
+      "ex": "Me faltan dos vellones.",
+      "ex_zh": "我还差两个五分硬币。"
+    },
+    {
+      "es": "el chavito",
+      "zh": "一美分硬币",
+      "en": "penny (1¢)",
+      "pos": "n",
+      "pr": true,
+      "ex": "No tengo ni un chavito.",
+      "ex_zh": "我一分钱都没有。"
+    },
+    {
+      "es": "el billete",
+      "zh": "纸币，钞票",
+      "en": "bill, banknote",
+      "pos": "n",
+      "ex": "¿Tiene cambio para un billete de veinte?",
+      "ex_zh": "二十块的钞票找得开吗？"
+    },
+    {
+      "es": "el descuento",
+      "zh": "折扣",
+      "en": "discount",
+      "pos": "n",
+      "ex": "¿Me puede dar un descuento?",
+      "ex_zh": "能给我打个折吗？"
+    },
+    {
+      "es": "el especial",
+      "zh": "特价，促销（波多黎各用法，= la oferta）",
+      "en": "sale, special offer",
+      "pos": "n",
+      "pr": true,
+      "ex": "Las camisas están en especial.",
+      "ex_zh": "衬衫在特价。"
+    },
+    {
+      "es": "el IVU",
+      "zh": "销售税（波多黎各的销售和使用税，读作“伊芜”）",
+      "en": "PR sales tax",
+      "pos": "n",
+      "pr": true,
+      "ex": "Son diez pesos más el IVU.",
+      "ex_zh": "十块钱另加销售税。"
+    },
+    {
+      "es": "la caja",
+      "zh": "收银台；盒子",
+      "en": "cash register, checkout",
+      "pos": "n",
+      "ex": "Pague en la caja, por favor.",
+      "ex_zh": "请到收银台付款。"
+    },
+    {
+      "es": "cobrar",
+      "zh": "收费，收钱",
+      "en": "to charge",
+      "pos": "v",
+      "ex": "¿Me cobra, por favor?",
+      "ex_zh": "麻烦给我结一下账。"
+    },
+    {
+      "es": "la bolsa",
+      "zh": "袋子",
+      "en": "bag",
+      "pos": "n",
+      "ex": "¿Necesita una bolsa?",
+      "ex_zh": "需要袋子吗？"
+    },
+    {
+      "es": "el colmado",
+      "zh": "街坊小杂货店",
+      "en": "small neighborhood grocery store",
+      "pos": "n",
+      "pr": true,
+      "ex": "Voy al colmado a comprar hielo.",
+      "ex_zh": "我去小杂货店买冰。"
+    },
+    {
+      "es": "el supermercado",
+      "zh": "超市",
+      "en": "supermarket",
+      "pos": "n",
+      "ex": "El supermercado abre hasta las diez.",
+      "ex_zh": "超市开到十点。"
+    },
+    {
+      "es": "la farmacia",
+      "zh": "药店（也卖日用品）",
+      "en": "pharmacy, drugstore",
+      "pos": "n",
+      "ex": "Compra protector solar en la farmacia.",
+      "ex_zh": "去药店买防晒霜。"
+    },
+    {
+      "es": "el mall",
+      "zh": "购物中心（直接用英语词）",
+      "en": "shopping mall",
+      "pos": "n",
+      "pr": true,
+      "ex": "Plaza Las Américas es el mall más grande.",
+      "ex_zh": "美洲广场是最大的购物中心。"
+    },
+    {
+      "es": "la plaza del mercado",
+      "zh": "菜市场，农贸市场",
+      "en": "market square, farmers' market",
+      "pos": "n",
+      "ex": "En la plaza del mercado venden frutas frescas.",
+      "ex_zh": "菜市场卖新鲜水果。"
+    },
+    {
+      "es": "la talla",
+      "zh": "尺码",
+      "en": "size (clothing)",
+      "pos": "n",
+      "ex": "¿Qué talla usa usted?",
+      "ex_zh": "您穿什么码？"
+    },
+    {
+      "es": "probarse",
+      "zh": "试穿",
+      "en": "to try on",
+      "pos": "v",
+      "ex": "¿Puedo probarme esta camisa?",
+      "ex_zh": "我可以试穿这件衬衫吗？"
+    },
+    {
+      "es": "quedar",
+      "zh": "（穿着）合身；剩下",
+      "en": "to fit; to be left",
+      "pos": "v",
+      "ex": "Estos zapatos me quedan grandes.",
+      "ex_zh": "这双鞋我穿着大。"
+    },
+    {
+      "es": "grande",
+      "zh": "大的",
+      "en": "big, large",
+      "pos": "adj",
+      "ex": "¿Lo tiene en talla grande?",
+      "ex_zh": "这个有大码吗？"
+    },
+    {
+      "es": "pequeño",
+      "zh": "小的",
+      "en": "small",
+      "pos": "adj",
+      "ex": "Esta talla es muy pequeña.",
+      "ex_zh": "这个码太小了。"
+    },
+    {
+      "es": "gratis",
+      "zh": "免费的",
+      "en": "free (of charge)",
+      "pos": "adj",
+      "ex": "El estacionamiento es gratis.",
+      "ex_zh": "停车免费。"
+    },
+    {
+      "es": "la ropa",
+      "zh": "衣服",
+      "en": "clothes",
+      "pos": "n",
+      "ex": "Necesito ropa para la playa.",
+      "ex_zh": "我需要去海滩穿的衣服。"
+    },
+    {
+      "es": "la camisa",
+      "zh": "衬衫",
+      "en": "shirt",
+      "pos": "n",
+      "ex": "Me gusta esa camisa azul.",
+      "ex_zh": "我喜欢那件蓝衬衫。"
+    },
+    {
+      "es": "los zapatos",
+      "zh": "鞋",
+      "en": "shoes",
+      "pos": "n",
+      "ex": "Busco zapatos cómodos para caminar.",
+      "ex_zh": "我想找双走路舒服的鞋。"
+    },
+    {
+      "es": "las chancletas",
+      "zh": "人字拖，拖鞋",
+      "en": "flip-flops",
+      "pos": "n",
+      "pr": true,
+      "ex": "Ponte las chancletas para ir a la playa.",
+      "ex_zh": "穿上人字拖去海滩。"
+    },
+    {
+      "es": "el traje de baño",
+      "zh": "泳衣",
+      "en": "swimsuit",
+      "pos": "n",
+      "ex": "Se me olvidó el traje de baño.",
+      "ex_zh": "我忘带泳衣了。"
+    },
+    {
+      "es": "las gafas",
+      "zh": "太阳镜；眼镜",
+      "en": "sunglasses, glasses",
+      "pos": "n",
+      "ex": "Perdí mis gafas en la playa.",
+      "ex_zh": "我的太阳镜丢在海滩了。"
+    },
+    {
+      "es": "la gorra",
+      "zh": "棒球帽",
+      "en": "cap",
+      "pos": "n",
+      "ex": "Ponte una gorra, que el sol está fuerte.",
+      "ex_zh": "戴顶帽子吧，太阳很晒。"
+    },
+    {
+      "es": "el recuerdo",
+      "zh": "纪念品；回忆",
+      "en": "souvenir; memory",
+      "pos": "n",
+      "ex": "Compré un recuerdo para mi mamá.",
+      "ex_zh": "我给妈妈买了个纪念品。"
+    },
+    {
+      "es": "el regalo",
+      "zh": "礼物",
+      "en": "gift",
+      "pos": "n",
+      "ex": "Es un regalo; ¿lo puede envolver?",
+      "ex_zh": "这是礼物，能包一下吗？"
+    },
+    {
+      "es": "la artesanía",
+      "zh": "手工艺品",
+      "en": "handicrafts",
+      "pos": "n",
+      "ex": "En el Viejo San Juan venden artesanías.",
+      "ex_zh": "老圣胡安有卖手工艺品的。"
+    },
+    {
+      "es": "devolver",
+      "zh": "退货；归还",
+      "en": "to return (an item)",
+      "pos": "v",
+      "ex": "¿Puedo devolver esto si no me sirve?",
+      "ex_zh": "不合适的话可以退吗？"
+    },
+    {
+      "es": "abierto",
+      "zh": "开着的，营业中",
+      "en": "open",
+      "pos": "adj",
+      "ex": "¿Está abierto los domingos?",
+      "ex_zh": "星期天营业吗？"
+    },
+    {
+      "es": "cerrado",
+      "zh": "关着的，已打烊",
+      "en": "closed",
+      "pos": "adj",
+      "ex": "El banco ya está cerrado.",
+      "ex_zh": "银行已经关门了。"
+    }
+  ]
+}

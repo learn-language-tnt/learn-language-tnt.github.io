@@ -1,0 +1,411 @@
+{
+  "id": "deportes",
+  "title_zh": "体育（棒球、篮球、拳击）",
+  "icon": "⚾",
+  "words": [
+    {
+      "es": "el deporte",
+      "zh": "体育运动",
+      "en": "sport",
+      "pos": "n",
+      "ex": "¿Qué deporte te gusta más?",
+      "ex_zh": "你最喜欢什么运动？"
+    },
+    {
+      "es": "jugar",
+      "zh": "玩；打（球）",
+      "en": "to play",
+      "pos": "v",
+      "ex": "Los nenes juegan en el parque.",
+      "ex_zh": "孩子们在公园里玩。"
+    },
+    {
+      "es": "el juego",
+      "zh": "比赛；游戏",
+      "en": "game",
+      "pos": "n",
+      "ex": "El juego empieza a las siete.",
+      "ex_zh": "比赛七点开始。"
+    },
+    {
+      "es": "el equipo",
+      "zh": "队伍，球队",
+      "en": "team",
+      "pos": "n",
+      "ex": "¿Cuál es tu equipo favorito?",
+      "ex_zh": "你最喜欢哪支球队？"
+    },
+    {
+      "es": "ganar",
+      "zh": "赢；赚（钱）",
+      "en": "to win; to earn",
+      "pos": "v",
+      "ex": "Anoche ganaron los Cangrejeros.",
+      "ex_zh": "昨晚桑图尔塞蟹队赢了。"
+    },
+    {
+      "es": "perder",
+      "zh": "输；丢失",
+      "en": "to lose",
+      "pos": "v",
+      "ex": "Perdimos por un punto.",
+      "ex_zh": "我们输了一分。"
+    },
+    {
+      "es": "el jugador",
+      "zh": "球员，运动员",
+      "en": "player",
+      "pos": "n",
+      "ex": "Es el mejor jugador del equipo.",
+      "ex_zh": "他是队里最好的球员。"
+    },
+    {
+      "es": "el béisbol",
+      "zh": "棒球",
+      "en": "baseball",
+      "pos": "n",
+      "ex": "El béisbol es muy popular aquí.",
+      "ex_zh": "棒球在这里很受欢迎。"
+    },
+    {
+      "es": "la pelota",
+      "zh": "球；（加勒比口语）棒球",
+      "en": "ball; baseball",
+      "pos": "n",
+      "ex": "De niño jugaba pelota en la calle.",
+      "ex_zh": "我小时候在街上打棒球。"
+    },
+    {
+      "es": "el baloncesto",
+      "zh": "篮球",
+      "en": "basketball",
+      "pos": "n",
+      "ex": "Juego baloncesto los sábados.",
+      "ex_zh": "我每周六打篮球。"
+    },
+    {
+      "es": "el boxeo",
+      "zh": "拳击",
+      "en": "boxing",
+      "pos": "n",
+      "ex": "El boxeo es una pasión en la isla.",
+      "ex_zh": "拳击是岛上人们热爱的运动。"
+    },
+    {
+      "es": "el estadio",
+      "zh": "体育场",
+      "en": "stadium",
+      "pos": "n",
+      "ex": "El estadio está lleno hoy.",
+      "ex_zh": "体育场今天坐满了。"
+    },
+    {
+      "es": "la cancha",
+      "zh": "（篮球、排球等）球场",
+      "en": "court",
+      "pos": "n",
+      "ex": "Hay una cancha cerca de la playa.",
+      "ex_zh": "海滩附近有个球场。"
+    },
+    {
+      "es": "el fanático",
+      "zh": "球迷，粉丝",
+      "en": "fan",
+      "pos": "n",
+      "pr": true,
+      "ex": "Soy fanático de los Criollos de Caguas.",
+      "ex_zh": "我是卡瓜斯克里奥约队的球迷。"
+    },
+    {
+      "es": "el campeón",
+      "zh": "冠军",
+      "en": "champion",
+      "pos": "n",
+      "ex": "Tito Trinidad fue campeón mundial.",
+      "ex_zh": "蒂托·特立尼达曾是世界冠军。"
+    },
+    {
+      "es": "el punto",
+      "zh": "分；点",
+      "en": "point",
+      "pos": "n",
+      "ex": "Anotó treinta puntos anoche.",
+      "ex_zh": "他昨晚得了三十分。"
+    },
+    {
+      "es": "la bola",
+      "zh": "球",
+      "en": "ball",
+      "pos": "n",
+      "ex": "¡Tírame la bola!",
+      "ex_zh": "把球扔给我！"
+    },
+    {
+      "es": "el bate",
+      "zh": "球棒",
+      "en": "bat",
+      "pos": "n",
+      "ex": "El nene quiere un bate nuevo.",
+      "ex_zh": "小男孩想要一根新球棒。"
+    },
+    {
+      "es": "el guante",
+      "zh": "手套",
+      "en": "glove",
+      "pos": "n",
+      "ex": "Se me quedó el guante en casa.",
+      "ex_zh": "我把手套落在家里了。"
+    },
+    {
+      "es": "batear",
+      "zh": "击球",
+      "en": "to bat",
+      "pos": "v",
+      "ex": "Ahora le toca batear a él.",
+      "ex_zh": "现在轮到他击球了。"
+    },
+    {
+      "es": "lanzar",
+      "zh": "投（球），扔",
+      "en": "to pitch, to throw",
+      "pos": "v",
+      "ex": "Lanza la bola muy rápido.",
+      "ex_zh": "他投球非常快。"
+    },
+    {
+      "es": "el lanzador",
+      "zh": "投手",
+      "en": "pitcher",
+      "pos": "n",
+      "ex": "El lanzador está cansado.",
+      "ex_zh": "投手累了。"
+    },
+    {
+      "es": "el jonrón",
+      "zh": "本垒打",
+      "en": "home run",
+      "pos": "n",
+      "ex": "¡Dio un jonrón en la novena entrada!",
+      "ex_zh": "他在第九局打出了本垒打！"
+    },
+    {
+      "es": "la carrera",
+      "zh": "（棒球）得分；赛跑；职业生涯",
+      "en": "run; race; career",
+      "pos": "n",
+      "ex": "Ganamos cinco carreras a tres.",
+      "ex_zh": "我们以五比三（得分）获胜。"
+    },
+    {
+      "es": "la entrada",
+      "zh": "（棒球）一局；门票；入口",
+      "en": "inning; ticket; entrance",
+      "pos": "n",
+      "ex": "Estamos en la séptima entrada.",
+      "ex_zh": "现在是第七局。"
+    },
+    {
+      "es": "el pelotero",
+      "zh": "棒球运动员",
+      "en": "baseball player",
+      "pos": "n",
+      "pr": true,
+      "ex": "Roberto Clemente fue un gran pelotero.",
+      "ex_zh": "罗伯托·克莱门特是一位伟大的棒球运动员。"
+    },
+    {
+      "es": "el canasto",
+      "zh": "篮筐；进球（篮球）",
+      "en": "basket, hoop",
+      "pos": "n",
+      "pr": true,
+      "ex": "Metió el canasto en el último segundo.",
+      "ex_zh": "他在最后一秒投进了球。"
+    },
+    {
+      "es": "el tiro",
+      "zh": "投篮；射门；射击",
+      "en": "shot",
+      "pos": "n",
+      "ex": "¡Qué buen tiro de tres!",
+      "ex_zh": "多漂亮的三分球！"
+    },
+    {
+      "es": "brincar",
+      "zh": "跳",
+      "en": "to jump",
+      "pos": "v",
+      "pr": true,
+      "ex": "Ese jugador brinca muy alto.",
+      "ex_zh": "那个球员跳得很高。"
+    },
+    {
+      "es": "el boxeador",
+      "zh": "拳击手",
+      "en": "boxer",
+      "pos": "n",
+      "ex": "El boxeador entrena todos los días.",
+      "ex_zh": "那位拳击手每天训练。"
+    },
+    {
+      "es": "la pelea",
+      "zh": "拳击赛；打架",
+      "en": "fight",
+      "pos": "n",
+      "ex": "La pelea es el sábado por la noche.",
+      "ex_zh": "拳击赛在星期六晚上。"
+    },
+    {
+      "es": "el golpe",
+      "zh": "一击，一拳",
+      "en": "punch, blow",
+      "pos": "n",
+      "ex": "Le dio un golpe muy fuerte.",
+      "ex_zh": "他给了对方很重的一拳。"
+    },
+    {
+      "es": "el nocaut",
+      "zh": "击倒（KO）",
+      "en": "knockout",
+      "pos": "n",
+      "ex": "Ganó por nocaut en el tercer asalto.",
+      "ex_zh": "他在第三回合击倒获胜。"
+    },
+    {
+      "es": "el asalto",
+      "zh": "（拳击）回合",
+      "en": "round (boxing)",
+      "pos": "n",
+      "ex": "La pelea duró doce asaltos.",
+      "ex_zh": "比赛打了十二个回合。"
+    },
+    {
+      "es": "el árbitro",
+      "zh": "裁判",
+      "en": "referee, umpire",
+      "pos": "n",
+      "ex": "El árbitro paró la pelea.",
+      "ex_zh": "裁判叫停了比赛。"
+    },
+    {
+      "es": "el marcador",
+      "zh": "比分；记分牌",
+      "en": "score, scoreboard",
+      "pos": "n",
+      "ex": "¿Cómo va el marcador?",
+      "ex_zh": "比分怎么样了？"
+    },
+    {
+      "es": "el empate",
+      "zh": "平局",
+      "en": "tie, draw",
+      "pos": "n",
+      "ex": "El juego terminó en empate.",
+      "ex_zh": "比赛以平局结束。"
+    },
+    {
+      "es": "la liga",
+      "zh": "联赛",
+      "en": "league",
+      "pos": "n",
+      "ex": "Juega en la liga de invierno.",
+      "ex_zh": "他在冬季联赛打球。"
+    },
+    {
+      "es": "la temporada",
+      "zh": "赛季；季节",
+      "en": "season",
+      "pos": "n",
+      "ex": "La temporada empieza en noviembre.",
+      "ex_zh": "赛季十一月开始。"
+    },
+    {
+      "es": "el torneo",
+      "zh": "锦标赛",
+      "en": "tournament",
+      "pos": "n",
+      "ex": "Hay un torneo de voleibol de playa.",
+      "ex_zh": "有一场沙滩排球锦标赛。"
+    },
+    {
+      "es": "la medalla",
+      "zh": "奖牌",
+      "en": "medal",
+      "pos": "n",
+      "ex": "Mónica Puig ganó la medalla de oro.",
+      "ex_zh": "莫妮卡·普伊格赢得了金牌。"
+    },
+    {
+      "es": "entrenar",
+      "zh": "训练",
+      "en": "to train",
+      "pos": "v",
+      "ex": "Entreno tres veces por semana.",
+      "ex_zh": "我每周训练三次。"
+    },
+    {
+      "es": "el entrenador",
+      "zh": "教练",
+      "en": "coach",
+      "pos": "n",
+      "ex": "El entrenador está muy contento.",
+      "ex_zh": "教练非常高兴。"
+    },
+    {
+      "es": "correr",
+      "zh": "跑步",
+      "en": "to run",
+      "pos": "v",
+      "ex": "Corro por la playa cada mañana.",
+      "ex_zh": "我每天早上沿着海滩跑步。"
+    },
+    {
+      "es": "nadar",
+      "zh": "游泳",
+      "en": "to swim",
+      "pos": "v",
+      "ex": "¿Sabes nadar?",
+      "ex_zh": "你会游泳吗？"
+    },
+    {
+      "es": "surfear",
+      "zh": "冲浪",
+      "en": "to surf",
+      "pos": "v",
+      "ex": "En Rincón mucha gente surfea.",
+      "ex_zh": "在林孔很多人冲浪。"
+    },
+    {
+      "es": "el gimnasio",
+      "zh": "健身房",
+      "en": "gym",
+      "pos": "n",
+      "ex": "Voy al gimnasio después del trabajo.",
+      "ex_zh": "我下班后去健身房。"
+    },
+    {
+      "es": "el voleibol",
+      "zh": "排球",
+      "en": "volleyball",
+      "pos": "n",
+      "ex": "Las nenas juegan voleibol en la escuela.",
+      "ex_zh": "女孩们在学校打排球。"
+    },
+    {
+      "es": "el atleta",
+      "zh": "运动员",
+      "en": "athlete",
+      "pos": "n",
+      "ex": "Es un atleta olímpico.",
+      "ex_zh": "他是奥运选手。"
+    },
+    {
+      "es": "la victoria",
+      "zh": "胜利",
+      "en": "victory",
+      "pos": "n",
+      "ex": "Fue una victoria muy importante.",
+      "ex_zh": "那是一场非常重要的胜利。"
+    }
+  ]
+}

@@ -1,0 +1,1041 @@
+{
+  "id": "historia-02-morro",
+  "topic": "historia",
+  "level": 3,
+  "type": "story",
+  "title": "El Morro: piratas, murallas y chiringas",
+  "title_zh": "莫罗堡：海盗、城墙与风筝",
+  "intro_zh": "几百年里，英国人和荷兰人轮番来抢圣胡安；如今攻占这座城堡的，只有周日来放风筝的孩子。",
+  "sentences": [
+    {
+      "es": "En la punta de la isleta de San Juan, donde la bahía se abre al Atlántico, se levanta el Castillo San Felipe del Morro.",
+      "zh": "在圣胡安小岛的尖端，海湾通向大西洋的地方，矗立着圣费利佩·德尔·莫罗城堡。",
+      "note": "levantarse 在这里是“矗立”。isleta 是 isla 的指小词：老圣胡安其实坐落在一个小岛上。un morro 指海边突出的岬角。"
+    },
+    {
+      "es": "Los españoles empezaron a construirlo en el siglo dieciséis para proteger la entrada de la bahía.",
+      "zh": "西班牙人在十六世纪开始修建它，为的是保护海湾的入口。",
+      "note": "construirlo = construir + lo（指城堡）。世纪通常写罗马数字（siglo XVI），读作 dieciséis。"
+    },
+    {
+      "es": "San Juan era entonces un puerto clave: por aquí pasaban los barcos que iban y venían entre España y América.",
+      "zh": "当时圣胡安是一个关键港口：往返于西班牙和美洲之间的船只都从这里经过。",
+      "note": "clave 作形容词意为“关键的”，不变形。iban y venían（ir、venir 的过去未完成时）=“来来往往”。"
+    },
+    {
+      "es": "Por eso, Inglaterra y Holanda querían que la ciudad fuera suya.",
+      "zh": "因此，英国和荷兰都想把这座城市据为己有。",
+      "note": "querer que + 虚拟式：主句是过去时，所以用虚拟式过去未完成时 fuera（ser）。suya =“他们的”。"
+    },
+    {
+      "es": "El famoso corsario inglés Francis Drake atacó en 1595, pero los cañones del Morro lo obligaron a retirarse.",
+      "zh": "著名的英国私掠船长弗朗西斯·德雷克在1595年发动进攻，但莫罗堡的大炮迫使他撤退了。",
+      "note": "corsario 是有本国政府许可的“合法海盗”；对西班牙人来说，Drake 就是海盗。obligar a + 动词原形 = 迫使做某事。"
+    },
+    {
+      "es": "Pocos años después, otro inglés, el conde de Cumberland, tuvo más suerte: desembarcó lejos del fuerte y entró por tierra.",
+      "zh": "几年后，另一个英国人坎伯兰伯爵运气更好：他在远离堡垒的地方登陆，从陆路攻了进来。",
+      "note": "tuvo 是 tener 的简单过去时（不规则）。tener suerte = 走运。por tierra = 走陆路，与 por mar 相对。"
+    },
+    {
+      "es": "Sin embargo, una epidemia enfermó a sus soldados y tuvieron que abandonar la isla a los pocos meses.",
+      "zh": "然而，一场瘟疫让他的士兵纷纷病倒，没过几个月他们就不得不放弃这座岛。",
+      "note": "sin embargo = 然而，书面语常用。tener que + 动词原形 = 不得不。a los pocos meses = 过了没几个月。"
+    },
+    {
+      "es": "En 1625 llegaron los holandeses, que quemaron buena parte de la ciudad antes de irse sin haber tomado el Morro.",
+      "zh": "1625年荷兰人来了，他们烧毁了大半座城市才离开，却始终没能拿下莫罗堡。",
+      "note": "sin haber tomado 是 sin + 完成式不定式，“没有攻下就…”。buena parte de = 很大一部分。irse = 离开。"
+    },
+    {
+      "es": "Después de aquel ataque, España decidió rodear San Juan con murallas enormes y construir otro fuerte, San Cristóbal, para que nadie volviera a entrar por tierra.",
+      "zh": "那次袭击之后，西班牙决定用巨大的城墙把圣胡安围起来，并修建另一座堡垒——圣克里斯托瓦尔，好让任何人都无法再从陆路进来。",
+      "note": "para que + 虚拟式表示目的；volviera 是 volver 的虚拟式过去未完成时。volver a + 动词原形 = 再次做某事。"
+    },
+    {
+      "es": "En las esquinas de las murallas todavía se ven las garitas, pequeñas torres desde donde los soldados vigilaban el mar.",
+      "zh": "在城墙的拐角处，今天还能看到岗亭——士兵们曾在这些小塔楼里监视大海。",
+      "note": "se ven 是被动的 se：“能被看见”。garita 是城墙上突出的圆顶小岗亭，纪念品上到处都是它的图案。"
+    },
+    {
+      "es": "Hoy la garita es uno de los símbolos más queridos de Puerto Rico.",
+      "zh": "如今，岗亭是波多黎各最受喜爱的象征之一。",
+      "note": "uno de los… más + 形容词 = 最…的之一。querido 是 querer 的过去分词，作形容词“受喜爱的”。"
+    },
+    {
+      "es": "El último ataque llegó en 1898, cuando barcos de Estados Unidos bombardearon la ciudad durante la guerra con España.",
+      "zh": "最后一次攻击发生在1898年，美国军舰在与西班牙的战争中炮轰了这座城市。",
+      "note": "这场战争西语叫 la Guerra Hispanoamericana（美西战争）。bombardearon 是简单过去时（ellos）。"
+    },
+    {
+      "es": "Ese mismo año, Puerto Rico pasó a manos de Estados Unidos.",
+      "zh": "同一年，波多黎各落入了美国手中。",
+      "note": "pasar a manos de = 转到…手里、归…所有。ese mismo año = 就在那一年。"
+    },
+    {
+      "es": "Si los soldados de entonces vieran el Morro hoy, no lo creerían.",
+      "zh": "要是当年的士兵看到今天的莫罗堡，他们一定不敢相信。",
+      "note": "与现实相反的假设：si + 虚拟式过去未完成时（vieran），主句用条件式（creerían）。de entonces = 当年的。"
+    },
+    {
+      "es": "En el enorme campo verde frente al castillo, donde antes se preparaban para la batalla, las familias vuelan chiringas los domingos.",
+      "zh": "在城堡前那片巨大的绿草地上，从前人们在这里备战，现在一家家人每到周日就来放风筝。",
+      "note": "frente a = 在…对面、前面。volar（o→ue）在这里是及物动词“放（风筝）”。los domingos = 每个星期天。"
+    },
+    {
+      "es": "«Chiringa» es como se le dice a la cometa en Puerto Rico, y el viento del Atlántico es perfecto para volarlas.",
+      "zh": "“Chiringa”是波多黎各对风筝的叫法，而大西洋的风正适合放风筝。",
+      "note": "se le dice a X… = 人们把 X 叫作…。风筝在各国叫法不同：cometa、papalote、barrilete，波多黎各说 chiringa。"
+    },
+    {
+      "es": "Si visitas el Morro, te recomiendo que vayas por la tarde, cuando baja el calor y el sol pinta las murallas de dorado.",
+      "zh": "如果你去参观莫罗堡，我建议你下午去，那时暑气消退，夕阳把城墙染成金色。",
+      "note": "recomendar que + 虚拟式：vayas 是 ir 的虚拟式现在时。pintar de + 颜色 = 涂成某色。"
+    },
+    {
+      "es": "Y si alguien te ofrece una chiringa, acéptala: es la manera más alegre de conquistar el castillo.",
+      "zh": "要是有人递给你一只风筝，就收下吧：这是攻占城堡最快乐的方式。",
+      "note": "acéptala = acepta（命令式）+ la；加了代词后要写重音符号。la manera de + 动词原形 = 做某事的方式。"
+    }
+  ],
+  "phrases": {
+    "empezaron a": "开始（做某事）",
+    "por eso": "所以",
+    "iban y venían": "来来往往",
+    "sin embargo": "然而",
+    "tuvieron que": "不得不",
+    "buena parte de": "很大一部分",
+    "para que": "为了让…",
+    "volviera a": "再次（做某事）",
+    "por tierra": "走陆路",
+    "pasó a manos de": "落入…手中",
+    "frente al": "在…前面",
+    "se le dice": "人们称之为",
+    "por la tarde": "在下午",
+    "tuvo más suerte": "运气更好",
+    "antes de": "在…之前",
+    "después de": "在…之后"
+  },
+  "gloss": {
+    "en": [
+      "en",
+      "在…里/上",
+      "in, on"
+    ],
+    "la": [
+      "la",
+      "（阴性定冠词）；她/它（宾格）",
+      "the; her/it"
+    ],
+    "punta": [
+      "la punta",
+      "尖端",
+      "tip, point"
+    ],
+    "de": [
+      "de",
+      "的；从",
+      "of, from"
+    ],
+    "isleta": [
+      "la isleta",
+      "小岛",
+      "islet"
+    ],
+    "san": [
+      "San Juan",
+      "圣胡安（波多黎各首府）；圣…",
+      "San Juan; Saint"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan"
+    ],
+    "donde": [
+      "donde",
+      "在…的地方",
+      "where"
+    ],
+    "bahía": [
+      "la bahía",
+      "海湾",
+      "bay"
+    ],
+    "se": [
+      "se",
+      "自己（自复代词）；（无人称/被动标记）",
+      "oneself; (passive/impersonal)"
+    ],
+    "abre": [
+      "abrirse",
+      "敞开；通向（现在时，它）",
+      "opens"
+    ],
+    "al": [
+      "a + el",
+      "到；向（a+el 缩合）",
+      "to the"
+    ],
+    "atlántico": [
+      "el Atlántico",
+      "大西洋",
+      "the Atlantic"
+    ],
+    "levanta": [
+      "levantarse",
+      "矗立（现在时，它）",
+      "rises, stands"
+    ],
+    "el": [
+      "el",
+      "（阳性定冠词）",
+      "the"
+    ],
+    "castillo": [
+      "el castillo",
+      "城堡",
+      "castle"
+    ],
+    "felipe": [
+      "San Felipe",
+      "圣费利佩（城堡全名的一部分）",
+      "San Felipe"
+    ],
+    "del": [
+      "de + el",
+      "的（de+el 缩合）",
+      "of the"
+    ],
+    "morro": [
+      "El Morro",
+      "莫罗堡（圣胡安的古堡）",
+      "El Morro fortress"
+    ],
+    "los": [
+      "los",
+      "（阳性复数定冠词）；他们/它们（宾格）",
+      "the; them"
+    ],
+    "españoles": [
+      "el español",
+      "西班牙人",
+      "Spaniards"
+    ],
+    "empezaron": [
+      "empezar",
+      "开始（简单过去时，他们）",
+      "they began"
+    ],
+    "a": [
+      "a",
+      "到；向；（人称宾语前的 a）",
+      "to, at"
+    ],
+    "construirlo": [
+      "construir",
+      "建造它（construir + lo）",
+      "to build it"
+    ],
+    "siglo": [
+      "el siglo",
+      "世纪",
+      "century"
+    ],
+    "dieciséis": [
+      "dieciséis",
+      "十六",
+      "sixteen"
+    ],
+    "para": [
+      "para",
+      "为了；给",
+      "for, in order to"
+    ],
+    "proteger": [
+      "proteger",
+      "保护",
+      "to protect"
+    ],
+    "entrada": [
+      "la entrada",
+      "入口",
+      "entrance"
+    ],
+    "era": [
+      "ser",
+      "是（过去未完成时，他/它）",
+      "was"
+    ],
+    "entonces": [
+      "entonces",
+      "于是；那时",
+      "then"
+    ],
+    "un": [
+      "un",
+      "一个（阳性）",
+      "a, one"
+    ],
+    "puerto": [
+      "el puerto",
+      "港口；（Puerto Rico）波多黎各",
+      "port; Puerto Rico"
+    ],
+    "clave": [
+      "clave",
+      "关键的",
+      "key"
+    ],
+    "por": [
+      "por",
+      "因为；通过；在（时段）；每",
+      "for, by, through"
+    ],
+    "aquí": [
+      "aquí",
+      "这里",
+      "here"
+    ],
+    "pasaban": [
+      "pasar",
+      "经过（过去未完成时，它们）",
+      "passed"
+    ],
+    "barcos": [
+      "el barco",
+      "船",
+      "ships"
+    ],
+    "que": [
+      "que",
+      "…的（关系代词）；（连词）",
+      "that, which"
+    ],
+    "iban": [
+      "ir",
+      "去（过去未完成时，它们）",
+      "went"
+    ],
+    "y": [
+      "y",
+      "和",
+      "and"
+    ],
+    "venían": [
+      "venir",
+      "来（过去未完成时，它们）",
+      "came"
+    ],
+    "entre": [
+      "entre",
+      "在…之间",
+      "between, among"
+    ],
+    "españa": [
+      "España",
+      "西班牙",
+      "Spain"
+    ],
+    "américa": [
+      "América",
+      "美洲",
+      "the Americas"
+    ],
+    "eso": [
+      "eso",
+      "那个（中性）",
+      "that"
+    ],
+    "inglaterra": [
+      "Inglaterra",
+      "英国",
+      "England"
+    ],
+    "holanda": [
+      "Holanda",
+      "荷兰",
+      "Holland"
+    ],
+    "querían": [
+      "querer",
+      "想要（过去未完成时，他们）",
+      "they wanted"
+    ],
+    "ciudad": [
+      "la ciudad",
+      "城市",
+      "city"
+    ],
+    "fuera": [
+      "ser",
+      "是（虚拟式过去未完成时，它）",
+      "were (subjunctive)"
+    ],
+    "suya": [
+      "suyo",
+      "他们的",
+      "theirs"
+    ],
+    "famoso": [
+      "famoso",
+      "著名的",
+      "famous"
+    ],
+    "corsario": [
+      "el corsario",
+      "私掠船长；海盗",
+      "privateer"
+    ],
+    "inglés": [
+      "inglés",
+      "英国的；英国人",
+      "English; Englishman"
+    ],
+    "francis": [
+      "Francis Drake",
+      "弗朗西斯·德雷克（英国私掠船长）",
+      "Francis Drake"
+    ],
+    "drake": [
+      "Francis Drake",
+      "德雷克（英国私掠船长）",
+      "Francis Drake"
+    ],
+    "atacó": [
+      "atacar",
+      "进攻（简单过去时，他）",
+      "attacked"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "cañones": [
+      "el cañón",
+      "大炮",
+      "cannons"
+    ],
+    "lo": [
+      "lo",
+      "他/它（宾格）",
+      "him, it"
+    ],
+    "obligaron": [
+      "obligar",
+      "迫使（简单过去时，它们）",
+      "they forced"
+    ],
+    "retirarse": [
+      "retirarse",
+      "撤退",
+      "to withdraw"
+    ],
+    "pocos": [
+      "poco",
+      "很少的；不多的",
+      "few"
+    ],
+    "años": [
+      "el año",
+      "年",
+      "years"
+    ],
+    "después": [
+      "después",
+      "之后；后来",
+      "after, later"
+    ],
+    "otro": [
+      "otro",
+      "另一个",
+      "another, other"
+    ],
+    "conde": [
+      "el conde",
+      "伯爵",
+      "earl, count"
+    ],
+    "cumberland": [
+      "Cumberland",
+      "坎伯兰（英国伯爵）",
+      "Cumberland"
+    ],
+    "tuvo": [
+      "tener",
+      "有（简单过去时，他）",
+      "had"
+    ],
+    "más": [
+      "más",
+      "更；最；更多",
+      "more, most"
+    ],
+    "suerte": [
+      "la suerte",
+      "运气",
+      "luck"
+    ],
+    "desembarcó": [
+      "desembarcar",
+      "登陆（简单过去时，他）",
+      "landed"
+    ],
+    "lejos": [
+      "lejos",
+      "远",
+      "far"
+    ],
+    "fuerte": [
+      "el fuerte",
+      "堡垒",
+      "fort"
+    ],
+    "entró": [
+      "entrar",
+      "进入（简单过去时，他）",
+      "entered"
+    ],
+    "tierra": [
+      "la tierra",
+      "土地；泥土；陆地",
+      "land, earth"
+    ],
+    "sin": [
+      "sin",
+      "没有",
+      "without"
+    ],
+    "embargo": [
+      "sin embargo",
+      "然而（sin embargo）",
+      "however"
+    ],
+    "una": [
+      "una",
+      "一个（阴性）",
+      "a, one"
+    ],
+    "epidemia": [
+      "la epidemia",
+      "瘟疫；流行病",
+      "epidemic"
+    ],
+    "enfermó": [
+      "enfermar",
+      "使生病（简单过去时，它）",
+      "made sick"
+    ],
+    "sus": [
+      "su",
+      "他/她/它/他们的（复数）",
+      "his, her, its, their"
+    ],
+    "soldados": [
+      "el soldado",
+      "士兵",
+      "soldiers"
+    ],
+    "tuvieron": [
+      "tener",
+      "不得不（tuvieron que；简单过去时，他们）",
+      "they had (to)"
+    ],
+    "abandonar": [
+      "abandonar",
+      "放弃；离开",
+      "to abandon"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "meses": [
+      "el mes",
+      "月",
+      "months"
+    ],
+    "llegaron": [
+      "llegar",
+      "到达（简单过去时，他们）",
+      "they arrived"
+    ],
+    "holandeses": [
+      "el holandés",
+      "荷兰人",
+      "the Dutch"
+    ],
+    "quemaron": [
+      "quemar",
+      "烧毁（简单过去时，他们）",
+      "they burned"
+    ],
+    "buena": [
+      "bueno",
+      "好的；(buena parte) 很大一部分",
+      "good; a good (part)"
+    ],
+    "parte": [
+      "la parte",
+      "部分",
+      "part"
+    ],
+    "antes": [
+      "antes",
+      "以前；之前",
+      "before"
+    ],
+    "irse": [
+      "irse",
+      "离开",
+      "to leave"
+    ],
+    "haber": [
+      "haber",
+      "（助动词，构成完成式）",
+      "to have (auxiliary)"
+    ],
+    "tomado": [
+      "tomar",
+      "攻占；拿（过去分词）",
+      "taken"
+    ],
+    "aquel": [
+      "aquel",
+      "那个（较远/较久以前）",
+      "that (distant)"
+    ],
+    "ataque": [
+      "el ataque",
+      "攻击",
+      "attack"
+    ],
+    "decidió": [
+      "decidir",
+      "决定（简单过去时，它）",
+      "decided"
+    ],
+    "rodear": [
+      "rodear",
+      "包围；环绕",
+      "to surround"
+    ],
+    "con": [
+      "con",
+      "和；用；带着",
+      "with"
+    ],
+    "murallas": [
+      "la muralla",
+      "城墙",
+      "city walls"
+    ],
+    "enormes": [
+      "enorme",
+      "巨大的",
+      "enormous"
+    ],
+    "construir": [
+      "construir",
+      "建造",
+      "to build"
+    ],
+    "cristóbal": [
+      "San Cristóbal",
+      "圣克里斯托瓦尔堡（圣胡安的另一座堡垒）",
+      "San Cristóbal fort"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "volviera": [
+      "volver",
+      "再次（volver a）；回来（虚拟式过去未完成时，他）",
+      "would again (subjunctive)"
+    ],
+    "entrar": [
+      "entrar",
+      "进入",
+      "to enter"
+    ],
+    "las": [
+      "las",
+      "（阴性复数定冠词）；它们（宾格）",
+      "the; them"
+    ],
+    "esquinas": [
+      "la esquina",
+      "拐角",
+      "corners"
+    ],
+    "todavía": [
+      "todavía",
+      "还；仍然",
+      "still"
+    ],
+    "ven": [
+      "ver",
+      "看见；(se ven) 能看到（现在时，它们）",
+      "are seen"
+    ],
+    "garitas": [
+      "la garita",
+      "岗亭",
+      "sentry boxes"
+    ],
+    "pequeñas": [
+      "pequeño",
+      "小的（阴性复数）",
+      "small"
+    ],
+    "torres": [
+      "la torre",
+      "塔",
+      "towers"
+    ],
+    "desde": [
+      "desde",
+      "从",
+      "from, since"
+    ],
+    "vigilaban": [
+      "vigilar",
+      "监视（过去未完成时，他们）",
+      "they watched"
+    ],
+    "mar": [
+      "el mar",
+      "海",
+      "sea"
+    ],
+    "hoy": [
+      "hoy",
+      "今天",
+      "today"
+    ],
+    "garita": [
+      "la garita",
+      "岗亭",
+      "sentry box"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "uno": [
+      "uno",
+      "一个；之一",
+      "one"
+    ],
+    "símbolos": [
+      "el símbolo",
+      "象征",
+      "symbols"
+    ],
+    "queridos": [
+      "querido",
+      "受喜爱的",
+      "beloved"
+    ],
+    "rico": [
+      "Puerto Rico",
+      "波多黎各（Puerto Rico）",
+      "Puerto Rico"
+    ],
+    "último": [
+      "último",
+      "最后的",
+      "last"
+    ],
+    "llegó": [
+      "llegar",
+      "到达（简单过去时，他/它）",
+      "arrived"
+    ],
+    "cuando": [
+      "cuando",
+      "当…的时候",
+      "when"
+    ],
+    "estados": [
+      "Estados Unidos",
+      "美国（Estados Unidos）",
+      "United States"
+    ],
+    "unidos": [
+      "Estados Unidos",
+      "美国（Estados Unidos）",
+      "United States"
+    ],
+    "bombardearon": [
+      "bombardear",
+      "炮轰（简单过去时，它们）",
+      "they bombarded"
+    ],
+    "durante": [
+      "durante",
+      "在…期间",
+      "during, for"
+    ],
+    "guerra": [
+      "la guerra",
+      "战争",
+      "war"
+    ],
+    "ese": [
+      "ese",
+      "那个（阳性）",
+      "that"
+    ],
+    "mismo": [
+      "mismo",
+      "同一个；自己",
+      "same; self"
+    ],
+    "año": [
+      "el año",
+      "年",
+      "year"
+    ],
+    "pasó": [
+      "pasar",
+      "转入；(pasó a manos de) 落入…手中（简单过去时，它）",
+      "passed"
+    ],
+    "manos": [
+      "la mano",
+      "手",
+      "hands"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "vieran": [
+      "ver",
+      "看见（虚拟式过去未完成时，他们）",
+      "saw (subjunctive)"
+    ],
+    "no": [
+      "no",
+      "不；没有",
+      "no, not"
+    ],
+    "creerían": [
+      "creer",
+      "相信（条件式，他们）",
+      "they would believe"
+    ],
+    "enorme": [
+      "enorme",
+      "巨大的",
+      "enormous"
+    ],
+    "campo": [
+      "el campo",
+      "草地；田野",
+      "field"
+    ],
+    "verde": [
+      "verde",
+      "绿色的",
+      "green"
+    ],
+    "frente": [
+      "frente a",
+      "在…前面（frente a）",
+      "in front of"
+    ],
+    "preparaban": [
+      "prepararse",
+      "做准备（过去未完成时，他们）",
+      "they prepared"
+    ],
+    "batalla": [
+      "la batalla",
+      "战斗",
+      "battle"
+    ],
+    "familias": [
+      "la familia",
+      "家庭",
+      "families"
+    ],
+    "vuelan": [
+      "volar",
+      "放（风筝）；飞（现在时，他们）",
+      "they fly"
+    ],
+    "chiringas": [
+      "la chiringa",
+      "风筝（波多黎各用法）",
+      "kites (PR)"
+    ],
+    "domingos": [
+      "el domingo",
+      "星期天",
+      "Sundays"
+    ],
+    "chiringa": [
+      "la chiringa",
+      "风筝（波多黎各用法）",
+      "kite (PR)"
+    ],
+    "como": [
+      "como",
+      "像；作为",
+      "like, as"
+    ],
+    "le": [
+      "le",
+      "给他/她（与格）",
+      "to him/her"
+    ],
+    "dice": [
+      "decir",
+      "说；(se le dice) 人们称之为（现在时）",
+      "is called"
+    ],
+    "cometa": [
+      "la cometa",
+      "风筝",
+      "kite"
+    ],
+    "viento": [
+      "el viento",
+      "风",
+      "wind"
+    ],
+    "perfecto": [
+      "perfecto",
+      "完美的",
+      "perfect"
+    ],
+    "volarlas": [
+      "volar",
+      "放它们（volar + las）",
+      "to fly them"
+    ],
+    "visitas": [
+      "visitar",
+      "参观（现在时，你）",
+      "you visit"
+    ],
+    "te": [
+      "te",
+      "你（宾格/自复）",
+      "you, yourself"
+    ],
+    "recomiendo": [
+      "recomendar",
+      "建议（现在时，我）",
+      "I recommend"
+    ],
+    "vayas": [
+      "ir",
+      "去（虚拟式现在时，你）",
+      "you go (subjunctive)"
+    ],
+    "tarde": [
+      "la tarde",
+      "下午；晚",
+      "afternoon; late"
+    ],
+    "baja": [
+      "bajar",
+      "下降（现在时，它）",
+      "goes down"
+    ],
+    "calor": [
+      "el calor",
+      "热",
+      "heat"
+    ],
+    "sol": [
+      "el sol",
+      "太阳",
+      "sun"
+    ],
+    "pinta": [
+      "pintar",
+      "涂；染（现在时，它）",
+      "paints"
+    ],
+    "dorado": [
+      "dorado",
+      "金色（的）",
+      "golden"
+    ],
+    "alguien": [
+      "alguien",
+      "有人",
+      "someone"
+    ],
+    "ofrece": [
+      "ofrecer",
+      "提供；递给（现在时，他）",
+      "offers"
+    ],
+    "acéptala": [
+      "aceptar",
+      "收下它（命令式 acepta + la）",
+      "accept it"
+    ],
+    "manera": [
+      "la manera",
+      "方式",
+      "way"
+    ],
+    "alegre": [
+      "alegre",
+      "快乐的",
+      "cheerful"
+    ],
+    "conquistar": [
+      "conquistar",
+      "征服；攻占",
+      "to conquer"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Por qué querían Inglaterra y Holanda la ciudad de San Juan?",
+      "options": [
+        "Porque tenía muchas chiringas",
+        "Porque era un puerto clave entre España y América",
+        "Porque allí no había soldados",
+        "Porque querían construir un castillo"
+      ],
+      "answer": 1,
+      "why": "文中说圣胡安 era un puerto clave：往返西班牙和美洲的船只都经过这里，所以各国都想要它。"
+    },
+    {
+      "q": "¿Qué hizo España después del ataque de los holandeses?",
+      "options": [
+        "Abandonó la isla",
+        "Vendió el Morro a Inglaterra",
+        "Quemó la ciudad",
+        "Rodeó la ciudad con murallas y construyó otro fuerte"
+      ],
+      "answer": 3,
+      "why": "España decidió rodear San Juan con murallas enormes y construir otro fuerte, San Cristóbal。"
+    },
+    {
+      "q": "¿Qué hacen hoy las familias frente al castillo los domingos?",
+      "options": [
+        "Vuelan chiringas",
+        "Vigilan el mar",
+        "Se preparan para la batalla",
+        "Venden garitas"
+      ],
+      "answer": 0,
+      "why": "las familias vuelan chiringas los domingos——每到周日，人们在城堡前的草地上放风筝。"
+    }
+  ]
+}

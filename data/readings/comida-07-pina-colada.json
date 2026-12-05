@@ -1,0 +1,989 @@
+{
+  "id": "comida-07-pina-colada",
+  "topic": "comida",
+  "level": 3,
+  "type": "story",
+  "title": "¿Quién inventó la piña colada?",
+  "title_zh": "谁发明了椰林飘香？",
+  "intro_zh": "一家酒店、一家餐厅，外加一个海盗，都说椰林飘香是自己的发明。到圣胡安亲自“调查”一下吧。",
+  "sentences": [
+    {
+      "es": "Si le preguntas a un puertorriqueño cuál es la bebida nacional, es muy probable que te diga: la piña colada.",
+      "zh": "如果你问一个波多黎各人国饮是什么，他很可能会告诉你：椰林飘香。",
+      "note": "es probable que 后面要用虚拟式：diga 是 decir 的虚拟式现在时。le… a un puertorriqueño 是间接宾语的重复，西班牙语里很常见。"
+    },
+    {
+      "es": "La receta es sencilla: ron, crema de coco y jugo de piña, todo mezclado con hielo.",
+      "zh": "配方很简单：朗姆酒、椰子奶油和菠萝汁，全部和冰混在一起。",
+      "note": "colada 来自 colar（过滤），piña colada 字面是“滤过的菠萝”。jugo 是拉美说法，西班牙说 zumo。mezclado 是 mezclar 的过去分词。"
+    },
+    {
+      "es": "Lo que no es nada sencillo es saber quién la inventó.",
+      "zh": "一点都不简单的，是弄清楚到底是谁发明了它。",
+      "note": "lo que… 是“……的事情”，引导主语从句。no… nada + 形容词表示“一点也不”。la 指 la piña colada。"
+    },
+    {
+      "es": "En San Juan hay por lo menos dos lugares que aseguran ser la cuna de la bebida.",
+      "zh": "在圣胡安，至少有两个地方声称自己是这种饮料的诞生地。",
+      "note": "por lo menos 是“至少”。asegurar 是“声称、保证”。cuna 本义是“摇篮”，引申为“发源地”。"
+    },
+    {
+      "es": "Uno es el hotel Caribe Hilton, donde dicen que un cantinero la creó a mediados del siglo veinte.",
+      "zh": "一个是加勒比希尔顿酒店，据说那里的一位调酒师在二十世纪中叶创造了它。",
+      "note": "cantinero 是拉美对调酒师的叫法（现在也常说 bartender）。a mediados de 是“在……中期”。dicen que 是“据说”。"
+    },
+    {
+      "es": "Según esta versión, el hotel quería una bebida especial que sorprendiera a sus huéspedes famosos.",
+      "zh": "按照这个说法，酒店想要一种能让它那些名人房客惊喜的特别饮料。",
+      "note": "sorprendiera 是 sorprender 的虚拟式过去未完成时：先行词 una bebida 是“想要但还不存在”的东西，所以定语从句用虚拟式。huésped 是“房客”。"
+    },
+    {
+      "es": "El otro lugar es el restaurante Barrachina, en el Viejo San Juan.",
+      "zh": "另一个地方是老圣胡安的 Barrachina 餐厅。",
+      "note": "el otro 前面不能再加 un，说“另一个”就是 otro / el otro。Barrachina 在老城的 Fortaleza 街上。"
+    },
+    {
+      "es": "En su entrada hay una placa de mármol que afirma que la piña colada nació allí.",
+      "zh": "它的门口有一块大理石牌匾，上面说椰林飘香诞生在那里。",
+      "note": "placa 是“牌匾”，mármol 是“大理石”。nació 是 nacer（出生）的过去时。afirmar 和 asegurar 近义，都是“声称”。"
+    },
+    {
+      "es": "Para complicar más las cosas, existe también una leyenda mucho más antigua.",
+      "zh": "让事情更复杂的是，还有一个古老得多的传说。",
+      "note": "para + 动词原形表示目的或结果。mucho más + 形容词是“……得多”。leyenda 是“传说”。"
+    },
+    {
+      "es": "Cuenta que un pirata puertorriqueño, Roberto Cofresí, les daba a sus marineros una mezcla de ron, coco y piña para que no perdieran el ánimo.",
+      "zh": "传说有个波多黎各海盗罗伯托·科弗雷西，给他的水手们喝朗姆酒、椰子和菠萝的混合饮料，好让他们不泄气。",
+      "note": "para que 后面必须用虚拟式；主句是过去时，所以用过去未完成虚拟式 perdieran（perder）。pirata 以 a 结尾但是阳性。Cofresí 是十九世纪真实存在的海盗。"
+    },
+    {
+      "es": "Es una historia bonita, aunque nadie haya podido probarla.",
+      "zh": "这是个美丽的故事，尽管没有人能证实它。",
+      "note": "haya podido 是虚拟式现在完成时（haber + podido）。这里的 probar 是“证明”，不是“尝”，算是个小双关。"
+    },
+    {
+      "es": "Lo que sí es seguro es que la bebida no existiría sin la crema de coco enlatada, que también se inventó en la isla.",
+      "zh": "可以确定的是，没有罐装椰子奶油，这种饮料就不会存在，而罐装椰子奶油也是在岛上发明的。",
+      "note": "existiría 是条件式：“（那样的话）就不会存在”。sí 在这里加强肯定语气。enlatada 来自 lata（罐头）。se inventó 是无人称被动。"
+    },
+    {
+      "es": "Antes, sacar la crema del coco era un trabajo tan lento que nadie habría querido hacerlo en un bar lleno.",
+      "zh": "以前，从椰子里取出奶油是件非常慢的活儿，在挤满人的酒吧里谁也不会愿意做。",
+      "note": "habría querido 是条件式完成时（haber 的条件式 + 过去分词）：“本来不会愿意”。tan… que… 是“如此……以至于……”。"
+    },
+    {
+      "es": "Con el tiempo, la piña colada se hizo famosa en todo el mundo y Puerto Rico la declaró su bebida oficial.",
+      "zh": "随着时间推移，椰林飘香在全世界出了名，波多黎各还宣布它为官方饮料。",
+      "note": "hacerse + 形容词是“变得……”，hizo 是 hacer 的过去时。con el tiempo 是“随着时间”。"
+    },
+    {
+      "es": "Si visitas San Juan, te recomiendo que hagas tu propia investigación.",
+      "zh": "如果你去圣胡安，我建议你自己做一番调查。",
+      "note": "recomendar que + 虚拟式：hagas 是 hacer 的虚拟式现在时。propio 放在名词前是“自己的”。"
+    },
+    {
+      "es": "Pide una en cada lugar, compáralas con calma y decide quién tiene razón.",
+      "zh": "在每个地方都点一杯，慢慢比较，然后决定谁说得对。",
+      "note": "pide、compara、decide 都是 tú 命令式；compáralas = compara + las，要加重音。tener razón 是“有道理、说得对”。"
+    },
+    {
+      "es": "Eso sí: es posible que después de la segunda ya no te importe la respuesta.",
+      "zh": "不过说真的：喝完第二杯之后，你可能已经不在乎答案了。",
+      "note": "eso sí 用来加一句提醒：“不过、话说回来”。es posible que + 虚拟式：importe 来自 importar。la segunda 后面省略了 piña colada。"
+    },
+    {
+      "es": "Y si no bebes alcohol, pídela «virgen», sin ron: sabe igual de bien y la discusión sigue siendo la misma.",
+      "zh": "如果你不喝酒，就点“无酒精版”，不加朗姆酒：味道一样好，争论也照旧。",
+      "note": "pídela = pide + la。sabe 这里来自 saber 的另一个意思“有……味道”。igual de + 形容词/副词是“同样地……”。seguir + 副动词是“仍然……”。"
+    }
+  ],
+  "phrases": {
+    "por lo menos": "至少",
+    "a mediados del": "在……中期",
+    "para que": "为了，好让（+虚拟式）",
+    "lo que": "……的事情",
+    "con el tiempo": "随着时间推移",
+    "tiene razón": "说得对（tener razón）",
+    "eso sí": "不过，话说回来",
+    "ya no": "不再",
+    "igual de bien": "同样好",
+    "es muy probable que": "很可能……（+虚拟式）",
+    "es posible que": "可能……（+虚拟式）",
+    "con calma": "不慌不忙地",
+    "sigue siendo": "仍然是",
+    "se hizo famosa": "变得有名"
+  },
+  "gloss": {
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "le": [
+      "le",
+      "给他/她/您/它（间接宾语代词）",
+      "to him/her/you/it"
+    ],
+    "preguntas": [
+      "preguntar",
+      "问（现在时，你）",
+      "you ask"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "puertorriqueño": [
+      "el puertorriqueño",
+      "波多黎各人；波多黎各的",
+      "Puerto Rican"
+    ],
+    "cuál": [
+      "cuál",
+      "哪一个，什么",
+      "which, what"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "bebida": [
+      "la bebida",
+      "饮料",
+      "drink, beverage"
+    ],
+    "nacional": [
+      "nacional",
+      "国家的",
+      "national"
+    ],
+    "muy": [
+      "muy",
+      "很，非常",
+      "very"
+    ],
+    "probable": [
+      "probable",
+      "很可能的",
+      "probable, likely"
+    ],
+    "que": [
+      "que",
+      "（连词）……说/认为的内容；（关系代词）……的；(tan…que) 以至于；比",
+      "that, which, than"
+    ],
+    "te": [
+      "te",
+      "你（宾语代词）；给你",
+      "you, to you"
+    ],
+    "diga": [
+      "decir",
+      "说，告诉（虚拟式现在时，他）",
+      "tell (subjunctive)"
+    ],
+    "piña": [
+      "la piña",
+      "菠萝",
+      "pineapple"
+    ],
+    "colada": [
+      "colado",
+      "过滤的；(piña colada) 椰林飘香",
+      "strained; (piña colada)"
+    ],
+    "receta": [
+      "la receta",
+      "配方，食谱",
+      "recipe"
+    ],
+    "sencilla": [
+      "sencillo",
+      "简单的",
+      "simple"
+    ],
+    "ron": [
+      "el ron",
+      "朗姆酒",
+      "rum"
+    ],
+    "crema": [
+      "la crema",
+      "奶油；(queso crema) 奶油奶酪",
+      "cream"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "coco": [
+      "el coco",
+      "椰子",
+      "coconut"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "jugo": [
+      "el jugo",
+      "果汁",
+      "juice"
+    ],
+    "todo": [
+      "todo",
+      "一切，全部；整个",
+      "everything, all"
+    ],
+    "mezclado": [
+      "mezclar",
+      "混合的（过去分词）",
+      "mixed, blended"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "hielo": [
+      "el hielo",
+      "冰",
+      "ice"
+    ],
+    "lo": [
+      "lo",
+      "它，他（直接宾语代词）；(lo + 形容词) ……的东西",
+      "it, him; the ... thing"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "nada": [
+      "nada",
+      "什么都不，一点也不；(nada más) 仅此而已",
+      "nothing, not at all"
+    ],
+    "sencillo": [
+      "sencillo",
+      "简单的",
+      "simple"
+    ],
+    "saber": [
+      "saber",
+      "知道；会",
+      "to know"
+    ],
+    "quién": [
+      "quién",
+      "谁",
+      "who"
+    ],
+    "inventó": [
+      "inventar",
+      "发明（过去时，他；se inventó 被发明）",
+      "invented"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "san": [
+      "San Juan",
+      "圣（用在男性圣人名前）；(San Juan) 圣胡安",
+      "Saint; (San Juan)"
+    ],
+    "juan": [
+      "San Juan",
+      "圣胡安（波多黎各首府）",
+      "San Juan (capital)"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is, there are"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "menos": [
+      "menos",
+      "(por lo menos) 至少",
+      "(at least)"
+    ],
+    "dos": [
+      "dos",
+      "二，两个",
+      "two"
+    ],
+    "lugares": [
+      "el lugar",
+      "地方",
+      "places"
+    ],
+    "aseguran": [
+      "asegurar",
+      "声称，保证（现在时，它们）",
+      "they claim, assure"
+    ],
+    "ser": [
+      "ser",
+      "是",
+      "to be"
+    ],
+    "cuna": [
+      "la cuna",
+      "摇篮；发源地",
+      "cradle, birthplace"
+    ],
+    "uno": [
+      "uno",
+      "一个",
+      "one"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "hotel": [
+      "el hotel",
+      "酒店",
+      "hotel"
+    ],
+    "caribe": [
+      "Caribe Hilton",
+      "加勒比（希尔顿酒店名的一部分）",
+      "Caribe (Hilton hotel)"
+    ],
+    "hilton": [
+      "Caribe Hilton",
+      "希尔顿（圣胡安的加勒比希尔顿酒店）",
+      "Hilton (hotel in San Juan)"
+    ],
+    "donde": [
+      "donde",
+      "在那里，……的地方",
+      "where"
+    ],
+    "dicen": [
+      "decir",
+      "说（现在时，他们）；据说",
+      "they say"
+    ],
+    "cantinero": [
+      "el cantinero",
+      "调酒师（拉美用法）",
+      "bartender"
+    ],
+    "creó": [
+      "crear",
+      "创造（过去时，他）",
+      "created"
+    ],
+    "mediados": [
+      "mediados",
+      "(a mediados de) 在……中期",
+      "(in the middle of)"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "siglo": [
+      "el siglo",
+      "世纪",
+      "century"
+    ],
+    "veinte": [
+      "veinte",
+      "二十",
+      "twenty"
+    ],
+    "según": [
+      "según",
+      "按照，根据",
+      "according to"
+    ],
+    "esta": [
+      "este",
+      "这个（阴性）",
+      "this"
+    ],
+    "versión": [
+      "la versión",
+      "版本，说法",
+      "version"
+    ],
+    "quería": [
+      "querer",
+      "想要（未完成过去时，它）",
+      "wanted"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "especial": [
+      "especial",
+      "特别的",
+      "special"
+    ],
+    "sorprendiera": [
+      "sorprender",
+      "使惊喜（虚拟式过去未完成时，它）",
+      "surprise (past subjunctive)"
+    ],
+    "sus": [
+      "su",
+      "他的，她的，它的（复数）",
+      "his, her, its (plural)"
+    ],
+    "huéspedes": [
+      "el huésped",
+      "房客，客人",
+      "guests"
+    ],
+    "famosos": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "otro": [
+      "otro",
+      "另一个",
+      "other, another"
+    ],
+    "lugar": [
+      "el lugar",
+      "地方",
+      "place"
+    ],
+    "restaurante": [
+      "el restaurante",
+      "餐厅",
+      "restaurant"
+    ],
+    "barrachina": [
+      "Barrachina",
+      "巴拉奇纳（老圣胡安的一家餐厅）",
+      "Barrachina (restaurant in Old San Juan)"
+    ],
+    "viejo": [
+      "viejo",
+      "老的；(Viejo San Juan) 老圣胡安",
+      "old; (Old San Juan)"
+    ],
+    "su": [
+      "su",
+      "他的，她的，它的，他们的",
+      "his, her, its, their"
+    ],
+    "entrada": [
+      "la entrada",
+      "入口，门口",
+      "entrance"
+    ],
+    "placa": [
+      "la placa",
+      "牌匾",
+      "plaque"
+    ],
+    "mármol": [
+      "el mármol",
+      "大理石",
+      "marble"
+    ],
+    "afirma": [
+      "afirmar",
+      "声称，断言（现在时，它）",
+      "states, claims"
+    ],
+    "nació": [
+      "nacer",
+      "诞生（过去时，它）",
+      "was born"
+    ],
+    "allí": [
+      "allí",
+      "那里",
+      "there"
+    ],
+    "para": [
+      "para",
+      "为了；对……来说",
+      "for, in order to"
+    ],
+    "complicar": [
+      "complicar",
+      "使复杂",
+      "to complicate"
+    ],
+    "más": [
+      "más",
+      "更；最；再",
+      "more, most"
+    ],
+    "las": [
+      "las",
+      "这些（阴性复数定冠词）",
+      "the"
+    ],
+    "cosas": [
+      "la cosa",
+      "事情，东西",
+      "things"
+    ],
+    "existe": [
+      "existir",
+      "存在，有（现在时，它）",
+      "exists, there is"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also, too"
+    ],
+    "leyenda": [
+      "la leyenda",
+      "传说",
+      "legend"
+    ],
+    "mucho": [
+      "mucho",
+      "很多；非常",
+      "a lot, much"
+    ],
+    "antigua": [
+      "antiguo",
+      "古老的",
+      "old, ancient"
+    ],
+    "cuenta": [
+      "contar",
+      "讲述（现在时，它）",
+      "tells, recounts"
+    ],
+    "pirata": [
+      "el pirata",
+      "海盗",
+      "pirate"
+    ],
+    "roberto": [
+      "Roberto",
+      "罗伯托（男名）",
+      "Roberto (name)"
+    ],
+    "cofresí": [
+      "Roberto Cofresí",
+      "科弗雷西（十九世纪波多黎各著名海盗）",
+      "Cofresí (Puerto Rican pirate)"
+    ],
+    "les": [
+      "les",
+      "给他们/你们/它们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "daba": [
+      "dar",
+      "给（未完成过去时，他）",
+      "used to give"
+    ],
+    "marineros": [
+      "el marinero",
+      "水手",
+      "sailors"
+    ],
+    "mezcla": [
+      "la mezcla",
+      "混合物",
+      "mixture"
+    ],
+    "perdieran": [
+      "perder",
+      "失去（虚拟式过去未完成时，他们）",
+      "lose (past subjunctive)"
+    ],
+    "ánimo": [
+      "el ánimo",
+      "精神，士气",
+      "spirits, morale"
+    ],
+    "historia": [
+      "la historia",
+      "故事；历史",
+      "story; history"
+    ],
+    "bonita": [
+      "bonito",
+      "美丽的，好听的",
+      "pretty, nice"
+    ],
+    "aunque": [
+      "aunque",
+      "虽然，尽管",
+      "although"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "haya": [
+      "haber",
+      "（助动词，虚拟式现在时）已经",
+      "has (subjunctive auxiliary)"
+    ],
+    "podido": [
+      "poder",
+      "能够（过去分词）",
+      "been able"
+    ],
+    "probarla": [
+      "probar + la",
+      "证明它（probar：证明；尝）",
+      "to prove it"
+    ],
+    "sí": [
+      "sí",
+      "是的；确实（加强语气）",
+      "yes; indeed"
+    ],
+    "seguro": [
+      "seguro",
+      "确定的",
+      "certain, sure"
+    ],
+    "existiría": [
+      "existir",
+      "会存在（条件式，它）",
+      "would exist"
+    ],
+    "sin": [
+      "sin",
+      "没有，不带",
+      "without"
+    ],
+    "enlatada": [
+      "enlatado",
+      "罐装的",
+      "canned"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "isla": [
+      "la isla",
+      "岛",
+      "island"
+    ],
+    "antes": [
+      "antes",
+      "以前，从前",
+      "before, formerly"
+    ],
+    "sacar": [
+      "sacar",
+      "取出",
+      "to take out, extract"
+    ],
+    "era": [
+      "ser",
+      "是（未完成过去时，我/它）",
+      "was"
+    ],
+    "trabajo": [
+      "el trabajo",
+      "工作，活儿",
+      "work, job"
+    ],
+    "tan": [
+      "tan",
+      "这么，如此",
+      "so, such"
+    ],
+    "lento": [
+      "lento",
+      "慢的",
+      "slow"
+    ],
+    "habría": [
+      "haber",
+      "（助动词，条件式）本来会",
+      "would have"
+    ],
+    "querido": [
+      "querer",
+      "愿意，想要（过去分词）",
+      "wanted"
+    ],
+    "hacerlo": [
+      "hacer + lo",
+      "做这件事",
+      "to do it"
+    ],
+    "bar": [
+      "el bar",
+      "酒吧",
+      "bar"
+    ],
+    "lleno": [
+      "lleno",
+      "满的，挤满人的",
+      "full"
+    ],
+    "tiempo": [
+      "el tiempo",
+      "时间",
+      "time"
+    ],
+    "hizo": [
+      "hacerse",
+      "变得（过去时，se hizo）",
+      "became"
+    ],
+    "famosa": [
+      "famoso",
+      "有名的",
+      "famous"
+    ],
+    "mundo": [
+      "el mundo",
+      "世界",
+      "world"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（字面“富饶的港口”）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "declaró": [
+      "declarar",
+      "宣布（过去时，它）",
+      "declared"
+    ],
+    "oficial": [
+      "oficial",
+      "官方的",
+      "official"
+    ],
+    "visitas": [
+      "visitar",
+      "参观，去（现在时，你）",
+      "you visit"
+    ],
+    "recomiendo": [
+      "recomendar",
+      "建议，推荐（现在时，我）",
+      "I recommend"
+    ],
+    "hagas": [
+      "hacer",
+      "做（虚拟式现在时，你）",
+      "do, make (subjunctive)"
+    ],
+    "tu": [
+      "tu",
+      "你的",
+      "your"
+    ],
+    "propia": [
+      "propio",
+      "自己的",
+      "own"
+    ],
+    "investigación": [
+      "la investigación",
+      "调查，研究",
+      "research, investigation"
+    ],
+    "pide": [
+      "pedir",
+      "点（命令式，你）",
+      "order (imperative)"
+    ],
+    "cada": [
+      "cada",
+      "每个",
+      "each, every"
+    ],
+    "compáralas": [
+      "comparar + las",
+      "比较它们（命令式，你）",
+      "compare them"
+    ],
+    "calma": [
+      "la calma",
+      "平静；(con calma) 不慌不忙",
+      "calm; (calmly)"
+    ],
+    "decide": [
+      "decidir",
+      "决定（命令式，你）",
+      "decide (imperative)"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）；(tiene razón) 说得对",
+      "has; you have"
+    ],
+    "razón": [
+      "la razón",
+      "道理；(tener razón) 说得对；(con razón) 难怪",
+      "reason; (to be right; no wonder)"
+    ],
+    "eso": [
+      "eso",
+      "那个，那件事；(por eso) 所以；(eso sí) 不过",
+      "that"
+    ],
+    "posible": [
+      "posible",
+      "可能的",
+      "possible"
+    ],
+    "después": [
+      "después",
+      "然后，之后",
+      "afterwards, then"
+    ],
+    "segunda": [
+      "segundo",
+      "第二个（阴性）",
+      "second"
+    ],
+    "ya": [
+      "ya",
+      "已经；(ya no) 不再",
+      "already; (no longer)"
+    ],
+    "importe": [
+      "importar",
+      "使在乎（虚拟式现在时；no te importe 你不在乎）",
+      "matter (subjunctive)"
+    ],
+    "respuesta": [
+      "la respuesta",
+      "答案，回答",
+      "answer"
+    ],
+    "bebes": [
+      "beber",
+      "喝（现在时，你）",
+      "you drink"
+    ],
+    "alcohol": [
+      "el alcohol",
+      "酒精，酒",
+      "alcohol"
+    ],
+    "pídela": [
+      "pedir + la",
+      "点它（命令式，你）",
+      "order it"
+    ],
+    "virgen": [
+      "virgen",
+      "无酒精的（指鸡尾酒）",
+      "virgin (non-alcoholic)"
+    ],
+    "sabe": [
+      "saber",
+      "有……味道，尝起来（现在时，它）",
+      "tastes"
+    ],
+    "igual": [
+      "igual",
+      "一样；(igual de bien) 同样好",
+      "equally, the same"
+    ],
+    "bien": [
+      "bien",
+      "好；（口语）很，非常",
+      "well; (colloquial) very"
+    ],
+    "discusión": [
+      "la discusión",
+      "争论",
+      "argument, debate"
+    ],
+    "sigue": [
+      "seguir",
+      "继续，仍然（现在时，它）",
+      "continues, is still"
+    ],
+    "siendo": [
+      "ser",
+      "是（副动词；sigue siendo 仍然是）",
+      "being"
+    ],
+    "misma": [
+      "mismo",
+      "同样的，同一个",
+      "same"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿Qué ingredientes lleva la piña colada?",
+      "options": [
+        "Ron, limón y azúcar",
+        "Café, leche y ron",
+        "Jugo de china y hielo",
+        "Ron, crema de coco y jugo de piña"
+      ],
+      "answer": 3,
+      "why": "配方是 ron, crema de coco y jugo de piña, todo mezclado con hielo。"
+    },
+    {
+      "q": "¿Qué hay en la entrada del restaurante Barrachina?",
+      "options": [
+        "Un barco pirata",
+        "Una placa de mármol",
+        "Una botella gigante",
+        "Una foto del cantinero"
+      ],
+      "answer": 1,
+      "why": "文中说 En su entrada hay una placa de mármol（门口有一块大理石牌匾）。"
+    },
+    {
+      "q": "Según el texto, ¿quién inventó la piña colada?",
+      "options": [
+        "No se sabe con seguridad",
+        "El pirata Cofresí, sin duda",
+        "Un turista famoso",
+        "Un cocinero de España"
+      ],
+      "answer": 0,
+      "why": "文章说有好几个地方都声称是发源地，海盗的传说也没人能证实，所以并没有确定的答案。"
+    }
+  ]
+}

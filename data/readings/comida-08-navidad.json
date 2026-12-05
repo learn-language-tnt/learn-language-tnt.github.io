@@ -1,0 +1,1041 @@
+{
+  "id": "comida-08-navidad",
+  "topic": "comida",
+  "level": 3,
+  "type": "story",
+  "title": "La Navidad se come",
+  "title_zh": "圣诞节是用来吃的",
+  "intro_zh": "波多黎各的圣诞季长得出奇，全家人像流水线一样包 pasteles。还有一个能让家人翻脸的问题：要不要加番茄酱？",
+  "sentences": [
+    {
+      "es": "Dicen que la Navidad de Puerto Rico es la más larga del mundo: empieza después del Día de Acción de Gracias y no termina hasta bien entrado enero.",
+      "zh": "人们说波多黎各的圣诞节是世界上最长的：感恩节一过就开始，一直到一月过了好些天才结束。",
+      "note": "dicen que 是“据说”。bien entrado enero 是“一月已经过了不少”的意思。一月六日的三王节之后还有 octavitas 和圣塞巴斯蒂安街节。"
+    },
+    {
+      "es": "Y en todas esas semanas, la comida es la verdadera protagonista.",
+      "zh": "在这好几个星期里，食物才是真正的主角。",
+      "note": "protagonista 以 a 结尾，阴阳性同形，这里跟着 la comida 用阴性。verdadero 是“真正的”。"
+    },
+    {
+      "es": "El plato más esperado son los pasteles, que no tienen nada que ver con un pastel de cumpleaños.",
+      "zh": "最令人期待的是 pasteles，它和生日蛋糕一点关系也没有。",
+      "note": "no tener nada que ver con… 是“和……毫无关系”。在波多黎各 pastel 指这种咸的“粽子”，生日蛋糕叫 bizcocho。动词 son 与后面的复数表语一致。"
+    },
+    {
+      "es": "Son una masa de guineo verde, yautía y plátano, rellena de carne de cerdo guisada.",
+      "zh": "它是用青香蕉、芋头和大蕉做成的面团，里面包着炖猪肉。",
+      "note": "guisada 来自 guisar（炖）。guineo 是香蕉，plátano 是大蕉，两种都用青的。对中国人来说，可以把它想象成加勒比版的粽子。"
+    },
+    {
+      "es": "Se envuelven en hojas de plátano, se amarran con hilo y se hierven en agua con sal.",
+      "zh": "用大蕉叶包起来，用线捆好，再放进盐水里煮。",
+      "note": "三个动词都是 se 被动句：envolver（包，o 变 ue）、amarrar（捆，拉美常用）、hervir（煮，e 变 ie）。"
+    },
+    {
+      "es": "Hacerlos da tanto trabajo que es necesario que toda la familia ayude.",
+      "zh": "做 pasteles 太费工夫了，必须全家人一起帮忙。",
+      "note": "dar trabajo 是“费事”。es necesario que + 虚拟式：ayude 来自 ayudar。动词原形 hacerlos 在这里作主语。"
+    },
+    {
+      "es": "En mi casa, la abuela manda: quiere que los nietos guayen los guineos y que los tíos corten la carne.",
+      "zh": "在我家，奶奶说了算：她要孙子孙女们擦香蕉泥，要叔叔舅舅们切肉。",
+      "note": "querer que + 虚拟式：guayen（guayar）、corten（cortar）。guayar 是波多黎各用词，意思是用擦板擦碎，别处说 rallar。mandar 是“发号施令”。"
+    },
+    {
+      "es": "Mi tarea es amarrar los pasteles, y abuela siempre me pide que los apriete más.",
+      "zh": "我的任务是捆 pasteles，奶奶总是叫我捆得再紧一点。",
+      "note": "pedir que + 虚拟式：apriete 来自 apretar（弄紧，e 变 ie）。口语里称呼自家长辈常省略冠词：abuela 而不是 la abuela。"
+    },
+    {
+      "es": "Trabajamos como en una fábrica, pero con música, chistes y chismes.",
+      "zh": "我们像在工厂里一样干活，不过有音乐、笑话和八卦。",
+      "note": "chiste 是“笑话”，chisme 是“八卦、闲话”，两个词只差一个字母，别弄混。como en… 是“像在……一样”。"
+    },
+    {
+      "es": "En una tarde hacemos más de cien, y muchos se guardan en el congelador para el resto de las fiestas.",
+      "zh": "一个下午我们能做一百多个，很多都放进冰柜，留着整个节日期间吃。",
+      "note": "más de + 数字是“超过”（不用 que）。congelador 是冷冻柜。las fiestas 这里特指圣诞节庆期间。"
+    },
+    {
+      "es": "Mientras tanto, mi tío prepara el coquito, una bebida cremosa de leche de coco, canela y ron.",
+      "zh": "与此同时，我叔叔在调 coquito，那是一种用椰奶、肉桂和朗姆酒做的浓稠饮料。",
+      "note": "mientras tanto 是“与此同时”。coquito 字面是“小椰子”，常被比作波多黎各版的蛋奶酒，只在圣诞季喝。"
+    },
+    {
+      "es": "Cada familia tiene su receta secreta y está convencida de que la suya es la mejor.",
+      "zh": "每个家庭都有自己的秘方，并且坚信自家的最好。",
+      "note": "estar convencido de que… 是“坚信……”。la suya 是物主代词，代替 su receta。cada 后面永远跟单数。"
+    },
+    {
+      "es": "Si alguien te regala una botella de coquito, es señal de que te aprecia de verdad.",
+      "zh": "如果有人送你一瓶 coquito，那说明他是真心看重你。",
+      "note": "regalar 是“送（礼物）”。es señal de que… 是“这表明……”。de verdad 是“真正地”。"
+    },
+    {
+      "es": "De postre no puede faltar el arroz con dulce: arroz cocido con leche de coco, jengibre, canela y pasas.",
+      "zh": "甜点少不了 arroz con dulce：用椰奶、姜、肉桂和葡萄干煮的米饭。",
+      "note": "no puede faltar 是“不能缺少”。de postre 是“作为甜点”。cocido 是 cocer（煮）的过去分词。pasas 是葡萄干。"
+    },
+    {
+      "es": "A mí me gustaría que no le pusieran pasas, pero en mi familia nadie me hace caso.",
+      "zh": "我倒希望他们别放葡萄干，可是家里没人听我的。",
+      "note": "me gustaría que + 虚拟式过去未完成时：pusieran 来自 poner。hacer caso 是“理会、听从”。le 指“往它（饭）里”。"
+    },
+    {
+      "es": "En la mesa también hay lechón asado y arroz con gandules, por si alguien todavía tuviera hambre.",
+      "zh": "桌上还有烤乳猪和木豆饭，以防还有人没吃饱。",
+      "note": "por si 是“以防万一”，后面用虚拟式过去未完成时 tuviera（tener）显得可能性更小，带点幽默。"
+    },
+    {
+      "es": "Y existe una discusión eterna: ¿los pasteles se comen con ketchup o sin ketchup?",
+      "zh": "还有一个永恒的争论：pasteles 到底要不要蘸番茄酱吃？",
+      "note": "这是波多黎各真实存在的“家庭战争”，每年圣诞节都要吵一遍。se comen 是 se 被动句：“（人们）吃”。"
+    },
+    {
+      "es": "Mi abuela dice que quien les eche ketchup a sus pasteles no merece comerlos.",
+      "zh": "我奶奶说，谁往她的 pasteles 上挤番茄酱，谁就不配吃。",
+      "note": "quien + 虚拟式表示“任何……的人”：eche 来自 echar（倒、加）。merecer 是“配得上、值得”。les… a sus pasteles 是间接宾语重复。"
+    },
+    {
+      "es": "Yo no opino, porque quiero que me siga invitando.",
+      "zh": "我不发表意见，因为我还想让她继续请我去。",
+      "note": "opinar 是“发表意见”。siga 是 seguir 的虚拟式；seguir + 副动词（invitando）表示“继续做”。"
+    }
+  ],
+  "phrases": {
+    "día de acción de gracias": "感恩节",
+    "bien entrado enero": "一月过了好些天",
+    "no tienen nada que ver con": "和……毫无关系",
+    "da tanto trabajo": "非常费事（dar trabajo）",
+    "es necesario que": "必须……（+虚拟式）",
+    "más de": "超过",
+    "mientras tanto": "与此同时",
+    "de verdad": "真正地",
+    "no puede faltar": "不能缺少",
+    "me hace caso": "听我的（hacer caso）",
+    "por si": "以防，万一",
+    "arroz con gandules": "木豆饭",
+    "arroz con dulce": "椰奶甜米饭（圣诞甜点）",
+    "es señal de que": "这表明……",
+    "está convencida de que": "坚信……",
+    "de postre": "作为甜点"
+  },
+  "gloss": {
+    "dicen": [
+      "decir",
+      "说（现在时，他们）；据说",
+      "they say"
+    ],
+    "que": [
+      "que",
+      "（连词）……说/认为的内容；（关系代词）……的；(tan…que) 以至于；比",
+      "that, which, than"
+    ],
+    "la": [
+      "la",
+      "这，那（阴性单数定冠词）；它，她（宾语代词）",
+      "the; it, her"
+    ],
+    "navidad": [
+      "la Navidad",
+      "圣诞节",
+      "Christmas"
+    ],
+    "de": [
+      "de",
+      "的；从；用……做的",
+      "of, from"
+    ],
+    "puerto": [
+      "Puerto Rico",
+      "波多黎各（字面“富饶的港口”）",
+      "Puerto Rico"
+    ],
+    "rico": [
+      "rico",
+      "好吃的，香的；(Puerto Rico) 波多黎各",
+      "delicious, tasty; (Puerto Rico)"
+    ],
+    "es": [
+      "ser",
+      "是（现在时，他/她/它）",
+      "is"
+    ],
+    "más": [
+      "más",
+      "更；最；再",
+      "more, most"
+    ],
+    "larga": [
+      "largo",
+      "长的",
+      "long"
+    ],
+    "del": [
+      "de + el",
+      "……的；从……（de 和 el 的缩合）",
+      "of the, from the"
+    ],
+    "mundo": [
+      "el mundo",
+      "世界",
+      "world"
+    ],
+    "empieza": [
+      "empezar",
+      "开始（现在时，它）",
+      "starts"
+    ],
+    "después": [
+      "después",
+      "然后，之后",
+      "afterwards, then"
+    ],
+    "día": [
+      "el día",
+      "天，日子",
+      "day"
+    ],
+    "acción": [
+      "la acción",
+      "行动；(Acción de Gracias) 感恩",
+      "action; (Thanksgiving)"
+    ],
+    "gracias": [
+      "gracias",
+      "谢谢；(Acción de Gracias) 感恩节",
+      "thanks; (Thanksgiving)"
+    ],
+    "y": [
+      "y",
+      "和，而且",
+      "and"
+    ],
+    "no": [
+      "no",
+      "不，没有",
+      "no, not"
+    ],
+    "termina": [
+      "terminar",
+      "结束（现在时，它）",
+      "ends"
+    ],
+    "hasta": [
+      "hasta",
+      "直到",
+      "until"
+    ],
+    "bien": [
+      "bien",
+      "好；（口语）很，非常",
+      "well; (colloquial) very"
+    ],
+    "entrado": [
+      "entrado",
+      "(bien entrado enero) 一月过了好些天",
+      "(well into January)"
+    ],
+    "enero": [
+      "enero",
+      "一月",
+      "January"
+    ],
+    "en": [
+      "en",
+      "在……里/上",
+      "in, on, at"
+    ],
+    "todas": [
+      "todo",
+      "所有的",
+      "all"
+    ],
+    "esas": [
+      "ese",
+      "那些（阴性复数）",
+      "those"
+    ],
+    "semanas": [
+      "la semana",
+      "星期，周",
+      "weeks"
+    ],
+    "comida": [
+      "la comida",
+      "食物，饭",
+      "food, meal"
+    ],
+    "verdadera": [
+      "verdadero",
+      "真正的",
+      "true, real"
+    ],
+    "protagonista": [
+      "la protagonista",
+      "主角",
+      "protagonist, star"
+    ],
+    "el": [
+      "el",
+      "这，那（阳性单数定冠词）",
+      "the"
+    ],
+    "plato": [
+      "el plato",
+      "一道菜；盘子",
+      "dish; plate"
+    ],
+    "esperado": [
+      "esperado",
+      "被期待的",
+      "awaited, anticipated"
+    ],
+    "son": [
+      "ser",
+      "是（现在时，他们/它们）",
+      "are"
+    ],
+    "los": [
+      "los",
+      "这些（阳性复数定冠词）；它们（宾语代词）",
+      "the; them"
+    ],
+    "pasteles": [
+      "el pastel",
+      "大蕉叶包的肉馅“粽子”（波多黎各圣诞食品）",
+      "pasteles (PR tamale-like parcels)"
+    ],
+    "tienen": [
+      "tener",
+      "有（现在时，他们）",
+      "they have"
+    ],
+    "nada": [
+      "nada",
+      "什么都不，一点也不；(nada más) 仅此而已",
+      "nothing, not at all"
+    ],
+    "ver": [
+      "ver",
+      "看；(nada que ver con) 和……毫无关系",
+      "to see; (nothing to do with)"
+    ],
+    "con": [
+      "con",
+      "和；带有；用",
+      "with"
+    ],
+    "un": [
+      "un",
+      "一个（阳性不定冠词）",
+      "a, an"
+    ],
+    "pastel": [
+      "el pastel",
+      "蛋糕（一般用法）",
+      "cake"
+    ],
+    "cumpleaños": [
+      "el cumpleaños",
+      "生日",
+      "birthday"
+    ],
+    "una": [
+      "una",
+      "一个（阴性不定冠词）",
+      "a, an; one"
+    ],
+    "masa": [
+      "la masa",
+      "面团",
+      "dough"
+    ],
+    "guineo": [
+      "el guineo",
+      "香蕉（波多黎各用法）",
+      "banana (PR usage)"
+    ],
+    "verde": [
+      "verde",
+      "绿的；没熟的，青的",
+      "green; unripe"
+    ],
+    "yautía": [
+      "la yautía",
+      "芋头类根茎（热带根茎蔬菜）",
+      "taro-like root vegetable"
+    ],
+    "plátano": [
+      "el plátano",
+      "大蕉（做菜用的芭蕉）",
+      "plantain"
+    ],
+    "rellena": [
+      "relleno",
+      "有馅的；(rellena de) 包着……馅",
+      "stuffed, filled"
+    ],
+    "carne": [
+      "la carne",
+      "肉",
+      "meat"
+    ],
+    "cerdo": [
+      "el cerdo",
+      "猪；猪肉",
+      "pig; pork"
+    ],
+    "guisada": [
+      "guisado",
+      "炖的",
+      "stewed"
+    ],
+    "se": [
+      "se",
+      "（自反/无人称代词）自己；被；人们",
+      "oneself; (passive/impersonal marker)"
+    ],
+    "envuelven": [
+      "envolver",
+      "包（现在时，se envuelven 被包起来）",
+      "are wrapped"
+    ],
+    "hojas": [
+      "la hoja",
+      "叶子",
+      "leaves"
+    ],
+    "amarran": [
+      "amarrar",
+      "捆，绑（现在时，se amarran 被捆好）",
+      "are tied"
+    ],
+    "hilo": [
+      "el hilo",
+      "线，细绳",
+      "string, thread"
+    ],
+    "hierven": [
+      "hervir",
+      "煮（现在时，se hierven 被煮）",
+      "are boiled"
+    ],
+    "agua": [
+      "el agua",
+      "水",
+      "water"
+    ],
+    "sal": [
+      "la sal",
+      "盐",
+      "salt"
+    ],
+    "hacerlos": [
+      "hacer + los",
+      "做它们",
+      "to make them"
+    ],
+    "da": [
+      "dar",
+      "给（现在时，他）；(dar forma) 做成形状；(dar trabajo) 费事",
+      "gives"
+    ],
+    "tanto": [
+      "tanto",
+      "这么多；(mientras tanto) 与此同时",
+      "so much; (meanwhile)"
+    ],
+    "trabajo": [
+      "el trabajo",
+      "工作，活儿",
+      "work, job"
+    ],
+    "necesario": [
+      "necesario",
+      "必要的",
+      "necessary"
+    ],
+    "toda": [
+      "todo",
+      "整个，全部的",
+      "all, whole"
+    ],
+    "familia": [
+      "la familia",
+      "家庭，家人",
+      "family"
+    ],
+    "ayude": [
+      "ayudar",
+      "帮忙（虚拟式现在时，她）",
+      "help (subjunctive)"
+    ],
+    "mi": [
+      "mi",
+      "我的",
+      "my"
+    ],
+    "casa": [
+      "la casa",
+      "家，房子",
+      "house, home"
+    ],
+    "abuela": [
+      "la abuela",
+      "奶奶，外婆",
+      "grandmother"
+    ],
+    "manda": [
+      "mandar",
+      "发号施令，说了算（现在时，她）",
+      "is in charge, gives orders"
+    ],
+    "quiere": [
+      "querer",
+      "想要（现在时，您/她）",
+      "want(s)"
+    ],
+    "nietos": [
+      "el nieto",
+      "孙子孙女，外孙",
+      "grandchildren"
+    ],
+    "guayen": [
+      "guayar",
+      "擦碎，擦成泥（虚拟式现在时，他们；波多黎各用词）",
+      "grate (subjunctive, PR word)"
+    ],
+    "guineos": [
+      "el guineo",
+      "香蕉（波多黎各用法）",
+      "bananas (PR usage)"
+    ],
+    "tíos": [
+      "el tío",
+      "叔叔舅舅们（也包括姑姑阿姨）",
+      "uncles (and aunts)"
+    ],
+    "corten": [
+      "cortar",
+      "切（虚拟式现在时，他们）",
+      "cut (subjunctive)"
+    ],
+    "tarea": [
+      "la tarea",
+      "任务",
+      "task, job"
+    ],
+    "amarrar": [
+      "amarrar",
+      "捆，绑",
+      "to tie"
+    ],
+    "siempre": [
+      "siempre",
+      "总是",
+      "always"
+    ],
+    "me": [
+      "me",
+      "我（宾语代词）；给我",
+      "me, to me"
+    ],
+    "pide": [
+      "pedir",
+      "点，要；请求（现在时，他/她）",
+      "orders, asks for"
+    ],
+    "apriete": [
+      "apretar",
+      "弄紧，勒紧（虚拟式现在时，我）",
+      "tighten (subjunctive)"
+    ],
+    "trabajamos": [
+      "trabajar",
+      "工作，干活（现在时，我们）",
+      "we work"
+    ],
+    "como": [
+      "como",
+      "像，如同；比如",
+      "like, as; such as"
+    ],
+    "fábrica": [
+      "la fábrica",
+      "工厂",
+      "factory"
+    ],
+    "pero": [
+      "pero",
+      "但是",
+      "but"
+    ],
+    "música": [
+      "la música",
+      "音乐",
+      "music"
+    ],
+    "chistes": [
+      "el chiste",
+      "笑话",
+      "jokes"
+    ],
+    "chismes": [
+      "el chisme",
+      "八卦，闲话",
+      "gossip"
+    ],
+    "tarde": [
+      "la tarde",
+      "下午",
+      "afternoon"
+    ],
+    "hacemos": [
+      "hacer",
+      "做（现在时，我们）",
+      "we make"
+    ],
+    "cien": [
+      "cien",
+      "一百",
+      "a hundred"
+    ],
+    "muchos": [
+      "mucho",
+      "很多的",
+      "many"
+    ],
+    "guardan": [
+      "guardar",
+      "存放（现在时，se guardan 被存放）",
+      "are stored"
+    ],
+    "congelador": [
+      "el congelador",
+      "冷冻柜",
+      "freezer"
+    ],
+    "para": [
+      "para",
+      "为了；对……来说",
+      "for, in order to"
+    ],
+    "resto": [
+      "el resto",
+      "其余部分",
+      "rest"
+    ],
+    "las": [
+      "las",
+      "这些（阴性复数定冠词）",
+      "the"
+    ],
+    "fiestas": [
+      "la fiesta",
+      "节日，节庆",
+      "holidays, festivities"
+    ],
+    "mientras": [
+      "mientras",
+      "当……的时候；(mientras tanto) 与此同时",
+      "while; (meanwhile)"
+    ],
+    "tío": [
+      "el tío",
+      "叔叔，舅舅",
+      "uncle"
+    ],
+    "prepara": [
+      "preparar",
+      "准备，调制（现在时，他）",
+      "prepares"
+    ],
+    "coquito": [
+      "el coquito",
+      "椰奶朗姆酒（波多黎各圣诞饮料）",
+      "coquito (coconut Christmas drink)"
+    ],
+    "bebida": [
+      "la bebida",
+      "饮料",
+      "drink, beverage"
+    ],
+    "cremosa": [
+      "cremoso",
+      "奶油般浓稠的",
+      "creamy"
+    ],
+    "leche": [
+      "la leche",
+      "牛奶，奶",
+      "milk"
+    ],
+    "coco": [
+      "el coco",
+      "椰子",
+      "coconut"
+    ],
+    "canela": [
+      "la canela",
+      "肉桂",
+      "cinnamon"
+    ],
+    "ron": [
+      "el ron",
+      "朗姆酒",
+      "rum"
+    ],
+    "cada": [
+      "cada",
+      "每个",
+      "each, every"
+    ],
+    "tiene": [
+      "tener",
+      "有（现在时，他/它/您）；(tiene razón) 说得对",
+      "has; you have"
+    ],
+    "su": [
+      "su",
+      "他的，她的，它的，他们的",
+      "his, her, its, their"
+    ],
+    "receta": [
+      "la receta",
+      "配方，食谱",
+      "recipe"
+    ],
+    "secreta": [
+      "secreto",
+      "秘密的",
+      "secret"
+    ],
+    "está": [
+      "estar",
+      "在；是（现在时，它/她）",
+      "is"
+    ],
+    "convencida": [
+      "convencido",
+      "确信的，坚信的",
+      "convinced"
+    ],
+    "suya": [
+      "suyo",
+      "自己的那个（物主代词，la suya）",
+      "theirs, its own"
+    ],
+    "mejor": [
+      "mejor",
+      "更好的；最好的",
+      "better; best"
+    ],
+    "si": [
+      "si",
+      "如果",
+      "if"
+    ],
+    "alguien": [
+      "alguien",
+      "某人，有人",
+      "someone"
+    ],
+    "te": [
+      "te",
+      "你（宾语代词）；给你",
+      "you, to you"
+    ],
+    "regala": [
+      "regalar",
+      "送（礼物）（现在时，他）",
+      "gives (as a gift)"
+    ],
+    "botella": [
+      "la botella",
+      "瓶子",
+      "bottle"
+    ],
+    "señal": [
+      "la señal",
+      "信号，标志",
+      "sign"
+    ],
+    "aprecia": [
+      "apreciar",
+      "看重，珍视（现在时，他）",
+      "appreciates, values"
+    ],
+    "verdad": [
+      "la verdad",
+      "真相；(de verdad) 真正地",
+      "truth; (really)"
+    ],
+    "postre": [
+      "el postre",
+      "甜点",
+      "dessert"
+    ],
+    "puede": [
+      "poder",
+      "能，可以；可能（现在时，它）",
+      "can, may"
+    ],
+    "faltar": [
+      "faltar",
+      "缺少",
+      "to be missing"
+    ],
+    "arroz": [
+      "el arroz",
+      "米饭，大米",
+      "rice"
+    ],
+    "dulce": [
+      "dulce / el dulce",
+      "甜的；甜食",
+      "sweet"
+    ],
+    "cocido": [
+      "cocer",
+      "煮熟的（过去分词）",
+      "cooked, boiled"
+    ],
+    "jengibre": [
+      "el jengibre",
+      "姜",
+      "ginger"
+    ],
+    "pasas": [
+      "la pasa",
+      "葡萄干",
+      "raisins"
+    ],
+    "a": [
+      "a",
+      "到；给；对（介词）",
+      "to, at"
+    ],
+    "mí": [
+      "mí",
+      "我（介词后）",
+      "me (after preposition)"
+    ],
+    "gustaría": [
+      "gustar",
+      "会喜欢，希望（条件式；me gustaría 我希望）",
+      "would like"
+    ],
+    "le": [
+      "le",
+      "给他/她/您/它（间接宾语代词）",
+      "to him/her/you/it"
+    ],
+    "pusieran": [
+      "poner",
+      "放（虚拟式过去未完成时，他们）",
+      "put (past subjunctive)"
+    ],
+    "nadie": [
+      "nadie",
+      "没有人",
+      "nobody"
+    ],
+    "hace": [
+      "hacer",
+      "(hace calor) 天气热；(hace + 时间) ……以前；做（现在时，他）",
+      "it is (weather); ago; does"
+    ],
+    "caso": [
+      "el caso",
+      "(hacer caso) 理会，听从",
+      "(to pay attention to, heed)"
+    ],
+    "mesa": [
+      "la mesa",
+      "桌子",
+      "table"
+    ],
+    "también": [
+      "también",
+      "也",
+      "also, too"
+    ],
+    "hay": [
+      "haber",
+      "有（存在）",
+      "there is, there are"
+    ],
+    "lechón": [
+      "el lechón",
+      "烤乳猪，烤猪",
+      "roast suckling pig"
+    ],
+    "asado": [
+      "asado",
+      "烤的",
+      "roasted"
+    ],
+    "gandules": [
+      "el gandul",
+      "木豆",
+      "pigeon peas"
+    ],
+    "por": [
+      "por",
+      "由于；通过；每；在……（介词，常用于固定短语）",
+      "for, by, through, per"
+    ],
+    "todavía": [
+      "todavía",
+      "还，仍然",
+      "still"
+    ],
+    "tuviera": [
+      "tener",
+      "有（虚拟式过去未完成时，他）",
+      "had (past subjunctive)"
+    ],
+    "hambre": [
+      "el hambre",
+      "饿，饥饿",
+      "hunger"
+    ],
+    "existe": [
+      "existir",
+      "存在，有（现在时，它）",
+      "exists, there is"
+    ],
+    "discusión": [
+      "la discusión",
+      "争论",
+      "argument, debate"
+    ],
+    "eterna": [
+      "eterno",
+      "永恒的",
+      "eternal"
+    ],
+    "comen": [
+      "comer",
+      "吃（现在时，他们）；(se comen) 被吃",
+      "they eat; are eaten"
+    ],
+    "ketchup": [
+      "el ketchup",
+      "番茄酱",
+      "ketchup"
+    ],
+    "o": [
+      "o",
+      "或者",
+      "or"
+    ],
+    "sin": [
+      "sin",
+      "没有，不带",
+      "without"
+    ],
+    "dice": [
+      "decir",
+      "说（现在时，她）",
+      "says"
+    ],
+    "quien": [
+      "quien",
+      "……的人，谁",
+      "whoever, who"
+    ],
+    "les": [
+      "les",
+      "给他们/你们/它们（间接宾语代词）",
+      "to them, to you all"
+    ],
+    "eche": [
+      "echar",
+      "倒，加（虚拟式现在时，他）",
+      "put, pour (subjunctive)"
+    ],
+    "sus": [
+      "su",
+      "他的，她的，它的（复数）",
+      "his, her, its (plural)"
+    ],
+    "merece": [
+      "merecer",
+      "配得上，值得（现在时，他）",
+      "deserves"
+    ],
+    "comerlos": [
+      "comer + los",
+      "吃它们",
+      "to eat them"
+    ],
+    "yo": [
+      "yo",
+      "我",
+      "I"
+    ],
+    "opino": [
+      "opinar",
+      "发表意见（现在时，我）",
+      "I give an opinion"
+    ],
+    "porque": [
+      "porque",
+      "因为",
+      "because"
+    ],
+    "quiero": [
+      "querer",
+      "想要（现在时，我）",
+      "I want"
+    ],
+    "siga": [
+      "seguir",
+      "继续（虚拟式现在时，她）",
+      "keep on (subjunctive)"
+    ],
+    "invitando": [
+      "invitar",
+      "邀请（副动词）",
+      "inviting"
+    ]
+  },
+  "quiz": [
+    {
+      "q": "¿En qué se envuelven los pasteles?",
+      "options": [
+        "En papel de regalo",
+        "En pan",
+        "En hojas de plátano",
+        "En queso"
+      ],
+      "answer": 2,
+      "why": "文中说 Se envuelven en hojas de plátano（用大蕉叶包起来）。"
+    },
+    {
+      "q": "¿Qué es el coquito?",
+      "options": [
+        "Una bebida cremosa de coco con ron",
+        "Un pastel de cumpleaños",
+        "Un coco pequeño y verde",
+        "Un arroz dulce"
+      ],
+      "answer": 0,
+      "why": "文中说 coquito 是 una bebida cremosa de leche de coco, canela y ron。"
+    },
+    {
+      "q": "¿Qué piensa la abuela del ketchup en los pasteles?",
+      "options": [
+        "Que es obligatorio",
+        "Que es mejor que el coquito",
+        "Que le da igual",
+        "Que quien lo usa no merece comerlos"
+      ],
+      "answer": 3,
+      "why": "奶奶说 quien les eche ketchup a sus pasteles no merece comerlos（谁加番茄酱谁就不配吃）。"
+    }
+  ]
+}
