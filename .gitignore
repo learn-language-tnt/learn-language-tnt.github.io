@@ -1,0 +1,4 @@
+local/state.json
+local/*.tmp
+__pycache__/
+*.part

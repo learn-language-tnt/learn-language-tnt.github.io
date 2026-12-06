@@ -23,6 +23,17 @@ for (const lv of [1, 2, 3]) {
   for (const t of ts) byT[t].sort((a, b) => a.id.localeCompare(b.id));
   for (let i = 0; ts.some(t => byT[t][i]); i++) for (const t of ts) if (byT[t][i]) out.push(byT[t][i]);
 }
-const content = { built: new Date().toISOString().slice(0, 10), decks, readings: out };
+// word forms (conjugations, plurals…) and multi-word phrases met in the readings become study items of their own
+const forms = new Map(), phrases = new Map();
+for (const r of out) {
+  const find = t => r.sentences.find(s => s.es.toLowerCase().match(new RegExp(`(^|[^a-záéíóúüñ])${t.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}($|[^a-záéíóúüñ])`)));
+  for (const [f, g] of Object.entries(r.gloss)) {
+    const lemma = g[0].replace(/^(el|la|los|las)\s+/i, '').toLowerCase();
+    if (lemma === f || forms.has(f) || f.length < 3 || /^[A-ZÁÉÍÓÚÑ]/.test(g[0])) continue;
+    const s = find(f); if (s) forms.set(f, { es: f, zh: g[1], en: g[2], lemma: g[0], ex: s.es, ex_zh: s.zh });
+  }
+  for (const [p, zh] of Object.entries(r.phrases || {})) { const k = p.toLowerCase(); if (phrases.has(k)) continue; const s = find(k); phrases.set(k, { es: p, zh, ex: s?.es || '', ex_zh: s?.zh || '' }); }
+}
+const content = { built: new Date().toISOString().slice(0, 10), decks, readings: out, forms: [...forms.values()], phrases: [...phrases.values()] };
 fs.writeFileSync(path.join(root, 'data/content.json'), JSON.stringify(content));
-console.log(`decks ${decks.length}, words ${seen.size} (dropped ${dropped}), readings ${out.length}, bytes ${fs.statSync(path.join(root, 'data/content.json')).size}`);
+console.log(`forms ${forms.size}, phrases ${phrases.size}, decks ${decks.length}, words ${seen.size} (dropped ${dropped}), readings ${out.length}, bytes ${fs.statSync(path.join(root, 'data/content.json')).size}`);

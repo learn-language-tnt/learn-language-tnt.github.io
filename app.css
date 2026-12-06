@@ -166,3 +166,15 @@ body.focus #tabs { display: none; }
 #toast { position: fixed; left: 50%; bottom: calc(86px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--ink); color: var(--bg); padding: 9px 16px; border-radius: 999px; font-size: 14px; z-index: 40; opacity: 0; pointer-events: none; transition: opacity .2s; max-width: 90%; text-align: center; }
 #toast.show { opacity: 1; }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* dictation diff */
+.difline { font-size: 20px; line-height: 1.7; margin: 10px 0 6px; }
+.dk { color: var(--good); } .da { color: var(--warn); } .dm { color: var(--bad); font-weight: 600; text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.dx { color: var(--muted); text-decoration: line-through; }
+.chip.keepc { text-align: left; white-space: normal; border-radius: 12px; flex: 0 1 auto; max-width: 100%; overflow-wrap: anywhere; }
+.chip.keepc .small { opacity: .8; }
+.chip.keepc[aria-pressed="true"] { background: var(--accent-soft); color: var(--ink); border-color: var(--accent); }
+textarea { resize: vertical; font-family: var(--font-es); font-size: 19px; line-height: 1.5; }
+.sent .txt .w, .txt .w { cursor: pointer; }
+#ytbox > div, #ytbox iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+pre { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospace; }

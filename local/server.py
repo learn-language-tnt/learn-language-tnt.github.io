@@ -1,0 +1,218 @@
+#!/usr/bin/env python3
+"""Local companion for Boricua 西语.
+
+Run on your own computer:   pip install edge-tts yt-dlp   then   python local/server.py
+Open http://localhost:8787
+
+It serves the site and adds what a static page cannot do:
+  /api/tts    neural speech (Edge voices, Puerto Rican accent), cached as audio/<key>.mp3
+  /api/ai     asks the Claude Code CLI on this machine (uses your own Claude login)
+  /api/yt     downloads the Spanish captions of a YouTube video with yt-dlp
+  /api/state  keeps your learning record in local/state.json
+It listens on 127.0.0.1 only.
+"""
+import asyncio, hashlib, json, os, re, shutil, subprocess, sys, threading, urllib.parse, urllib.request
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+AUDIO = ROOT / 'audio'
+STATE = ROOT / 'local' / 'state.json'
+PORT = int(os.environ.get('BORICUA_PORT', '8787'))
+AI_CMD = os.environ.get('BORICUA_AI_CMD', 'claude')
+AI_MODEL = os.environ.get('BORICUA_AI_MODEL', 'sonnet')
+VOICES = {'f': 'es-PR-KarinaNeural', 'm': 'es-PR-VictorNeural'}
+lock = threading.Lock()
+
+try:
+    import edge_tts
+except ImportError:
+    edge_tts = None
+try:
+    import yt_dlp
+except ImportError:
+    yt_dlp = None
+
+
+def tts_key(voice, text):
+    return hashlib.sha1(f'{voice}|{text}'.encode('utf-8')).hexdigest()[:16]
+
+
+def tts(voice, text):
+    """Return the mp3 path for this sentence, generating it once."""
+    AUDIO.mkdir(exist_ok=True)
+    path = AUDIO / f'{tts_key(voice, text)}.mp3'
+    if path.exists() and path.stat().st_size > 0:
+        return path
+    key = os.environ.get('OPENAI_API_KEY')
+    if key and os.environ.get('BORICUA_TTS') == 'openai':
+        body = json.dumps({'model': 'gpt-4o-mini-tts', 'voice': 'coral' if voice == 'f' else 'ash', 'input': text,
+                           'instructions': 'Habla en español con acento puertorriqueño natural, ritmo conversacional.'}).encode()
+        req = urllib.request.Request('https://api.openai.com/v1/audio/speech', data=body,
+                                     headers={'Authorization': f'Bearer {key}', 'Content-Type': 'application/json'})
+        with urllib.request.urlopen(req, timeout=60) as r:
+            path.write_bytes(r.read())
+    else:
+        if not edge_tts:
+            raise RuntimeError('没有安装 edge-tts。运行：pip install edge-tts')
+        tmp = path.with_suffix('.part')
+        try:
+            asyncio.run(edge_tts.Communicate(text, VOICES.get(voice, VOICES['f'])).save(str(tmp)))
+            if not tmp.exists() or tmp.stat().st_size == 0:
+                raise RuntimeError('语音服务没有返回音频')
+        except Exception:
+            tmp.unlink(missing_ok=True)
+            raise
+        tmp.replace(path)
+    with lock:
+        keys = sorted(p.stem for p in AUDIO.glob('*.mp3'))
+        (AUDIO / 'index.json').write_text(json.dumps(keys))
+    return path
+
+
+def ask_ai(system, prompt):
+    if not shutil.which(AI_CMD):
+        raise RuntimeError(f'找不到命令 {AI_CMD}。请先安装并登录 Claude Code。')
+    cmd = [AI_CMD, '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', AI_MODEL,
+           '--no-session-persistence', '--disable-slash-commands', '--strict-mcp-config']
+    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=240, cwd=str(ROOT / 'local'))
+    if r.returncode != 0:
+        raise RuntimeError((r.stderr or r.stdout or 'Claude 没有返回内容').strip()[:400])
+    try:
+        out = json.loads(r.stdout)
+    except ValueError:
+        return r.stdout.strip()
+    if out.get('is_error'):
+        raise RuntimeError(str(out.get('result'))[:400])
+    return out.get('result', '')
+
+
+def segment(data):
+    """Turn YouTube json3 captions into listenable lines with start/end times."""
+    words = []  # (start_seconds, token)
+    for ev in data.get('events', []):
+        t0 = ev.get('tStartMs', 0)
+        for seg in ev.get('segs') or []:
+            txt = seg.get('utf8', '').replace('\n', ' ')
+            for w in txt.split():
+                if not re.fullmatch(r'\[.*\]', w):
+                    words.append(((t0 + seg.get('tOffsetMs', 0)) / 1000, w))
+    lines, cur = [], []
+    for t, w in words:  # cut into listenable chunks: sentence end, a pause, or 14 words
+        if cur and (len(cur) >= 14 or t - cur[-1][0] > 1.6 or (len(cur) >= 5 and re.search(r'[.!?]$', cur[-1][1]))):
+            lines.append(cur); cur = []
+        cur.append((t, w))
+    if cur:
+        lines.append(cur)
+    segs = [{'t': round(l[0][0], 2), 'text': ' '.join(w for _, w in l)} for l in lines]
+    for i, s in enumerate(segs):
+        s['e'] = segs[i + 1]['t'] if i + 1 < len(segs) else round(s['t'] + 6, 2)
+    return segs
+
+
+def yt_transcript(url):
+    if not yt_dlp:
+        raise RuntimeError('没有安装 yt-dlp。运行：pip install yt-dlp')
+    opts = {'quiet': True, 'skip_download': True, 'no_warnings': True}
+    browser = os.environ.get('BORICUA_COOKIES_FROM')  # e.g. chrome, safari, firefox
+    if browser:
+        opts['cookiesfrombrowser'] = (browser,)
+    with yt_dlp.YoutubeDL(opts) as ydl:
+        info = ydl.extract_info(url, download=False)
+        tracks, manual = None, False
+        for source, is_manual in ((info.get('subtitles') or {}, True), (info.get('automatic_captions') or {}, False)):
+            for lang in sorted(source, key=lambda l: (l != 'es', not l.startswith('es'))):
+                if lang.startswith('es') and 'orig' not in lang or lang == 'es-orig':
+                    tracks, manual = source[lang], is_manual
+                    break
+            if tracks:
+                break
+        if not tracks:
+            raise RuntimeError('这个视频没有西班牙语字幕')
+        fmt = next((t for t in tracks if t.get('ext') == 'json3'), None)
+        if not fmt:
+            raise RuntimeError('字幕格式不支持')
+        data = json.loads(ydl.urlopen(fmt['url']).read().decode('utf-8'))
+    segs = segment(data)
+    return {'id': info.get('id'), 'title': info.get('title'), 'channel': info.get('uploader') or info.get('channel'),
+            'duration': info.get('duration'), 'manual': manual, 'segs': segs}
+
+
+class Handler(SimpleHTTPRequestHandler):
+    def __init__(self, *a, **kw):
+        super().__init__(*a, directory=str(ROOT), **kw)
+
+    def log_message(self, fmt, *args):
+        if args and '/api/' in str(args[0]):
+            sys.stderr.write('%s\n' % (fmt % args))
+
+    def send_json(self, obj, code=200):
+        body = json.dumps(obj, ensure_ascii=False).encode('utf-8')
+        self.send_response(code)
+        self.send_header('Content-Type', 'application/json; charset=utf-8')
+        self.send_header('Content-Length', str(len(body)))
+        self.send_header('Cache-Control', 'no-store')
+        self.end_headers()
+        self.wfile.write(body)
+
+    def local_only(self):
+        host = (self.headers.get('Host') or '').split(':')[0]
+        origin = self.headers.get('Origin')
+        ok = host in ('localhost', '127.0.0.1') and (not origin or re.match(r'^http://(localhost|127\.0\.0\.1)(:\d+)?$', origin))
+        if not ok:
+            self.send_json({'error': 'local only'}, 403)
+        return ok
+
+    def do_GET(self):
+        u = urllib.parse.urlparse(self.path)
+        q = urllib.parse.parse_qs(u.query)
+        if not u.path.startswith('/api/'):
+            if u.path.startswith('/local/'):
+                return self.send_error(404)
+            return super().do_GET()
+        if not self.local_only():
+            return
+        try:
+            if u.path == '/api/ping':
+                return self.send_json({'ok': True, 'tts': bool(edge_tts) or os.environ.get('BORICUA_TTS') == 'openai',
+                                       'ai': bool(shutil.which(AI_CMD)), 'yt': bool(yt_dlp)})
+            if u.path == '/api/tts':
+                path = tts(q.get('voice', ['f'])[0], q['text'][0][:600])
+                data = path.read_bytes()
+                self.send_response(200)
+                self.send_header('Content-Type', 'audio/mpeg')
+                self.send_header('Content-Length', str(len(data)))
+                self.end_headers()
+                return self.wfile.write(data)
+            if u.path == '/api/yt':
+                return self.send_json(yt_transcript(q['url'][0]))
+            if u.path == '/api/state':
+                return self.send_json(json.loads(STATE.read_text('utf-8')) if STATE.exists() else {})
+            self.send_json({'error': 'not found'}, 404)
+        except Exception as e:  # report the reason to the page instead of dropping the connection
+            self.send_json({'error': str(e)[:500]}, 500)
+
+    def do_POST(self):
+        if not self.local_only():
+            return
+        try:
+            body = json.loads(self.rfile.read(int(self.headers.get('Content-Length', '0'))) or b'{}')
+            if self.path == '/api/ai':
+                return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''))})
+            if self.path == '/api/state':
+                with lock:
+                    tmp = STATE.with_suffix('.tmp')
+                    tmp.write_text(json.dumps(body, ensure_ascii=False), 'utf-8')
+                    tmp.replace(STATE)
+                return self.send_json({'ok': True})
+            self.send_json({'error': 'not found'}, 404)
+        except Exception as e:
+            self.send_json({'error': str(e)[:500]}, 500)
+
+
+if __name__ == '__main__':
+    print(f'Boricua 西语  →  http://localhost:{PORT}')
+    print(f'  语音合成: {"edge-tts" if edge_tts else "未安装 (pip install edge-tts)"}')
+    print(f'  本机 AI : {AI_CMD if shutil.which(AI_CMD) else "未找到 " + AI_CMD}')
+    print(f'  YouTube : {"yt-dlp" if yt_dlp else "未安装 (pip install yt-dlp)"}')
+    ThreadingHTTPServer(('127.0.0.1', PORT), Handler).serve_forever()

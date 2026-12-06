@@ -1,5 +1,5 @@
 // Network-first with cache fallback, so the site keeps working offline after one visit.
-const C = 'boricua-v1';
+const C = 'boricua-v2';
 self.addEventListener('install', e => self.skipWaiting());
 self.addEventListener('activate', e => e.waitUntil(self.clients.claim()));
 self.addEventListener('fetch', e => {
