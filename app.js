@@ -72,24 +72,44 @@ const wordsHtml = (s, gloss) => esc(s).replace(TOK, m => { const k = m.toLowerCa
 
 /* ---------- local companion: speech, AI ---------- */
 async function sha1(s) { const b = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
-const player = new Audio(); let speakTok = 0;
+const player = new Audio(); let speakTok = 0; const clips = new Map();
 function stopAudio() { speakTok++; player.pause(); if (window.speechSynthesis) speechSynthesis.cancel(); }
+function clip(text, voice) { // neural audio for this text as a playable URL (null when there is none)
+  const id = `${voice}|${text}`; if (clips.has(id)) return clips.get(id);
+  const p = (async () => {
+    if (LOCAL.tts) { const r = await fetch(`/api/tts?voice=${voice}&text=${encodeURIComponent(text)}`); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || '语音服务出错'); return URL.createObjectURL(await r.blob()); }
+    if (AUDIOKEYS.size && window.crypto?.subtle) { const k = (await sha1(id)).slice(0, 16); if (AUDIOKEYS.has(k)) return `audio/${k}.mp3`; }
+    return null;
+  })();
+  clips.set(id, p); p.catch(() => clips.delete(id)); return p;
+}
+const playUrl = (url, rate) => new Promise((res, rej) => { player.src = url; player.playbackRate = rate; player.onended = res; player.onerror = () => rej(new Error('audio')); player.play().catch(rej); });
+const browserSay = (text, rate) => new Promise(res => { if (!window.speechSynthesis) return res(); const u = new SpeechSynthesisUtterance(text); const vs = speechSynthesis.getVoices().filter(v => v.lang.startsWith('es')); u.voice = vs.find(v => /PR|US|MX|419/.test(v.lang)) || vs[0] || null; u.lang = u.voice?.lang || 'es-US'; u.rate = rate * 0.95; u.onend = u.onerror = res; speechSynthesis.speak(u); });
+const wait = ms => new Promise(r => setTimeout(r, ms));
 async function speak(text, voice = 'f', rate = 1) {
   stopAudio(); const tok = speakTok;
+  if (rate < 1) return speakWords(text, voice, tok);
   let url = null;
-  if (LOCAL.tts) url = `/api/tts?voice=${voice}&text=${encodeURIComponent(text)}`;
-  else if (AUDIOKEYS.size && window.crypto?.subtle) { const k = (await sha1(`${voice}|${text}`)).slice(0, 16); if (AUDIOKEYS.has(k)) url = `audio/${k}.mp3`; }
+  try { url = await clip(text, voice); } catch (e) { if (tok !== speakTok) return; toast('神经语音没生成出来：' + e.message.slice(0, 70)); }
   if (tok !== speakTok) return;
-  if (url) {
-    try { await new Promise((res, rej) => { player.src = url; player.playbackRate = rate; player.onended = res; player.onerror = () => rej(new Error('audio')); player.play().catch(rej); }); return; }
-    catch (e) { if (tok !== speakTok) return; if (LOCAL.tts) toast('神经语音没生成出来，先用浏览器语音'); }
-  }
+  if (url) { try { return await playUrl(url, 1); } catch (e) { if (tok !== speakTok) return; if (e.name === 'NotAllowedError') return toast('点一下“播放”开始'); } }
   if (!window.speechSynthesis) return toast('这个浏览器没有语音，请在电脑上启动本地服务');
-  await new Promise(res => { const u = new SpeechSynthesisUtterance(text); const vs = speechSynthesis.getVoices().filter(v => v.lang.startsWith('es')); u.voice = vs.find(v => /PR|US|MX|419/.test(v.lang)) || vs[0] || null; u.lang = u.voice?.lang || 'es-US'; u.rate = rate * 0.95; u.onend = u.onerror = res; speechSynthesis.speak(u); });
+  await browserSay(text, 1);
+}
+async function speakWords(text, voice, tok) { // slow mode: every word on its own, nothing linked together
+  const words = text.split(/\s+/).map(w => w.replace(/^[^a-záéíóúüñ0-9]+|[^a-záéíóúüñ0-9]+$/gi, '')).filter(Boolean);
+  let urls = null;
+  try { urls = await Promise.all(words.map(w => clip(w.toLowerCase() === 'y' ? 'i' : w.toLowerCase(), voice))); } catch (e) { urls = null; }
+  if (tok !== speakTok) return;
+  const neural = urls && urls.every(Boolean);
+  for (let i = 0; i < words.length; i++) {
+    if (neural) await playUrl(urls[i], 0.92).catch(() => {}); else await browserSay(words[i], 0.8);
+    if (tok !== speakTok) return; await wait(260); if (tok !== speakTok) return;
+  }
 }
 const voiceNote = () => LOCAL.tts || AUDIOKEYS.size ? '' : '<p class="small muted">现在用的是浏览器自带语音。在电脑上启动本地服务后会换成波多黎各口音的神经语音。</p>';
-async function ai(system, prompt, asJson = true) {
-  const r = await fetch('/api/ai', { method: 'POST', body: JSON.stringify({ system, prompt }) }).then(r => r.json());
+async function ai(system, prompt, asJson = true, model) {
+  const r = await fetch('/api/ai', { method: 'POST', body: JSON.stringify({ system, prompt, model }) }).then(r => r.json());
   if (r.error) throw new Error(r.error);
   if (!asJson) return r.text.trim();
   const m = r.text.match(/\{[\s\S]*\}/); if (!m) throw new Error('AI 返回的不是 JSON');
@@ -175,10 +195,11 @@ function drawDict(auto) {
   view.innerHTML = `<div class="head"><a class="back" href="${r.yt ? '#/real/' + r.id : '#/home'}" aria-label="退出">✕</a><div class="grow">${meter(D.k, D.queue.length)}</div><span class="small muted">${D.k + 1}/${D.queue.length}</span></div>
   <p class="small muted">${esc(r.title_zh || r.title)}${old ? ` · 上次听出 ${Math.round(old.best * 100)}%` : ''}</p>
   ${r.yt ? '<div class="yt" id="ytbox" style="margin:8px 0"></div>' : ''}
-  <div class="row" style="margin:12px 0"><button class="btn primary grow" data-act="play">▶ 播放</button>${r.yt ? '' : '<button class="btn" data-act="play" data-rate="0.75">慢速</button>'}</div>${r.yt ? '' : voiceNote()}
+  <div class="row" style="margin:12px 0"><button class="btn primary grow" data-act="play">▶ 播放</button>${r.yt ? '' : '<button class="btn" data-act="play" data-rate="0.75">慢速 · 逐词</button>'}</div>${r.yt ? '' : voiceNote()}
   <div id="dbody"></div>`;
   if (r.yt) ytMount(r.yt, s.t);
   drawDictBody(); if (auto && !r.yt) playCur();
+  const nq = D.queue[D.k + 1], nr = nq && findText(nq.id); if (LOCAL.tts && nr && !nr.yt) clip(nr.sentences[nq.i].es, voiceOf(nr, nq.i)).catch(() => {}); // have the next sentence ready
 }
 function drawDictBody() {
   const { r, s } = cur(), box = $('#dbody'), res = D.res;
@@ -188,17 +209,22 @@ function drawDictBody() {
     const ta = $('#dtext'); ta.focus(); ta.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); checkDict(); } });
     return;
   }
+  box.innerHTML = `${resultHtml(r, s, res)}
+  <div class="row wrap" style="margin-top:12px">${LOCAL.ai ? `<button class="btn" data-act="dexplain">${s.zh ? 'AI 说说我错在哪' : 'AI 解释这句'}</button>` : ''}<button class="btn" data-act="dredo">再写一次</button><button class="btn primary grow" data-act="dnext">${D.k + 1 === D.queue.length ? '完成' : '下一句'}</button></div>`;
+  if (!s.zh && LOCAL.ai) explainLine();
+}
+let KC = null; // the sentence whose words are on screen: word taps and "keep" chips refer to it
+function resultHtml(r, s, res) { // what you wrote against what was said, then the text, then words worth keeping
+  KC = { r, s };
   const g = r.gloss || {}, low = s.es.toLowerCase();
   const sugg = [...new Set(res.missed)].filter(k => !STOP.has(k) && k.length > 2);
   const phr = Object.entries(r.phrases || {}).filter(([p]) => low.includes(p.toLowerCase()));
   const chips = [...sugg.map(k => ({ k, label: k, sub: g[k]?.[1] || '', on: true })), ...phr.map(([p, zh]) => ({ k: 'p:' + p, label: p, sub: zh, on: sugg.some(k => p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k)) }))].filter(c => !saved(c.k.replace(/^p:/, '')));
-  box.innerHTML = `<div class="card"><div class="row"><b class="grow">${res.frac === 1 ? '全对' : res.frac >= .85 ? '基本听出来了' : res.frac >= .5 ? '听出了一部分' : '这句有点难'}</b><span class="pill ${res.frac >= .85 ? 'good' : res.frac >= .5 ? 'warn' : 'bad'}">${res.ok}/${res.total} 词</span></div>
+  return `<div class="card"><div class="row"><b class="grow">${res.frac === 1 ? '全对' : res.frac >= .85 ? '基本听出来了' : res.frac >= .5 ? '听出了一部分' : '这句有点难'}</b><span class="pill ${res.frac >= .85 ? 'good' : res.frac >= .5 ? 'warn' : 'bad'}">${res.ok}/${res.total} 词</span></div>
     ${res.was !== undefined && res.frac > res.was ? `<p class="fb ok">上次这句听出 ${Math.round(res.was * 100)}%，这次 ${Math.round(res.frac * 100)}%。</p>` : ''}
     <p class="difline es">${diffHtml(res)}</p><p class="small muted"><span class="dk">绿</span> 听对 · <span class="da">黄</span> 只差重音 · <span class="dm">红</span> 没听出 · <span class="dx">划线</span> 多写的</p></div>
   <div class="sent" style="border:0">${s.sp ? `<div class="sp">${esc(s.sp)}</div>` : ''}<div class="txt">${wordsHtml(s.es, g)}</div>${s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}<div id="aiexp"></div></div>
-  ${chips.length ? `<div class="card stack"><b>记下来</b><div class="row wrap">${chips.map(c => `<button class="chip keepc" data-act="tog" data-k="${esc(c.k)}" aria-pressed="${c.on}"><span class="es">${esc(c.label)}</span>${c.sub ? ` <span class="small">${esc(c.sub.slice(0, 16))}</span>` : ''}</button>`).join('')}</div><button class="btn" data-act="keepsel">记下选中的词</button></div>` : ''}
-  <div class="row wrap" style="margin-top:12px">${LOCAL.ai ? `<button class="btn" data-act="dexplain">${s.zh ? 'AI 说说我错在哪' : 'AI 解释这句'}</button>` : ''}<button class="btn" data-act="dredo">再写一次</button><button class="btn primary grow" data-act="dnext">${D.k + 1 === D.queue.length ? '完成' : '下一句'}</button></div>`;
-  if (!s.zh && LOCAL.ai) explainLine();
+  ${chips.length ? `<div class="card stack"><b>记下来</b><div class="row wrap">${chips.map(c => `<button class="chip keepc" data-act="tog" data-k="${esc(c.k)}" aria-pressed="${c.on}"><span class="es">${esc(c.label)}</span>${c.sub ? ` <span class="small">${esc(c.sub.slice(0, 16))}</span>` : ''}</button>`).join('')}</div><button class="btn" data-act="keepsel">记下选中的词</button></div>` : ''}`;
 }
 function checkDict() {
   const { s, q, key } = cur(), typed = $('#dtext').value, res = diff(s.es, typed);
@@ -262,12 +288,12 @@ function reader(id) {
 }
 function wordSheet(k, el) {
   const holder = el.closest('[data-i]');
-  const ctx = holder && R ? { r: R.r, s: R.r.sentences[+holder.dataset.i] } : D ? cur() : null; if (!ctx) return;
+  const ctx = holder && R ? { r: R.r, s: R.r.sentences[+holder.dataset.i] } : KC; if (!ctx) return;
   const { r, s } = ctx, g = r.gloss?.[k], low = s.es.toLowerCase();
   el.classList.add('on');
   const item = itemFor(r, k, s), phr = Object.entries(r.phrases || {}).filter(([p]) => low.includes(p.toLowerCase()) && p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k));
   sheet(`<div class="row"><div class="grow"><div class="lemma">${esc(k)}</div>${g && bare(g[0]).toLowerCase() !== k ? `<div class="muted">原形：<span class="es">${esc(g[0])}</span></div>` : ''}</div><button class="btn sm ghost" data-act="close">关闭</button></div>
-  ${g ? `<div class="mean">${esc(g[1])}</div><div class="muted">${esc(g[2] || '')}</div>` : `<div class="muted" style="margin-top:8px">${LOCAL.ai ? '这句还没解释过。先在听写里点“AI 解释这句”。' : '这句还没有释义，可以用下面的词典。'}</div>`}
+  ${g ? `<div class="mean">${esc(g[1])}</div><div class="muted">${esc(g[2] || '')}</div>` : `<div class="muted" style="margin-top:8px">${LOCAL.ai ? '这个词的解释还没准备好。' : '这句还没有释义，可以用下面的词典。'}</div>`}
   <div class="row wrap" style="margin-top:12px"><button class="btn primary" data-act="keep1" data-k="${esc(k)}" ${saved(item.es) ? 'disabled' : ''}>${saved(item.es) ? '已记下' : `记下「${esc(item.es)}」`}</button>${g && item.es !== g[0] && isVerb(g[0]) && W.has(g[0]) ? `<button class="btn" data-act="keeplemma" data-es="${esc(g[0])}" ${saved(g[0]) ? 'disabled' : ''}>也记原形 ${esc(g[0])}</button>` : ''}</div>
   ${phr.map(([p, m]) => `<div class="row" style="margin-top:10px"><span class="grow"><span class="pill">短语</span> <b class="es">${esc(p)}</b>　${esc(m)}</span><button class="btn sm" data-act="keep1" data-k="p:${esc(p)}" ${saved(p) ? 'disabled' : ''}>${saved(p) ? '已记下' : '记下'}</button></div>`).join('')}
   <div class="row wrap" style="margin-top:14px">${dictLinks(g ? g[0] : k)}</div>`);
@@ -290,24 +316,41 @@ const SCENES = [
   ['emergencia', '手机丢了', '在海滩丢了手机，找人帮忙。', 'f', 'Eres una persona local en la playa de Isla Verde. El estudiante perdió su celular y te pide ayuda; después haces de policía que toma su querella.'],
 ];
 let M = null;
+const SR = window.SpeechRecognition || window.webkitSpeechRecognition; let rec = null;
+function mic(el) { // dictate your own reply aloud; the recognised words land in the reply box, where they can still be edited
+  if (rec) return rec.stop();
+  const ta = $('#mtext'); if (!ta) return; stopAudio();
+  const base = ta.value.trim() ? ta.value.trim() + ' ' : '';
+  rec = new SR(); rec.lang = 'es-US'; rec.interimResults = true; rec.continuous = true;
+  rec.onresult = e => { ta.value = base + [...e.results].map(r => r[0].transcript.trim()).join(' '); };
+  rec.onerror = e => { if (e.error !== 'aborted') toast(e.error === 'not-allowed' ? '浏览器没有拿到麦克风权限' : '没识别出来：' + e.error); };
+  rec.onend = () => { rec = null; if (el.isConnected) { el.textContent = '按一下说话'; el.classList.remove('rec'); } };
+  rec.start(); el.textContent = '■ 说完了'; el.classList.add('rec');
+}
+const replyBox = (ph, buttons) => `<p style="margin:14px 0 6px"><b>轮到你了</b> <span class="small muted">说出来或者打字都行</span></p>
+  <textarea id="mtext" rows="3" placeholder="${ph}" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
+  <div class="row wrap" style="margin-top:10px">${SR ? '<button class="btn" data-act="mic">按一下说话</button>' : ''}${buttons}</div>`;
+const listenBox = act => `<textarea id="dtext" rows="2" style="margin-top:12px" placeholder="先把对方说的写下来。听不出来的词空着。" autocapitalize="off" autocomplete="off" autocorrect="off" spellcheck="false"></textarea><button class="btn primary block" style="margin-top:10px" data-act="${act}">对答案</button>`;
+const enterTo = (id, act) => { const ta = $(id); if (ta) { ta.focus(); ta.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ACT[act](); } }); } };
 function simMenu() {
   const dialogs = DATA.readings.filter(r => r.type === 'dialogue');
   view.innerHTML = `<div class="head"><h1>实战模拟</h1><span class="pill plain">练过 ${st.sims.length} 次</span></div>
-  <p class="small muted" style="margin-bottom:12px">对方开口，你只能听。听懂了就打字回话，没有选项可以猜。结束后告诉你听懂了几句、哪里可以说得更好。</p>
+  <p class="small muted" style="margin-bottom:12px">对方开口，你只能听。先把听到的写下来、订正，再说出（或打字）你自己的回答。没有选项可以猜。</p>
   ${LOCAL.ai ? `<h2 style="margin-top:0">自由对话（AI 即兴）</h2><div class="stack">${SCENES.map(s => `<a class="card" href="#/sim/a/${s[0]}"><b>${esc(s[1])}</b><br><span class="small muted">${esc(s[2])}</span></a>`).join('')}</div>` : `<div class="card small muted">自由对话需要在电脑上启动本地服务（见设置）。下面的固定剧本不需要 AI。</div>`}
-  <h2>固定剧本（不需要 AI）</h2><div class="stack">${dialogs.map(r => `<a class="card" href="#/sim/s/${r.id}"><b>${esc(r.title_zh)}</b><br><span class="small muted">${esc(r.intro_zh)}</span></a>`).join('')}</div>`;
+  <h2>固定剧本${LOCAL.ai ? '' : '（不需要 AI）'}</h2><div class="stack">${dialogs.map(r => `<a class="card" href="#/sim/s/${r.id}"><b>${esc(r.title_zh)}</b><br><span class="small muted">${esc(r.intro_zh)}</span></a>`).join('')}</div>`;
 }
 function simStart(kind, id) {
   stopAudio();
   if (kind === 's') {
     const r = DATA.readings.find(x => x.id === id); if (!r) return simMenu();
-    const me = r.sentences[0].sp; M = { kind, r, me, i: r.sentences.findIndex(s => s.sp !== me), got: 0, n: 0, shown: false };
+    const sp = [...new Set(r.sentences.map(s => s.sp))], me = ['Lin', 'Cliente', 'Mei', 'Ana', 'Marta'].find(x => sp.includes(x)) || sp[1] || sp[0]; // you play the visitor
+    const open = r.sentences[0].sp === me; M = { kind, r, me, i: r.sentences.findIndex(s => s.sp !== me), open, got: 0, n: 0, ph: open ? 'checked' : 'listen', res: null, mine: '' };
   } else {
     if (!LOCAL.ai) return simMenu();
     const t = kind === 't' ? findText(id) : null;
     const sc = t ? ['t', '聊：' + (t.title_zh || t.title), '', 'f', `Eres una amiga boricua reflexiva. El estudiante acaba de escuchar un texto titulado «${t.title}» (${t.intro_zh || ''}). Conversa sobre ese tema: pregunta qué le pareció, comparte tu opinión y experiencias, pide comparaciones con China.`] : SCENES.find(s => s[0] === id);
     if (!sc) return simMenu();
-    M = { kind: 'a', sc, turns: [], peeks: 0, busy: false, shown: false };
+    M = { kind: 'a', sc, turns: [], busy: false, ph: 'listen', text: { id: 'sim', gloss: {}, phrases: {} } };
   }
   document.body.classList.add('focus'); M.kind === 's' ? drawScript(true) : aiTurn();
 }
@@ -315,26 +358,29 @@ function drawScript(auto) {
   const { r, me } = M;
   if (M.i < 0 || M.i >= r.sentences.length) {
     document.body.classList.remove('focus'); st.sims.push({ d: dstr(), id: r.id, got: M.got, n: M.n }); save();
-    view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="返回">‹</a><h1>${esc(r.title_zh)}</h1></div><div class="card stack"><div class="scorebig">${M.got}<span class="muted" style="font-size:24px">/${M.n} 句</span></div><p>没看文字就听懂的句子。${M.n - M.got ? '没听懂的已经放进“重听”。' : ''}</p><div class="row wrap"><a class="btn" href="#/read/${r.id}">看整段原文</a><a class="btn primary" href="#/sim">换一个场景</a></div></div>`;
-    return updateProfile(`固定剧本《${r.title_zh}》对方 ${M.n} 句，听懂 ${M.got} 句`);
+    view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="返回">‹</a><h1>${esc(r.title_zh)}</h1></div><div class="card stack"><div class="scorebig">${M.got}<span class="muted" style="font-size:24px">/${M.n} 句</span></div><p>对方的话里，你一遍就听写对的句子。${M.n - M.got ? '没听出来的已经放进“重听”。' : ''}</p><div class="row wrap"><a class="btn" href="#/read/${r.id}">看整段原文</a><a class="btn primary" href="#/sim">换一个场景</a></div></div>`;
+    return updateProfile(`固定剧本《${r.title_zh}》对方 ${M.n} 句，听写对 ${M.got} 句`);
   }
-  const s = r.sentences[M.i], nx = r.sentences[M.i + 1], reply = nx && nx.sp === me ? nx : null, total = r.sentences.filter(x => x.sp !== me).length;
+  const s = M.open ? null : r.sentences[M.i], ri = M.ri = M.open ? 0 : M.i + 1, nx = r.sentences[ri], reply = nx && nx.sp === me ? nx : null, total = r.sentences.filter(x => x.sp !== me).length;
   R = { r };
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="退出">✕</a><div class="grow">${meter(M.n, total)}</div></div>
   <p class="small muted">${esc(r.title_zh)} · 你是 ${esc(me)}</p>
-  <div class="card stack"><div class="sp">${esc(s.sp)} 对你说</div><div class="row"><button class="btn primary grow" data-act="mplay">▶ 再听一遍</button><button class="btn" data-act="mplay" data-rate="0.75">慢速</button></div>${voiceNote()}
-  ${M.shown ? `<div data-i="${M.i}"><div class="txt es" style="font-size:19px">${wordsHtml(s.es, r.gloss)}</div><div class="zh muted">${esc(s.zh)}</div><div class="note">${esc(s.note)}</div></div>${reply ? `<p class="small muted">原剧本里 ${esc(me)} 的回答：</p><div data-i="${M.i + 1}"><div class="es" style="font-size:18px">${wordsHtml(reply.es, r.gloss)}</div><div class="zh muted">${esc(reply.zh)}</div></div><button class="btn sm" data-act="mreply">▶ 听这个回答</button>` : ''}` : ''}</div>
-  ${M.shown ? `<p style="margin:12px 0 6px"><b>刚才没看字的时候，你听懂了吗？</b></p><div class="row"><button class="btn grow g0" data-act="mmark" data-ok="0">没听懂</button><button class="btn grow g2" data-act="mmark" data-ok="1">听懂了</button></div>`
-    : `<textarea id="mtext" rows="2" style="margin-top:12px" placeholder="用西语回一句（或者写下你听到的意思）" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea><button class="btn primary block" style="margin-top:10px" data-act="mshow">我回完了，看对方说了什么</button>`}`;
-  if (auto) speak(s.es, voiceOf(r, M.i));
+  ${M.open ? `<div class="card stack"><div class="sp">你先开口</div><p class="small muted">${esc(r.intro_zh || '')}</p><p>你想说：<b>${esc(reply.zh)}</b></p></div>` : `<div class="card stack"><div class="sp">${esc(s.sp)} 对你说</div><div class="row"><button class="btn primary grow" data-act="mplay">▶ 再听一遍</button><button class="btn" data-act="mplay" data-rate="0.75">慢速 · 逐词</button></div>${voiceNote()}</div>
+  ${M.ph === 'listen' ? listenBox('mcheck') : resultHtml(r, s, M.res)}`}
+  ${M.ph === 'checked' ? (reply ? replyBox(M.open ? '用西语说出来。' : '你会怎么回？用西语。', '<button class="btn primary grow" data-act="mreplied">说完了，看剧本里怎么回</button>') : '<button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>') : ''}
+  ${M.ph === 'compare' ? `<div class="card stack" style="margin-top:12px">${M.mine ? `<div><div class="small muted">你说的</div><div class="es" style="font-size:18px">${esc(M.mine)}</div></div>` : ''}<div data-i="${ri}"><div class="small muted">剧本里 ${esc(me)} 的回答</div><div class="es" style="font-size:18px">${wordsHtml(reply.es, r.gloss)}</div><div class="zh muted">${esc(reply.zh)}</div></div><div class="row wrap"><button class="btn sm" data-act="mreply">▶ 听这个回答</button>${LOCAL.ai && M.mine ? '<button class="btn sm" data-act="mjudge">AI 看看我这句</button>' : ''}</div><div id="mj"></div></div><button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>` : ''}`;
+  if (M.ph === 'listen') enterTo('#dtext', 'mcheck');
+  if (auto && s) speak(s.es, voiceOf(r, M.i));
 }
 async function aiTurn(mine) {
   if (mine !== undefined) M.turns.push({ who: 'me', text: mine });
-  M.busy = true; M.shown = false; M.err = null; drawAi();
+  M.busy = true; M.ph = 'listen'; M.err = null; drawAi();
   const hist = M.turns.map(t => `${t.who === 'ai' ? 'TÚ' : 'ESTUDIANTE'}: ${t.who === 'ai' ? t.es : t.text}`).join('\n');
   try {
     const j = await ai(`${M.sc[4]}\nHablas español de Puerto Rico / Latinoamérica, natural. Una o dos frases por turno (máximo 25 palabras) y casi siempre terminas con una pregunta o algo que obligue a responder. El estudiante es chino, sabe gramática básica y tiene poco vocabulario: si no entiende o pide que repitas, dilo de otra forma más sencilla. No corrijas sus errores durante la conversación. Mantente en el personaje.\n${learner()}`,
-      `${hist ? 'Conversación hasta ahora:\n' + hist + '\n\n' : ''}Di tu siguiente intervención${hist ? '' : ' para abrir la escena'}. Solo JSON: {"es":"lo que dices","zh":"中文翻译","end":false}. Pon "end":true solo si la escena ya terminó de forma natural (después de al menos 6 intercambios).`);
+      `${hist ? 'Conversación hasta ahora:\n' + hist + '\n\n' : ''}Di tu siguiente intervención${hist ? '' : ' para abrir la escena'}. Solo JSON: {"es":"lo que dices","zh":"中文翻译","w":{"cada forma de palabra que usaste (minúscula)":["lema","在这里的中文意思（动词注明时态人称）"]},"phrases":{"frases hechas que usaste":"中文意思"},"end":false}. Pon "end":true solo si la escena ya terminó de forma natural (después de al menos 6 intercambios).`);
+    for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g)) M.text.gloss[k.toLowerCase()] = [g[0], g[1], ''];
+    Object.assign(M.text.phrases, j.phrases || {});
     M.turns.push({ who: 'ai', es: j.es, zh: j.zh, end: !!j.end }); M.busy = false; drawAi(); speak(j.es, M.sc[3]);
   } catch (e) { M.busy = false; M.err = e.message; drawAi(); }
 }
@@ -343,33 +389,31 @@ function drawAi() {
   const last = lastAi(), n = M.turns.filter(t => t.who === 'ai').length, waiting = last && M.turns[M.turns.length - 1] === last;
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="退出">✕</a><h1 style="font-size:20px">${esc(M.sc[1])}</h1><span class="small muted">第 ${n} 轮</span></div>
   ${M.err ? `<p class="fb no">AI 没连上：${esc(M.err)}</p><button class="btn" style="margin-top:8px" data-act="aretry">再试一次</button>` : ''}
-  ${M.busy ? '<div class="card muted">对方正在想…</div>' : waiting ? `<div class="card stack"><div class="row"><button class="btn primary grow" data-act="aplay">▶ 再听一遍</button><button class="btn" data-act="aplay" data-rate="0.75">慢速</button></div>${voiceNote()}
-    ${M.shown ? `<div class="es" style="font-size:19px">${esc(last.es)}</div><div class="muted">${esc(last.zh)}</div>` : `<button class="btn ghost sm" data-act="apeek">实在听不出，看文字（算一次没听懂）</button>`}</div>
-  <textarea id="mtext" rows="3" style="margin-top:12px" placeholder="用西语回答。想让对方重复就写 ¿Cómo? 或 Más despacio, por favor。" autocapitalize="off" autocomplete="off" spellcheck="false"></textarea>
-  <div class="row" style="margin-top:10px"><button class="btn" data-act="aend">结束并复盘</button><button class="btn primary grow" data-act="asend">发送</button></div>` : ''}
+  ${M.busy ? '<div class="card muted">对方正在想…</div>' : waiting ? `<div class="card stack"><div class="sp">对方说</div><div class="row"><button class="btn primary grow" data-act="aplay">▶ 再听一遍</button><button class="btn" data-act="aplay" data-rate="0.75">慢速 · 逐词</button></div>${voiceNote()}</div>
+  ${M.ph === 'listen' ? listenBox('acheck') : resultHtml(M.text, last, last.res) + replyBox(last.end ? '对方已经收尾了，可以再回一句，或者直接复盘。' : '用西语回答。没听明白可以说 ¿Cómo? 或 Más despacio, por favor。', `<button class="btn" data-act="aend">结束并复盘</button>${last.end ? '' : '<button class="btn primary grow" data-act="asend">发送</button>'}`)}` : ''}
   ${M.turns.some(t => t.who === 'me') ? `<h2>我说过的</h2>${M.turns.filter(t => t.who === 'me').map(t => `<p class="small es muted">· ${esc(t.text)}</p>`).join('')}` : ''}`;
-  const ta = $('#mtext'); if (ta) { ta.focus(); ta.addEventListener('keydown', e => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); ACT.asend(); } }); }
+  if (!M.busy && waiting) M.ph === 'listen' ? enterTo('#dtext', 'acheck') : enterTo('#mtext', last.end ? 'aend' : 'asend');
 }
 async function aiDebrief() {
   stopAudio(); document.body.classList.remove('focus');
-  const heard = M.turns.filter(t => t.who === 'ai'), mine = M.turns.filter(t => t.who === 'me'), got = heard.length - M.peeks;
+  const heard = M.turns.filter(t => t.who === 'ai' && t.res), mine = M.turns.filter(t => t.who === 'me'), got = heard.filter(t => t.res.frac >= .85).length;
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="返回">‹</a><h1>${esc(M.sc[1])}</h1></div>
-  <div class="card stack"><div class="scorebig">${got}<span class="muted" style="font-size:24px">/${heard.length} 句</span></div><p>没看文字就接上话的句子。你一共说了 ${mine.length} 句。</p></div><div id="deb"><p class="muted" style="margin-top:12px">${mine.length ? 'AI 正在复盘…' : ''}</p></div>
-  <h2>完整对话</h2>${M.turns.map(t => t.who === 'ai' ? `<div class="sent"><div class="sp">对方${t.peek ? ' · 看了文字' : ''}</div><div class="txt" style="font-size:17px">${esc(t.es)}</div><div class="zh">${esc(t.zh)}</div></div>` : `<div class="sent"><div class="sp" style="color:var(--accent)">我</div><div class="txt" style="font-size:17px">${esc(t.text)}</div></div>`).join('')}`;
+  <div class="card stack"><div class="scorebig">${got}<span class="muted" style="font-size:24px">/${heard.length} 句</span></div><p>对方的话里，你一遍就听写对的句子。你一共说了 ${mine.length} 句。</p></div><div id="deb"><p class="muted" style="margin-top:12px">${mine.length ? 'AI 正在复盘…' : ''}</p></div>
+  <h2>完整对话</h2>${M.turns.map(t => t.who === 'ai' ? `<div class="sent"><div class="sp">对方${t.res ? ` · 听出 ${Math.round(t.res.frac * 100)}%` : ''}</div><div class="txt" style="font-size:17px">${esc(t.es)}</div><div class="zh">${esc(t.zh)}</div></div>` : `<div class="sent"><div class="sp" style="color:var(--accent)">我</div><div class="txt" style="font-size:17px">${esc(t.text)}</div></div>`).join('')}`;
   st.sims.push({ d: dstr(), id: M.sc[0], got, n: heard.length }); save();
   if (!mine.length) return;
   try {
-    const j = await ai(TUTOR, `${learner()}\n下面是学生在“${M.sc[1]}”场景里的西语对话（他只能听，不能看字；标了[看了文字]的是他没听懂的句子）。\n${M.turns.map(t => t.who === 'ai' ? `对方${t.peek ? '[看了文字]' : ''}: ${t.es}` : `学生: ${t.text}`).join('\n')}\n\n只输出 JSON：{"summary_zh":"2-3 句：他这次真实的交流效果怎样，哪里接得好，哪里卡住","fixes":[{"mine":"他的原话","better":"地道的说法","why_zh":"一句原因"}],"words":[{"es":"对话里值得记的词、变位形式或短语（原样）","zh":"意思"}]}。fixes 最多 4 条，只挑最影响交流的；words 5-8 个，优先短语和他没听懂的句子里的词。`);
+    const j = await ai(TUTOR, `${learner()}\n下面是学生在“${M.sc[1]}”场景里的西语对话。他每一句都是先只听、写下听到的内容，再看原文订正，然后回答（口述或打字，口述是语音识别转的字）。\n${M.turns.map(t => t.who === 'ai' ? `对方: ${t.es}${t.res ? `\n  （学生听写成："${t.res.typed || ''}"，听出 ${Math.round(t.res.frac * 100)}%）` : ''}` : `学生: ${t.text}`).join('\n')}\n\n只输出 JSON：{"summary_zh":"2-3 句：他这次真实的交流效果怎样，哪里接得好，哪里卡住，听力上漏的是哪类词","fixes":[{"mine":"他的原话","better":"地道的说法","why_zh":"一句原因"}],"words":[{"es":"对话里值得记的词、变位形式或短语（原样）","zh":"意思"}]}。fixes 最多 4 条，只挑最影响交流的；words 5-8 个，优先短语和他没听出来的词。`);
     M.deb = j; const box = $('#deb'); if (!box) return;
     box.innerHTML = `<h2>复盘</h2><div class="card">${esc(j.summary_zh)}</div>
     ${(j.fixes || []).length ? `<h2>可以说得更好</h2>${j.fixes.map(f => `<div class="card" style="margin-bottom:8px"><p class="es dm" style="text-decoration:line-through">${esc(f.mine)}</p><p class="es dk" style="font-size:18px">${esc(f.better)}</p><p class="small muted">${esc(f.why_zh)}</p></div>`).join('')}` : ''}
     ${(j.words || []).length ? `<h2>记下来</h2><div class="card stack"><div class="row wrap">${j.words.map((w, i) => `<button class="chip keepc" data-act="tog" data-k="${i}" aria-pressed="true"><span class="es">${esc(w.es)}</span> <span class="small">${esc(w.zh)}</span></button>`).join('')}</div><button class="btn" data-act="keepdeb">记下选中的词</button></div>` : ''}`;
-    updateProfile(`实战「${M.sc[1]}」对方 ${heard.length} 句听懂 ${got} 句；${j.summary_zh}`);
+    updateProfile(`实战「${M.sc[1]}」对方 ${heard.length} 句，听写对 ${got} 句；${j.summary_zh}`);
   } catch (e) { const box = $('#deb'); if (box) box.innerHTML = `<p class="fb no">复盘失败：${esc(e.message)}</p>`; }
 }
 
 /* ---------- real material: YouTube + transcript ---------- */
-let YT_READY = null, ytp = null, ytStop = null;
+let YT_READY = null, ytp = null, ytStop = null, vFollow = null;
 function ytApi() { return YT_READY ||= new Promise(res => { window.onYouTubeIframeAPIReady = res; const s = document.createElement('script'); s.src = 'https://www.youtube.com/iframe_api'; document.head.appendChild(s); }); }
 async function ytMount(id, start = 0) {
   await ytApi(); const box = $('#ytbox'); if (!box) return; box.innerHTML = '<div id="ytp"></div>';
@@ -379,9 +423,9 @@ function ytSegment(s) { if (!ytp?.ready) return toast('视频还在加载，稍�
 function realMenu() {
   const vids = Object.values(st.vids), sug = (SUGGEST.items || []).filter(i => !st.vids[i.yt]), G = { viaje: '旅行见闻', china: '西语博主在中国', historia: '拉美历史与社会', ensayo: '想法与随笔' };
   view.innerHTML = `<div class="head"><h1>真实材料</h1></div>
-  <p class="small muted" style="margin-bottom:12px">真人视频配逐句字幕：先听写再看字，每个词都能点开、记下。</p>
-  <div class="card stack"><b>导入一个 YouTube 视频</b><input type="text" id="yt-url" placeholder="粘贴视频链接" autocomplete="off" inputmode="url"><button class="btn primary" data-act="ytimport" ${LOCAL.yt ? '' : 'disabled'}>抓取字幕</button><p class="small muted" id="yt-msg">${LOCAL.yt ? '视频要带西班牙语字幕（自动生成的也行）。' : '抓字幕要在电脑上启动本地服务（见设置）。'}</p></div>
-  ${vids.length ? `<h2>我导入的</h2><div class="stack">${vids.map(v => `<a class="card" href="#/real/${v.id}"><b>${st.dict[v.id]?.done ? '✓ ' : ''}${esc(v.title)}</b><br><span class="small muted">${esc(v.channel || '')} · ${v.segs.length} 句${st.dict[v.id] ? ` · 听写过 ${st.dict[v.id].first.filter(x => x != null).length} 句` : ''}</span></a>`).join('')}</div>` : ''}
+  <p class="small muted" style="margin-bottom:12px">真人视频配逐句字幕：字幕跟着视频走，每个词都能点开、记下；也可以逐句听写。</p>
+  <div class="card stack"><b>导入一个 YouTube 视频</b><input type="text" id="yt-url" placeholder="粘贴视频链接" autocomplete="off" inputmode="url"><button class="btn primary" data-act="ytimport" ${LOCAL.yt ? '' : 'disabled'}>抓取字幕</button><p class="small muted" id="yt-msg">${LOCAL.yt ? '视频要带西班牙语字幕（自动生成的也行）。导入后 AI 会把整段字幕的词义和翻译一次备好。' : '抓字幕要在电脑上启动本地服务（见设置）。'}</p></div>
+  ${vids.length ? `<h2>我导入的</h2><div class="stack">${vids.map(v => `<a class="card" href="#/real/${v.id}"><b>${st.dict[v.id]?.done ? '✓ ' : ''}${esc(v.title)}</b><br><span class="small muted">${esc(v.channel || '')} · ${v.segs.length} 句${todoSegs(v).length ? ' · 词义没备完' : ''}${st.dict[v.id] ? ` · 听写过 ${st.dict[v.id].first.filter(x => x != null).length} 句` : ''}</span></a>`).join('')}</div>` : ''}
   ${sug.length ? `<h2>按你的口味找的</h2>${SUGGEST.taste_note_zh ? `<p class="small muted" style="margin-bottom:10px">${esc(SUGGEST.taste_note_zh)}</p>` : ''}${Object.keys(G).map(g => { const l = sug.filter(i => i.group === g); return l.length ? `<h3 style="margin:16px 0 8px">${G[g]}</h3><div class="stack">${l.map(i => `<div class="card stack"><div><b>${esc(i.title)}</b><br><span class="small muted">${esc(i.channel)} · ${esc(i.country || '')}${i.minutes ? ` · 约 ${i.minutes} 分钟` : ''}</span></div><p class="small">${esc(i.why_zh)}</p><div class="row wrap"><button class="btn sm primary" data-act="ytimport" data-url="https://www.youtube.com/watch?v=${esc(i.yt)}" ${LOCAL.yt ? '' : 'disabled'}>导入并学习</button><a class="btn sm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(i.yt)}">在 YouTube 看 ↗</a></div></div>`).join('')}</div>` : ''; }).join('')}` : ''}`;
 }
 async function ytImport(url) {
@@ -389,23 +433,75 @@ async function ytImport(url) {
   msg.textContent = '正在抓取字幕…'; msg.scrollIntoView({ block: 'center' });
   try {
     const v = await fetch('/api/yt?url=' + encodeURIComponent(url)).then(r => r.json()); if (v.error) throw new Error(v.error);
-    st.vids[v.id] = v; save(); location.hash = '#/real/' + v.id;
+    st.vids[v.id] = v; save(); glossVideo(v.id); location.hash = '#/real/' + v.id;
   } catch (e) { msg.textContent = '没抓到：' + e.message; }
 }
+/* every word of a transcript is explained once, right after import, in batches that run in the background */
+const GJ = {}, GBATCH = 16;
+const todoSegs = v => v.segs.map((s, i) => i).filter(i => !v.segs[i].g);
+async function glossVideo(id) {
+  const v = st.vids[id]; if (!v || !LOCAL.ai || GJ[id]?.running) return;
+  const todo = todoSegs(v), batches = []; for (let i = 0; i < todo.length; i += GBATCH) batches.push(todo.slice(i, i + GBATCH));
+  if (!batches.length) return;
+  v.gloss ||= {}; v.phrases ||= {};
+  const job = GJ[id] = { running: true, done: 0, total: batches.length, err: null }; let next = 0;
+  const paint = lines => { if (V?.v.id === id) { drawJob(); if (lines) drawLines(); } };
+  const worker = async () => {
+    while (next < batches.length && !job.err) {
+      const b = batches[next++], forms = [...new Set(b.flatMap(i => (v.segs[i].text.match(TOK) || []).map(x => x.toLowerCase())))].filter(k => !v.gloss[k]);
+      try {
+        const j = await ai(TUTOR, `这是西语 YouTube 视频《${v.title}》字幕里连续的一段，一句话被切成了几行${v.manual ? '' : '；字幕是自动识别的，没有标点，个别词可能识别错'}。行首是行号。\n${b.map(i => `${i}: ${v.segs[i].text}`).join('\n')}\n\n只输出 JSON：{"lines":[{"i":行号,"zh":"这一行的中文意思，口语化，可以是半句"}],"w":{"词形":["原形（名词带冠词）","在这里的中文意思（动词注明时态人称）"]},"phrases":{"这段里出现的固定搭配或多词短语（小写原样）":"中文意思"}}\nlines 每一行都要有。w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：${forms.join(', ') || '（没有新词）'}`);
+        for (const l of j.lines || []) if (b.includes(+l.i) && l.zh) v.segs[+l.i].zh = l.zh;
+        for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k.toLowerCase()] = [g[0] || k, g[1], ''];
+        Object.assign(v.phrases, j.phrases || {});
+        for (const i of b) v.segs[i].g = 1;
+        job.done++; save(); paint(true);
+      } catch (e) { job.err = e.message; }
+    }
+  };
+  paint(); await Promise.all([worker(), worker(), worker()]);
+  job.running = false; paint(true);
+}
 let V = null;
+function drawJob() {
+  const el = $('#gjob'); if (!el || !V) return; const v = V.v, job = GJ[v.id], left = todoSegs(v).length;
+  el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在准备词义 ${job.done}/${job.total}</span> 可以先看视频，备好的部分已经能点。</p>`
+    : left ? `<p class="small">${job?.err ? `<span style="color:var(--bad)">AI 中断了：${esc(job.err.slice(0, 80))}</span><br>` : ''}还有 ${left} 行没有词义。${LOCAL.ai ? '<button class="btn sm" data-act="vgloss">继续准备</button>' : '在电脑上启动本地服务后可以让 AI 补上。'}</p>`
+    : '<p class="small muted">整段字幕的词义和翻译都备好了，点任何一个词。</p>';
+}
 function realView(id) {
   const v = st.vids[id]; if (!v) return realMenu();
-  V = { v, show: false }; R = { r: vidText(v) };
+  v.gloss ||= {}; v.phrases ||= {};
+  V = { v, show: true, zh: true, now: -1, hold: 0 }; R = { r: vidText(v) };
   const d = st.dict[id], resume = d && !d.done && d.first.length;
+  document.body.classList.add('wide');
   view.innerHTML = `<div class="head"><a class="back" href="#/real" aria-label="返回">‹</a><h1 style="font-size:19px">${esc(v.title)}</h1></div>
-  <div class="yt" id="ytbox"></div>
-  <div class="row wrap" style="margin:12px 0"><a class="btn primary" href="#/d/${id}${resume ? '' : '?i=0'}">逐句听写${resume ? `（接着第 ${d.first.length + 1} 句）` : ''}</a><button class="btn" data-act="vshow">显示字幕</button></div>
-  <p class="small muted">${v.manual ? '' : '字幕是 YouTube 自动识别的，个别词会错。'}点时间跳到那一句；点词看意思。</p><div id="vlines"></div>`;
-  ytMount(id); drawLines();
+  <div class="vwrap"><div class="vleft"><div class="yt" id="ytbox"></div>
+    <div class="row wrap" style="margin:10px 0"><a class="btn primary" href="#/d/${id}${resume ? '' : '?i=0'}">逐句听写${resume ? `（接着第 ${d.first.length + 1} 句）` : ''}</a><button class="btn" data-act="vshow">隐藏字幕</button><button class="btn" data-act="vzh">隐藏中文</button></div>
+    <div id="gjob"></div><p class="small muted vhint">${v.manual ? '' : '字幕是 YouTube 自动识别的，个别词会错。'}字幕跟着视频走；点时间跳到那一句，点词暂停并看意思。</p></div>
+  <div id="vlines"></div></div>`;
+  ytMount(id); drawLines(); drawJob();
+  if (LOCAL.ai && todoSegs(v).length && !GJ[id]) glossVideo(id);
+  const vl = $('#vlines'); for (const ev of ['wheel', 'touchmove']) vl.addEventListener(ev, () => { V.hold = Date.now() + 4000; }, { passive: true });
+  clearInterval(vFollow); vFollow = setInterval(follow, 250);
+}
+function follow() { // keep the line being spoken highlighted and in view
+  if (!V || !ytp?.getCurrentTime) return; const t = ytp.getCurrentTime(), segs = V.v.segs; let i = -1;
+  for (let k = 0; k < segs.length && segs[k].t <= t + .05; k++) i = k;
+  if (i === V.now) return; V.now = i; markNow(true);
+}
+function markNow(scroll) {
+  const vl = $('#vlines'); if (!vl) return; vl.querySelector('.sent.now')?.classList.remove('now');
+  const el = vl.querySelector(`.sent[data-i="${V.now}"]`); if (!el) return; el.classList.add('now');
+  if (!scroll || Date.now() < V.hold || !$('#sheet').hidden) return;
+  if (vl.scrollHeight > vl.clientHeight + 4) vl.scrollTo({ top: el.offsetTop - vl.clientHeight / 2 + el.offsetHeight / 2, behavior: 'smooth' });
+  else el.scrollIntoView({ block: 'center', behavior: 'smooth' });
 }
 function drawLines() {
-  const v = V.v, fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`;
-  $('#vlines').innerHTML = V.show ? v.segs.map((s, i) => `<div class="sent" data-i="${i}"><div class="row" style="align-items:flex-start"><button class="btn sm ghost" data-act="vseek" data-i="${i}">${fmt(s.t)}</button><div class="grow"><div class="txt" style="font-size:17px">${wordsHtml(s.text, v.gloss)}</div>${s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}</div></div></div>`).join('') : '<p class="muted small" style="margin-top:8px">字幕先藏着。建议先听写，再打开对照。</p>';
+  const v = V.v, vl = $('#vlines'), fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; if (!vl) return;
+  const top = vl.scrollTop;
+  vl.innerHTML = V.show ? v.segs.map((s, i) => `<div class="sent" data-i="${i}"><div class="row" style="align-items:flex-start"><button class="btn sm ghost" data-act="vseek" data-i="${i}">${fmt(s.t)}</button><div class="grow"><div class="txt">${wordsHtml(s.text, v.gloss)}</div>${V.zh && s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}</div></div></div>`).join('') : '<p class="muted small" style="margin-top:8px">字幕藏起来了。可以先盲听，或者去逐句听写。</p>';
+  vl.scrollTop = top; markNow(false);
 }
 
 /* ---------- word bank ---------- */
@@ -476,9 +572,9 @@ const ACT = {
   dnext: () => { D.k++; D.res = null; drawDict(true); scrollTo(0, 0); },
   dexplain: explainLine,
   tog: (d, el) => el.setAttribute('aria-pressed', el.getAttribute('aria-pressed') !== 'true'),
-  keepsel: (d, el) => { const { r, s } = cur(), ks = sel(); ks.forEach(k => keep(itemFor(r, k, s))); D.kept += ks.length; save(); el.closest('.card').innerHTML = `<p class="fb ok" style="margin:0">记下了 ${ks.length} 个，之后会在“词库”里回来。</p>`; },
+  keepsel: (d, el) => { const { r, s } = KC, ks = sel(); ks.forEach(k => keep(itemFor(r, k, s))); if (D) D.kept += ks.length; save(); el.closest('.card').innerHTML = `<p class="fb ok" style="margin:0">记下了 ${ks.length} 个，之后会在“词库”里回来。</p>`; },
   keepdeb: (d, el) => { const ks = sel(); ks.forEach(i => { const w = M.deb.words[+i]; keep(W.get(w.es) || { es: w.es, zh: w.zh, pos: w.es.includes(' ') ? 'phrase' : '' }); }); save(); el.closest('.card').innerHTML = `<p class="fb ok" style="margin:0">记下了 ${ks.length} 个。</p>`; },
-  word: (d, el) => wordSheet(d.k, el),
+  word: (d, el) => { if (V && location.hash.startsWith('#/real/') && ytp?.pauseVideo) ytp.pauseVideo(); wordSheet(d.k, el); },
   keep1: (d, el) => { const { r, s } = sheet.ctx, it = itemFor(r, d.k, s); keep(it); if (D) D.kept++; save(); el.disabled = true; el.textContent = '已记下'; toast(`记下了：${it.es}`); },
   keeplemma: (d, el) => { keep(W.get(d.es)); save(); el.disabled = true; toast(`记下了：${d.es}`); },
   keepw: d => { keep(W.get(d.es)); save(); closeSheet(); route(); },
@@ -489,20 +585,27 @@ const ACT = {
   addcustom: () => { const es = $('#cw-es').value.trim(), zh = $('#cw-zh').value.trim(); if (!es || !zh) return toast('西语和意思都要填'); keep(W.get(es) || { es, zh, pos: es.includes(' ') ? 'phrase' : '' }); save(); toast(`记下了：${es}`); wordsMenu(); },
   flip: () => { S.shown = true; drawCard(); },
   grade: d => { const g = +d.g, c = S.queue[S.i]; grade(c.es, g); if (g === 0) S.queue.splice(Math.min(S.queue.length, S.i + 4), 0, { es: c.es }); S.i++; S.shown = false; drawCard(); },
+  mic: (d, el) => mic(el),
   mplay: d => speak(M.r.sentences[M.i].es, voiceOf(M.r, M.i), +d.rate || 1),
-  mreply: () => speak(M.r.sentences[M.i + 1].es, voiceOf(M.r, M.i + 1)),
-  mshow: () => { M.shown = true; stopAudio(); drawScript(false); },
-  mmark: d => { const ok = d.ok === '1', key = `${M.r.id}#${M.i}`; M.n++;
-    if (ok) { M.got++; delete st.miss[key]; } else st.miss[key] = { best: 0, w: (M.r.sentences[M.i].es.match(TOK) || []).map(x => x.toLowerCase()).filter(k => !STOP.has(k)).slice(0, 6) };
-    save(); M.shown = false; const S2 = M.r.sentences; let j = M.i + 1; while (j < S2.length && S2[j].sp === M.me) j++; M.i = j; drawScript(true); scrollTo(0, 0); },
+  mreply: () => speak(M.r.sentences[M.ri].es, voiceOf(M.r, M.ri)),
+  mcheck: () => { const s = M.r.sentences[M.i], key = `${M.r.id}#${M.i}`, typed = $('#dtext').value, res = diff(s.es, typed); res.typed = typed; stopAudio();
+    M.n++; if (res.frac >= .85) { M.got++; delete st.miss[key]; } else st.miss[key] = { best: Math.max(st.miss[key]?.best || 0, res.frac), w: res.missed.filter(k => !STOP.has(k)) };
+    M.res = res; M.ph = 'checked'; save(); drawScript(false); const m = $('#mtext'); if (m) m.focus({ preventScroll: true }); },
+  mreplied: () => { if (rec) rec.stop(); M.mine = $('#mtext').value.trim(); M.ph = 'compare'; drawScript(false); },
+  mjudge: async (d, el) => { const box = $('#mj'), s = M.open ? null : M.r.sentences[M.i], rp = M.r.sentences[M.ri]; el.disabled = true; box.innerHTML = '<p class="small muted">AI 正在看…</p>';
+    try { const t = await ai(TUTOR, `${learner()}\n场景：${M.r.title_zh}。${s ? `对方说：${s.es}` : `学生先开口，他想表达：${rp.zh}`}\n学生回答：${M.mine}\n剧本里的参考回答：${rp.es}\n用 2-3 句中文评一下学生这句：意思对不对、对方能不能听懂、有没有语法或用词问题，并给出一个更地道的说法（西语）。和参考回答意思不同没关系，只要在这个场景里说得通。`, false); box.innerHTML = `<div class="note" style="border-left:3px solid var(--hot);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:14.5px">${esc(t)}</div>`; st.notes.push(`${dstr()} 实战回答「${M.mine}」：${t.slice(0, 80)}`); st.notes = st.notes.slice(-25); save(); }
+    catch (e) { box.innerHTML = `<p class="small" style="color:var(--bad)">AI 没连上：${esc(e.message)}</p>`; el.disabled = false; } },
+  mnext: () => { if (M.open) { M.open = false; M.ph = 'listen'; M.mine = ''; drawScript(true); return scrollTo(0, 0); } const S2 = M.r.sentences; let j = M.i + 1; while (j < S2.length && S2[j].sp === M.me) j++; M.i = j; M.ph = 'listen'; M.res = null; M.mine = ''; drawScript(true); scrollTo(0, 0); },
   aplay: d => { const l = lastAi(); if (l) speak(l.es, M.sc[3], +d.rate || 1); },
-  apeek: () => { const l = lastAi(); if (!l.peek) { l.peek = true; M.peeks++; } M.shown = true; const v = $('#mtext')?.value; drawAi(); if (v) $('#mtext').value = v; },
-  asend: () => { const v = $('#mtext')?.value.trim(); if (!v || M.busy) return; if (lastAi()?.end) { M.turns.push({ who: 'me', text: v }); return aiDebrief(); } aiTurn(v); },
+  acheck: () => { const l = lastAi(), typed = $('#dtext').value; l.res = diff(l.es, typed); l.res.typed = typed; stopAudio(); M.ph = 'checked'; drawAi(); },
+  asend: () => { if (rec) rec.stop(); const v = $('#mtext')?.value.trim(); if (!v || M.busy) return; aiTurn(v); },
   aretry: () => aiTurn(),
-  aend: () => { const v = $('#mtext')?.value.trim(); if (v) M.turns.push({ who: 'me', text: v }); aiDebrief(); },
+  aend: () => { if (rec) rec.stop(); const v = $('#mtext')?.value.trim(); if (v) M.turns.push({ who: 'me', text: v }); aiDebrief(); },
   ytimport: d => ytImport(d.url),
   vshow: (d, el) => { V.show = !V.show; el.textContent = V.show ? '隐藏字幕' : '显示字幕'; drawLines(); },
-  vseek: d => ytSegment(V.v.segs[+d.i]),
+  vzh: (d, el) => { V.zh = !V.zh; el.textContent = V.zh ? '隐藏中文' : '显示中文'; drawLines(); },
+  vseek: d => { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); V.hold = 0; ytp.seekTo(V.v.segs[+d.i].t, true); ytp.playVideo(); },
+  vgloss: () => glossVideo(V.v.id),
   saveint: () => { st.interests = $('#set-int').value.trim(); save(); toast('已保存'); },
   export: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(st)], { type: 'application/json' })); a.download = `boricua-${dstr()}.json`; a.click(); },
   import: () => $('#imp').click(),
@@ -513,7 +616,7 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
 
 /* ---------- router ---------- */
 function route() {
-  closeSheet(); stopAudio(); clearInterval(ytStop); document.body.classList.remove('focus'); D = null;
+  closeSheet(); stopAudio(); clearInterval(ytStop); clearInterval(vFollow); if (rec) rec.abort(); document.body.classList.remove('focus', 'wide'); D = null; KC = null; V = null;
   const [path, qs] = (location.hash.slice(2) || 'home').split('?'), p = path.split('/'), q = new URLSearchParams(qs || '');
   const tab = { d: 'home', retry: 'home', read: 'home', settings: 'home', study: 'words' }[p[0]] || p[0];
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));

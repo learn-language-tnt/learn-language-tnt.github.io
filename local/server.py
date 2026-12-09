@@ -23,6 +23,8 @@ AI_CMD = os.environ.get('BORICUA_AI_CMD', 'claude')
 AI_MODEL = os.environ.get('BORICUA_AI_MODEL', 'sonnet')
 VOICES = {'f': 'es-PR-KarinaNeural', 'm': 'es-PR-VictorNeural'}
 lock = threading.Lock()
+key_locks = {}  # one generation at a time per sentence: browsers often request the same audio twice
+tts_slots = threading.Semaphore(4)
 
 try:
     import edge_tts
@@ -42,8 +44,19 @@ def tts(voice, text):
     """Return the mp3 path for this sentence, generating it once."""
     AUDIO.mkdir(exist_ok=True)
     path = AUDIO / f'{tts_key(voice, text)}.mp3'
-    if path.exists() and path.stat().st_size > 0:
-        return path
+    with lock:
+        klock = key_locks.setdefault(path.name, threading.Lock())
+    with klock:
+        if path.exists() and path.stat().st_size > 0:
+            return path
+        with tts_slots:
+            try:
+                return synth(voice, text, path)
+            except Exception:
+                return synth(voice, text, path)  # the speech service drops a request now and then: try once more
+
+
+def synth(voice, text, path):
     key = os.environ.get('OPENAI_API_KEY')
     if key and os.environ.get('BORICUA_TTS') == 'openai':
         body = json.dumps({'model': 'gpt-4o-mini-tts', 'voice': 'coral' if voice == 'f' else 'ash', 'input': text,
@@ -70,10 +83,10 @@ def tts(voice, text):
     return path
 
 
-def ask_ai(system, prompt):
+def ask_ai(system, prompt, model=None):
     if not shutil.which(AI_CMD):
         raise RuntimeError(f'找不到命令 {AI_CMD}。请先安装并登录 Claude Code。')
-    cmd = [AI_CMD, '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', AI_MODEL,
+    cmd = [AI_CMD, '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', model if model in ('haiku', 'sonnet', 'opus') else AI_MODEL,
            '--no-session-persistence', '--disable-slash-commands', '--strict-mcp-config']
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=240, cwd=str(ROOT / 'local'))
     if r.returncode != 0:
@@ -198,7 +211,7 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             body = json.loads(self.rfile.read(int(self.headers.get('Content-Length', '0'))) or b'{}')
             if self.path == '/api/ai':
-                return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''))})
+                return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''), body.get('model'))})
             if self.path == '/api/state':
                 with lock:
                     tmp = STATE.with_suffix('.tmp')

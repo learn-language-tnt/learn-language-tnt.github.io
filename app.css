@@ -178,3 +178,18 @@ textarea { resize: vertical; font-family: var(--font-es); font-size: 19px; line-
 .sent .txt .w, .txt .w { cursor: pointer; }
 #ytbox > div, #ytbox iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 pre { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospace; }
+/* video with a transcript that follows it */
+.vwrap { display: block; }
+.vleft { position: sticky; top: 0; z-index: 5; background: var(--bg); padding-bottom: 4px; }
+#vlines { position: relative; }
+#vlines .sent { padding: 10px 8px; border-left: 3px solid transparent; border-radius: 0 8px 8px 0; scroll-margin-top: 45vh; }
+#vlines .sent .txt { font-size: 18px; }
+#vlines .sent.now { background: var(--accent-soft); border-left-color: var(--accent); }
+.btn.rec { background: var(--bad); color: #fff; border-color: var(--bad); }
+@media (max-width: 899px) { .vleft .vhint { display: none; } }
+@media (min-width: 900px) {
+  body.wide #view { max-width: 1320px; }
+  body.wide .vwrap { display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 24px; align-items: start; }
+  body.wide .vleft { top: 12px; }
+  body.wide #vlines { max-height: calc(100vh - 170px); overflow-y: auto; padding-right: 6px; }
+}
