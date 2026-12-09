@@ -11,7 +11,7 @@
 **本地模式（电脑，推荐）** — 在自己的电脑上跑一个小服务，页面就多出：
 
 - 神经语音（波多黎各口音 `es-PR-Karina` / `es-PR-Victor`），生成一次后缓存在 `audio/`
-- 本机 AI：调用你电脑上已登录的 Claude Code（`claude` 命令），用来讲解听错的原因、按你的兴趣生成新的听写材料、陪你做自由对话并复盘、根据最近的表现更新"学习画像"并自动调整难度
+- 本机 AI：调用你电脑上已登录的 Claude Code（`claude` 命令）或 Gemini CLI（`gemini` 命令），在设置里选用哪个，用来讲解听错的原因、按你的兴趣生成新的听写材料、陪你做自由对话并复盘、根据最近的表现更新"学习画像"并自动调整难度
 - YouTube 字幕导入：贴一个视频链接，取回西语字幕，逐句听写，每个词可点、可加入生词本
 
 ```bash
@@ -29,7 +29,8 @@ python local/server.py
 | --- | --- |
 | `BORICUA_COOKIES_FROM=chrome` | 让 yt-dlp 使用浏览器里的 YouTube 登录（`chrome` / `safari` / `firefox` / `edge`） |
 | `BORICUA_TTS=openai` + `OPENAI_API_KEY` | 改用 OpenAI 的语音合成 |
-| `BORICUA_AI_MODEL` | 本机 AI 用的模型，默认 `sonnet` |
+| `BORICUA_AI_MODEL` | Claude Code 用的模型，默认 `haiku`（最便宜） |
+| `BORICUA_GEMINI_MODEL` | Gemini CLI 用的模型，默认 `flash-lite`（最便宜） |
 | `BORICUA_PORT` | 端口，默认 8787 |
 
 想让手机也用上神经语音：在电脑上听过的句子会留在 `audio/`，把这个目录提交并推送到 `main` 即可。

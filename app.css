@@ -193,3 +193,7 @@ pre { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospa
   body.wide .vleft { top: 12px; }
   body.wide #vlines { max-height: calc(100vh - 170px); overflow-y: auto; padding-right: 6px; }
 }
+.spd { display: flex; align-items: center; gap: 10px; margin: 2px 0 0; }
+.spd input { flex: 1; accent-color: var(--accent); min-width: 0; }
+.spd b { min-width: 46px; text-align: right; color: var(--ink); font-weight: 600; }
+.chip:disabled { opacity: .45; cursor: default; }

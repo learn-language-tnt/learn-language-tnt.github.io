@@ -20,7 +20,9 @@ AUDIO = ROOT / 'audio'
 STATE = ROOT / 'local' / 'state.json'
 PORT = int(os.environ.get('BORICUA_PORT', '8787'))
 AI_CMD = os.environ.get('BORICUA_AI_CMD', 'claude')
-AI_MODEL = os.environ.get('BORICUA_AI_MODEL', 'sonnet')
+AI_MODEL = os.environ.get('BORICUA_AI_MODEL', 'haiku')  # the cheapest Claude model
+GEMINI_CMD = os.environ.get('BORICUA_GEMINI_CMD', 'gemini')
+GEMINI_MODEL = os.environ.get('BORICUA_GEMINI_MODEL', 'flash-lite')  # the cheapest Gemini model
 VOICES = {'f': 'es-PR-KarinaNeural', 'm': 'es-PR-VictorNeural'}
 lock = threading.Lock()
 key_locks = {}  # one generation at a time per sentence: browsers often request the same audio twice
@@ -83,12 +85,28 @@ def synth(voice, text, path):
     return path
 
 
-def ask_ai(system, prompt, model=None):
-    if not shutil.which(AI_CMD):
-        raise RuntimeError(f'找不到命令 {AI_CMD}。请先安装并登录 Claude Code。')
-    cmd = [AI_CMD, '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', model if model in ('haiku', 'sonnet', 'opus') else AI_MODEL,
+def backends():
+    return {'claude': bool(shutil.which(AI_CMD)), 'gemini': bool(shutil.which(GEMINI_CMD))}
+
+
+def ask_ai(system, prompt, backend=None):
+    """Ask the AI client installed on this machine. It runs as a one-off command and uses that client's own login."""
+    have = backends()
+    if backend not in have or not have[backend]:
+        backend = next((b for b in have if have[b]), None)
+    if not backend:
+        raise RuntimeError('这台电脑上没有找到 claude 或 gemini 命令。请先安装并登录其中一个。')
+    if backend == 'gemini':
+        cmd = [shutil.which(GEMINI_CMD), '-m', GEMINI_MODEL, '-o', 'text', '--approval-mode', 'plan', '--skip-trust',
+               '-p', '严格按照上面的要求作答，只输出要求的内容。']
+        r = subprocess.run(cmd, input=f'{system}\n\n{prompt}', capture_output=True, text=True, encoding='utf-8',
+                           timeout=900, cwd=str(ROOT / 'local'))
+        if r.returncode != 0 or not r.stdout.strip():
+            raise RuntimeError((r.stderr or r.stdout or 'Gemini 没有返回内容').strip()[-400:])
+        return r.stdout.strip()
+    cmd = [shutil.which(AI_CMD), '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', AI_MODEL,
            '--no-session-persistence', '--disable-slash-commands', '--strict-mcp-config']
-    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, timeout=240, cwd=str(ROOT / 'local'))
+    r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding='utf-8', timeout=900, cwd=str(ROOT / 'local'))
     if r.returncode != 0:
         raise RuntimeError((r.stderr or r.stdout or 'Claude 没有返回内容').strip()[:400])
     try:
@@ -188,7 +206,7 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             if u.path == '/api/ping':
                 return self.send_json({'ok': True, 'tts': bool(edge_tts) or os.environ.get('BORICUA_TTS') == 'openai',
-                                       'ai': bool(shutil.which(AI_CMD)), 'yt': bool(yt_dlp)})
+                                       'ai': any(backends().values()), 'backends': backends(), 'yt': bool(yt_dlp)})
             if u.path == '/api/tts':
                 path = tts(q.get('voice', ['f'])[0], q['text'][0][:600])
                 data = path.read_bytes()
@@ -211,7 +229,7 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             body = json.loads(self.rfile.read(int(self.headers.get('Content-Length', '0'))) or b'{}')
             if self.path == '/api/ai':
-                return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''), body.get('model'))})
+                return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''), body.get('backend'))})
             if self.path == '/api/state':
                 with lock:
                     tmp = STATE.with_suffix('.tmp')
@@ -226,6 +244,6 @@ class Handler(SimpleHTTPRequestHandler):
 if __name__ == '__main__':
     print(f'Boricua 西语  →  http://localhost:{PORT}')
     print(f'  语音合成: {"edge-tts" if edge_tts else "未安装 (pip install edge-tts)"}')
-    print(f'  本机 AI : {AI_CMD if shutil.which(AI_CMD) else "未找到 " + AI_CMD}')
+    print(f'  本机 AI : {" / ".join(b for b, ok in backends().items() if ok) or "未找到 claude 或 gemini"}')
     print(f'  YouTube : {"yt-dlp" if yt_dlp else "未安装 (pip install yt-dlp)"}')
     ThreadingHTTPServer(('127.0.0.1', PORT), Handler).serve_forever()

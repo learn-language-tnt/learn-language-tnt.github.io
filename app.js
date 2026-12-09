@@ -12,7 +12,7 @@ const STOP = new Set('el la los las un una unos unas de del al a en y o que es n
 
 /* ---------- state ---------- */
 const KEY = 'boricua.v2';
-const blank = () => ({ t: 0, words: {}, custom: {}, dict: {}, miss: {}, gen: {}, vids: {}, sims: [], notes: [], profile: '', interests: '' });
+const blank = () => ({ t: 0, rate: 1, backend: '', words: {}, custom: {}, dict: {}, miss: {}, gen: {}, vids: {}, sims: [], notes: [], profile: '', interests: '' });
 let st = blank();
 try { st = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* corrupted storage: start fresh */ }
 const dstr = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
@@ -83,37 +83,50 @@ function clip(text, voice) { // neural audio for this text as a playable URL (nu
   })();
   clips.set(id, p); p.catch(() => clips.delete(id)); return p;
 }
-const playUrl = (url, rate) => new Promise((res, rej) => { player.src = url; player.playbackRate = rate; player.onended = res; player.onerror = () => rej(new Error('audio')); player.play().catch(rej); });
+const RATE = () => st.rate || 1;
+let actx = null; const trims = new Map();
+function trimOf(url) { // where the sound starts and ends inside a clip, so single words can follow each other without the silent padding
+  if (!trims.has(url)) trims.set(url, (async () => { try { actx ||= new (window.AudioContext || window.webkitAudioContext)(); const buf = await actx.decodeAudioData(await (await fetch(url)).arrayBuffer()), d = buf.getChannelData(0); let a = 0, b = d.length - 1; while (a < b && Math.abs(d[a]) < .012) a++; while (b > a && Math.abs(d[b]) < .012) b--; return [Math.max(0, a / buf.sampleRate - .03), Math.min(buf.duration, b / buf.sampleRate + .05)]; } catch (e) { return null; } })());
+  return trims.get(url);
+}
+const playUrl = (url, cut) => new Promise((res, rej) => {
+  let t; const done = () => { clearInterval(t); res(); };
+  player.onended = done; player.onerror = () => { clearInterval(t); rej(new Error('audio')); };
+  player.src = url; player.playbackRate = RATE(); if (cut) { player.currentTime = cut[0]; t = setInterval(() => { if (player.paused && player.currentTime > cut[0]) return clearInterval(t); if (player.currentTime >= cut[1]) { player.pause(); done(); } }, 15); }
+  player.play().catch(e => { clearInterval(t); rej(e); });
+});
 const browserSay = (text, rate) => new Promise(res => { if (!window.speechSynthesis) return res(); const u = new SpeechSynthesisUtterance(text); const vs = speechSynthesis.getVoices().filter(v => v.lang.startsWith('es')); u.voice = vs.find(v => /PR|US|MX|419/.test(v.lang)) || vs[0] || null; u.lang = u.voice?.lang || 'es-US'; u.rate = rate * 0.95; u.onend = u.onerror = res; speechSynthesis.speak(u); });
 const wait = ms => new Promise(r => setTimeout(r, ms));
-async function speak(text, voice = 'f', rate = 1) {
+async function speak(text, voice = 'f', words = false) {
   stopAudio(); const tok = speakTok;
-  if (rate < 1) return speakWords(text, voice, tok);
+  if (words) return speakWords(text, voice, tok);
   let url = null;
   try { url = await clip(text, voice); } catch (e) { if (tok !== speakTok) return; toast('神经语音没生成出来：' + e.message.slice(0, 70)); }
   if (tok !== speakTok) return;
-  if (url) { try { return await playUrl(url, 1); } catch (e) { if (tok !== speakTok) return; if (e.name === 'NotAllowedError') return toast('点一下“播放”开始'); } }
+  if (url) { try { return await playUrl(url); } catch (e) { if (tok !== speakTok) return; if (e.name === 'NotAllowedError') return toast('点一下“播放”开始'); } }
   if (!window.speechSynthesis) return toast('这个浏览器没有语音，请在电脑上启动本地服务');
-  await browserSay(text, 1);
+  await browserSay(text, RATE());
 }
-async function speakWords(text, voice, tok) { // slow mode: every word on its own, nothing linked together
+async function speakWords(text, voice, tok) { // word by word: each word spoken on its own at normal speed, with a short gap and nothing linked
   const words = text.split(/\s+/).map(w => w.replace(/^[^a-záéíóúüñ0-9]+|[^a-záéíóúüñ0-9]+$/gi, '')).filter(Boolean);
-  let urls = null;
-  try { urls = await Promise.all(words.map(w => clip(w.toLowerCase() === 'y' ? 'i' : w.toLowerCase(), voice))); } catch (e) { urls = null; }
+  let urls = null, cuts = [];
+  try { urls = await Promise.all(words.map(w => clip(w.toLowerCase() === 'y' ? 'i' : w.toLowerCase(), voice))); if (urls.every(Boolean)) cuts = await Promise.all(urls.map(trimOf)); } catch (e) { urls = null; }
   if (tok !== speakTok) return;
   const neural = urls && urls.every(Boolean);
   for (let i = 0; i < words.length; i++) {
-    if (neural) await playUrl(urls[i], 0.92).catch(() => {}); else await browserSay(words[i], 0.8);
-    if (tok !== speakTok) return; await wait(260); if (tok !== speakTok) return;
+    if (neural) await playUrl(urls[i], cuts[i]).catch(() => {}); else await browserSay(words[i], RATE());
+    if (tok !== speakTok) return; await wait(60); if (tok !== speakTok) return;
   }
 }
+const speedBar = () => `<label class="spd small muted"><span>语速</span><input type="range" id="spd" min="0.5" max="1.3" step="0.05" value="${RATE()}"><b id="spdv">${RATE().toFixed(2)}×</b></label>`;
+const backend = () => LOCAL.backends?.[st.backend] ? st.backend : Object.keys(LOCAL.backends || {}).find(k => LOCAL.backends[k]) || 'claude';
 const voiceNote = () => LOCAL.tts || AUDIOKEYS.size ? '' : '<p class="small muted">现在用的是浏览器自带语音。在电脑上启动本地服务后会换成波多黎各口音的神经语音。</p>';
-async function ai(system, prompt, asJson = true, model) {
-  const r = await fetch('/api/ai', { method: 'POST', body: JSON.stringify({ system, prompt, model }) }).then(r => r.json());
+async function ai(system, prompt, asJson = true) {
+  const r = await fetch('/api/ai', { method: 'POST', body: JSON.stringify({ system, prompt, backend: backend() }) }).then(r => r.json());
   if (r.error) throw new Error(r.error);
   if (!asJson) return r.text.trim();
   const m = r.text.match(/\{[\s\S]*\}/); if (!m) throw new Error('AI 返回的不是 JSON');
-  return JSON.parse(m[0]);
+  try { return JSON.parse(m[0]); } catch (e) { throw new Error('AI 返回的 JSON 不完整（可能内容太长被截断）'); }
 }
 const TUTOR = '你是一位教中国学生西班牙语（波多黎各/拉美用法）的老师。学生懂基础语法，词汇量小，母语中文，英语流利。回答简短、具体、口语化，用简体中文解释。';
 const learner = () => `【对这位学生的已有观察】${st.profile || '（还没有）'}\n【学生感兴趣的话题】${st.interests || '拉美旅行见闻、在中国旅行的西语博主、拉美历史与社会（分析型）、对人际关系和文化的思考'}`;
@@ -188,14 +201,14 @@ function startRetry() {
   document.body.classList.add('focus'); drawDict(true);
 }
 const cur = () => { const q = D.queue[D.k], r = findText(q.id); return { q, r, s: r.sentences[q.i], key: `${q.id}#${q.i}` }; };
-function playCur(rate = 1) { const { r, s, q } = cur(); if (r.yt) return ytSegment(s); speak(s.es, voiceOf(r, q.i), rate); }
+function playCur(words) { const { r, s, q } = cur(); if (r.yt) return ytSegment(s); speak(s.es, voiceOf(r, q.i), words); }
 function drawDict(auto) {
   if (D.k >= D.queue.length) return endDict();
   const { r, s, key } = cur(), old = st.miss[key];
   view.innerHTML = `<div class="head"><a class="back" href="${r.yt ? '#/real/' + r.id : '#/home'}" aria-label="退出">✕</a><div class="grow">${meter(D.k, D.queue.length)}</div><span class="small muted">${D.k + 1}/${D.queue.length}</span></div>
   <p class="small muted">${esc(r.title_zh || r.title)}${old ? ` · 上次听出 ${Math.round(old.best * 100)}%` : ''}</p>
   ${r.yt ? '<div class="yt" id="ytbox" style="margin:8px 0"></div>' : ''}
-  <div class="row" style="margin:12px 0"><button class="btn primary grow" data-act="play">▶ 播放</button>${r.yt ? '' : '<button class="btn" data-act="play" data-rate="0.75">慢速 · 逐词</button>'}</div>${r.yt ? '' : voiceNote()}
+  <div class="row" style="margin:12px 0"><button class="btn primary grow" data-act="play">▶ 播放</button>${r.yt ? '' : '<button class="btn" data-act="play" data-words="1">逐词</button>'}</div>${speedBar()}${r.yt ? '' : voiceNote()}
   <div id="dbody"></div>`;
   if (r.yt) ytMount(r.yt, s.t);
   drawDictBody(); if (auto && !r.yt) playCur();
@@ -365,7 +378,7 @@ function drawScript(auto) {
   R = { r };
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="退出">✕</a><div class="grow">${meter(M.n, total)}</div></div>
   <p class="small muted">${esc(r.title_zh)} · 你是 ${esc(me)}</p>
-  ${M.open ? `<div class="card stack"><div class="sp">你先开口</div><p class="small muted">${esc(r.intro_zh || '')}</p><p>你想说：<b>${esc(reply.zh)}</b></p></div>` : `<div class="card stack"><div class="sp">${esc(s.sp)} 对你说</div><div class="row"><button class="btn primary grow" data-act="mplay">▶ 再听一遍</button><button class="btn" data-act="mplay" data-rate="0.75">慢速 · 逐词</button></div>${voiceNote()}</div>
+  ${M.open ? `<div class="card stack"><div class="sp">你先开口</div><p class="small muted">${esc(r.intro_zh || '')}</p><p>你想说：<b>${esc(reply.zh)}</b></p></div>` : `<div class="card stack"><div class="sp">${esc(s.sp)} 对你说</div><div class="row"><button class="btn primary grow" data-act="mplay">▶ 再听一遍</button><button class="btn" data-act="mplay" data-words="1">逐词</button></div>${speedBar()}${voiceNote()}</div>
   ${M.ph === 'listen' ? listenBox('mcheck') : resultHtml(r, s, M.res)}`}
   ${M.ph === 'checked' ? (reply ? replyBox(M.open ? '用西语说出来。' : '你会怎么回？用西语。', '<button class="btn primary grow" data-act="mreplied">说完了，看剧本里怎么回</button>') : '<button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>') : ''}
   ${M.ph === 'compare' ? `<div class="card stack" style="margin-top:12px">${M.mine ? `<div><div class="small muted">你说的</div><div class="es" style="font-size:18px">${esc(M.mine)}</div></div>` : ''}<div data-i="${ri}"><div class="small muted">剧本里 ${esc(me)} 的回答</div><div class="es" style="font-size:18px">${wordsHtml(reply.es, r.gloss)}</div><div class="zh muted">${esc(reply.zh)}</div></div><div class="row wrap"><button class="btn sm" data-act="mreply">▶ 听这个回答</button>${LOCAL.ai && M.mine ? '<button class="btn sm" data-act="mjudge">AI 看看我这句</button>' : ''}</div><div id="mj"></div></div><button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>` : ''}`;
@@ -389,7 +402,7 @@ function drawAi() {
   const last = lastAi(), n = M.turns.filter(t => t.who === 'ai').length, waiting = last && M.turns[M.turns.length - 1] === last;
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="退出">✕</a><h1 style="font-size:20px">${esc(M.sc[1])}</h1><span class="small muted">第 ${n} 轮</span></div>
   ${M.err ? `<p class="fb no">AI 没连上：${esc(M.err)}</p><button class="btn" style="margin-top:8px" data-act="aretry">再试一次</button>` : ''}
-  ${M.busy ? '<div class="card muted">对方正在想…</div>' : waiting ? `<div class="card stack"><div class="sp">对方说</div><div class="row"><button class="btn primary grow" data-act="aplay">▶ 再听一遍</button><button class="btn" data-act="aplay" data-rate="0.75">慢速 · 逐词</button></div>${voiceNote()}</div>
+  ${M.busy ? '<div class="card muted">对方正在想…</div>' : waiting ? `<div class="card stack"><div class="sp">对方说</div><div class="row"><button class="btn primary grow" data-act="aplay">▶ 再听一遍</button><button class="btn" data-act="aplay" data-words="1">逐词</button></div>${speedBar()}${voiceNote()}</div>
   ${M.ph === 'listen' ? listenBox('acheck') : resultHtml(M.text, last, last.res) + replyBox(last.end ? '对方已经收尾了，可以再回一句，或者直接复盘。' : '用西语回答。没听明白可以说 ¿Cómo? 或 Más despacio, por favor。', `<button class="btn" data-act="aend">结束并复盘</button>${last.end ? '' : '<button class="btn primary grow" data-act="asend">发送</button>'}`)}` : ''}
   ${M.turns.some(t => t.who === 'me') ? `<h2>我说过的</h2>${M.turns.filter(t => t.who === 'me').map(t => `<p class="small es muted">· ${esc(t.text)}</p>`).join('')}` : ''}`;
   if (!M.busy && waiting) M.ph === 'listen' ? enterTo('#dtext', 'acheck') : enterTo('#mtext', last.end ? 'aend' : 'asend');
@@ -419,7 +432,8 @@ async function ytMount(id, start = 0) {
   await ytApi(); const box = $('#ytbox'); if (!box) return; box.innerHTML = '<div id="ytp"></div>';
   const p = new YT.Player('ytp', { videoId: id, playerVars: { start: Math.floor(start), cc_load_policy: 0, rel: 0, playsinline: 1 }, events: { onReady: () => { p.ready = true; } } }); ytp = p;
 }
-function ytSegment(s) { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); clearInterval(ytStop); ytp.seekTo(s.t, true); ytp.playVideo(); ytStop = setInterval(() => { if (ytp.getCurrentTime && ytp.getCurrentTime() >= s.e + .15) { ytp.pauseVideo(); clearInterval(ytStop); } }, 120); }
+const ytRate = () => { try { ytp?.setPlaybackRate?.([.5, .75, 1, 1.25].reduce((a, b) => Math.abs(b - RATE()) < Math.abs(a - RATE()) ? b : a)); } catch (e) { /* player not ready */ } };
+function ytSegment(s) { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); clearInterval(ytStop); ytp.seekTo(s.t, true); ytRate(); ytp.playVideo(); ytStop = setInterval(() => { if (ytp.getCurrentTime && ytp.getCurrentTime() >= s.e + .15) { ytp.pauseVideo(); clearInterval(ytStop); } }, 120); }
 function realMenu() {
   const vids = Object.values(st.vids), sug = (SUGGEST.items || []).filter(i => !st.vids[i.yt]), G = { viaje: '旅行见闻', china: '西语博主在中国', historia: '拉美历史与社会', ensayo: '想法与随笔' };
   view.innerHTML = `<div class="head"><h1>真实材料</h1></div>
@@ -437,35 +451,27 @@ async function ytImport(url) {
   } catch (e) { msg.textContent = '没抓到：' + e.message; }
 }
 /* every word of a transcript is explained once, right after import, in batches that run in the background */
-const GJ = {}, GBATCH = 16;
+const GJ = {};
 const todoSegs = v => v.segs.map((s, i) => i).filter(i => !v.segs[i].g);
-async function glossVideo(id) {
+async function glossVideo(id) { // the whole transcript goes to the AI in one request
   const v = st.vids[id]; if (!v || !LOCAL.ai || GJ[id]?.running) return;
-  const todo = todoSegs(v), batches = []; for (let i = 0; i < todo.length; i += GBATCH) batches.push(todo.slice(i, i + GBATCH));
-  if (!batches.length) return;
+  const b = todoSegs(v); if (!b.length) return;
   v.gloss ||= {}; v.phrases ||= {};
-  const job = GJ[id] = { running: true, done: 0, total: batches.length, err: null }; let next = 0;
-  const paint = lines => { if (V?.v.id === id) { drawJob(); if (lines) drawLines(); } };
-  const worker = async () => {
-    while (next < batches.length && !job.err) {
-      const b = batches[next++], forms = [...new Set(b.flatMap(i => (v.segs[i].text.match(TOK) || []).map(x => x.toLowerCase())))].filter(k => !v.gloss[k]);
-      try {
-        const j = await ai(TUTOR, `这是西语 YouTube 视频《${v.title}》字幕里连续的一段，一句话被切成了几行${v.manual ? '' : '；字幕是自动识别的，没有标点，个别词可能识别错'}。行首是行号。\n${b.map(i => `${i}: ${v.segs[i].text}`).join('\n')}\n\n只输出 JSON：{"lines":[{"i":行号,"zh":"这一行的中文意思，口语化，可以是半句"}],"w":{"词形":["原形（名词带冠词）","在这里的中文意思（动词注明时态人称）"]},"phrases":{"这段里出现的固定搭配或多词短语（小写原样）":"中文意思"}}\nlines 每一行都要有。w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：${forms.join(', ') || '（没有新词）'}`);
-        for (const l of j.lines || []) if (b.includes(+l.i) && l.zh) v.segs[+l.i].zh = l.zh;
-        for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k.toLowerCase()] = [g[0] || k, g[1], ''];
-        Object.assign(v.phrases, j.phrases || {});
-        for (const i of b) v.segs[i].g = 1;
-        job.done++; save(); paint(true);
-      } catch (e) { job.err = e.message; }
-    }
-  };
-  paint(); await Promise.all([worker(), worker(), worker()]);
+  const job = GJ[id] = { running: true, err: null, n: b.length, at: Date.now() }, paint = lines => { if (V?.v.id === id) { drawJob(); if (lines) drawLines(); } };
+  const forms = [...new Set(b.flatMap(i => (v.segs[i].text.match(TOK) || []).map(x => x.toLowerCase())))].filter(k => !v.gloss[k]);
+  paint();
+  try {
+    const j = await ai(TUTOR, `这是西语 YouTube 视频《${v.title}》的整篇字幕，按行编号，一句话常被切成几行${v.manual ? '' : '；字幕是自动识别的，没有标点，个别词可能识别错'}。\n${b.map(i => `${i}: ${v.segs[i].text}`).join('\n')}\n\n只输出 JSON：{"lines":{"行号":"这一行的中文意思，口语化，可以是半句"},"w":{"词形":["原形（名词带冠词）","在这篇里的中文意思（动词注明时态人称）"]},"phrases":{"文中出现的固定搭配或多词短语（小写原样）":"中文意思"}}\nlines 每一行都要有。phrases 挑 20-40 个最值得学的。w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：${forms.join(', ') || '（没有新词）'}`);
+    for (const [i, zh] of Object.entries(j.lines || {})) if (v.segs[+i] && zh) { v.segs[+i].zh = zh; v.segs[+i].g = 1; }
+    for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k.toLowerCase()] = [g[0] || k, g[1], ''];
+    Object.assign(v.phrases, j.phrases || {}); save();
+  } catch (e) { job.err = e.message; }
   job.running = false; paint(true);
 }
 let V = null;
 function drawJob() {
   const el = $('#gjob'); if (!el || !V) return; const v = V.v, job = GJ[v.id], left = todoSegs(v).length;
-  el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在准备词义 ${job.done}/${job.total}</span> 可以先看视频，备好的部分已经能点。</p>`
+  el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在读整篇字幕（${job.n} 行）</span> 长视频要几分钟，可以先看视频，好了词就能点。</p>`
     : left ? `<p class="small">${job?.err ? `<span style="color:var(--bad)">AI 中断了：${esc(job.err.slice(0, 80))}</span><br>` : ''}还有 ${left} 行没有词义。${LOCAL.ai ? '<button class="btn sm" data-act="vgloss">继续准备</button>' : '在电脑上启动本地服务后可以让 AI 补上。'}</p>`
     : '<p class="small muted">整段字幕的词义和翻译都备好了，点任何一个词。</p>';
 }
@@ -552,7 +558,8 @@ function settings() {
   <p class="small muted">在电脑上把仓库拉下来，装好依赖后运行，再用浏览器打开 <span class="es">http://localhost:8787</span>：</p>
   <pre class="small" style="overflow-x:auto;background:var(--bg);padding:10px;border-radius:8px;margin:0">pip install edge-tts yt-dlp
 python local/server.py</pre>
-  <p class="small muted">它用你电脑上已登录的 Claude Code 来批改和出题，不需要 API key。学习记录存在 local/state.json。</p></div>
+  <p class="small muted">它用你电脑上已登录的 Claude Code 或 Gemini CLI 来批改和出题，不需要 API key。学习记录存在 local/state.json。</p></div>
+  ${LOCAL.ok ? `<h2>用哪个 AI</h2><div class="card stack"><div class="row wrap">${[['claude', 'Claude Code'], ['gemini', 'Gemini CLI']].map(([k, n]) => `<button class="chip" data-act="setbackend" data-k="${k}" aria-pressed="${backend() === k && LOCAL.ai}" ${LOCAL.backends?.[k] ? '' : 'disabled'}>${n}${LOCAL.backends?.[k] ? '' : '（没装）'}</button>`).join('')}</div><p class="small muted">都是调用这台电脑上已经登录的命令行客户端，默认用各自最便宜的模型（Claude 用 Haiku，Gemini 用 Flash-Lite）。</p></div>` : ''}
   <h2>我感兴趣的话题</h2><div class="card stack"><textarea id="set-int" rows="3" placeholder="AI 出题和实战时会参考。例如：拉美旅行博主的见闻、西语博主看中国、拉美历史">${esc(st.interests)}</textarea><button class="btn" data-act="saveint">保存</button></div>
   ${st.profile ? `<h2>AI 对你的观察</h2><div class="card small">${esc(st.profile)}</div>` : ''}
   <h2>学习记录</h2><div class="card stack"><p class="small muted">手机和电脑各存各的，不会自动同步。</p><div class="row wrap"><button class="btn" data-act="export">导出</button><button class="btn" data-act="import">导入</button><button class="btn" data-act="reset" style="color:var(--bad)">清空</button></div><input type="file" id="imp" accept="application/json,.json" hidden></div>
@@ -566,7 +573,7 @@ const ACT = {
   close: closeSheet,
   filt: d => { if ('topic' in d) filt.topic = d.topic; if ('level' in d) filt.level = +d.level; home(); },
   gen: generate,
-  play: d => playCur(+d.rate || 1),
+  play: d => playCur(!!d.words),
   dcheck: checkDict,
   dredo: () => { D.res = null; drawDictBody(); playCur(); },
   dnext: () => { D.k++; D.res = null; drawDict(true); scrollTo(0, 0); },
@@ -586,7 +593,7 @@ const ACT = {
   flip: () => { S.shown = true; drawCard(); },
   grade: d => { const g = +d.g, c = S.queue[S.i]; grade(c.es, g); if (g === 0) S.queue.splice(Math.min(S.queue.length, S.i + 4), 0, { es: c.es }); S.i++; S.shown = false; drawCard(); },
   mic: (d, el) => mic(el),
-  mplay: d => speak(M.r.sentences[M.i].es, voiceOf(M.r, M.i), +d.rate || 1),
+  mplay: d => speak(M.r.sentences[M.i].es, voiceOf(M.r, M.i), !!d.words),
   mreply: () => speak(M.r.sentences[M.ri].es, voiceOf(M.r, M.ri)),
   mcheck: () => { const s = M.r.sentences[M.i], key = `${M.r.id}#${M.i}`, typed = $('#dtext').value, res = diff(s.es, typed); res.typed = typed; stopAudio();
     M.n++; if (res.frac >= .85) { M.got++; delete st.miss[key]; } else st.miss[key] = { best: Math.max(st.miss[key]?.best || 0, res.frac), w: res.missed.filter(k => !STOP.has(k)) };
@@ -596,7 +603,7 @@ const ACT = {
     try { const t = await ai(TUTOR, `${learner()}\n场景：${M.r.title_zh}。${s ? `对方说：${s.es}` : `学生先开口，他想表达：${rp.zh}`}\n学生回答：${M.mine}\n剧本里的参考回答：${rp.es}\n用 2-3 句中文评一下学生这句：意思对不对、对方能不能听懂、有没有语法或用词问题，并给出一个更地道的说法（西语）。和参考回答意思不同没关系，只要在这个场景里说得通。`, false); box.innerHTML = `<div class="note" style="border-left:3px solid var(--hot);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:14.5px">${esc(t)}</div>`; st.notes.push(`${dstr()} 实战回答「${M.mine}」：${t.slice(0, 80)}`); st.notes = st.notes.slice(-25); save(); }
     catch (e) { box.innerHTML = `<p class="small" style="color:var(--bad)">AI 没连上：${esc(e.message)}</p>`; el.disabled = false; } },
   mnext: () => { if (M.open) { M.open = false; M.ph = 'listen'; M.mine = ''; drawScript(true); return scrollTo(0, 0); } const S2 = M.r.sentences; let j = M.i + 1; while (j < S2.length && S2[j].sp === M.me) j++; M.i = j; M.ph = 'listen'; M.res = null; M.mine = ''; drawScript(true); scrollTo(0, 0); },
-  aplay: d => { const l = lastAi(); if (l) speak(l.es, M.sc[3], +d.rate || 1); },
+  aplay: d => { const l = lastAi(); if (l) speak(l.es, M.sc[3], !!d.words); },
   acheck: () => { const l = lastAi(), typed = $('#dtext').value; l.res = diff(l.es, typed); l.res.typed = typed; stopAudio(); M.ph = 'checked'; drawAi(); },
   asend: () => { if (rec) rec.stop(); const v = $('#mtext')?.value.trim(); if (!v || M.busy) return; aiTurn(v); },
   aretry: () => aiTurn(),
@@ -606,6 +613,7 @@ const ACT = {
   vzh: (d, el) => { V.zh = !V.zh; el.textContent = V.zh ? '隐藏中文' : '显示中文'; drawLines(); },
   vseek: d => { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); V.hold = 0; ytp.seekTo(V.v.segs[+d.i].t, true); ytp.playVideo(); },
   vgloss: () => glossVideo(V.v.id),
+  setbackend: d => { st.backend = d.k; save(); settings(); },
   saveint: () => { st.interests = $('#set-int').value.trim(); save(); toast('已保存'); },
   export: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(st)], { type: 'application/json' })); a.download = `boricua-${dstr()}.json`; a.click(); },
   import: () => $('#imp').click(),
@@ -632,6 +640,7 @@ function route() {
   scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
+document.addEventListener('input', e => { if (e.target.id !== 'spd') return; st.rate = +e.target.value; $('#spdv').textContent = st.rate.toFixed(2) + '×'; player.playbackRate = st.rate; ytRate(); clearTimeout(pushT); save(); });
 (async function init() {
   const get = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
   const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
