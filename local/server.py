@@ -114,7 +114,10 @@ def ask_ai(system, prompt, backend=None):
             raise RuntimeError((r.stderr or r.stdout or 'Claude 没有返回内容').strip()[:400])
         return r.stdout.strip()
     if r.returncode != 0 or out.get('is_error'):  # the reason is in "result", e.g. not logged in or a usage limit
-        raise RuntimeError('Claude Code 报错：' + str(out.get('result') or out.get('subtype') or r.stderr or '没有说明原因').strip()[:300])
+        why = str(out.get('result') or out.get('subtype') or r.stderr or '没有说明原因').strip()
+        if re.search(r'401|authenticat|expired|/login|not logged in', why, re.I):
+            raise RuntimeError('Claude Code 的登录过期了。在终端运行 claude，输入 /login 重新登录，然后回到这里再点一次。不用重启本地服务。')
+        raise RuntimeError('Claude Code 报错：' + why[:300])
     return out.get('result', '')
 
 
