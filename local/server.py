@@ -107,14 +107,14 @@ def ask_ai(system, prompt, backend=None):
     cmd = [shutil.which(AI_CMD), '-p', '--system-prompt', system, '--tools', '', '--output-format', 'json', '--model', AI_MODEL,
            '--no-session-persistence', '--disable-slash-commands', '--strict-mcp-config']
     r = subprocess.run(cmd, input=prompt, capture_output=True, text=True, encoding='utf-8', timeout=900, cwd=str(ROOT / 'local'))
-    if r.returncode != 0:
-        raise RuntimeError((r.stderr or r.stdout or 'Claude 没有返回内容').strip()[:400])
     try:
         out = json.loads(r.stdout)
     except ValueError:
+        if r.returncode != 0:
+            raise RuntimeError((r.stderr or r.stdout or 'Claude 没有返回内容').strip()[:400])
         return r.stdout.strip()
-    if out.get('is_error'):
-        raise RuntimeError(str(out.get('result'))[:400])
+    if r.returncode != 0 or out.get('is_error'):  # the reason is in "result", e.g. not logged in or a usage limit
+        raise RuntimeError('Claude Code 报错：' + str(out.get('result') or out.get('subtype') or r.stderr or '没有说明原因').strip()[:300])
     return out.get('result', '')
 
 

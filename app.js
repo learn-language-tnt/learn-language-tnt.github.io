@@ -472,7 +472,7 @@ let V = null;
 function drawJob() {
   const el = $('#gjob'); if (!el || !V) return; const v = V.v, job = GJ[v.id], left = todoSegs(v).length;
   el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在读整篇字幕（${job.n} 行）</span> 长视频要几分钟，可以先看视频，好了词就能点。</p>`
-    : left ? `<p class="small">${job?.err ? `<span style="color:var(--bad)">AI 中断了：${esc(job.err.slice(0, 80))}</span><br>` : ''}还有 ${left} 行没有词义。${LOCAL.ai ? '<button class="btn sm" data-act="vgloss">继续准备</button>' : '在电脑上启动本地服务后可以让 AI 补上。'}</p>`
+    : left ? `<p class="small">${job?.err ? `<span style="color:var(--bad)">AI 中断了：${esc(job.err.slice(0, 300))}</span><br>` : ''}还有 ${left} 行没有词义。${LOCAL.ai ? '<button class="btn sm" data-act="vgloss">继续准备</button>' : '在电脑上启动本地服务后可以让 AI 补上。'}</p>`
     : '<p class="small muted">整段字幕的词义和翻译都备好了，点任何一个词。</p>';
 }
 function realView(id) {
