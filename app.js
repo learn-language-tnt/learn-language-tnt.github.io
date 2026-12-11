@@ -68,7 +68,15 @@ function dictLinks(es) {
 function sheet(html) { const s = $('#sheet'); s.innerHTML = `<div class="panel">${html}</div>`; s.hidden = false; }
 function closeSheet() { $('#sheet').hidden = true; document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); }
 $('#sheet').addEventListener('click', e => { if (e.target.id === 'sheet') closeSheet(); });
-const wordsHtml = (s, gloss) => esc(s).replace(TOK, m => { const k = m.toLowerCase(); return `<span class="w${saved(k) || (gloss?.[k] && saved(gloss[k][0])) ? ' saved' : ''}" data-act="word" data-k="${k}" tabindex="0" role="button">${m}</span>`; });
+const glossFor = (r, s) => s?.w ? Object.assign({}, r.gloss, s.w) : r.gloss || {}; // a line's own word meanings come before the text-wide ones
+function wordsHtml(text, gloss, phrases, keys) { // every word tappable; words inside a phrase are underlined, key words are bold
+  const toks = [...text.matchAll(TOK)], n = toks.map(m => norm(m[0])), inP = new Array(toks.length).fill(false), ks = new Set((keys || []).map(norm));
+  for (const p of Object.keys(phrases || {})) { const pt = (p.match(TOK) || []).map(norm); if (pt.length < 2) continue; for (let i = 0; i + pt.length <= n.length; i++) if (pt.every((x, j) => n[i + j] === x)) for (let j = 0; j < pt.length; j++) inP[i + j] = j + 1 < pt.length ? 'ph phj' : 'ph'; }
+  let out = '', pos = 0;
+  toks.forEach((m, i) => { const k = m[0].toLowerCase(), between = text.slice(pos, m.index); out += inP[i] && i && inP[i - 1] === 'ph phj' ? `<span class="phgap">${esc(between)}</span>` : esc(between);
+    out += `<span class="w${saved(k) || (gloss?.[k] && saved(gloss[k][0])) ? ' saved' : ''}${inP[i] ? ' ph' : ''}${ks.has(n[i]) ? ' key' : ''}" data-act="word" data-k="${k}" tabindex="0" role="button">${m[0]}</span>`; pos = m.index + m[0].length; });
+  return out + esc(text.slice(pos));
+}
 
 /* ---------- local companion: speech, AI ---------- */
 async function sha1(s) { const b = await crypto.subtle.digest('SHA-1', new TextEncoder().encode(s)); return [...new Uint8Array(b)].map(x => x.toString(16).padStart(2, '0')).join(''); }
@@ -229,14 +237,14 @@ function drawDictBody() {
 let KC = null; // the sentence whose words are on screen: word taps and "keep" chips refer to it
 function resultHtml(r, s, res) { // what you wrote against what was said, then the text, then words worth keeping
   KC = { r, s };
-  const g = r.gloss || {}, low = s.es.toLowerCase();
+  const g = glossFor(r, s), low = s.es.toLowerCase();
   const sugg = [...new Set(res.missed)].filter(k => !STOP.has(k) && k.length > 2);
   const phr = Object.entries(r.phrases || {}).filter(([p]) => low.includes(p.toLowerCase()));
   const chips = [...sugg.map(k => ({ k, label: k, sub: g[k]?.[1] || '', on: true })), ...phr.map(([p, zh]) => ({ k: 'p:' + p, label: p, sub: zh, on: sugg.some(k => p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k)) }))].filter(c => !saved(c.k.replace(/^p:/, '')));
   return `<div class="card"><div class="row"><b class="grow">${res.frac === 1 ? '全对' : res.frac >= .85 ? '基本听出来了' : res.frac >= .5 ? '听出了一部分' : '这句有点难'}</b><span class="pill ${res.frac >= .85 ? 'good' : res.frac >= .5 ? 'warn' : 'bad'}">${res.ok}/${res.total} 词</span></div>
     ${res.was !== undefined && res.frac > res.was ? `<p class="fb ok">上次这句听出 ${Math.round(res.was * 100)}%，这次 ${Math.round(res.frac * 100)}%。</p>` : ''}
     <p class="difline es">${diffHtml(res)}</p><p class="small muted"><span class="dk">绿</span> 听对 · <span class="da">黄</span> 只差重音 · <span class="dm">红</span> 没听出 · <span class="dx">划线</span> 多写的</p></div>
-  <div class="sent" style="border:0">${s.sp ? `<div class="sp">${esc(s.sp)}</div>` : ''}<div class="txt">${wordsHtml(s.es, g)}</div>${s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}<div id="aiexp"></div></div>
+  <div class="sent" style="border:0">${s.sp ? `<div class="sp">${esc(s.sp)}</div>` : ''}<div class="txt">${wordsHtml(s.es, g, Object.fromEntries(phr), s.key)}</div>${s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}<div id="aiexp"></div></div>
   ${chips.length ? `<div class="card stack"><b>记下来</b><div class="row wrap">${chips.map(c => `<button class="chip keepc" data-act="tog" data-k="${esc(c.k)}" aria-pressed="${c.on}"><span class="es">${esc(c.label)}</span>${c.sub ? ` <span class="small">${esc(c.sub.slice(0, 16))}</span>` : ''}</button>`).join('')}</div><button class="btn" data-act="keepsel">记下选中的词</button></div>` : ''}`;
 }
 function checkDict() {
@@ -249,8 +257,8 @@ function checkDict() {
   D.res = res; save(); drawDictBody();
 }
 function itemFor(r, k, s) { // the notebook keeps the form you actually heard, with its lemma
-  if (k.startsWith('p:')) { const p = k.slice(2); return W.get(p) || { es: p, zh: r.phrases[p], pos: 'phrase', ex: s.es, ex_zh: s.zh || '' }; }
-  const g = r.gloss?.[k]; if (!g) return W.get(k) || { es: k, zh: '', ex: s.es, ex_zh: s.zh || '' };
+  if (k.startsWith('p:')) { const p = k.slice(2); return W.get(p) || { es: p, zh: r.phrases?.[p] || s.ph?.[p] || '', pos: 'phrase', ex: s.es, ex_zh: s.zh || '' }; }
+  const g = glossFor(r, s)[k]; if (!g) return W.get(k) || { es: k, zh: '', ex: s.es, ex_zh: s.zh || '' };
   if (W.has(g[0]) && bare(g[0]).toLowerCase() === k) return W.get(g[0]);
   return W.get(k) || { es: k, zh: g[1], en: g[2], lemma: g[0], ex: s.es, ex_zh: s.zh || '' };
 }
@@ -297,18 +305,19 @@ function reader(id) {
   R = { r };
   view.innerHTML = `<div class="head"><a class="back" href="#/home" aria-label="返回">‹</a><div class="grow"><h1 class="es">${esc(r.title)}</h1><p class="small muted">${esc(r.title_zh || '')}</p></div></div>
   <p class="small muted">点任何一个词看意思并记下；点 ▶ 再听这句。</p>
-  ${r.sentences.map((s, i) => `<div class="sent" data-i="${i}">${s.sp ? `<div class="sp">${esc(s.sp)}</div>` : ''}<div class="txt">${wordsHtml(s.es, r.gloss)}</div><div class="zh">${esc(s.zh || '')}</div>${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}<div class="tools"><button class="btn sm ghost" data-act="rplay" data-i="${i}">▶ 听这句</button></div></div>`).join('')}`;
+  ${r.sentences.map((s, i) => `<div class="sent" data-i="${i}">${s.sp ? `<div class="sp">${esc(s.sp)}</div>` : ''}<div class="txt">${wordsHtml(s.es, r.gloss, r.phrases)}</div><div class="zh">${esc(s.zh || '')}</div>${s.note ? `<div class="note">${esc(s.note)}</div>` : ''}<div class="tools"><button class="btn sm ghost" data-act="rplay" data-i="${i}">▶ 听这句</button></div></div>`).join('')}`;
 }
 function wordSheet(k, el) {
   const holder = el.closest('[data-i]');
   const ctx = holder && R ? { r: R.r, s: R.r.sentences[+holder.dataset.i] } : KC; if (!ctx) return;
-  const { r, s } = ctx, g = r.gloss?.[k], low = s.es.toLowerCase();
+  const { r, s } = ctx, g = glossFor(r, s)[k], low = s.es.toLowerCase();
   el.classList.add('on');
-  const item = itemFor(r, k, s), phr = Object.entries(r.phrases || {}).filter(([p]) => low.includes(p.toLowerCase()) && p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k));
+  const item = itemFor(r, k, s), phr = Object.entries(Object.assign({}, r.phrases, s.ph)).filter(([p]) => low.includes(p.toLowerCase()) && p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k));
+  const phrHtml = phr.map(([p, m]) => `<div class="phbox"><div class="row"><span class="grow"><span class="pill">在短语里</span> <b class="es" style="font-size:19px">${esc(p)}</b></span><button class="btn sm" data-act="keep1" data-k="p:${esc(p)}" ${saved(p) ? 'disabled' : ''}>${saved(p) ? '已记下' : '记下短语'}</button></div><div class="mean" style="margin-top:4px">${esc(m)}</div></div>`).join('');
   sheet(`<div class="row"><div class="grow"><div class="lemma">${esc(k)}</div>${g && bare(g[0]).toLowerCase() !== k ? `<div class="muted">原形：<span class="es">${esc(g[0])}</span></div>` : ''}</div><button class="btn sm ghost" data-act="close">关闭</button></div>
-  ${g ? `<div class="mean">${esc(g[1])}</div><div class="muted">${esc(g[2] || '')}</div>` : `<div class="muted" style="margin-top:8px">${LOCAL.ai ? '这个词的解释还没准备好。' : '这句还没有释义，可以用下面的词典。'}</div>`}
+  ${phrHtml}${phr.length ? `<div class="small muted" style="margin-top:10px">单看 ${esc(k)} 这个词：</div>` : ''}
+  ${g ? `<div class="${phr.length ? '' : 'mean'}">${esc(g[1])}</div><div class="muted">${esc(g[2] || '')}</div>` : `<div class="muted" style="margin-top:8px">${LOCAL.ai ? '这个词的解释还没准备好。' : '这句还没有释义，可以用下面的词典。'}</div>`}
   <div class="row wrap" style="margin-top:12px"><button class="btn primary" data-act="keep1" data-k="${esc(k)}" ${saved(item.es) ? 'disabled' : ''}>${saved(item.es) ? '已记下' : `记下「${esc(item.es)}」`}</button>${g && item.es !== g[0] && isVerb(g[0]) && W.has(g[0]) ? `<button class="btn" data-act="keeplemma" data-es="${esc(g[0])}" ${saved(g[0]) ? 'disabled' : ''}>也记原形 ${esc(g[0])}</button>` : ''}</div>
-  ${phr.map(([p, m]) => `<div class="row" style="margin-top:10px"><span class="grow"><span class="pill">短语</span> <b class="es">${esc(p)}</b>　${esc(m)}</span><button class="btn sm" data-act="keep1" data-k="p:${esc(p)}" ${saved(p) ? 'disabled' : ''}>${saved(p) ? '已记下' : '记下'}</button></div>`).join('')}
   <div class="row wrap" style="margin-top:14px">${dictLinks(g ? g[0] : k)}</div>`);
   sheet.ctx = ctx;
 }
@@ -455,9 +464,14 @@ const GJ = {};
 const todoSegs = v => v.segs.map((s, i) => i).filter(i => !v.segs[i].g);
 function glossMerge(v, res) { // take what the local service has explained so far into this video
   if (!res) return; v.gloss ||= {}; v.phrases ||= {};
-  for (const [i, zh] of Object.entries(res.lines || {})) if (v.segs[+i] && zh) { v.segs[+i].zh = zh; v.segs[+i].g = 1; }
-  for (const [k, g] of Object.entries(res.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k] = [g[0] || k, g[1], ''];
-  Object.assign(v.phrases, res.phrases || {}); save();
+  for (const [i, l] of Object.entries(res.lines || {})) { const sg = v.segs[+i]; if (!sg || !l) continue;
+    if (typeof l === 'string') { sg.zh = l; sg.g = 1; continue; }
+    if (!l.zh) continue; sg.zh = l.zh; sg.g = 1; sg.key = Array.isArray(l.key) ? l.key.map(x => String(x).toLowerCase()) : [];
+    sg.ph = {}; for (const [p, m] of Object.entries(l.ph || {})) if (m) sg.ph[p.toLowerCase()] = String(m);
+    sg.w = {}; for (const [k, g] of Object.entries(l.w || {})) if (Array.isArray(g) && g[1]) { sg.w[k.toLowerCase()] = [g[0] || k, g[1], '']; v.gloss[k.toLowerCase()] ||= sg.w[k.toLowerCase()]; }
+    Object.assign(v.phrases, sg.ph); }
+  for (const [k, g] of Object.entries(res.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k] ||= [g[0] || k, g[1], ''];
+  save();
 }
 async function glossVideo(id, force) { // the local service does the work and keeps the result, so leaving or reloading the page loses nothing
   const v = st.vids[id]; if (!v || !LOCAL.ok || GJ[id]?.watching) return;
@@ -466,7 +480,7 @@ async function glossVideo(id, force) { // the local service does the work and ke
   try {
     let s = await call(); if (s.error) throw new Error(s.error); glossMerge(v, s.result);
     const todo = todoSegs(v);
-    if (s.status !== 'running' && todo.length && LOCAL.ai && (force || s.status === 'none')) s = await call({ id, title: v.title, manual: v.manual, lines: todo.map(i => [i, v.segs[i].text]), known: Object.keys(v.gloss || {}), backend: backend() });
+    if (s.status !== 'running' && todo.length && LOCAL.ai && (force || s.status === 'none')) s = await call({ id, title: v.title, manual: v.manual, lines: todo.map(i => [i, v.segs[i].text]), backend: backend() });
     if (s.error && !s.status) throw new Error(s.error);
     while (s.status === 'running') { Object.assign(job, { running: true, done: s.done, total: s.total, elapsed: s.elapsed, model: s.model }); paint(!!s.result); await wait(3000); s = await call(); glossMerge(v, s.result); }
     Object.assign(job, { running: false, err: s.status === 'error' ? s.error : null, elapsed: s.elapsed, model: s.model });
@@ -489,7 +503,7 @@ function realView(id) {
   view.innerHTML = `<div class="head"><a class="back" href="#/real" aria-label="返回">‹</a><h1 style="font-size:19px">${esc(v.title)}</h1></div>
   <div class="vwrap"><div class="vleft"><div class="yt" id="ytbox"></div>
     <div class="row wrap" style="margin:10px 0"><a class="btn primary" href="#/d/${id}${resume ? '' : '?i=0'}">逐句听写${resume ? `（接着第 ${d.first.length + 1} 句）` : ''}</a><button class="btn" data-act="vshow">隐藏字幕</button><button class="btn" data-act="vzh">隐藏中文</button></div>
-    <div id="gjob"></div><p class="small muted vhint">${v.manual ? '' : '字幕是 YouTube 自动识别的，个别词会错。'}字幕跟着视频走；点时间跳到那一句，点词暂停并看意思。</p></div>
+    <div id="gjob"></div><p class="small muted vhint">${v.manual ? '' : '字幕是 YouTube 自动识别的，个别词会错。'}字幕跟着视频走；点时间跳到那一句，点词暂停并看意思。<span class="w ph">划线</span>的是短语，点它先给短语的意思；<span class="w key">加粗</span>的是重点词。</p></div>
   <div id="vlines"></div></div>`;
   ytMount(id); drawLines(); drawJob();
   if (LOCAL.ok && todoSegs(v).length) glossVideo(id);
@@ -511,7 +525,7 @@ function markNow(scroll) {
 function drawLines() {
   const v = V.v, vl = $('#vlines'), fmt = t => `${Math.floor(t / 60)}:${String(Math.floor(t % 60)).padStart(2, '0')}`; if (!vl) return;
   const top = vl.scrollTop;
-  vl.innerHTML = V.show ? v.segs.map((s, i) => `<div class="sent" data-i="${i}"><div class="row" style="align-items:flex-start"><button class="btn sm ghost" data-act="vseek" data-i="${i}">${fmt(s.t)}</button><div class="grow"><div class="txt">${wordsHtml(s.text, v.gloss)}</div>${V.zh && s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}</div></div></div>`).join('') : '<p class="muted small" style="margin-top:8px">字幕藏起来了。可以先盲听，或者去逐句听写。</p>';
+  vl.innerHTML = V.show ? v.segs.map((s, i) => `<div class="sent" data-i="${i}"><div class="row" style="align-items:flex-start"><button class="btn sm ghost" data-act="vseek" data-i="${i}">${fmt(s.t)}</button><div class="grow"><div class="txt">${wordsHtml(s.text, glossFor(v, s), s.ph, s.key)}</div>${V.zh && s.ph && Object.keys(s.ph).length ? `<div class="phl">${Object.entries(s.ph).map(([p, m]) => `<span><b class="es">${esc(p)}</b> ${esc(m)}</span>`).join('')}</div>` : ''}${V.zh && s.zh ? `<div class="zh">${esc(s.zh)}</div>` : ''}</div></div></div>`).join('') : '<p class="muted small" style="margin-top:8px">字幕藏起来了。可以先盲听，或者去逐句听写。</p>';
   vl.scrollTop = top; markNow(false);
 }
 

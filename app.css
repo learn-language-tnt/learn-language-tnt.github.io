@@ -197,3 +197,9 @@ pre { white-space: pre-wrap; font-family: ui-monospace, Menlo, Consolas, monospa
 .spd input { flex: 1; accent-color: var(--accent); min-width: 0; }
 .spd b { min-width: 46px; text-align: right; color: var(--ink); font-weight: 600; }
 .chip:disabled { opacity: .45; cursor: default; }
+/* phrases and key words marked inside a line */
+.w.ph, .phgap { text-decoration: underline; text-decoration-color: var(--hot); text-decoration-thickness: 2px; text-underline-offset: 5px; }
+.w.key { font-weight: 600; }
+.phl { display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: 5px; font-size: 14px; color: var(--muted); }
+.phl b { color: var(--ink); font-weight: 600; font-size: 15px; }
+.phbox { margin-top: 10px; padding: 10px 12px; border-left: 3px solid var(--hot); background: var(--accent-soft); border-radius: 0 10px 10px 0; }

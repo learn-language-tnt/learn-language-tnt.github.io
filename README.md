@@ -31,7 +31,7 @@ python local/server.py
 | `BORICUA_TTS=openai` + `OPENAI_API_KEY` | 改用 OpenAI 的语音合成 |
 | `BORICUA_AI_MODEL` | Claude Code 用的模型，默认 `haiku`（最便宜） |
 | `BORICUA_GEMINI_MODEL` | Gemini CLI 用的模型，默认 `flash-lite`（最便宜） |
-| `BORICUA_GLOSS_CHUNK=80` | 字幕词义分段准备（每段 80 行，三段并行），长视频更快；默认整篇一次请求 |
+| `BORICUA_GLOSS_CHUNK` | 字幕每次请求解释几行，默认 5（四个请求并行） |
 | `BORICUA_PORT` | 端口，默认 8787 |
 
 想让手机也用上神经语音：在电脑上听过的句子会留在 `audio/`，把这个目录提交并推送到 `main` 即可。

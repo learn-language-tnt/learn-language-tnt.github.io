@@ -124,7 +124,7 @@ def ask_ai(system, prompt, backend=None):
 
 
 GLOSS = ROOT / 'local' / 'gloss'
-GLOSS_CHUNK = int(os.environ.get('BORICUA_GLOSS_CHUNK', '0'))  # 0: the whole transcript in one request; N: N lines per request, three at a time
+GLOSS_CHUNK = max(1, int(os.environ.get('BORICUA_GLOSS_CHUNK', '5')))  # transcript lines per request; four requests run at a time
 TUTOR = '你是一位教中国学生西班牙语（波多黎各/拉美用法）的老师。学生懂基础语法，词汇量小，母语中文，英语流利。回答简短、具体、口语化，用简体中文解释。'
 jobs = {}
 
@@ -155,34 +155,40 @@ def gloss_start(body):
         if jobs.get(vid, {}).get('status') == 'running':
             return
         lines = [(int(i), str(t)) for i, t in body.get('lines', [])]
-        size = GLOSS_CHUNK or len(lines) or 1
-        parts = [lines[k:k + size] for k in range(0, len(lines), size)]
+        size = GLOSS_CHUNK
+        parts = [(lines[max(0, k - 2):k], lines[k:k + size]) for k in range(0, len(lines), size)]  # two earlier lines go along as context
         have = backends()
         backend = body.get('backend') if have.get(body.get('backend')) else next((b for b in have if have[b]), None)
         job = jobs[vid] = {'status': 'running', 'done': 0, 'total': len(parts), 'error': None, 'started': time.time(),
                            'model': f'{backend} · {GEMINI_MODEL if backend == "gemini" else AI_MODEL}'}
-    res = json.loads(path.read_text('utf-8')) if path.exists() else {'lines': {}, 'w': {}, 'phrases': {}}
-    known = set(body.get('known', []))
+    res = json.loads(path.read_text('utf-8')) if path.exists() else {'lines': {}}
+    res.setdefault('lines', {})
 
-    def one(part):
-        forms = sorted({w.lower() for _, t in part for w in re.findall(r'[a-záéíóúüñ]+', t, re.I)} - known - set(res['w']))
-        note = '' if body.get('manual') else '；字幕是自动识别的，没有标点，个别词可能识别错'
-        prompt = (f'这是西语 YouTube 视频《{body.get("title", "")}》的字幕，按行编号，一句话常被切成几行{note}。\n'
-                  + '\n'.join(f'{i}: {t}' for i, t in part)
-                  + '\n\n只输出 JSON：{"lines":{"行号":"这一行的中文意思，口语化，可以是半句"},"w":{"词形":["原形（名词带冠词）","在这里的中文意思（动词注明时态人称）"]},'
-                    '"phrases":{"文中出现的固定搭配或多词短语（小写原样）":"中文意思"}}\n'
-                    f'lines 每一行都要有。phrases 挑最值得学的，不超过 {max(8, len(part) // 6)} 个。'
-                    f'w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：{", ".join(forms) or "（没有新词）"}')
-        text = ask_ai(TUTOR, prompt, backend)
-        m = re.search(r'\{.*\}', text, re.S)
-        try:
-            j = json.loads(m.group(0))
-        except Exception:
-            raise RuntimeError('AI 返回的内容不完整（可能太长被截断）。可以设 BORICUA_GLOSS_CHUNK=80 分段准备。')
+    def one(before, part):
+        note = '' if body.get('manual') else '字幕是自动识别的，没有标点，个别词可能识别错。'
+        prompt = (f'这是西语 YouTube 视频《{body.get("title", "")}》字幕里连续的几行，一句话常被切成几行。{note}\n'
+                  + (('前文（只作上下文，不用解释）：\n' + '\n'.join(t for _, t in before) + '\n\n') if before else '')
+                  + '要解释的行（行首是行号）：\n' + '\n'.join(f'{i}: {t}' for i, t in part)
+                  + '\n\n只输出 JSON：{"lines":{"行号":{"zh":"这一行的中文意思，口语化，可以是半句",'
+                    '"ph":{"这一行里的短语、固定搭配、动词短语或成块的表达（按原文小写，至少两个词）":"它作为整体的意思"},'
+                    '"key":["这一行最值得学的 1-3 个词形（小写）"],'
+                    '"w":{"这一行每一个词形（小写）":["原形（名词带冠词）","在这里的中文意思（动词注明时态人称）"]}}}}\n'
+                    '每一行都要有。ph 只划学生单看每个词猜不出整体意思、或者值得整块记住的表达（习语、动词短语、固定搭配、句型，每行 0-3 个）；'
+                    '像“en tren”“estamos en”这种逐词就能懂的普通组合不要划，没有就给空对象。'
+                    'w 要覆盖这一行出现的每一个词形，一个都不要漏；如果一个词属于某个短语，它的意思按它在短语里的作用写。')
+        j = None
+        for _ in range(2):  # a reply that is cut off or malformed gets one more try
+            m = re.search(r'\{.*\}', ask_ai(TUTOR, prompt, backend), re.S)
+            try:
+                j = json.loads(m.group(0))
+                break
+            except Exception:
+                continue
+        if not isinstance(j, dict) or not isinstance(j.get('lines'), dict):
+            raise RuntimeError(f'第 {part[0][0]}-{part[-1][0]} 行 AI 返回的内容不完整')
         with lock:
-            res['lines'].update({str(k): v for k, v in (j.get('lines') or {}).items() if v})
-            res['w'].update({k.lower(): v for k, v in (j.get('w') or {}).items() if isinstance(v, list) and len(v) > 1})
-            res['phrases'].update(j.get('phrases') or {})
+            want = {str(i) for i, _ in part}
+            res['lines'].update({str(k): v for k, v in j['lines'].items() if str(k) in want and isinstance(v, dict) and v.get('zh')})
             GLOSS.mkdir(exist_ok=True)
             tmp = path.with_suffix('.tmp')
             tmp.write_text(json.dumps(res, ensure_ascii=False), 'utf-8')
@@ -190,8 +196,8 @@ def gloss_start(body):
             job['done'] += 1
 
     def run():
-        with ThreadPoolExecutor(3) as pool:
-            for f in [pool.submit(one, p) for p in parts]:
+        with ThreadPoolExecutor(4) as pool:
+            for f in [pool.submit(one, *p) for p in parts]:
                 try:
                     f.result()
                 except Exception as e:
