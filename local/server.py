@@ -9,9 +9,11 @@ It serves the site and adds what a static page cannot do:
   /api/ai     asks the Claude Code CLI on this machine (uses your own Claude login)
   /api/yt     downloads the Spanish captions of a YouTube video with yt-dlp
   /api/state  keeps your learning record in local/state.json
+  /api/gloss  explains every word of a video transcript in the background; results stay in local/gloss/
 It listens on 127.0.0.1 only.
 """
-import asyncio, hashlib, json, os, re, shutil, subprocess, sys, threading, urllib.parse, urllib.request
+import asyncio, hashlib, json, os, re, shutil, subprocess, sys, threading, time, urllib.parse, urllib.request
+from concurrent.futures import ThreadPoolExecutor
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
@@ -121,6 +123,86 @@ def ask_ai(system, prompt, backend=None):
     return out.get('result', '')
 
 
+GLOSS = ROOT / 'local' / 'gloss'
+GLOSS_CHUNK = int(os.environ.get('BORICUA_GLOSS_CHUNK', '0'))  # 0: the whole transcript in one request; N: N lines per request, three at a time
+TUTOR = '你是一位教中国学生西班牙语（波多黎各/拉美用法）的老师。学生懂基础语法，词汇量小，母语中文，英语流利。回答简短、具体、口语化，用简体中文解释。'
+jobs = {}
+
+
+def gloss_path(vid):
+    if not re.fullmatch(r'[\w-]{5,20}', vid or ''):
+        raise RuntimeError('视频编号不对')
+    return GLOSS / f'{vid}.json'
+
+
+def gloss_status(vid):
+    path, job = gloss_path(vid), jobs.get(vid)
+    out = {'status': 'none'}
+    if job:
+        out = {k: job[k] for k in ('status', 'done', 'total', 'error', 'model')}
+        out['elapsed'] = int((job.get('ended') or time.time()) - job['started'])
+    if path.exists():
+        out['result'] = json.loads(path.read_text('utf-8'))
+        if not job:
+            out['status'] = 'done'
+    return out
+
+
+def gloss_start(body):
+    """Explain a transcript in a background thread, so closing the page does not lose the work."""
+    vid, path = body.get('id'), gloss_path(body.get('id'))
+    with lock:
+        if jobs.get(vid, {}).get('status') == 'running':
+            return
+        lines = [(int(i), str(t)) for i, t in body.get('lines', [])]
+        size = GLOSS_CHUNK or len(lines) or 1
+        parts = [lines[k:k + size] for k in range(0, len(lines), size)]
+        have = backends()
+        backend = body.get('backend') if have.get(body.get('backend')) else next((b for b in have if have[b]), None)
+        job = jobs[vid] = {'status': 'running', 'done': 0, 'total': len(parts), 'error': None, 'started': time.time(),
+                           'model': f'{backend} · {GEMINI_MODEL if backend == "gemini" else AI_MODEL}'}
+    res = json.loads(path.read_text('utf-8')) if path.exists() else {'lines': {}, 'w': {}, 'phrases': {}}
+    known = set(body.get('known', []))
+
+    def one(part):
+        forms = sorted({w.lower() for _, t in part for w in re.findall(r'[a-záéíóúüñ]+', t, re.I)} - known - set(res['w']))
+        note = '' if body.get('manual') else '；字幕是自动识别的，没有标点，个别词可能识别错'
+        prompt = (f'这是西语 YouTube 视频《{body.get("title", "")}》的字幕，按行编号，一句话常被切成几行{note}。\n'
+                  + '\n'.join(f'{i}: {t}' for i, t in part)
+                  + '\n\n只输出 JSON：{"lines":{"行号":"这一行的中文意思，口语化，可以是半句"},"w":{"词形":["原形（名词带冠词）","在这里的中文意思（动词注明时态人称）"]},'
+                    '"phrases":{"文中出现的固定搭配或多词短语（小写原样）":"中文意思"}}\n'
+                    f'lines 每一行都要有。phrases 挑最值得学的，不超过 {max(8, len(part) // 6)} 个。'
+                    f'w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：{", ".join(forms) or "（没有新词）"}')
+        text = ask_ai(TUTOR, prompt, backend)
+        m = re.search(r'\{.*\}', text, re.S)
+        try:
+            j = json.loads(m.group(0))
+        except Exception:
+            raise RuntimeError('AI 返回的内容不完整（可能太长被截断）。可以设 BORICUA_GLOSS_CHUNK=80 分段准备。')
+        with lock:
+            res['lines'].update({str(k): v for k, v in (j.get('lines') or {}).items() if v})
+            res['w'].update({k.lower(): v for k, v in (j.get('w') or {}).items() if isinstance(v, list) and len(v) > 1})
+            res['phrases'].update(j.get('phrases') or {})
+            GLOSS.mkdir(exist_ok=True)
+            tmp = path.with_suffix('.tmp')
+            tmp.write_text(json.dumps(res, ensure_ascii=False), 'utf-8')
+            tmp.replace(path)
+            job['done'] += 1
+
+    def run():
+        with ThreadPoolExecutor(3) as pool:
+            for f in [pool.submit(one, p) for p in parts]:
+                try:
+                    f.result()
+                except Exception as e:
+                    job['error'] = str(e)[:400]
+        job['ended'] = time.time()
+        job['status'] = 'error' if job['error'] else 'done'
+        print(f'字幕词义 {vid}: {job["status"]}，用时 {int(job["ended"] - job["started"])} 秒，{job["model"]}', flush=True)
+
+    threading.Thread(target=run, daemon=True).start()
+
+
 def segment(data):
     """Turn YouTube json3 captions into listenable lines with start/end times."""
     words = []  # (start_seconds, token)
@@ -209,7 +291,7 @@ class Handler(SimpleHTTPRequestHandler):
         try:
             if u.path == '/api/ping':
                 return self.send_json({'ok': True, 'tts': bool(edge_tts) or os.environ.get('BORICUA_TTS') == 'openai',
-                                       'ai': any(backends().values()), 'backends': backends(), 'yt': bool(yt_dlp)})
+                                       'ai': any(backends().values()), 'backends': backends(), 'models': {'claude': AI_MODEL, 'gemini': GEMINI_MODEL}, 'yt': bool(yt_dlp)})
             if u.path == '/api/tts':
                 path = tts(q.get('voice', ['f'])[0], q['text'][0][:600])
                 data = path.read_bytes()
@@ -220,6 +302,8 @@ class Handler(SimpleHTTPRequestHandler):
                 return self.wfile.write(data)
             if u.path == '/api/yt':
                 return self.send_json(yt_transcript(q['url'][0]))
+            if u.path == '/api/gloss':
+                return self.send_json(gloss_status(q['id'][0]))
             if u.path == '/api/state':
                 return self.send_json(json.loads(STATE.read_text('utf-8')) if STATE.exists() else {})
             self.send_json({'error': 'not found'}, 404)
@@ -233,6 +317,9 @@ class Handler(SimpleHTTPRequestHandler):
             body = json.loads(self.rfile.read(int(self.headers.get('Content-Length', '0'))) or b'{}')
             if self.path == '/api/ai':
                 return self.send_json({'text': ask_ai(body.get('system', ''), body.get('prompt', ''), body.get('backend'))})
+            if self.path == '/api/gloss':
+                gloss_start(body)
+                return self.send_json(gloss_status(body.get('id')))
             if self.path == '/api/state':
                 with lock:
                     tmp = STATE.with_suffix('.tmp')

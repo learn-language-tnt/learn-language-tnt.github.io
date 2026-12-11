@@ -453,27 +453,32 @@ async function ytImport(url) {
 /* every word of a transcript is explained once, right after import, in batches that run in the background */
 const GJ = {};
 const todoSegs = v => v.segs.map((s, i) => i).filter(i => !v.segs[i].g);
-async function glossVideo(id) { // the whole transcript goes to the AI in one request
-  const v = st.vids[id]; if (!v || !LOCAL.ai || GJ[id]?.running) return;
-  const b = todoSegs(v); if (!b.length) return;
-  v.gloss ||= {}; v.phrases ||= {};
-  const job = GJ[id] = { running: true, err: null, n: b.length, at: Date.now() }, paint = lines => { if (V?.v.id === id) { drawJob(); if (lines) drawLines(); } };
-  const forms = [...new Set(b.flatMap(i => (v.segs[i].text.match(TOK) || []).map(x => x.toLowerCase())))].filter(k => !v.gloss[k]);
-  paint();
+function glossMerge(v, res) { // take what the local service has explained so far into this video
+  if (!res) return; v.gloss ||= {}; v.phrases ||= {};
+  for (const [i, zh] of Object.entries(res.lines || {})) if (v.segs[+i] && zh) { v.segs[+i].zh = zh; v.segs[+i].g = 1; }
+  for (const [k, g] of Object.entries(res.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k] = [g[0] || k, g[1], ''];
+  Object.assign(v.phrases, res.phrases || {}); save();
+}
+async function glossVideo(id, force) { // the local service does the work and keeps the result, so leaving or reloading the page loses nothing
+  const v = st.vids[id]; if (!v || !LOCAL.ok || GJ[id]?.watching) return;
+  const job = GJ[id] = { watching: true, running: false, err: null }, paint = lines => { if (V?.v.id === id) { drawJob(); if (lines) drawLines(); } };
+  const call = body => fetch('/api/gloss' + (body ? '' : '?id=' + id), body ? { method: 'POST', body: JSON.stringify(body) } : {}).then(r => r.json());
   try {
-    const j = await ai(TUTOR, `这是西语 YouTube 视频《${v.title}》的整篇字幕，按行编号，一句话常被切成几行${v.manual ? '' : '；字幕是自动识别的，没有标点，个别词可能识别错'}。\n${b.map(i => `${i}: ${v.segs[i].text}`).join('\n')}\n\n只输出 JSON：{"lines":{"行号":"这一行的中文意思，口语化，可以是半句"},"w":{"词形":["原形（名词带冠词）","在这篇里的中文意思（动词注明时态人称）"]},"phrases":{"文中出现的固定搭配或多词短语（小写原样）":"中文意思"}}\nlines 每一行都要有。phrases 挑 20-40 个最值得学的。w 必须覆盖下面每一个词形，一个都不要漏，也不要加别的：${forms.join(', ') || '（没有新词）'}`);
-    for (const [i, zh] of Object.entries(j.lines || {})) if (v.segs[+i] && zh) { v.segs[+i].zh = zh; v.segs[+i].g = 1; }
-    for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g) && g[1]) v.gloss[k.toLowerCase()] = [g[0] || k, g[1], ''];
-    Object.assign(v.phrases, j.phrases || {}); save();
-  } catch (e) { job.err = e.message; }
-  job.running = false; paint(true);
+    let s = await call(); if (s.error) throw new Error(s.error); glossMerge(v, s.result);
+    const todo = todoSegs(v);
+    if (s.status !== 'running' && todo.length && LOCAL.ai && (force || s.status === 'none')) s = await call({ id, title: v.title, manual: v.manual, lines: todo.map(i => [i, v.segs[i].text]), known: Object.keys(v.gloss || {}), backend: backend() });
+    if (s.error && !s.status) throw new Error(s.error);
+    while (s.status === 'running') { Object.assign(job, { running: true, done: s.done, total: s.total, elapsed: s.elapsed, model: s.model }); paint(!!s.result); await wait(3000); s = await call(); glossMerge(v, s.result); }
+    Object.assign(job, { running: false, err: s.status === 'error' ? s.error : null, elapsed: s.elapsed, model: s.model });
+  } catch (e) { job.running = false; job.err = e.message; }
+  job.watching = false; paint(true);
 }
 let V = null;
 function drawJob() {
   const el = $('#gjob'); if (!el || !V) return; const v = V.v, job = GJ[v.id], left = todoSegs(v).length;
-  el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在读整篇字幕（${job.n} 行）</span> 长视频要几分钟，可以先看视频，好了词就能点。</p>`
+  el.innerHTML = job?.running ? `<p class="small"><span class="pill warn">AI 正在准备词义${job.total > 1 ? ` ${job.done}/${job.total}` : ''} · 已用 ${Math.floor((job.elapsed || 0) / 60)}:${String((job.elapsed || 0) % 60).padStart(2, '0')}</span> ${esc(job.model || '')}<br>在本地服务里跑，关掉或刷新这个页面也不会丢。</p>`
     : left ? `<p class="small">${job?.err ? `<span style="color:var(--bad)">AI 中断了：${esc(job.err.slice(0, 300))}</span><br>` : ''}还有 ${left} 行没有词义。${LOCAL.ai ? '<button class="btn sm" data-act="vgloss">继续准备</button>' : '在电脑上启动本地服务后可以让 AI 补上。'}</p>`
-    : '<p class="small muted">整段字幕的词义和翻译都备好了，点任何一个词。</p>';
+    : `<p class="small muted">整段字幕的词义和翻译都备好了，点任何一个词。${job?.elapsed ? `（${esc(job.model || '')}，用时 ${job.elapsed} 秒）` : ''}</p>`;
 }
 function realView(id) {
   const v = st.vids[id]; if (!v) return realMenu();
@@ -487,7 +492,7 @@ function realView(id) {
     <div id="gjob"></div><p class="small muted vhint">${v.manual ? '' : '字幕是 YouTube 自动识别的，个别词会错。'}字幕跟着视频走；点时间跳到那一句，点词暂停并看意思。</p></div>
   <div id="vlines"></div></div>`;
   ytMount(id); drawLines(); drawJob();
-  if (LOCAL.ai && todoSegs(v).length && !GJ[id]) glossVideo(id);
+  if (LOCAL.ok && todoSegs(v).length) glossVideo(id);
   const vl = $('#vlines'); for (const ev of ['wheel', 'touchmove']) vl.addEventListener(ev, () => { V.hold = Date.now() + 4000; }, { passive: true });
   clearInterval(vFollow); vFollow = setInterval(follow, 250);
 }
@@ -559,7 +564,7 @@ function settings() {
   <pre class="small" style="overflow-x:auto;background:var(--bg);padding:10px;border-radius:8px;margin:0">pip install edge-tts yt-dlp
 python local/server.py</pre>
   <p class="small muted">它用你电脑上已登录的 Claude Code 或 Gemini CLI 来批改和出题，不需要 API key。学习记录存在 local/state.json。</p></div>
-  ${LOCAL.ok ? `<h2>用哪个 AI</h2><div class="card stack"><div class="row wrap">${[['claude', 'Claude Code'], ['gemini', 'Gemini CLI']].map(([k, n]) => `<button class="chip" data-act="setbackend" data-k="${k}" aria-pressed="${backend() === k && LOCAL.ai}" ${LOCAL.backends?.[k] ? '' : 'disabled'}>${n}${LOCAL.backends?.[k] ? '' : '（没装）'}</button>`).join('')}</div><p class="small muted">都是调用这台电脑上已经登录的命令行客户端，默认用各自最便宜的模型（Claude 用 Haiku，Gemini 用 Flash-Lite）。</p></div>` : ''}
+  ${LOCAL.ok ? `<h2>用哪个 AI</h2><div class="card stack"><div class="row wrap">${[['claude', 'Claude Code'], ['gemini', 'Gemini CLI']].map(([k, n]) => `<button class="chip" data-act="setbackend" data-k="${k}" aria-pressed="${backend() === k && LOCAL.ai}" ${LOCAL.backends?.[k] ? '' : 'disabled'}>${n}${LOCAL.backends?.[k] ? '' : '（没装）'}</button>`).join('')}</div><p class="small muted">都是调用这台电脑上已经登录的命令行客户端，现在用的模型：Claude · ${esc(LOCAL.models?.claude || 'haiku')}，Gemini · ${esc(LOCAL.models?.gemini || 'flash-lite')}（默认都是各自最便宜的）。</p></div>` : ''}
   <h2>我感兴趣的话题</h2><div class="card stack"><textarea id="set-int" rows="3" placeholder="AI 出题和实战时会参考。例如：拉美旅行博主的见闻、西语博主看中国、拉美历史">${esc(st.interests)}</textarea><button class="btn" data-act="saveint">保存</button></div>
   ${st.profile ? `<h2>AI 对你的观察</h2><div class="card small">${esc(st.profile)}</div>` : ''}
   <h2>学习记录</h2><div class="card stack"><p class="small muted">手机和电脑各存各的，不会自动同步。</p><div class="row wrap"><button class="btn" data-act="export">导出</button><button class="btn" data-act="import">导入</button><button class="btn" data-act="reset" style="color:var(--bad)">清空</button></div><input type="file" id="imp" accept="application/json,.json" hidden></div>
@@ -612,7 +617,7 @@ const ACT = {
   vshow: (d, el) => { V.show = !V.show; el.textContent = V.show ? '隐藏字幕' : '显示字幕'; drawLines(); },
   vzh: (d, el) => { V.zh = !V.zh; el.textContent = V.zh ? '隐藏中文' : '显示中文'; drawLines(); },
   vseek: d => { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); V.hold = 0; ytp.seekTo(V.v.segs[+d.i].t, true); ytp.playVideo(); },
-  vgloss: () => glossVideo(V.v.id),
+  vgloss: () => glossVideo(V.v.id, true),
   setbackend: d => { st.backend = d.k; save(); settings(); },
   saveint: () => { st.interests = $('#set-int').value.trim(); save(); toast('已保存'); },
   export: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(st)], { type: 'application/json' })); a.download = `boricua-${dstr()}.json`; a.click(); },
