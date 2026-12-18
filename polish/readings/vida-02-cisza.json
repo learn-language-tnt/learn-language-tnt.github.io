@@ -1,0 +1,159 @@
+{
+  "id": "vida-02-cisza",
+  "topic": "vida",
+  "level": 1,
+  "type": "story",
+  "title": "Cisza w tramwaju",
+  "title_zh": "电车里的安静",
+  "intro_zh": "一个中国旅行者在波兰的电车和火车上，第一次觉得自己的手机铃声太响了。",
+  "sentences": [
+    {
+      "es": "Jestem z Chin i podróżuję po Polsce.",
+      "zh": "我来自中国，正在波兰旅行。",
+      "note": "jestem z + 属格 = 我来自…。Chiny（中国）在波兰语里是复数名词，属格是 Chin。podróżować po + 方位格 = 在…各处旅行：Polska → po Polsce。-ować 动词的现在时变成 -uję。"
+    },
+    {
+      "es": "W tramwaju w Krakowie jest bardzo cicho.",
+      "zh": "克拉科夫的电车里非常安静。",
+      "note": "w + 方位格 = 在…里：tramwaj → w tramwaju，Kraków → w Krakowie（ó→o）。描述环境状态用 jest + 副词：jest cicho = （这里）很安静，没有主语。"
+    },
+    {
+      "es": "Ludzie czytają, patrzą przez okno albo w telefon.",
+      "zh": "人们看书，望着窗外，或者看手机。",
+      "note": "ludzie 是 człowiek（人）的不规则复数。patrzeć przez okno = 透过窗户看（przez + 宾格）；patrzeć w telefon = 盯着手机看（w + 宾格表示视线方向）。"
+    },
+    {
+      "es": "Nikt nie rozmawia głośno.",
+      "zh": "没有人大声说话。",
+      "note": "波兰语要用双重否定：nikt（没有人）后面动词前仍然要加 nie。głośno 是副词“大声地”，反义词是 cicho。"
+    },
+    {
+      "es": "W pociągu jest tak samo.",
+      "zh": "火车上也是一样。",
+      "note": "pociąg → w pociągu（方位格）。tak samo = 同样、一样，是个值得整体记住的固定搭配。"
+    },
+    {
+      "es": "Mój telefon dzwoni i wszyscy na mnie patrzą.",
+      "zh": "我的手机响了，所有人都看着我。",
+      "note": "dzwonić = 响铃；打电话。patrzeć na + 宾格 = 看着某人，mnie 是 ja 的宾格。wszyscy 是“所有人”（男性人称复数形式）。"
+    },
+    {
+      "es": "Jest mi trochę głupio.",
+      "zh": "我觉得有点尴尬。",
+      "note": "表达感受的常用句型：jest + 与格 + 副词。mi 是 ja 的与格（“对我来说”）。jest mi głupio 字面是“对我来说很傻”，意思是“我很不好意思”。同类：jest mi zimno（我冷）。"
+    },
+    {
+      "es": "Odbieram i mówię bardzo cicho.",
+      "zh": "我接起电话，说得非常小声。",
+      "note": "odbierać (telefon) = 接（电话）。odbieram、mówię 都是第一人称单数，分别属于 -am 和 -ę 两种变位类型。"
+    },
+    {
+      "es": "W Chinach w pociągu jest zwykle głośno i wesoło.",
+      "zh": "在中国，火车上通常又吵又热闹。",
+      "note": "w Chinach 是 Chiny 的复数方位格（-ach 结尾）。zwykle = 通常。wesoło 是副词“欢快地、热闹地”，和 głośno 一样用在 jest 后面描述气氛。"
+    },
+    {
+      "es": "Dlaczego Polacy są tacy cisi?",
+      "zh": "波兰人为什么这么安静？",
+      "note": "Polacy 是 Polak 的复数（k→c 音变）。tacy cisi 是 taki cichy 的男性人称复数形式：指男性或男女混合的一群人时，形容词有专门的词尾，辅音也会软化（ch→s）。"
+    },
+    {
+      "es": "Może nie chcą przeszkadzać innym.",
+      "zh": "也许他们不想打扰别人。",
+      "note": "może = 也许。chcą 是 chcieć（想要）的第三人称复数，后接动词原形。przeszkadzać 要求与格：innym 是 inni（别人）的复数与格。"
+    },
+    {
+      "es": "Może cisza to tutaj forma szacunku.",
+      "zh": "也许在这里，安静是一种尊重的方式。",
+      "note": "“A to B”是最简单的判断句，to 相当于“是”，两边都用主格。forma szacunku = 尊重的形式，szacunek → szacunku 是属格。"
+    },
+    {
+      "es": "Na początku ta cisza wydaje mi się zimna.",
+      "zh": "一开始，这种安静让我觉得很冷淡。",
+      "note": "na początku = 起初（方位格）。wydawać się + 与格 = 在某人看来、显得：wydaje mi się = 我觉得。zimna 是阴性形容词，与 cisza 一致。"
+    },
+    {
+      "es": "Po kilku dniach zaczynam ją lubić: mogę spokojnie myśleć.",
+      "zh": "过了几天，我开始喜欢它了：我可以安安静静地想事情。",
+      "note": "po + 方位格 = …之后：kilka dni → po kilku dniach。ją 是 ona 的宾格，指代 cisza。zaczynam、mogę 后面都接动词原形（lubić、myśleć）。"
+    }
+  ],
+  "phrases": {
+    "tak samo": "同样、一样",
+    "jest mi trochę głupio": "我有点不好意思、有点尴尬",
+    "na początku": "一开始、起初",
+    "wydaje mi się": "我觉得、在我看来",
+    "po kilku dniach": "过了几天",
+    "patrzą przez okno": "（他们）望着窗外",
+    "forma szacunku": "一种尊重的方式"
+  },
+  "gloss": {
+    "jestem": ["być", "是（现在时，我）", "I am"],
+    "z": ["z", "来自、从（+属格）", "from"],
+    "chin": ["Chiny", "中国（复数属格）", "China"],
+    "i": ["i", "和；并且", "and"],
+    "podróżuję": ["podróżować", "旅行（现在时，我）", "I travel"],
+    "po": ["po", "在…各处；在…之后（+方位格）", "around; after"],
+    "polsce": ["Polska", "波兰（方位格）", "Poland"],
+    "w": ["w", "在…里（+方位格）；朝…看（+宾格）", "in; at, into"],
+    "tramwaju": ["tramwaj", "有轨电车（方位格）", "tram"],
+    "krakowie": ["Kraków", "克拉科夫（方位格）", "Kraków"],
+    "jest": ["być", "是（现在时，第三人称单数）；(jest cicho) 很安静", "is"],
+    "bardzo": ["bardzo", "非常", "very"],
+    "cicho": ["cicho", "安静地、小声地", "quietly; quiet"],
+    "ludzie": ["człowiek", "人们（复数主格）", "people"],
+    "czytają": ["czytać", "读、看书（现在时，他们）", "they read"],
+    "patrzą": ["patrzeć", "看、望（现在时，他们）", "they look"],
+    "przez": ["przez", "穿过、透过（+宾格）", "through"],
+    "okno": ["okno", "窗户（宾格）", "window"],
+    "albo": ["albo", "或者", "or"],
+    "telefon": ["telefon", "电话、手机", "phone"],
+    "nikt": ["nikt", "没有人", "nobody"],
+    "nie": ["nie", "不", "not"],
+    "rozmawia": ["rozmawiać", "交谈（现在时，他）", "talks, converses"],
+    "głośno": ["głośno", "大声地；吵闹", "loudly; loud"],
+    "pociągu": ["pociąg", "火车（方位格）", "train"],
+    "tak": ["tak", "这样；(tak samo) 同样", "so; (tak samo) the same"],
+    "samo": ["sam", "(tak samo) 同样、一样", "same"],
+    "mój": ["mój", "我的（阳性）", "my"],
+    "dzwoni": ["dzwonić", "响铃（现在时，它）", "rings"],
+    "wszyscy": ["wszyscy", "所有人", "everyone"],
+    "na": ["na", "(patrzeć na) 看着（+宾格）；(na początku) 在…时", "at; on"],
+    "mnie": ["ja", "我（宾格）", "me"],
+    "mi": ["ja", "我（与格）：对我来说", "to me"],
+    "trochę": ["trochę", "有点儿、一点", "a little"],
+    "głupio": ["głupio", "傻；(jest mi głupio) 我很尴尬", "foolish; awkward"],
+    "odbieram": ["odbierać", "接（电话）（现在时，我）", "I pick up, I answer"],
+    "mówię": ["mówić", "说（现在时，我）", "I speak"],
+    "chinach": ["Chiny", "中国（复数方位格）", "China"],
+    "zwykle": ["zwykle", "通常", "usually"],
+    "wesoło": ["wesoło", "欢快地、热闹", "cheerfully; lively"],
+    "dlaczego": ["dlaczego", "为什么", "why"],
+    "polacy": ["Polak", "波兰人（复数主格）", "Poles"],
+    "są": ["być", "是（现在时，他们）", "are"],
+    "tacy": ["taki", "这么、如此（男性人称复数）", "so, such"],
+    "cisi": ["cichy", "安静的（男性人称复数）", "quiet"],
+    "może": ["może", "也许", "maybe"],
+    "chcą": ["chcieć", "想要（现在时，他们）", "they want"],
+    "przeszkadzać": ["przeszkadzać", "打扰（+与格）", "to disturb"],
+    "innym": ["inny", "别人、其他人（复数与格）", "others"],
+    "cisza": ["cisza", "寂静、安静（阴性名词）", "silence"],
+    "to": ["to", "是（判断句）；这", "is; this"],
+    "tutaj": ["tutaj", "这里", "here"],
+    "forma": ["forma", "形式、方式", "form"],
+    "szacunku": ["szacunek", "尊重（属格）", "respect"],
+    "początku": ["początek", "开头（方位格）；(na początku) 起初", "beginning"],
+    "ta": ["ten", "这个（阴性）", "this"],
+    "wydaje": ["wydawać się", "显得、看来（现在时，它）", "seems"],
+    "się": ["się", "反身小品词", "oneself (reflexive)"],
+    "zimna": ["zimny", "冷的、冷淡的（阴性）", "cold"],
+    "kilku": ["kilka", "几个（方位格）", "a few"],
+    "dniach": ["dzień", "天（复数方位格）", "days"],
+    "zaczynam": ["zaczynać", "开始（现在时，我）", "I begin"],
+    "ją": ["ona", "她、它（宾格，指 cisza）", "her, it"],
+    "lubić": ["lubić", "喜欢", "to like"],
+    "mogę": ["móc", "能、可以（现在时，我）", "I can"],
+    "spokojnie": ["spokojnie", "平静地、安心地", "calmly"],
+    "myśleć": ["myśleć", "思考", "to think"]
+  }
+}

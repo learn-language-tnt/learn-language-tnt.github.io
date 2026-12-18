@@ -1,0 +1,327 @@
+{
+  "id": "podroz-miasto",
+  "title_zh": "出行与城市",
+  "icon": "🚆",
+  "words": [
+    {
+      "es": "bilet",
+      "zh": "票",
+      "en": "ticket",
+      "pos": "n",
+      "ex": "Ile kosztuje bilet do Krakowa?",
+      "ex_zh": "去克拉科夫的票多少钱？"
+    },
+    {
+      "es": "gdzie jest",
+      "zh": "……在哪儿",
+      "en": "where is",
+      "pos": "phrase",
+      "ex": "Przepraszam, gdzie jest dworzec?",
+      "ex_zh": "请问，火车站在哪儿？"
+    },
+    {
+      "es": "pociąg",
+      "zh": "火车",
+      "en": "train",
+      "pos": "n",
+      "ex": "Mój pociąg ma opóźnienie.",
+      "ex_zh": "我的火车晚点了。"
+    },
+    {
+      "es": "dworzec",
+      "zh": "车站（火车站/汽车站）",
+      "en": "station",
+      "pos": "n",
+      "ex": "Jak dojechać na dworzec?",
+      "ex_zh": "怎么去车站？"
+    },
+    {
+      "es": "autobus",
+      "zh": "公交车；大巴",
+      "en": "bus",
+      "pos": "n",
+      "ex": "Ten autobus jedzie do centrum.",
+      "ex_zh": "这辆公交车开往市中心。"
+    },
+    {
+      "es": "tramwaj",
+      "zh": "有轨电车",
+      "en": "tram",
+      "pos": "n",
+      "ex": "Czy ten tramwaj jedzie na lotnisko?",
+      "ex_zh": "这辆电车去机场吗？"
+    },
+    {
+      "es": "przystanek",
+      "zh": "（公交/电车）站",
+      "en": "stop",
+      "pos": "n",
+      "ex": "Gdzie jest najbliższy przystanek?",
+      "ex_zh": "最近的车站在哪儿？"
+    },
+    {
+      "es": "bilet w jedną stronę",
+      "zh": "单程票",
+      "en": "one-way ticket",
+      "pos": "phrase",
+      "ex": "Poproszę bilet w jedną stronę.",
+      "ex_zh": "请给我一张单程票。"
+    },
+    {
+      "es": "bilet powrotny",
+      "zh": "往返票",
+      "en": "return ticket",
+      "pos": "phrase",
+      "ex": "Czy to jest bilet powrotny?",
+      "ex_zh": "这是往返票吗？"
+    },
+    {
+      "es": "peron",
+      "zh": "站台",
+      "en": "platform",
+      "pos": "n",
+      "ex": "Który to peron?",
+      "ex_zh": "这是几号站台？"
+    },
+    {
+      "es": "o której odjeżdża",
+      "zh": "……几点发车",
+      "en": "what time does ... leave",
+      "pos": "phrase",
+      "ex": "Przepraszam, o której odjeżdża autobus do Zakopanego?",
+      "ex_zh": "请问，去扎科帕内的大巴几点发车？"
+    },
+    {
+      "es": "jak dojść do",
+      "zh": "怎么走到……",
+      "en": "how to get to (on foot)",
+      "pos": "phrase",
+      "ex": "Przepraszam, jak dojść do rynku?",
+      "ex_zh": "请问，去集市广场怎么走？"
+    },
+    {
+      "es": "prosto",
+      "zh": "直走",
+      "en": "straight ahead",
+      "pos": "adv",
+      "ex": "Proszę iść cały czas prosto.",
+      "ex_zh": "请一直往前走。"
+    },
+    {
+      "es": "w lewo",
+      "zh": "向左",
+      "en": "to the left",
+      "pos": "phrase",
+      "ex": "Na rogu proszę skręcić w lewo.",
+      "ex_zh": "请在拐角处向左转。"
+    },
+    {
+      "es": "w prawo",
+      "zh": "向右",
+      "en": "to the right",
+      "pos": "phrase",
+      "ex": "Potem trzeba skręcić w prawo.",
+      "ex_zh": "然后要向右转。"
+    },
+    {
+      "es": "blisko",
+      "zh": "近",
+      "en": "near",
+      "pos": "adv",
+      "ex": "To bardzo blisko stąd.",
+      "ex_zh": "那儿离这里很近。"
+    },
+    {
+      "es": "daleko",
+      "zh": "远",
+      "en": "far",
+      "pos": "adv",
+      "ex": "Czy to daleko?",
+      "ex_zh": "远吗？"
+    },
+    {
+      "es": "tutaj",
+      "zh": "这里",
+      "en": "here",
+      "pos": "adv",
+      "ex": "Proszę się zatrzymać tutaj.",
+      "ex_zh": "请在这里停车。"
+    },
+    {
+      "es": "tam",
+      "zh": "那里",
+      "en": "there",
+      "pos": "adv",
+      "ex": "Przystanek jest tam.",
+      "ex_zh": "车站在那边。"
+    },
+    {
+      "es": "centrum",
+      "zh": "市中心",
+      "en": "city centre",
+      "pos": "n",
+      "ex": "Hotel jest w centrum.",
+      "ex_zh": "酒店在市中心。"
+    },
+    {
+      "es": "Stare Miasto",
+      "zh": "老城",
+      "en": "Old Town",
+      "pos": "n",
+      "ex": "Warszawskie Stare Miasto jest piękne.",
+      "ex_zh": "华沙老城很美。"
+    },
+    {
+      "es": "rynek",
+      "zh": "集市广场",
+      "en": "market square",
+      "pos": "n",
+      "ex": "Główny rynek jest niedaleko.",
+      "ex_zh": "主广场不远。"
+    },
+    {
+      "es": "ulica",
+      "zh": "街道",
+      "en": "street",
+      "pos": "n",
+      "ex": "Jak się nazywa ta ulica?",
+      "ex_zh": "这条街叫什么名字？"
+    },
+    {
+      "es": "hotel",
+      "zh": "酒店",
+      "en": "hotel",
+      "pos": "n",
+      "ex": "Mój hotel jest przy rynku.",
+      "ex_zh": "我的酒店在集市广场旁边。"
+    },
+    {
+      "es": "lotnisko",
+      "zh": "机场",
+      "en": "airport",
+      "pos": "n",
+      "ex": "Jak dojechać na lotnisko?",
+      "ex_zh": "怎么去机场？"
+    },
+    {
+      "es": "metro",
+      "zh": "地铁",
+      "en": "metro / subway",
+      "pos": "n",
+      "ex": "W Warszawie jest metro.",
+      "ex_zh": "华沙有地铁。"
+    },
+    {
+      "es": "taksówka",
+      "zh": "出租车",
+      "en": "taxi",
+      "pos": "n",
+      "ex": "Czy ta taksówka jest wolna?",
+      "ex_zh": "这辆出租车是空车吗？"
+    },
+    {
+      "es": "samochód",
+      "zh": "汽车",
+      "en": "car",
+      "pos": "n",
+      "ex": "Chcemy wynająć samochód.",
+      "ex_zh": "我们想租一辆车。"
+    },
+    {
+      "es": "toaleta",
+      "zh": "洗手间",
+      "en": "toilet",
+      "pos": "n",
+      "ex": "Ta toaleta jest płatna.",
+      "ex_zh": "这个洗手间是收费的。"
+    },
+    {
+      "es": "wejście",
+      "zh": "入口",
+      "en": "entrance",
+      "pos": "n",
+      "ex": "Gdzie jest wejście do muzeum?",
+      "ex_zh": "博物馆的入口在哪儿？"
+    },
+    {
+      "es": "wyjście",
+      "zh": "出口",
+      "en": "exit",
+      "pos": "n",
+      "ex": "Tam jest wyjście.",
+      "ex_zh": "出口在那边。"
+    },
+    {
+      "es": "otwarte",
+      "zh": "开着的；营业中",
+      "en": "open",
+      "pos": "adj",
+      "ex": "Muzeum jest otwarte do osiemnastej.",
+      "ex_zh": "博物馆开到十八点。"
+    },
+    {
+      "es": "zamknięte",
+      "zh": "关闭的；不营业",
+      "en": "closed",
+      "pos": "adj",
+      "ex": "W niedzielę sklepy są zamknięte.",
+      "ex_zh": "星期天商店不开门。"
+    },
+    {
+      "es": "muzeum",
+      "zh": "博物馆",
+      "en": "museum",
+      "pos": "n",
+      "ex": "To muzeum jest bardzo ciekawe.",
+      "ex_zh": "这个博物馆很有意思。"
+    },
+    {
+      "es": "kościół",
+      "zh": "教堂",
+      "en": "church",
+      "pos": "n",
+      "ex": "Ten kościół jest bardzo stary.",
+      "ex_zh": "这座教堂非常古老。"
+    },
+    {
+      "es": "sklep",
+      "zh": "商店",
+      "en": "shop",
+      "pos": "n",
+      "ex": "Czy tu jest jakiś sklep?",
+      "ex_zh": "这附近有商店吗？"
+    },
+    {
+      "es": "apteka",
+      "zh": "药店",
+      "en": "pharmacy",
+      "pos": "n",
+      "ex": "Gdzie jest najbliższa apteka?",
+      "ex_zh": "最近的药店在哪儿？"
+    },
+    {
+      "es": "bankomat",
+      "zh": "取款机",
+      "en": "ATM",
+      "pos": "n",
+      "ex": "Czy jest tu gdzieś bankomat?",
+      "ex_zh": "这附近有取款机吗？"
+    },
+    {
+      "es": "kantor",
+      "zh": "外币兑换处",
+      "en": "currency exchange office",
+      "pos": "n",
+      "ex": "Czy ten kantor jest otwarty?",
+      "ex_zh": "这家兑换处开着吗？"
+    },
+    {
+      "es": "mapa",
+      "zh": "地图",
+      "en": "map",
+      "pos": "n",
+      "ex": "To jest mapa miasta.",
+      "ex_zh": "这是城市地图。"
+    }
+  ]
+}

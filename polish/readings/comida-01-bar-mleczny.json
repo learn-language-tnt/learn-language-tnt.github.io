@@ -1,0 +1,172 @@
+{
+  "id": "comida-01-bar-mleczny",
+  "topic": "comida",
+  "level": 1,
+  "type": "dialogue",
+  "title": "W barze mlecznym",
+  "title_zh": "在“牛奶吧”",
+  "intro_zh": "“牛奶吧”不卖牛奶，卖的是便宜又扎实的波兰家常菜。林排到了窗口前，后面的队伍很长，阿姨语速很快，他只有几秒钟时间点菜。",
+  "sentences": [
+    {
+      "sp": "Pani",
+      "es": "Dzień dobry. Co dla pana?",
+      "zh": "您好。您要点什么？",
+      "note": "Co dla pana? 字面是“给您什么？”，是柜台最常听到的一句。dla + 第二格 =“给、为”：pan → dla pana，对女士说 dla pani。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dzień dobry. Poproszę pierogi ruskie.",
+      "zh": "您好。请给我一份土豆奶酪馅饺子。",
+      "note": "Poproszę + 第四格 是点菜的万能句。pierogi ruskie 是土豆加白奶酪馅的饺子，ruskie 指历史上的“鲁塞尼亚”地区，和俄罗斯无关。bar mleczny（牛奶吧）是从社会主义时期留下来的平价食堂。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Dużą porcję czy małą?",
+      "zh": "大份还是小份？",
+      "note": "czy 在这里是“还是”，用于二选一。duża porcja 变第四格是 dużą porcję，因为前面省略了“您要”。ą 在词尾读鼻音 on，ę 在词尾读得接近 e。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dużą, jestem bardzo głodny.",
+      "zh": "大份，我饿坏了。",
+      "note": "jestem głodny = 我饿了（女性说 głodna）。回答时形容词仍保持第四格 dużą，和问句一致。ł 读英语的 w：głodny 读作“格沃德内”。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Z cebulką?",
+      "zh": "加炒洋葱吗？",
+      "note": "z + 第五格 =“配、加”。cebulka 是 cebula（洋葱）的指小形式，指浇在饺子上的油煎洋葱碎。波兰人说吃的特别爱用指小词，听起来亲切。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Tak, poproszę. A jaka jest dzisiaj zupa?",
+      "zh": "要，麻烦了。今天有什么汤？",
+      "note": "Tak, poproszę =“好的，要”，比单说 tak 礼貌。zupa 是阴性，所以疑问词用 jaka。牛奶吧每天的汤不一样，这句话很实用。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Jest żurek i pomidorowa z ryżem.",
+      "zh": "有酸汤，还有番茄汤配米饭。",
+      "note": "pomidorowa 是 zupa pomidorowa（番茄汤）的简称，形容词直接当名词用。波兰的番茄汤里常放米饭（z ryżem）或面条（z makaronem）。ż 和 rz 发音相同，类似汉语的“日”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Co to jest żurek?",
+      "zh": "żurek 是什么？",
+      "note": "Co to jest…? =“…是什么？”，遇到不认识的菜名就这么问，后面的名词用第一格，不用变。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Kwaśna zupa z kiełbasą i jajkiem. Bardzo dobra!",
+      "zh": "一种酸汤，里面有香肠和鸡蛋。很好喝！",
+      "note": "żurek 是用发酵的黑麦面糊做的酸汤，复活节必吃，有的餐厅盛在面包碗里。z + 第五格：kiełbasa → kiełbasą，jajko → jajkiem。dobra 是阴性，因为说的是 zupa。"
+    },
+    {
+      "sp": "Lin",
+      "es": "To poproszę żurek. I kompot.",
+      "zh": "那就来一份酸汤吧。再来一杯水果汤。",
+      "note": "句首的 To 是“那么、那就”。kompot 是用水果加糖煮的甜饮料，凉着喝，牛奶吧的标配，通常是最便宜的饮料。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Na miejscu czy na wynos?",
+      "zh": "在这儿吃还是带走？",
+      "note": "整句背下来，咖啡店、快餐店都会问。na miejscu =“在原地”= 堂食（miejsce 的第六格）；na wynos = 外带。回答时直接重复其中一半即可。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Na miejscu. Ile płacę?",
+      "zh": "在这儿吃。多少钱？",
+      "note": "Ile płacę? 字面是“我付多少？”，是问价钱最口语的说法。płacę 来自 płacić（付钱），c 读“ts”。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Dwadzieścia osiem złotych. Kartą czy gotówką?",
+      "zh": "二十八兹罗提。刷卡还是现金？",
+      "note": "złoty 是波兰货币。数字以 2、3、4 结尾（12-14 除外）用 złote，其他用 złotych，所以 28 是 złotych。“用卡/用现金”用第五格表示工具：karta → kartą，gotówka → gotówką。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Kartą. Gdzie mogę odebrać jedzenie?",
+      "zh": "刷卡。我在哪儿取餐？",
+      "note": "gdzie = 哪里。mogę + 动词原形 = 我可以…。odebrać = 领取（取餐、取包裹、取票都用它）。jedzenie = 食物，来自动词 jeść（吃）。"
+    },
+    {
+      "sp": "Pani",
+      "es": "Przy okienku. Zawołam pana. Smacznego!",
+      "zh": "在取餐窗口。我会叫您。祝您用餐愉快！",
+      "note": "przy + 第六格 = 在…旁边。okienko 是 okno（窗）的指小形式，指出餐的小窗口；牛奶吧一般是自己端盘子。zawołam 是完成体，表将来。Smacznego! 是饭前必说的“慢用”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dziękuję bardzo!",
+      "zh": "太感谢了！",
+      "note": "别人对你说 Smacznego 时，回答 Dziękuję 就可以；如果对方也在吃，可以说 Nawzajem（你也一样）。"
+    }
+  ],
+  "phrases": {
+    "dzień dobry": "您好（白天的正式问候）",
+    "co dla pana": "您要点什么（对男士）",
+    "pierogi ruskie": "土豆奶酪馅饺子",
+    "tak, poproszę": "好的，要",
+    "co to jest": "…是什么",
+    "na miejscu czy na wynos": "堂食还是外带",
+    "ile płacę": "多少钱（我该付多少）",
+    "kartą czy gotówką": "刷卡还是现金",
+    "przy okienku": "在（取餐）窗口"
+  },
+  "gloss": {
+    "dzień": ["dzień", "白天；(dzień dobry) 您好", "day"],
+    "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
+    "co": ["co", "什么", "what"],
+    "dla": ["dla", "给、为（+第二格）", "for"],
+    "pana": ["pan", "您（第二格 / 第四格）", "you (formal, masc.)"],
+    "poproszę": ["poprosić", "请给我…（将来时，我）", "I'd like, please"],
+    "pierogi": ["pieróg", "波兰饺子（复数）", "pierogi, dumplings"],
+    "ruskie": ["ruski", "(pierogi ruskie) 土豆奶酪馅的；鲁塞尼亚式的", "Ruthenian-style (potato and cheese)"],
+    "dużą": ["duży", "大的（阴性第四格）", "large"],
+    "porcję": ["porcja", "份（第四格）", "portion"],
+    "czy": ["czy", "还是（二选一）", "or"],
+    "małą": ["mały", "小的（阴性第四格）", "small"],
+    "jestem": ["być", "是（现在时，我）", "I am"],
+    "bardzo": ["bardzo", "非常", "very"],
+    "głodny": ["głodny", "饿的（阳性）", "hungry"],
+    "z": ["z", "配、加、和（+第五格）", "with"],
+    "cebulką": ["cebulka", "炒洋葱碎（cebula 的指小形式，第五格）", "fried onion"],
+    "tak": ["tak", "是的、好的", "yes"],
+    "a": ["a", "那么；而", "and, so (topic shift)"],
+    "jaka": ["jaki", "什么样的、哪种（阴性）", "what (kind of)"],
+    "jest": ["być", "是；有（现在时，它）", "is, there is"],
+    "dzisiaj": ["dzisiaj", "今天", "today"],
+    "zupa": ["zupa", "汤", "soup"],
+    "żurek": ["żurek", "波兰酸汤（发酵黑麦汤）", "sour rye soup"],
+    "i": ["i", "和", "and"],
+    "pomidorowa": ["zupa pomidorowa", "番茄汤（形容词作名词）", "tomato soup"],
+    "ryżem": ["ryż", "米饭（第五格）", "rice"],
+    "to": ["to", "这（是）；那么", "this; then"],
+    "kwaśna": ["kwaśny", "酸的（阴性）", "sour"],
+    "kiełbasą": ["kiełbasa", "香肠（第五格）", "sausage"],
+    "jajkiem": ["jajko", "鸡蛋（第五格）", "egg"],
+    "dobra": ["dobry", "好吃的、好的（阴性）", "good"],
+    "kompot": ["kompot", "水果甜汤（煮水果饮料）", "stewed-fruit drink"],
+    "na": ["na", "在（+第六格）；(na wynos) 外带", "at, on; for"],
+    "miejscu": ["miejsce", "地方；(na miejscu) 堂食（第六格）", "place; (eat in)"],
+    "wynos": ["wynos", "(na wynos) 外带", "takeaway"],
+    "ile": ["ile", "多少", "how much"],
+    "płacę": ["płacić", "付钱（现在时，我）", "I pay"],
+    "dwadzieścia": ["dwadzieścia", "二十", "twenty"],
+    "osiem": ["osiem", "八", "eight"],
+    "złotych": ["złoty", "兹罗提（波兰货币，复数第二格）", "zlotys"],
+    "kartą": ["karta", "用卡、刷卡（第五格）", "by card"],
+    "gotówką": ["gotówka", "用现金（第五格）", "in cash"],
+    "gdzie": ["gdzie", "哪里", "where"],
+    "mogę": ["móc", "能、可以（现在时，我）", "I can"],
+    "odebrać": ["odebrać", "领取（完成体原形）", "to pick up, collect"],
+    "jedzenie": ["jedzenie", "食物、饭菜", "food"],
+    "przy": ["przy", "在…旁边（+第六格）", "at, by"],
+    "okienku": ["okienko", "小窗口（okno 的指小形式，第六格）", "serving hatch, window"],
+    "zawołam": ["zawołać", "叫、喊（将来时，我）", "I will call"],
+    "smacznego": ["smaczny", "祝您用餐愉快（字面：好吃的，第二格）", "enjoy your meal"],
+    "dziękuję": ["dziękować", "谢谢（现在时，我）", "thank you"]
+  }
+}

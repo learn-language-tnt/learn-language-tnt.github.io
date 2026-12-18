@@ -1,0 +1,327 @@
+{
+  "id": "jedzenie-bar",
+  "title_zh": "吃饭点菜",
+  "icon": "🥟",
+  "words": [
+    {
+      "es": "poproszę",
+      "zh": "请给我……（点东西时用）",
+      "en": "I'd like ... please",
+      "pos": "phrase",
+      "ex": "To ja poproszę kawę z mlekiem.",
+      "ex_zh": "那我要一杯加奶的咖啡。"
+    },
+    {
+      "es": "ile to kosztuje",
+      "zh": "这个多少钱",
+      "en": "how much does it cost",
+      "pos": "phrase",
+      "ex": "Przepraszam, ile to kosztuje?",
+      "ex_zh": "请问，这个多少钱？"
+    },
+    {
+      "es": "poproszę rachunek",
+      "zh": "请结账",
+      "en": "the bill, please",
+      "pos": "phrase",
+      "ex": "Przepraszam, poproszę rachunek.",
+      "ex_zh": "打扰一下，请结账。"
+    },
+    {
+      "es": "czy można płacić kartą",
+      "zh": "可以刷卡吗",
+      "en": "can I pay by card",
+      "pos": "phrase",
+      "ex": "Przepraszam, czy można płacić kartą?",
+      "ex_zh": "请问，可以刷卡吗？"
+    },
+    {
+      "es": "gotówka",
+      "zh": "现金",
+      "en": "cash",
+      "pos": "n",
+      "ex": "Niestety, tylko gotówka.",
+      "ex_zh": "抱歉，只收现金。"
+    },
+    {
+      "es": "menu",
+      "zh": "菜单",
+      "en": "menu",
+      "pos": "n",
+      "ex": "Czy jest menu po angielsku?",
+      "ex_zh": "有英文菜单吗？"
+    },
+    {
+      "es": "na miejscu",
+      "zh": "堂食",
+      "en": "to eat in",
+      "pos": "phrase",
+      "ex": "Zjemy na miejscu.",
+      "ex_zh": "我们在这儿吃。"
+    },
+    {
+      "es": "na wynos",
+      "zh": "外带",
+      "en": "to take away",
+      "pos": "phrase",
+      "ex": "Kawa na wynos, proszę.",
+      "ex_zh": "一杯咖啡外带，谢谢。"
+    },
+    {
+      "es": "stolik dla dwóch osób",
+      "zh": "两人桌",
+      "en": "a table for two",
+      "pos": "phrase",
+      "ex": "Poproszę stolik dla dwóch osób.",
+      "ex_zh": "请给我一张两人桌。"
+    },
+    {
+      "es": "co pan poleca",
+      "zh": "您（先生）推荐什么",
+      "en": "what do you recommend (to a man)",
+      "pos": "phrase",
+      "ex": "A co pan poleca?",
+      "ex_zh": "那您推荐什么？"
+    },
+    {
+      "es": "bez mięsa",
+      "zh": "不含肉的",
+      "en": "without meat",
+      "pos": "phrase",
+      "ex": "Czy jest coś bez mięsa?",
+      "ex_zh": "有不含肉的菜吗？"
+    },
+    {
+      "es": "jestem głodny",
+      "zh": "我饿了（男性说）",
+      "en": "I'm hungry (said by a man)",
+      "pos": "phrase",
+      "ex": "Chodźmy coś zjeść, jestem głodny.",
+      "ex_zh": "我们去吃点东西吧，我饿了。"
+    },
+    {
+      "es": "woda",
+      "zh": "水",
+      "en": "water",
+      "pos": "n",
+      "ex": "Dla mnie tylko woda.",
+      "ex_zh": "我只要水。"
+    },
+    {
+      "es": "woda niegazowana",
+      "zh": "无气矿泉水",
+      "en": "still water",
+      "pos": "phrase",
+      "ex": "Czy jest woda niegazowana?",
+      "ex_zh": "有不带气的水吗？"
+    },
+    {
+      "es": "kawa",
+      "zh": "咖啡",
+      "en": "coffee",
+      "pos": "n",
+      "ex": "Ta kawa jest bardzo dobra.",
+      "ex_zh": "这咖啡很好喝。"
+    },
+    {
+      "es": "herbata",
+      "zh": "茶",
+      "en": "tea",
+      "pos": "n",
+      "ex": "Dla mnie herbata z cytryną.",
+      "ex_zh": "我要一杯柠檬茶。"
+    },
+    {
+      "es": "piwo",
+      "zh": "啤酒",
+      "en": "beer",
+      "pos": "n",
+      "ex": "Jedno piwo, proszę.",
+      "ex_zh": "请来一杯啤酒。"
+    },
+    {
+      "es": "wino",
+      "zh": "葡萄酒",
+      "en": "wine",
+      "pos": "n",
+      "ex": "Czerwone wino czy białe?",
+      "ex_zh": "红葡萄酒还是白的？"
+    },
+    {
+      "es": "sok",
+      "zh": "果汁",
+      "en": "juice",
+      "pos": "n",
+      "ex": "Poproszę sok jabłkowy.",
+      "ex_zh": "请给我一杯苹果汁。"
+    },
+    {
+      "es": "chleb",
+      "zh": "面包",
+      "en": "bread",
+      "pos": "n",
+      "ex": "Ten chleb jest świeży.",
+      "ex_zh": "这面包很新鲜。"
+    },
+    {
+      "es": "pierogi",
+      "zh": "波兰饺子",
+      "en": "pierogi (Polish dumplings)",
+      "pos": "n",
+      "ex": "Poproszę pierogi ruskie.",
+      "ex_zh": "请给我一份土豆奶酪馅饺子。"
+    },
+    {
+      "es": "zupa",
+      "zh": "汤",
+      "en": "soup",
+      "pos": "n",
+      "ex": "Jaka jest dziś zupa dnia?",
+      "ex_zh": "今天的例汤是什么？"
+    },
+    {
+      "es": "żurek",
+      "zh": "酸麦汤（波兰传统汤）",
+      "en": "sour rye soup",
+      "pos": "n",
+      "ex": "Polski żurek jest kwaśny i pyszny.",
+      "ex_zh": "波兰酸麦汤又酸又好喝。"
+    },
+    {
+      "es": "barszcz",
+      "zh": "红菜汤",
+      "en": "beetroot soup",
+      "pos": "n",
+      "ex": "Czerwony barszcz podaje się z uszkami.",
+      "ex_zh": "红菜汤配小饺子一起上。"
+    },
+    {
+      "es": "bigos",
+      "zh": "猎人炖菜（酸菜炖肉）",
+      "en": "hunter's stew",
+      "pos": "n",
+      "ex": "Zimą bigos smakuje najlepiej.",
+      "ex_zh": "冬天吃酸菜炖肉最香。"
+    },
+    {
+      "es": "kotlet schabowy",
+      "zh": "炸猪排",
+      "en": "breaded pork cutlet",
+      "pos": "n",
+      "ex": "Na obiad jest kotlet schabowy z ziemniakami.",
+      "ex_zh": "午饭是炸猪排配土豆。"
+    },
+    {
+      "es": "kurczak",
+      "zh": "鸡肉；鸡",
+      "en": "chicken",
+      "pos": "n",
+      "ex": "Czy to jest kurczak?",
+      "ex_zh": "这是鸡肉吗？"
+    },
+    {
+      "es": "ryba",
+      "zh": "鱼",
+      "en": "fish",
+      "pos": "n",
+      "ex": "Nad morzem ryba jest zawsze świeża.",
+      "ex_zh": "海边的鱼总是很新鲜。"
+    },
+    {
+      "es": "mięso",
+      "zh": "肉",
+      "en": "meat",
+      "pos": "n",
+      "ex": "To mięso jest za słone.",
+      "ex_zh": "这肉太咸了。"
+    },
+    {
+      "es": "ziemniaki",
+      "zh": "土豆",
+      "en": "potatoes",
+      "pos": "n",
+      "ex": "Do tego ziemniaki czy frytki?",
+      "ex_zh": "配土豆还是薯条？"
+    },
+    {
+      "es": "ser",
+      "zh": "奶酪",
+      "en": "cheese",
+      "pos": "n",
+      "ex": "Lubię polski ser.",
+      "ex_zh": "我喜欢波兰奶酪。"
+    },
+    {
+      "es": "jajko",
+      "zh": "鸡蛋",
+      "en": "egg",
+      "pos": "n",
+      "ex": "Na śniadanie jem jajko i chleb.",
+      "ex_zh": "我早餐吃鸡蛋和面包。"
+    },
+    {
+      "es": "śniadanie",
+      "zh": "早餐",
+      "en": "breakfast",
+      "pos": "n",
+      "ex": "O której jest śniadanie?",
+      "ex_zh": "早餐几点开始？"
+    },
+    {
+      "es": "obiad",
+      "zh": "午餐（一天的正餐）",
+      "en": "lunch / dinner (main meal)",
+      "pos": "n",
+      "ex": "Co jest dziś na obiad?",
+      "ex_zh": "今天午饭吃什么？"
+    },
+    {
+      "es": "kolacja",
+      "zh": "晚餐",
+      "en": "supper",
+      "pos": "n",
+      "ex": "Dziś kolacja jest o siódmej.",
+      "ex_zh": "今天晚餐七点开始。"
+    },
+    {
+      "es": "deser",
+      "zh": "甜点",
+      "en": "dessert",
+      "pos": "n",
+      "ex": "Czy jest jakiś deser?",
+      "ex_zh": "有什么甜点吗？"
+    },
+    {
+      "es": "lody",
+      "zh": "冰淇淋",
+      "en": "ice cream",
+      "pos": "n",
+      "ex": "Dzieci chcą lody.",
+      "ex_zh": "孩子们想吃冰淇淋。"
+    },
+    {
+      "es": "pyszne",
+      "zh": "很好吃",
+      "en": "delicious",
+      "pos": "adj",
+      "ex": "To było pyszne!",
+      "ex_zh": "太好吃了！"
+    },
+    {
+      "es": "ostry",
+      "zh": "辣的",
+      "en": "spicy",
+      "pos": "adj",
+      "ex": "Czy ten sos jest ostry?",
+      "ex_zh": "这个酱辣吗？"
+    },
+    {
+      "es": "reszty nie trzeba",
+      "zh": "不用找零了",
+      "en": "keep the change",
+      "pos": "phrase",
+      "ex": "Dziękuję, reszty nie trzeba.",
+      "ex_zh": "谢谢，不用找了。"
+    }
+  ]
+}

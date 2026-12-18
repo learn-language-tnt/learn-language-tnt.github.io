@@ -8,7 +8,7 @@ Spanish must be natural, correct, Latin-American / Puerto Rican usage (ustedes, 
 vosotros; guagua, china, chavos, zafacón, etc. where natural). Correct accents and ¿¡.
 Facts must be true; avoid precise dates/numbers/statistics unless you are sure.
 
-## Reading file: data/readings/<id>.json
+## Reading file: spanish-example/readings/<id>.json
 
 ```json
 {
@@ -55,9 +55,9 @@ Rules:
 - `quiz`: exactly 3 comprehension questions, question and options in simple Spanish, 4 options,
   `answer` = index of the correct option (vary the position!), `why` in Chinese.
 - Stories should be genuinely interesting: concrete details, a little humour or surprise, real culture.
-- After writing each file run: `node tools/validate.mjs data/readings/<id>.json` and fix every error.
+- After writing each file run: `node tools/validate.mjs spanish-example/readings/<id>.json` and fix every error.
 
-## Vocab deck file: data/vocab/<id>.json
+## Vocab deck file: spanish-example/vocab/<id>.json
 
 ```json
 {
@@ -83,6 +83,6 @@ Rules:
   (possibly conjugated/inflected); `ex_zh` its Chinese translation.
 - Choose words a traveller will actually HEAR and READ in Puerto Rico. Skip trivial cognates only
   if nothing is learned from them; do include high-frequency basics.
-- After writing each file run: `node tools/validate.mjs data/vocab/<id>.json` and fix every error.
+- After writing each file run: `node tools/validate.mjs spanish-example/vocab/<id>.json` and fix every error.
 
 Do NOT run git commands. Do NOT edit files other than the ones assigned to you.

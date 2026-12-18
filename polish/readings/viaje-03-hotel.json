@@ -1,0 +1,184 @@
+{
+  "id": "viaje-03-hotel",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Kaloryfer nie działa",
+  "title_zh": "暖气不热",
+  "intro_zh": "林在一家小旅馆办好了入住，钥匙到手，一切顺利。十分钟后他又下楼了：房间冷得像冰箱，网也连不上。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Dobry wieczór. Mam rezerwację na nazwisko Lin.",
+      "zh": "晚上好。我有预订，名字是林。",
+      "note": "天黑以后问候改说 Dobry wieczór。mam = 我有（mieć），后面接第四格：rezerwacja → rezerwację。na nazwisko + 姓 是“以…的名字（预订）”的固定说法。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Dobry wieczór. Poproszę paszport.",
+      "zh": "晚上好。请出示护照。",
+      "note": "Poproszę + 第四格 =“请给我…”。paszport 是阳性非动物名词，第四格和第一格一样，不用变。sz 读“sh”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Proszę bardzo.",
+      "zh": "给您。",
+      "note": "Proszę bardzo 用途很广：递东西时是“给您”，别人道谢时是“不客气”，请人先走时是“请”。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Pokój jednoosobowy na trzy noce, tak?",
+      "zh": "单人间，住三晚，对吗？",
+      "note": "pokój jednoosobowy = 单人间（双人间是 dwuosobowy）。na + 第四格 表示“为期…”：na trzy noce。数字 2、3、4 后面用复数第一格（noce），5 以上才用复数第二格（pięć nocy）。句尾加 tak? 相当于“对吧？”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Tak. Czy śniadanie jest w cenie?",
+      "zh": "对。早餐包含在房价里吗？",
+      "note": "w cenie 字面是“在价格里”= 已包含，订房、买票时非常实用（cena → w cenie，第六格）。ś 是软音，舌面贴近上颚，类似汉语的“x”。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Tak, od siódmej do dziesiątej, na parterze.",
+      "zh": "包含，七点到十点，在一楼。",
+      "note": "说钟点用阴性序数词（省略了 godzina）。od… do… 都要求第二格：siódma → siódmej，dziesiąta → dziesiątej。parter 是地面层，即中国说的一楼。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Oto klucz. Pokój numer pięć, na drugim piętrze.",
+      "zh": "这是钥匙。五号房，在三楼。",
+      "note": "oto =“这就是、给”，递东西时用。小心楼层：波兰的 pierwsze piętro 是地面层上面那一层，所以 drugie piętro 相当于中国的三楼。na + 第六格：drugie piętro → na drugim piętrze。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dziękuję. Jakie jest hasło do wifi?",
+      "zh": "谢谢。无线网的密码是什么？",
+      "note": "hasło（密码）是中性名词，所以疑问词用中性 jakie。“…的密码”说 hasło do + 第二格。wifi 正式写作 Wi-Fi，口语里不变格，读作“维菲”。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Hasło jest na tej kartce. Dobranoc!",
+      "zh": "密码在这张卡片上。晚安！",
+      "note": "na tej kartce 是 ta kartka 的第六格（ta → tej，kartka → kartce）。Dobranoc 只在睡前告别时说，不能当见面问候。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Przepraszam, mam problem. W pokoju jest zimno.",
+      "zh": "不好意思，我有个问题。房间里很冷。",
+      "note": "Przepraszam 既是“对不起”也是“打扰一下”。说冷热用副词：jest zimno（冷）、jest ciepło（暖和）。pokój → w pokoju（第六格，ó 变成 o）。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Ojej. Kaloryfer nie działa?",
+      "zh": "哎呀。暖气片不热吗？",
+      "note": "Ojej 是表示惊讶或同情的感叹词。działać = 运转、起作用；nie działa =“坏了、不能用”，电梯、空调、刷卡机都可以用这一句。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Nie działa. I internet też nie działa.",
+      "zh": "不热。而且网也用不了。",
+      "note": "też = 也。注意波兰语说“也不”时还是用 też nie。internet 的重音和大多数波兰语词一样落在倒数第二个音节：in-TER-net。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Bardzo pana przepraszam. Zaraz to sprawdzę.",
+      "zh": "实在对不起。我马上去看看。",
+      "note": "przepraszać + 第四格（向谁道歉）：pana 是 pan 的第四格。zaraz = 马上。sprawdzę 是完成体 sprawdzić（检查）的“我”形式，表示将来。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Mogę dać panu inny pokój, na pierwszym piętrze.",
+      "zh": "我可以给您换一间房，在二楼。",
+      "note": "mogę（móc，能）+ 动词原形。dać（给）要求“给谁”用第三格：pan → panu。这样 pan 的三个形式就凑齐了：pan（主语）、pana（第二/四格）、panu（第三格）。inny = 另一个。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Świetnie, dziękuję. Czy tam jest ciepło?",
+      "zh": "太好了，谢谢。那间暖和吗？",
+      "note": "Świetnie =“太好了”，比 dobrze 更热情。tam = 那里。ciepło 的 ci 读类似汉语“七”的声母，ł 读 w。"
+    },
+    {
+      "sp": "Recepcjonistka",
+      "es": "Tak, ciepło i cicho. Zapraszam!",
+      "zh": "暖和，又暖和又安静。请跟我来！",
+      "note": "cicho = 安静（副词）。Zapraszam 字面是“我邀请”，店员、主人常用它表示“请进、这边请、欢迎光临”。"
+    }
+  ],
+  "phrases": {
+    "dobry wieczór": "晚上好",
+    "na nazwisko": "以…的名字（预订）",
+    "proszę bardzo": "给您；不客气",
+    "w cenie": "包含在价格里",
+    "na drugim piętrze": "在三楼（波兰的“第二层”）",
+    "hasło do wifi": "无线网密码",
+    "mam problem": "我有个问题",
+    "nie działa": "坏了、不能用",
+    "bardzo pana przepraszam": "实在对不起您"
+  },
+  "gloss": {
+    "dobry": ["dobry", "好的；(dobry wieczór) 晚上好", "good"],
+    "wieczór": ["wieczór", "晚上", "evening"],
+    "mam": ["mieć", "有（现在时，我）", "I have"],
+    "rezerwację": ["rezerwacja", "预订（第四格）", "reservation"],
+    "na": ["na", "以（…的名字）；为期；在…上/层（+第六格）", "under (a name); for; on"],
+    "nazwisko": ["nazwisko", "姓、姓氏", "surname"],
+    "lin": ["Lin", "林（姓名）", "Lin (name)"],
+    "poproszę": ["poprosić", "请给我…（将来时，我）", "I'd like, please"],
+    "paszport": ["paszport", "护照", "passport"],
+    "proszę": ["prosić", "请；给您", "please; here you are"],
+    "bardzo": ["bardzo", "非常；(proszę bardzo) 给您", "very (much)"],
+    "pokój": ["pokój", "房间", "room"],
+    "jednoosobowy": ["jednoosobowy", "单人的", "single (room)"],
+    "trzy": ["trzy", "三", "three"],
+    "noce": ["noc", "夜、晚（复数）", "nights"],
+    "tak": ["tak", "是的；对吗", "yes; right?"],
+    "czy": ["czy", "（一般疑问句的标志词）…吗", "(question particle)"],
+    "śniadanie": ["śniadanie", "早餐", "breakfast"],
+    "jest": ["być", "是；在（现在时，它）", "is"],
+    "w": ["w", "在…里（+第六格）", "in"],
+    "cenie": ["cena", "价格；(w cenie) 已包含（第六格）", "price"],
+    "od": ["od", "从（+第二格）", "from"],
+    "siódmej": ["siódmy", "七点（阴性序数词，第二格）", "seven o'clock"],
+    "do": ["do", "到（+第二格）；用于…的", "until; to, for"],
+    "dziesiątej": ["dziesiąty", "十点（阴性序数词，第二格）", "ten o'clock"],
+    "parterze": ["parter", "一楼、地面层（第六格）", "ground floor"],
+    "oto": ["oto", "这就是；给", "here is"],
+    "klucz": ["klucz", "钥匙", "key"],
+    "numer": ["numer", "号码", "number"],
+    "pięć": ["pięć", "五", "five"],
+    "drugim": ["drugi", "第二的（第六格）", "second"],
+    "piętrze": ["piętro", "楼层（第六格）", "floor, storey"],
+    "dziękuję": ["dziękować", "谢谢（现在时，我）", "thank you"],
+    "jakie": ["jaki", "什么样的；哪个（中性）", "what, which"],
+    "hasło": ["hasło", "密码", "password"],
+    "wifi": ["Wi-Fi", "无线网络", "wifi"],
+    "tej": ["ten", "这个（阴性第六格）", "this"],
+    "kartce": ["kartka", "纸片、卡片（第六格）", "slip of paper, card"],
+    "dobranoc": ["dobranoc", "晚安", "good night"],
+    "przepraszam": ["przepraszać", "对不起；打扰一下（现在时，我）", "sorry; excuse me"],
+    "problem": ["problem", "问题、麻烦", "problem"],
+    "pokoju": ["pokój", "房间（第六格）", "room"],
+    "zimno": ["zimno", "冷（副词）", "cold"],
+    "ojej": ["ojej", "哎呀", "oh dear"],
+    "kaloryfer": ["kaloryfer", "暖气片", "radiator"],
+    "nie": ["nie", "不", "not, no"],
+    "działa": ["działać", "运转、能用（现在时，它）", "works"],
+    "i": ["i", "和；而且", "and"],
+    "internet": ["internet", "互联网、网络", "internet"],
+    "też": ["też", "也", "also, either"],
+    "pana": ["pan", "您（第四格）", "you (formal, masc., acc.)"],
+    "zaraz": ["zaraz", "马上", "right away"],
+    "to": ["to", "这、这件事", "this, it"],
+    "sprawdzę": ["sprawdzić", "检查（将来时，我）", "I will check"],
+    "mogę": ["móc", "能、可以（现在时，我）", "I can"],
+    "dać": ["dać", "给（完成体原形）", "to give"],
+    "panu": ["pan", "（给）您（第三格）", "to you (formal, masc.)"],
+    "inny": ["inny", "另一个、别的", "another, different"],
+    "pierwszym": ["pierwszy", "第一的（第六格）", "first"],
+    "świetnie": ["świetnie", "太好了", "great"],
+    "tam": ["tam", "那里", "there"],
+    "ciepło": ["ciepło", "暖和（副词）", "warm"],
+    "cicho": ["cicho", "安静（副词）", "quiet"],
+    "zapraszam": ["zapraszać", "请、这边请（现在时，我；字面：我邀请）", "please come, welcome"]
+  }
+}

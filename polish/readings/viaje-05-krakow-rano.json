@@ -1,0 +1,160 @@
+{
+  "id": "viaje-05-krakow-rano",
+  "topic": "viaje",
+  "level": 1,
+  "type": "story",
+  "title": "Kraków o szóstej rano",
+  "title_zh": "清晨六点的克拉科夫",
+  "intro_zh": "游客还没醒，中央广场上只有鸽子、扫地的人，和一段总是戛然而止的号角声。",
+  "sentences": [
+    {
+      "es": "Jest szósta rano.",
+      "zh": "现在是早上六点。",
+      "note": "波兰语报时用序数词的阴性形式（因为省略了阴性名词 godzina“小时”）：szósta = 第六（点）。rano 是副词“在早上”，不用加介词。"
+    },
+    {
+      "es": "Wychodzę z hotelu i idę na Rynek.",
+      "zh": "我走出旅馆，往中央广场走去。",
+      "note": "wychodzę、idę 都是现在时第一人称单数（-ę 结尾）。z + 属格表示“从…出来”，所以 hotel → hotelu；na + 宾格表示“去（某个开阔场所）”，Rynek 阳性非动物名词，宾格同主格。"
+    },
+    {
+      "es": "Miasto jeszcze śpi.",
+      "zh": "城市还在睡。",
+      "note": "miasto 是中性名词（-o 结尾）。śpi 是 spać（睡觉）的第三人称单数，变位不规则：śpię, śpisz, śpi。jeszcze = 还、仍然。"
+    },
+    {
+      "es": "Na placu nie ma turystów, są tylko gołębie.",
+      "zh": "广场上没有游客，只有鸽子。",
+      "note": "重点句型：“有”用 jest/są，“没有”用 nie ma + 属格。所以 turyści（主格）变成 turystów（复数属格）。na + 方位格表示“在…上”：plac → na placu。"
+    },
+    {
+      "es": "Sukiennice stoją w ciszy pośrodku Rynku.",
+      "zh": "纺织会馆静静地立在广场中央。",
+      "note": "Sukiennice 是广场中央的文艺复兴式长廊，中世纪卖呢绒（sukno）的地方，这个词只有复数形式，所以动词用 stoją（它们立着）。pośrodku + 属格 = 在…正中间，Rynek → Rynku。"
+    },
+    {
+      "es": "Pan w pomarańczowej kamizelce zamiata bruk.",
+      "zh": "一位穿橙色背心的先生在扫石板路。",
+      "note": "pan = 先生，也是对陌生男性的礼貌称呼。“穿着…”用 w + 方位格：pomarańczowa kamizelka → w pomarańczowej kamizelce（k→c 的音变）。bruk 指铺路的石块路面，是 zamiata 的宾格。"
+    },
+    {
+      "es": "Kwiaciarki otwierają swoje stragany.",
+      "zh": "卖花的女摊主们打开自己的摊位。",
+      "note": "kwiaciarka（卖花女）来自 kwiat（花），克拉科夫广场上的花摊是几百年的老传统。swoje 是反身物主代词：主语“自己的”一律用 swój，不分人称。"
+    },
+    {
+      "es": "Słyszę hejnał z wieży kościoła Mariackiego.",
+      "zh": "我听见从圣母教堂塔楼上传来的号角声。",
+      "note": "hejnał 是每个整点从圣母教堂（kościół Mariacki）塔楼上吹响的小号曲。z wieży = 从塔上（z + 属格）；kościoła Mariackiego 也是属格，表示“…的塔”，注意 kościół → kościoła 的 ó→o 变化。"
+    },
+    {
+      "es": "Melodia nagle się urywa.",
+      "zh": "旋律突然中断了。",
+      "note": "urywać się = （自己）断掉，się 是反身小品词，位置比较自由，常放在动词前。传说中世纪一位号手吹号报警时被鞑靼人的箭射中喉咙，所以曲子至今吹到一半就停。"
+    },
+    {
+      "es": "Tak jest codziennie, od setek lat.",
+      "zh": "每天都是这样，几百年来一直如此。",
+      "note": "od + 属格 = 自从、…以来。setek 是 setka（一百、百来个）的复数属格，lat 是 rok（年）的复数属格——“年”的复数很特别：rok → lata → lat。"
+    },
+    {
+      "es": "Siadam na ławce pod pomnikiem Mickiewicza.",
+      "zh": "我在密茨凯维奇纪念像下的长椅上坐下。",
+      "note": "na ławce 是方位格（ławka → ławce）。pod + 工具格 = 在…下面：pomnik → pomnikiem。Mickiewicza 是属格（“密茨凯维奇的”）。亚当·密茨凯维奇是波兰最重要的浪漫主义诗人，这座像是克拉科夫人约见面的地方。"
+    },
+    {
+      "es": "Kamienie są jeszcze mokre po nocy.",
+      "zh": "石头经过一夜还是湿的。",
+      "note": "kamienie 是 kamień（石头）的复数；mokre 是形容词 mokry 的非男性人称复数形式。po + 方位格 = 在…之后：noc → po nocy。"
+    },
+    {
+      "es": "Za godzinę przyjdą tu tłumy.",
+      "zh": "一个小时后，人群就会涌到这里。",
+      "note": "za + 宾格表示“过…之后”：godzina → za godzinę。przyjdą 是完成体动词 przyjść 的第三人称复数——完成体的“现在时形式”实际表示将来，这是波兰语动词体的关键。"
+    },
+    {
+      "es": "Ale teraz Rynek należy do mnie.",
+      "zh": "但现在，广场属于我。",
+      "note": "należeć do + 属格 = 属于…。mnie 是 ja（我）的属格。ale = 但是；teraz = 现在。"
+    }
+  ],
+  "phrases": {
+    "jest szósta rano": "现在是早上六点（报时：jest + 序数词阴性）",
+    "nie ma": "没有（后接属格）",
+    "od setek lat": "几百年来",
+    "za godzinę": "一小时之后",
+    "należy do mnie": "属于我（należeć do + 属格）",
+    "kościoła mariackiego": "圣母教堂的（kościół Mariacki 的属格）",
+    "się urywa": "突然中断、断掉（urywać się）"
+  },
+  "gloss": {
+    "jest": ["być", "是；有（现在时，第三人称单数）", "is"],
+    "szósta": ["szósty", "第六；六点（阴性，用于报时）", "sixth; six o'clock"],
+    "rano": ["rano", "在早上；清晨", "in the morning"],
+    "wychodzę": ["wychodzić", "走出（现在时，我）", "I go out"],
+    "z": ["z", "从…（+属格）", "from, out of"],
+    "hotelu": ["hotel", "旅馆（属格）", "hotel"],
+    "i": ["i", "和；并且", "and"],
+    "idę": ["iść", "走、去（现在时，我）", "I go, I walk"],
+    "na": ["na", "去…（+宾格）；在…上（+方位格）", "to, onto; on, at"],
+    "rynek": ["rynek", "集市广场；克拉科夫中央广场", "market square"],
+    "miasto": ["miasto", "城市（中性）", "city, town"],
+    "jeszcze": ["jeszcze", "还、仍然", "still, yet"],
+    "śpi": ["spać", "睡觉（现在时，它）", "sleeps"],
+    "placu": ["plac", "广场（方位格）", "square"],
+    "nie": ["nie", "不；(nie ma) 没有", "not, no"],
+    "ma": ["mieć", "有（现在时，他/它）；(nie ma) 没有", "has; (nie ma) there is no"],
+    "turystów": ["turysta", "游客（复数属格，用在 nie ma 之后）", "tourists"],
+    "są": ["być", "是；有（现在时，他们/它们）", "are"],
+    "tylko": ["tylko", "只、仅仅", "only"],
+    "gołębie": ["gołąb", "鸽子（复数主格）", "pigeons"],
+    "sukiennice": ["Sukiennice", "纺织会馆（克拉科夫广场中央的长廊，只有复数）", "the Cloth Hall"],
+    "stoją": ["stać", "站立、矗立（现在时，它们）", "they stand"],
+    "w": ["w", "在…里；穿着…（+方位格）", "in"],
+    "ciszy": ["cisza", "寂静（方位格）", "silence"],
+    "pośrodku": ["pośrodku", "在…正中间（+属格）", "in the middle of"],
+    "rynku": ["rynek", "中央广场（属格）", "market square"],
+    "pan": ["pan", "先生；一位男士", "gentleman, sir"],
+    "pomarańczowej": ["pomarańczowy", "橙色的（阴性方位格）", "orange"],
+    "kamizelce": ["kamizelka", "背心、马甲（方位格）", "vest"],
+    "zamiata": ["zamiatać", "扫（现在时，他）", "sweeps"],
+    "bruk": ["bruk", "石块铺的路面（宾格）", "cobblestones, paving"],
+    "kwiaciarki": ["kwiaciarka", "卖花女（复数主格）", "flower sellers"],
+    "otwierają": ["otwierać", "打开（现在时，她们）", "they open"],
+    "swoje": ["swój", "自己的（复数宾格）", "their own"],
+    "stragany": ["stragan", "货摊（复数宾格）", "stalls"],
+    "słyszę": ["słyszeć", "听见（现在时，我）", "I hear"],
+    "hejnał": ["hejnał", "（塔楼上吹的）号角曲", "bugle call"],
+    "wieży": ["wieża", "塔（属格）", "tower"],
+    "kościoła": ["kościół", "教堂（属格）", "church"],
+    "mariackiego": ["Mariacki", "圣母的（kościół Mariacki 圣母教堂，属格）", "St Mary's"],
+    "melodia": ["melodia", "旋律", "melody"],
+    "nagle": ["nagle", "突然", "suddenly"],
+    "się": ["się", "反身小品词（自己）", "oneself (reflexive)"],
+    "urywa": ["urywać się", "中断、断掉（现在时，它）", "breaks off"],
+    "tak": ["tak", "这样；是的", "so, like this; yes"],
+    "codziennie": ["codziennie", "每天", "every day"],
+    "od": ["od", "自从、从…起（+属格）", "since, from"],
+    "setek": ["setka", "一百；数百（复数属格）", "hundreds"],
+    "lat": ["rok", "年（复数属格）", "years"],
+    "siadam": ["siadać", "坐下（现在时，我）", "I sit down"],
+    "ławce": ["ławka", "长椅（方位格）", "bench"],
+    "pod": ["pod", "在…下面（+工具格）", "under, beneath"],
+    "pomnikiem": ["pomnik", "纪念碑、雕像（工具格）", "monument"],
+    "mickiewicza": ["Adam Mickiewicz", "密茨凯维奇（波兰浪漫主义诗人，属格）", "Mickiewicz"],
+    "kamienie": ["kamień", "石头（复数主格）", "stones"],
+    "mokre": ["mokry", "湿的（复数）", "wet"],
+    "po": ["po", "在…之后（+方位格）", "after"],
+    "nocy": ["noc", "夜晚（方位格）", "night"],
+    "za": ["za", "过…之后（+宾格，表时间）", "in (an hour's time)"],
+    "godzinę": ["godzina", "小时（宾格）", "hour"],
+    "przyjdą": ["przyjść", "来到（完成体，将来，他们）", "they will come"],
+    "tu": ["tu", "这里", "here"],
+    "tłumy": ["tłum", "人群（复数主格）", "crowds"],
+    "ale": ["ale", "但是", "but"],
+    "teraz": ["teraz", "现在", "now"],
+    "należy": ["należeć", "属于（现在时，它）", "belongs"],
+    "do": ["do", "到；(należeć do) 属于（+属格）", "to"],
+    "mnie": ["ja", "我（属格）", "me"]
+  }
+}

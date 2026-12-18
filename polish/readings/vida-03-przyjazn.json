@@ -1,0 +1,202 @@
+{
+  "id": "vida-03-przyjazn",
+  "topic": "vida",
+  "level": 2,
+  "type": "story",
+  "title": "Znajomy, kolega, przyjaciel",
+  "title_zh": "熟人、同事、挚友",
+  "intro_zh": "英语里都叫 friend 的人，波兰语要分三个等级；而从“您”改口叫“你”，是一件要正式提出来的事。",
+  "sentences": [
+    {
+      "es": "Po polsku nie każdy, kogo znasz, jest twoim przyjacielem.",
+      "zh": "在波兰语里，不是每个你认识的人都是你的“przyjaciel”。",
+      "note": "po polsku = 用波兰语。kogo 是 kto 的宾格，作关系代词（“你认识的那个人”）。być 后面的表语名词用工具格：twoim przyjacielem。波兰语的从句前后一定要有逗号。"
+    },
+    {
+      "es": "Znajomy to ktoś, kogo po prostu znasz: sąsiad, ktoś z pracy, ktoś z imprezy.",
+      "zh": "“znajomy”就是你单纯认识的人：邻居、单位里的某个人、聚会上认识的某个人。",
+      "note": "znajomy 来自动词 znać（认识），形式是形容词，却当名词用，变格也按形容词变（阴性 znajoma）。po prostu = 仅仅、就是。z + 属格表示来源：z pracy，z imprezy。"
+    },
+    {
+      "es": "Kolega to osoba, z którą pracujesz albo chodziłeś do szkoły.",
+      "zh": "“kolega”是和你一起工作、或者一起上过学的人。",
+      "note": "kolega 以 -a 结尾却是阳性名词，女性说 koleżanka。z którą = 和她/它一起（工具格，指代阴性的 osoba）。chodzić do szkoły = 上学；chodziłeś 是过去时第二人称阳性（女性：chodziłaś）。"
+    },
+    {
+      "es": "Przyjaciel to coś znacznie poważniejszego.",
+      "zh": "“przyjaciel”则是严肃得多的东西。",
+      "note": "coś + 形容词属格 是固定结构：coś poważnego = 某种严肃的东西。poważniejszy 是 poważny 的比较级（加 -ejszy）；znacznie + 比较级 = …得多。"
+    },
+    {
+      "es": "Przyjacielowi można powiedzieć wszystko i zadzwonić do niego w środku nocy.",
+      "zh": "对挚友什么都可以说，半夜也可以给他打电话。",
+      "note": "można + 动词原形 = 可以（无人称）。powiedzieć 要求与格：przyjaciel → przyjacielowi。zadzwonić do + 属格 = 给某人打电话，介词后 on 的属格是 niego。w środku nocy = 在半夜。"
+    },
+    {
+      "es": "Wielu Polaków mówi, że ma w życiu tylko dwóch albo trzech przyjaciół.",
+      "zh": "许多波兰人说，他们一生中只有两三个挚友。",
+      "note": "wielu + 复数属格作主语时，动词用第三人称单数：wielu Polaków mówi。dwóch、trzech 是指男性时数词的宾格形式，后接属格 przyjaciół——przyjaciel 的复数很不规则：przyjaciele, przyjaciół。"
+    },
+    {
+      "es": "Kiedy powiedziałem o nowym znajomym „mój przyjaciel”, moja nauczycielka się uśmiechnęła.",
+      "zh": "当我把一个新认识的人说成“我的 przyjaciel”时，我的老师笑了。",
+      "note": "powiedzieć o + 方位格 = 说到某人：o nowym znajomym（按形容词变格）。uśmiechnąć się = 微笑一下（完成体，一次性动作），过去时阴性 uśmiechnęła się，się 可以移到动词前。"
+    },
+    {
+      "es": "„Znasz go od tygodnia” – powiedziała. – „To jeszcze nie przyjaciel”.",
+      "zh": "“你才认识他一个星期，”她说，“这还算不上 przyjaciel。”",
+      "note": "波兰语用现在时 + od 表示“从…到现在一直”：znasz go od tygodnia = 你认识他一周了。go 是 on 的宾格；tydzień → tygodnia 是不规则属格。jeszcze nie = 还不是。"
+    },
+    {
+      "es": "Podobnie jest z formami „pan” i „pani”.",
+      "zh": "“pan”和“pani”这两个称呼也是类似的情况。",
+      "note": "podobnie jest z + 工具格 = …的情况也类似：forma → formami。pan（先生）和 pani（女士）相当于“您”，但动词要用第三人称单数：Czy pan mówi po angielsku? = 您说英语吗？"
+    },
+    {
+      "es": "Do nieznajomych dorosłych mówi się „proszę pana” albo „proszę pani”, nie „ty”.",
+      "zh": "对不认识的成年人要说“proszę pana”或“proszę pani”，而不是“ty”。",
+      "note": "mówić do + 属格 = 对某人说话；mówi się = 人们说（无人称）。proszę pana / proszę pani 是礼貌的称呼语（“先生/女士”），pana、pani 是属格。在商店、街上问路时都这样开口。"
+    },
+    {
+      "es": "Przejście na „ty” to mały, ale ważny krok.",
+      "zh": "改口称“你”，是小小的、却很重要的一步。",
+      "note": "przejść na ty 字面是“转到 ty”，名词形式是 przejście na ty，指两人约定从此以“你”相称。krok = 一步；mały, ale ważny = 小但重要。"
+    },
+    {
+      "es": "Zwykle proponuje je osoba starsza: „Może przejdziemy na ty?”.",
+      "zh": "通常由年长的一方提出：“要不我们以‘你’相称吧？”",
+      "note": "je 是中性代词宾格，指代 przejście。按礼节由年长者、女士或上级先提议。przejdziemy 是完成体 przejść 的第一人称复数，表示将来；Może…? 是委婉的建议。"
+    },
+    {
+      "es": "Wtedy podaje się rękę i jeszcze raz mówi swoje imię.",
+      "zh": "这时两人会握一下手，再报一遍自己的名字。",
+      "note": "podawać rękę = 伸手、握手（ręka → rękę 宾格）；podaje się 是无人称。jeszcze raz = 再一次。imię 是名字（不含姓），中性名词，宾格同主格。好像两个人重新认识了一次。"
+    },
+    {
+      "es": "Na początku ten dystans wydawał mi się chłodny.",
+      "zh": "起初，这种距离感让我觉得冷淡。",
+      "note": "wydawać się + 与格 = 在某人看来显得…：wydawał mi się（未完成体过去时，表示当时持续的感受）。chłodny = 凉的、冷淡的，比 zimny 轻一些。"
+    },
+    {
+      "es": "Teraz myślę, że dzięki niemu słowa „ty” i „przyjaciel” naprawdę coś znaczą.",
+      "zh": "现在我想，正因为有了这段距离，“你”和“挚友”这两个词才真的有分量。",
+      "note": "dzięki + 与格 = 多亏：niemu 是 on 在介词后的与格，指 dystans。coś znaczyć = 有意义、算得上什么。że（引导宾语从句）前要加逗号。"
+    }
+  ],
+  "phrases": {
+    "po polsku": "用波兰语",
+    "po prostu": "仅仅、就是",
+    "w środku nocy": "在半夜",
+    "proszę pana": "先生（礼貌称呼）",
+    "proszę pani": "女士（礼貌称呼）",
+    "przejdziemy na ty": "我们改用“你”相称吧",
+    "podaje się rękę": "（人们）握手",
+    "jeszcze raz": "再一次"
+  },
+  "gloss": {
+    "po": ["po", "(po polsku) 用波兰语；(po prostu) 仅仅", "in (a language); simply"],
+    "polsku": ["polski", "(po polsku) 用波兰语", "in Polish"],
+    "nie": ["nie", "不", "not"],
+    "każdy": ["każdy", "每个人", "everyone, each"],
+    "kogo": ["kto", "谁、…的人（宾格）", "whom"],
+    "znasz": ["znać", "认识（现在时，你）", "you know"],
+    "jest": ["być", "是（现在时，他/它）", "is"],
+    "twoim": ["twój", "你的（工具格）", "your"],
+    "przyjacielem": ["przyjaciel", "挚友（工具格）", "close friend"],
+    "znajomy": ["znajomy", "熟人、认识的人", "acquaintance"],
+    "to": ["to", "是（判断句）；这", "is; this"],
+    "ktoś": ["ktoś", "某个人", "someone"],
+    "prostu": ["prosty", "(po prostu) 仅仅、就是", "simply"],
+    "sąsiad": ["sąsiad", "邻居", "neighbour"],
+    "z": ["z", "从、来自（+属格）；和…一起（+工具格）", "from; with"],
+    "pracy": ["praca", "工作、单位（属格）", "work"],
+    "imprezy": ["impreza", "聚会、派对（属格）", "party"],
+    "kolega": ["kolega", "同事、同学、伙伴（阳性）", "colleague, mate"],
+    "osoba": ["osoba", "人（阴性名词）", "person"],
+    "którą": ["który", "（关系代词）那个…（阴性工具格）", "whom, which"],
+    "pracujesz": ["pracować", "工作（现在时，你）", "you work"],
+    "albo": ["albo", "或者", "or"],
+    "chodziłeś": ["chodzić", "（经常）去、上（学）（过去时，你，阳性）", "you went"],
+    "do": ["do", "去、到；对（某人说）（+属格）", "to"],
+    "szkoły": ["szkoła", "学校（属格）", "school"],
+    "przyjaciel": ["przyjaciel", "挚友、知己", "close friend"],
+    "coś": ["coś", "某种东西", "something"],
+    "znacznie": ["znacznie", "…得多、显著地", "much, considerably"],
+    "poważniejszego": ["poważny", "更严肃的（比较级，属格）", "more serious"],
+    "przyjacielowi": ["przyjaciel", "挚友（与格）", "to a close friend"],
+    "można": ["można", "可以（无人称）", "one can"],
+    "powiedzieć": ["powiedzieć", "说、告诉（完成体）", "to say, to tell"],
+    "wszystko": ["wszystko", "一切", "everything"],
+    "i": ["i", "和", "and"],
+    "zadzwonić": ["zadzwonić", "打电话（完成体）", "to call"],
+    "niego": ["on", "他（属格，介词后）", "him"],
+    "w": ["w", "在…里（+方位格）", "in"],
+    "środku": ["środek", "中间（方位格）", "middle"],
+    "nocy": ["noc", "夜晚（属格）", "night"],
+    "wielu": ["wiele", "许多（男性人称）", "many"],
+    "polaków": ["Polak", "波兰人（复数属格）", "Poles"],
+    "mówi": ["mówić", "说（现在时，他）；(mówi się) 人们说", "says"],
+    "że": ["że", "（引导从句）…说、认为…", "that"],
+    "ma": ["mieć", "有（现在时，他）", "has"],
+    "życiu": ["życie", "生活、一生（方位格）", "life"],
+    "tylko": ["tylko", "只", "only"],
+    "dwóch": ["dwa", "两个（男性人称，宾格）", "two"],
+    "trzech": ["trzy", "三个（男性人称，宾格）", "three"],
+    "przyjaciół": ["przyjaciel", "挚友（复数属格）", "close friends"],
+    "kiedy": ["kiedy", "当…的时候", "when"],
+    "powiedziałem": ["powiedzieć", "说（过去时，我，阳性）", "I said"],
+    "o": ["o", "关于（+方位格）", "about"],
+    "nowym": ["nowy", "新的（方位格）", "new"],
+    "znajomym": ["znajomy", "熟人（方位格）", "acquaintance"],
+    "mój": ["mój", "我的（阳性）", "my"],
+    "moja": ["mój", "我的（阴性）", "my"],
+    "nauczycielka": ["nauczycielka", "女老师", "teacher (f.)"],
+    "się": ["się", "反身小品词；构成无人称句", "oneself; (impersonal)"],
+    "uśmiechnęła": ["uśmiechnąć się", "微笑了一下（过去时，她）", "she smiled"],
+    "go": ["on", "他（宾格）", "him"],
+    "od": ["od", "自…以来（+属格）", "since, for"],
+    "tygodnia": ["tydzień", "星期（属格）", "week"],
+    "powiedziała": ["powiedzieć", "说（过去时，她）", "she said"],
+    "jeszcze": ["jeszcze", "还；(jeszcze raz) 再一次", "still, yet; once more"],
+    "podobnie": ["podobnie", "类似地", "similarly"],
+    "formami": ["forma", "形式、称呼方式（复数工具格）", "forms"],
+    "pan": ["pan", "先生；您（对男性）", "sir, Mr; you (formal)"],
+    "pani": ["pani", "女士；您（对女性）", "madam, Ms; you (formal)"],
+    "nieznajomych": ["nieznajomy", "陌生的、不认识的（复数属格）", "unknown, strangers"],
+    "dorosłych": ["dorosły", "成年人（复数属格）", "adults"],
+    "proszę": ["prosić", "请；(proszę pana/pani) 先生/女士", "please; I ask"],
+    "pana": ["pan", "先生（属格）", "sir"],
+    "ty": ["ty", "你", "you (informal)"],
+    "przejście": ["przejście", "转换、过渡；(przejście na ty) 改称“你”", "switching, transition"],
+    "na": ["na", "(przejść na ty) 改称“你”；(na początku) 起初", "to; at"],
+    "mały": ["mały", "小的", "small"],
+    "ale": ["ale", "但是", "but"],
+    "ważny": ["ważny", "重要的", "important"],
+    "krok": ["krok", "一步", "step"],
+    "zwykle": ["zwykle", "通常", "usually"],
+    "proponuje": ["proponować", "提议（现在时，他/她）", "proposes"],
+    "je": ["ono", "它（中性宾格，指 przejście）", "it"],
+    "starsza": ["starszy", "年长的（阴性）", "older"],
+    "może": ["może", "也许；要不…？", "maybe; shall we"],
+    "przejdziemy": ["przejść", "转到、改为（完成体，将来，我们）", "we'll switch"],
+    "wtedy": ["wtedy", "那时、这时", "then"],
+    "podaje": ["podawać", "递、伸出（现在时；podaje się 无人称）", "gives, offers"],
+    "rękę": ["ręka", "手（宾格）", "hand"],
+    "raz": ["raz", "次", "time, once"],
+    "swoje": ["swój", "自己的（中性宾格）", "one's own"],
+    "imię": ["imię", "名字（不含姓）", "first name"],
+    "początku": ["początek", "开头（方位格）；(na początku) 起初", "beginning"],
+    "ten": ["ten", "这个（阳性）", "this"],
+    "dystans": ["dystans", "距离、距离感", "distance"],
+    "wydawał": ["wydawać się", "显得、看来（过去时，它）", "seemed"],
+    "mi": ["ja", "我（与格）", "to me"],
+    "chłodny": ["chłodny", "凉的、冷淡的", "cool, chilly"],
+    "teraz": ["teraz", "现在", "now"],
+    "myślę": ["myśleć", "想、认为（现在时，我）", "I think"],
+    "dzięki": ["dzięki", "多亏（+与格）", "thanks to"],
+    "niemu": ["on", "它/他（与格，介词后）", "it, him"],
+    "słowa": ["słowo", "词（复数主格）", "words"],
+    "naprawdę": ["naprawdę", "真的、确实", "really"],
+    "znaczą": ["znaczyć", "意味着、有分量（现在时，它们）", "mean"]
+  }
+}

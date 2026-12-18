@@ -1,0 +1,196 @@
+{
+  "id": "viaje-02-taxi",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Teraz są korki",
+  "title_zh": "现在堵车",
+  "intro_zh": "林叫了一辆 Bolt 进城。司机是个话痨，一路问东问西，最后还郑重其事地给他布置了一项任务：必须吃饺子。",
+  "sentences": [
+    {
+      "sp": "Kierowca",
+      "es": "Dzień dobry! Pan Lin?",
+      "zh": "您好！是林先生吗？",
+      "note": "网约车司机上车先确认名字。pan + 名字/姓 =“…先生”。波兰语可以只靠升调提问，不需要任何疑问词。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Tak, to ja. Jadę na Stare Miasto.",
+      "zh": "对，是我。我去老城。",
+      "note": "to ja =“是我”。jadę 来自 jechać（乘车去），走路去则用 iść。Stare Miasto（老城）是中性名词，“去老城”固定说 na Stare Miasto（na + 第四格）。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Dobrze. Skąd pan jest?",
+      "zh": "好的。您是哪里人？",
+      "note": "Skąd pan jest? 是波兰人最爱问外国人的问题。对女士说 Skąd pani jest?，对朋友说 Skąd jesteś?"
+    },
+    {
+      "sp": "Lin",
+      "es": "Jestem z Chin, z Szanghaju.",
+      "zh": "我来自中国，上海人。",
+      "note": "z + 第二格 =“来自”。“中国”在波兰语里是复数名词 Chiny，第二格是 Chin；Szanghaj → z Szanghaju。sz 读类似汉语“sh”，ch 读“h”。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "O, daleko! Pierwszy raz w Polsce?",
+      "zh": "哦，好远！第一次来波兰吗？",
+      "note": "pierwszy raz = 第一次（drugi raz 第二次）。w Polsce 是 Polska 的第六格，k 变成了 c。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Tak, pierwszy raz. Uczę się polskiego, ale mówię słabo.",
+      "zh": "对，第一次。我在学波兰语，不过说得不好。",
+      "note": "uczyć się（学习）是带 się 的反身动词，学的东西用第二格：polski → polskiego。mówię = 我说。słabo =“弱、差”，这句话是初学者的护身符。ł 读英语的 w。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Mówi pan bardzo dobrze! Polski jest trudny.",
+      "zh": "您说得很好啊！波兰语很难的。",
+      "note": "mówi pan = 您说（第三人称 + pan）。波兰人深知自己的语言难，外国人随便说两句他们都会真心夸奖。trudny = 难的，反义词 łatwy。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dziękuję. Jak długo jedziemy do centrum?",
+      "zh": "谢谢。到市中心要开多久？",
+      "note": "Jak długo…? = 多长时间。jedziemy 是 jechać 的“我们”形式。centrum 是以 -um 结尾的中性外来词，单数不变格，所以 do centrum 看不出变化。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Dwadzieścia minut, ale teraz są korki.",
+      "zh": "二十分钟，不过现在堵车。",
+      "note": "数字 5 以上后面的名词要用复数第二格：dwadzieścia minut（minuta → minut）。korek 本义是“软木塞”，复数 korki 指堵车，天天听得到。są 是 być 的“他们”形式。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Nie szkodzi, nie spieszę się.",
+      "zh": "没关系，我不赶时间。",
+      "note": "Nie szkodzi =“没关系、不要紧”，别人道歉时也可以这么回。spieszyć się（赶时间）是反身动词，也可以写成 śpieszyć się，两种都对。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Lubi pan pierogi?",
+      "zh": "您喜欢吃饺子吗？",
+      "note": "lubić + 第四格 = 喜欢。pierogi 是波兰的国民美食，样子很像中国的饺子，一般是煮的，馅有土豆奶酪、肉、酸菜蘑菇，甚至水果。单数是 pieróg。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Nie wiem, jeszcze nie jadłem.",
+      "zh": "不知道，我还没吃过。",
+      "note": "nie wiem = 我不知道（wiedzieć）。jadłem 是 jeść（吃）的过去时，-łem 是男性“我”的词尾（女性说 jadłam）。jeszcze nie = 还没有。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "To musi pan spróbować! Najlepsze są ruskie, z ziemniakami i serem.",
+      "zh": "那您一定得尝尝！最好吃的是“鲁斯基”馅的，里面是土豆和奶酪。",
+      "note": "musi pan + 动词原形 = 您必须…。spróbować = 尝一尝。pierogi ruskie 的 ruskie 指历史上的“鲁塞尼亚”地区，不是俄罗斯。z + 第五格：ziemniaki → z ziemniakami，ser → serem。naj- 加在比较级前构成最高级：najlepsze = 最好的。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Brzmi dobrze. A co warto zobaczyć w Krakowie?",
+      "zh": "听起来不错。那克拉科夫有什么值得看的？",
+      "note": "Brzmi dobrze =“听起来不错”。warto + 动词原形 =“值得做…”，是个不变化的词，非常好用。句首的 A 用来转换话题，相当于“那…呢”。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Wawel i Kazimierz. Wieczorem jest tam bardzo ładnie.",
+      "zh": "瓦维尔城堡和卡齐米日区。晚上那边特别漂亮。",
+      "note": "Wawel 是维斯瓦河边的王宫城堡，波兰历代国王在此加冕。wieczorem 是 wieczór（晚上）的第五格，单独使用表示“在晚上”。jest ładnie 用副词表示“环境很美”。"
+    },
+    {
+      "sp": "Kierowca",
+      "es": "Jesteśmy na miejscu. Miłego pobytu!",
+      "zh": "我们到了。祝您在这儿玩得愉快！",
+      "note": "Jesteśmy na miejscu 字面是“我们在地方上了”= 到了。祝愿语用第二格，因为前面省略了 życzę（我祝愿）：miły pobyt → Miłego pobytu；同理 Miłego dnia（祝你今天愉快）。"
+    }
+  ],
+  "phrases": {
+    "dzień dobry": "您好（白天的正式问候）",
+    "skąd pan jest": "您是哪里人",
+    "pierwszy raz": "第一次",
+    "uczę się": "我在学习…",
+    "jak długo": "多长时间",
+    "nie szkodzi": "没关系、不要紧",
+    "nie spieszę się": "我不赶时间",
+    "warto zobaczyć": "值得一看",
+    "jesteśmy na miejscu": "我们到了",
+    "miłego pobytu": "祝您逗留愉快"
+  },
+  "gloss": {
+    "dzień": ["dzień", "白天；(dzień dobry) 您好", "day"],
+    "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
+    "pan": ["pan", "先生；您（对男性的尊称）", "Mr., sir, you (formal)"],
+    "lin": ["Lin", "林（人名）", "Lin (name)"],
+    "tak": ["tak", "是的", "yes"],
+    "to": ["to", "这（是）；那么", "this is; then"],
+    "ja": ["ja", "我", "I, me"],
+    "jadę": ["jechać", "（乘车）去（现在时，我）", "I'm going (by vehicle)"],
+    "na": ["na", "去、到（+第四格）；在（+第六格）", "to; at, on"],
+    "stare": ["stary", "老的、旧的（中性）", "old"],
+    "miasto": ["miasto", "城市；(Stare Miasto) 老城", "town, city"],
+    "dobrze": ["dobrze", "好；好的", "well, okay"],
+    "skąd": ["skąd", "从哪里", "from where"],
+    "jest": ["być", "是；在（现在时，他/您）", "is"],
+    "jestem": ["być", "是（现在时，我）", "I am"],
+    "z": ["z", "从、来自（+第二格）；带着、配（+第五格）", "from; with"],
+    "chin": ["Chiny", "中国（复数名词，第二格）", "China"],
+    "szanghaju": ["Szanghaj", "上海（第二格）", "Shanghai"],
+    "o": ["o", "哦（感叹词）", "oh"],
+    "daleko": ["daleko", "远", "far"],
+    "pierwszy": ["pierwszy", "第一的", "first"],
+    "raz": ["raz", "次、回", "time (occasion)"],
+    "w": ["w", "在…里（+第六格）", "in"],
+    "polsce": ["Polska", "波兰（第六格）", "Poland"],
+    "uczę": ["uczyć się", "学习（现在时，我；与 się 连用）", "I learn"],
+    "się": ["się", "（反身代词，与动词搭配）", "(reflexive particle)"],
+    "polskiego": ["polski", "波兰语（第二格）", "Polish (language)"],
+    "ale": ["ale", "但是", "but"],
+    "mówię": ["mówić", "说（现在时，我）", "I speak"],
+    "słabo": ["słabo", "差、不好", "poorly"],
+    "mówi": ["mówić", "说（现在时，他/您）", "speaks"],
+    "bardzo": ["bardzo", "非常", "very"],
+    "polski": ["polski", "波兰语；波兰的", "Polish"],
+    "trudny": ["trudny", "难的", "difficult"],
+    "dziękuję": ["dziękować", "谢谢（现在时，我）", "thank you"],
+    "jak": ["jak", "多么；怎么", "how"],
+    "długo": ["długo", "久、长时间", "long (time)"],
+    "jedziemy": ["jechać", "（乘车）去、开（现在时，我们）", "we go, we drive"],
+    "do": ["do", "到、去（+第二格）", "to"],
+    "centrum": ["centrum", "市中心（单数不变格）", "city centre"],
+    "dwadzieścia": ["dwadzieścia", "二十", "twenty"],
+    "minut": ["minuta", "分钟（复数第二格）", "minutes"],
+    "teraz": ["teraz", "现在", "now"],
+    "są": ["być", "是；有（现在时，他们/它们）", "are"],
+    "korki": ["korek", "堵车（复数；本义：软木塞）", "traffic jams"],
+    "nie": ["nie", "不；没有", "no, not"],
+    "szkodzi": ["szkodzić", "妨碍；(nie szkodzi) 没关系", "it harms; (it doesn't matter)"],
+    "spieszę": ["spieszyć się", "赶时间（现在时，我；与 się 连用）", "I'm in a hurry"],
+    "lubi": ["lubić", "喜欢（现在时，他/您）", "likes"],
+    "pierogi": ["pieróg", "波兰饺子（复数）", "pierogi, dumplings"],
+    "wiem": ["wiedzieć", "知道（现在时，我）", "I know"],
+    "jeszcze": ["jeszcze", "还；(jeszcze nie) 还没", "still, yet"],
+    "jadłem": ["jeść", "吃（过去时，我，男性）", "I ate, I have eaten"],
+    "musi": ["musieć", "必须（现在时，他/您）", "must"],
+    "spróbować": ["spróbować", "尝一尝；试一试（完成体原形）", "to try, to taste"],
+    "najlepsze": ["najlepszy", "最好的（复数，非男性人称）", "the best"],
+    "ruskie": ["ruski", "(pierogi ruskie) 土豆奶酪馅的；鲁塞尼亚式的", "Ruthenian-style (potato and cheese)"],
+    "ziemniakami": ["ziemniak", "土豆（复数第五格）", "potatoes"],
+    "i": ["i", "和", "and"],
+    "serem": ["ser", "奶酪（第五格）；这里指白奶酪 twaróg", "cheese"],
+    "brzmi": ["brzmieć", "听起来（现在时，它）", "sounds"],
+    "a": ["a", "那么；而", "and, so (topic shift)"],
+    "co": ["co", "什么", "what"],
+    "warto": ["warto", "值得（+动词原形）", "it's worth"],
+    "zobaczyć": ["zobaczyć", "看、参观（完成体原形）", "to see"],
+    "krakowie": ["Kraków", "克拉科夫（第六格）", "Kraków"],
+    "wawel": ["Wawel", "瓦维尔（克拉科夫的王宫城堡山）", "Wawel castle hill"],
+    "kazimierz": ["Kazimierz", "卡齐米日（克拉科夫的老犹太区）", "Kazimierz district"],
+    "wieczorem": ["wieczór", "在晚上（第五格作时间状语）", "in the evening"],
+    "tam": ["tam", "那里", "there"],
+    "ładnie": ["ładnie", "漂亮、好看（副词）", "pretty, nice"],
+    "jesteśmy": ["być", "是；在（现在时，我们）", "we are"],
+    "miejscu": ["miejsce", "地方；(na miejscu) 到了、在现场（第六格）", "place; (we're here)"],
+    "miłego": ["miły", "愉快的（第二格）", "pleasant"],
+    "pobytu": ["pobyt", "逗留、停留（第二格）", "stay"]
+  }
+}

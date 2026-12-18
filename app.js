@@ -4,32 +4,84 @@
 const $ = s => document.querySelector(s);
 const view = $('#view');
 const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-const DAY = 864e5, TOK = /[a-záéíóúüñ]+/gi;
+const DAY = 864e5, TOK = /[\p{L}\p{M}]+/gu;
 const TOPICS = { viaje: '旅行', comida: '美食', vida: '日常', musica: '音乐', naturaleza: '自然', historia: '历史', ai: 'AI 生成' };
 const LEVEL = { 1: '入门', 2: '进阶', 3: '挑战' };
 const INTERVALS = [0, 1, 3, 7, 16, 35, 90];
-const STOP = new Set('el la los las un una unos unas de del al a en y o que es no se lo le me te mi tu su por con para si ya muy más pero como son está hay qué'.split(' '));
+const STOPS = { es: 'el la los las un una unos unas de del al a en y o que es no se lo le me te mi tu su por con para si ya muy más pero como son está hay qué', pl: 'i w z na do to że się nie a o jest po co jak ale za od tak czy już ten ta te tu tam mi go je' };
+let STOP = new Set();
 
-/* ---------- state ---------- */
-const KEY = 'boricua.v2';
-const blank = () => ({ t: 0, rate: 1, backend: '', words: {}, custom: {}, dict: {}, miss: {}, gen: {}, vids: {}, sims: [], notes: [], profile: '', interests: '' });
-let st = blank();
-try { st = Object.assign(blank(), JSON.parse(localStorage.getItem(KEY) || '{}')); } catch (e) { /* corrupted storage: start fresh */ }
-const dstr = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+/* ---------- courses: a language, its voices, its bundled content (if any) and its own learning record ---------- */
+const LANGS = { // languages written with spaces between words, each with a female and a male neural voice
+  es: { zh: '西班牙语', locale: 'es-US', f: 'es-PR-KarinaNeural', m: 'es-PR-VictorNeural', yg: 'spanish/la' },
+  pl: { zh: '波兰语', locale: 'pl-PL', f: 'pl-PL-ZofiaNeural', m: 'pl-PL-MarekNeural', yg: 'polish' },
+  en: { zh: '英语', locale: 'en-US', f: 'en-US-AriaNeural', m: 'en-US-GuyNeural', yg: 'english' },
+  fr: { zh: '法语', locale: 'fr-FR', f: 'fr-FR-DeniseNeural', m: 'fr-FR-HenriNeural', yg: 'french' },
+  de: { zh: '德语', locale: 'de-DE', f: 'de-DE-KatjaNeural', m: 'de-DE-ConradNeural', yg: 'german' },
+  it: { zh: '意大利语', locale: 'it-IT', f: 'it-IT-ElsaNeural', m: 'it-IT-DiegoNeural', yg: 'italian' },
+  pt: { zh: '葡萄牙语', locale: 'pt-BR', f: 'pt-BR-FranciscaNeural', m: 'pt-BR-AntonioNeural', yg: 'portuguese' },
+  ru: { zh: '俄语', locale: 'ru-RU', f: 'ru-RU-SvetlanaNeural', m: 'ru-RU-DmitryNeural', yg: 'russian' },
+  uk: { zh: '乌克兰语', locale: 'uk-UA', f: 'uk-UA-PolinaNeural', m: 'uk-UA-OstapNeural', yg: 'ukrainian' },
+  cs: { zh: '捷克语', locale: 'cs-CZ', f: 'cs-CZ-VlastaNeural', m: 'cs-CZ-AntoninNeural', yg: 'czech' },
+  nl: { zh: '荷兰语', locale: 'nl-NL', f: 'nl-NL-ColetteNeural', m: 'nl-NL-MaartenNeural', yg: 'dutch' },
+  sv: { zh: '瑞典语', locale: 'sv-SE', f: 'sv-SE-SofieNeural', m: 'sv-SE-MattiasNeural', yg: 'swedish' },
+  tr: { zh: '土耳其语', locale: 'tr-TR', f: 'tr-TR-EmelNeural', m: 'tr-TR-AhmetNeural', yg: 'turkish' },
+  el: { zh: '希腊语', locale: 'el-GR', f: 'el-GR-AthinaNeural', m: 'el-GR-NestorasNeural', yg: 'greek' },
+  id: { zh: '印尼语', locale: 'id-ID', f: 'id-ID-GadisNeural', m: 'id-ID-ArdiNeural', yg: '' },
+  vi: { zh: '越南语', locale: 'vi-VN', f: 'vi-VN-HoaiMyNeural', m: 'vi-VN-NamMinhNeural', yg: 'vietnamese' },
+  ko: { zh: '韩语', locale: 'ko-KR', f: 'ko-KR-SunHiNeural', m: 'ko-KR-InJoonNeural', yg: 'korean' },
+};
+const BUILTIN = {
+  'spanish-example': { id: 'spanish-example', name: 'Spanish example · 西语示例', lang: 'es', dir: 'spanish-example', key: 'boricua.v2', builtin: true, variant: '波多黎各/拉美用法',
+    about: '学生懂基础语法，词汇量小，母语中文，英语流利。', interests: '拉美旅行见闻、在中国旅行的西语博主、拉美历史与社会（分析型）、对人际关系和文化的思考' },
+  polish: { id: 'polish', name: 'Polski · 波兰语', lang: 'pl', dir: 'polish', builtin: true, variant: '当代波兰口语',
+    about: '学生母语中文，英语流利，波兰语接近零基础，要去波兰旅行。', interests: '旅行见闻和观察、波兰历史与社会、人与人相处的方式' },
+};
+const MKEY = 'boricua.meta';
+let META = { t: 0, cur: 'spanish-example', courses: {}, rate: 1, backend: '' }, C = BUILTIN['spanish-example'];
+try { Object.assign(META, JSON.parse(localStorage.getItem(MKEY) || '{}')); } catch (e) { /* corrupted storage: start fresh */ }
+const courses = () => Object.assign({}, BUILTIN, META.courses);
+const stKey = c => c.key || 'boricua.c.' + c.id;
 let LOCAL = { ok: false, tts: false, ai: false, yt: false }, pushT;
+function saveMeta() {
+  META.t = Date.now();
+  try { localStorage.setItem(MKEY, JSON.stringify(META)); } catch (e) { toast('保存失败：浏览器存储已满或被禁用'); }
+  if (LOCAL.ok) fetch('/api/state?c=_meta', { method: 'POST', body: JSON.stringify(META) }).catch(() => {});
+}
+
+/* ---------- state (one record per course) ---------- */
+const blank = () => ({ t: 0, words: {}, custom: {}, dict: {}, miss: {}, gen: {}, vids: {}, decks: {}, scenes: [], suggest: null, sims: [], notes: [], profile: '', interests: '' });
+let st = blank();
+const dstr = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 function save() {
-  st.t = Date.now();
-  try { localStorage.setItem(KEY, JSON.stringify(st)); } catch (e) { toast('保存失败：浏览器存储已满或被禁用'); }
-  if (LOCAL.ok) { clearTimeout(pushT); pushT = setTimeout(() => fetch('/api/state', { method: 'POST', body: JSON.stringify(st) }).catch(() => {}), 800); }
+  st.t = Date.now(); const id = C.id, mine = st;
+  try { localStorage.setItem(stKey(C), JSON.stringify(st)); } catch (e) { toast('保存失败：浏览器存储已满或被禁用'); }
+  if (LOCAL.ok) { clearTimeout(pushT); pushT = setTimeout(() => fetch('/api/state?c=' + id, { method: 'POST', body: JSON.stringify(mine) }).catch(() => {}), 800); }
 }
 
 /* ---------- content ---------- */
 let DATA = { decks: [], readings: [], forms: [], phrases: [] }, SUGGEST = { items: [] }, AUDIOKEYS = new Set();
 const W = new Map();
-const isVerb = l => /(ar|er|ir|ír)(se)?$/.test(l || '');
+const isVerb = l => C.lang === 'es' && /(ar|er|ir|ír)(se)?$/.test(l || '');
+const getJ = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
+async function loadCourse(id) { // switch to a course: its language settings, its learning record, its bundled content
+  const all = courses(), c = all[id] || BUILTIN['spanish-example'], L = LANGS[c.lang] || LANGS.es;
+  C = Object.assign({ langName: L.zh, variant: '自然的当代口语', about: '学生母语中文。', interests: '' }, L, c);
+  if (META.cur !== C.id) { META.cur = C.id; saveMeta(); }
+  st = blank(); try { Object.assign(st, JSON.parse(localStorage.getItem(stKey(C)) || '{}')); } catch (e) { /* start fresh */ }
+  if (LOCAL.ok) { const remote = await getJ('/api/state?c=' + C.id); if (remote?.t > st.t) st = Object.assign(blank(), remote); }
+  const [d, s] = C.dir ? await Promise.all([getJ(`${C.dir}/content.json`), getJ(`${C.dir}/suggest.json`)]) : [null, null];
+  DATA = d || { decks: [], readings: [], forms: [], phrases: [] }; SUGGEST = s || { items: [] };
+  STOP = new Set((STOPS[C.lang] || '').split(' ').filter(Boolean));
+  clips.clear(); indexWords(); drawTop();
+}
+function drawTop() {
+  const sel = $('#course'); if (!sel) return;
+  sel.innerHTML = Object.values(courses()).map(c => `<option value="${esc(c.id)}" ${c.id === C.id ? 'selected' : ''}>${esc(c.name)}</option>`).join('') + '<option value="__new">＋ 新建自己的课程…</option>';
+}
 function indexWords() {
   W.clear();
-  for (const d of DATA.decks) for (const w of d.words) { w.deck = d.id; W.set(w.es, w); }
+  for (const d of [...Object.values(st.decks), ...DATA.decks]) for (const w of d.words) if (!W.has(w.es)) { w.deck = d.id; W.set(w.es, w); }
   for (const p of DATA.phrases) if (!W.has(p.es)) { p.deck = 'frases'; p.pos = 'phrase'; W.set(p.es, p); }
   for (const f of DATA.forms) if (!W.has(f.es)) { f.deck = isVerb(f.lemma) ? 'conj' : 'formas'; W.set(f.es, f); }
   for (const w of Object.values(st.custom)) if (!W.has(w.es)) { w.deck = 'mis'; W.set(w.es, w); }
@@ -37,7 +89,7 @@ function indexWords() {
 function allDecks() {
   const by = id => [...W.values()].filter(w => w.deck === id);
   const extra = [{ id: 'mis', title_zh: '我记下的其他词', icon: '📌', words: by('mis') }, { id: 'frases', title_zh: '课文里的短语', icon: '🧩', words: by('frases') }, { id: 'conj', title_zh: '动词变位（课文里出现的形式）', icon: '🔀', words: by('conj') }, { id: 'formas', title_zh: '其他词形（复数、阴阳性等）', icon: '🔤', words: by('formas') }];
-  return [...extra.filter(d => d.words.length), ...DATA.decks];
+  return [...extra.filter(d => d.words.length), ...Object.values(st.decks), ...DATA.decks];
 }
 const texts = () => [...Object.values(st.gen), ...DATA.readings];
 const vidText = v => ({ id: v.id, yt: v.id, title: v.title, title_zh: v.title, topic: 'real', type: 'story', sentences: v.segs.map(s => Object.assign(s, { es: s.text })), gloss: v.gloss || {}, phrases: v.phrases || {} });
@@ -59,11 +111,11 @@ function grade(es, g) {
 let toastT;
 function toast(msg) { const t = $('#toast'); t.textContent = msg; t.classList.add('show'); clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600); }
 const bare = es => es.replace(/^(el|la|los|las|un|una)\s+/i, '').replace(/\/.*$/, '').trim();
-const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+const norm = s => s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/ł/g, 'l').replace(/ø/g, 'o').replace(/ß/g, 'ss');
 const meter = (a, total) => `<div class="meter"><i style="width:${total ? a / total * 100 : 0}%"></i></div>`;
 function dictLinks(es) {
   const w = encodeURIComponent(bare(es));
-  return `<a class="btn sm" target="_blank" rel="noopener" href="https://www.spanishdict.com/translate/${w}">SpanishDict ↗</a><a class="btn sm" target="_blank" rel="noopener" href="https://youglish.com/pronounce/${w}/spanish/la">真人例句 YouGlish ↗</a>`;
+  return `${C.lang === 'es' ? `<a class="btn sm" target="_blank" rel="noopener" href="https://www.spanishdict.com/translate/${w}">SpanishDict ↗</a>` : `<a class="btn sm" target="_blank" rel="noopener" href="https://en.wiktionary.org/wiki/${w}">Wiktionary ↗</a>`}${C.yg ? `<a class="btn sm" target="_blank" rel="noopener" href="https://youglish.com/pronounce/${w}/${C.yg}">真人例句 YouGlish ↗</a>` : ''}`;
 }
 function sheet(html) { const s = $('#sheet'); s.innerHTML = `<div class="panel">${html}</div>`; s.hidden = false; }
 function closeSheet() { $('#sheet').hidden = true; document.querySelectorAll('.w.on').forEach(x => x.classList.remove('on')); }
@@ -83,15 +135,15 @@ async function sha1(s) { const b = await crypto.subtle.digest('SHA-1', new TextE
 const player = new Audio(); let speakTok = 0; const clips = new Map();
 function stopAudio() { speakTok++; player.pause(); if (window.speechSynthesis) speechSynthesis.cancel(); }
 function clip(text, voice) { // neural audio for this text as a playable URL (null when there is none)
-  const id = `${voice}|${text}`; if (clips.has(id)) return clips.get(id);
+  const vn = C[voice] || voice, id = `${vn}|${text}`; if (clips.has(id)) return clips.get(id);
   const p = (async () => {
-    if (LOCAL.tts) { const r = await fetch(`/api/tts?voice=${voice}&text=${encodeURIComponent(text)}`); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || '语音服务出错'); return URL.createObjectURL(await r.blob()); }
+    if (LOCAL.tts) { const r = await fetch(`/api/tts?voice=${encodeURIComponent(vn)}&text=${encodeURIComponent(text)}`); if (!r.ok) throw new Error((await r.json().catch(() => ({}))).error || '语音服务出错'); return URL.createObjectURL(await r.blob()); }
     if (AUDIOKEYS.size && window.crypto?.subtle) { const k = (await sha1(id)).slice(0, 16); if (AUDIOKEYS.has(k)) return `audio/${k}.mp3`; }
     return null;
   })();
   clips.set(id, p); p.catch(() => clips.delete(id)); return p;
 }
-const RATE = () => st.rate || 1;
+const RATE = () => META.rate || 1;
 let actx = null; const trims = new Map();
 function trimOf(url) { // where the sound starts and ends inside a clip, so single words can follow each other without the silent padding
   if (!trims.has(url)) trims.set(url, (async () => { try { actx ||= new (window.AudioContext || window.webkitAudioContext)(); const buf = await actx.decodeAudioData(await (await fetch(url)).arrayBuffer()), d = buf.getChannelData(0); let a = 0, b = d.length - 1; while (a < b && Math.abs(d[a]) < .012) a++; while (b > a && Math.abs(d[b]) < .012) b--; return [Math.max(0, a / buf.sampleRate - .03), Math.min(buf.duration, b / buf.sampleRate + .05)]; } catch (e) { return null; } })());
@@ -103,7 +155,7 @@ const playUrl = (url, cut) => new Promise((res, rej) => {
   player.src = url; player.playbackRate = RATE(); if (cut) { player.currentTime = cut[0]; t = setInterval(() => { if (player.paused && player.currentTime > cut[0]) return clearInterval(t); if (player.currentTime >= cut[1]) { player.pause(); done(); } }, 15); }
   player.play().catch(e => { clearInterval(t); rej(e); });
 });
-const browserSay = (text, rate) => new Promise(res => { if (!window.speechSynthesis) return res(); const u = new SpeechSynthesisUtterance(text); const vs = speechSynthesis.getVoices().filter(v => v.lang.startsWith('es')); u.voice = vs.find(v => /PR|US|MX|419/.test(v.lang)) || vs[0] || null; u.lang = u.voice?.lang || 'es-US'; u.rate = rate * 0.95; u.onend = u.onerror = res; speechSynthesis.speak(u); });
+const browserSay = (text, rate) => new Promise(res => { if (!window.speechSynthesis) return res(); const u = new SpeechSynthesisUtterance(text); const vs = speechSynthesis.getVoices().filter(v => v.lang.toLowerCase().startsWith(C.lang)); u.voice = vs.find(v => v.lang === C.locale) || vs.find(v => /PR|US|MX|419/.test(v.lang)) || vs[0] || null; u.lang = u.voice?.lang || C.locale; u.rate = rate * 0.95; u.onend = u.onerror = res; speechSynthesis.speak(u); });
 const wait = ms => new Promise(r => setTimeout(r, ms));
 async function speak(text, voice = 'f', words = false) {
   stopAudio(); const tok = speakTok;
@@ -116,9 +168,9 @@ async function speak(text, voice = 'f', words = false) {
   await browserSay(text, RATE());
 }
 async function speakWords(text, voice, tok) { // word by word: each word spoken on its own at normal speed, with a short gap and nothing linked
-  const words = text.split(/\s+/).map(w => w.replace(/^[^a-záéíóúüñ0-9]+|[^a-záéíóúüñ0-9]+$/gi, '')).filter(Boolean);
+  const words = text.split(/\s+/).map(w => w.replace(/^[^\p{L}\p{N}]+|[^\p{L}\p{N}]+$/gu, '')).filter(Boolean);
   let urls = null, cuts = [];
-  try { urls = await Promise.all(words.map(w => clip(w.toLowerCase() === 'y' ? 'i' : w.toLowerCase(), voice))); if (urls.every(Boolean)) cuts = await Promise.all(urls.map(trimOf)); } catch (e) { urls = null; }
+  try { urls = await Promise.all(words.map(w => clip(C.lang === 'es' && w.toLowerCase() === 'y' ? 'i' : w.toLowerCase(), voice))); if (urls.every(Boolean)) cuts = await Promise.all(urls.map(trimOf)); } catch (e) { urls = null; }
   if (tok !== speakTok) return;
   const neural = urls && urls.every(Boolean);
   for (let i = 0; i < words.length; i++) {
@@ -127,8 +179,8 @@ async function speakWords(text, voice, tok) { // word by word: each word spoken 
   }
 }
 const speedBar = () => `<label class="spd small muted"><span>语速</span><input type="range" id="spd" min="0.5" max="1.3" step="0.05" value="${RATE()}"><b id="spdv">${RATE().toFixed(2)}×</b></label>`;
-const backend = () => LOCAL.backends?.[st.backend] ? st.backend : Object.keys(LOCAL.backends || {}).find(k => LOCAL.backends[k]) || 'claude';
-const voiceNote = () => LOCAL.tts || AUDIOKEYS.size ? '' : '<p class="small muted">现在用的是浏览器自带语音。在电脑上启动本地服务后会换成波多黎各口音的神经语音。</p>';
+const backend = () => LOCAL.backends?.[META.backend] ? META.backend : Object.keys(LOCAL.backends || {}).find(k => LOCAL.backends[k]) || 'claude';
+const voiceNote = () => LOCAL.tts || AUDIOKEYS.size ? '' : '<p class="small muted">现在用的是浏览器自带语音。在电脑上启动本地服务后会换成更自然的神经语音。</p>';
 async function ai(system, prompt, asJson = true) {
   const r = await fetch('/api/ai', { method: 'POST', body: JSON.stringify({ system, prompt, backend: backend() }) }).then(r => r.json());
   if (r.error) throw new Error(r.error);
@@ -136,12 +188,12 @@ async function ai(system, prompt, asJson = true) {
   const m = r.text.match(/\{[\s\S]*\}/); if (!m) throw new Error('AI 返回的不是 JSON');
   try { return JSON.parse(m[0]); } catch (e) { throw new Error('AI 返回的 JSON 不完整（可能内容太长被截断）'); }
 }
-const TUTOR = '你是一位教中国学生西班牙语（波多黎各/拉美用法）的老师。学生懂基础语法，词汇量小，母语中文，英语流利。回答简短、具体、口语化，用简体中文解释。';
-const learner = () => `【对这位学生的已有观察】${st.profile || '（还没有）'}\n【学生感兴趣的话题】${st.interests || '拉美旅行见闻、在中国旅行的西语博主、拉美历史与社会（分析型）、对人际关系和文化的思考'}`;
+const tutor = () => `你是一位教中国学生${C.langName}（${C.variant}）的老师。${C.about}回答简短、具体、口语化，用简体中文解释。`;
+const learner = () => `【对这位学生的已有观察】${st.profile || '（还没有）'}\n【学生的情况和感兴趣的话题】${st.interests || C.interests || C.about}`;
 async function updateProfile(event) {
   if (!LOCAL.ai) return;
   st.notes.push(`${dstr()} ${event}`); st.notes = st.notes.slice(-25); save();
-  try { st.profile = await ai(TUTOR, `${learner()}\n【最近的学习记录】\n${st.notes.join('\n')}\n\n请更新对这位学生的观察，不超过 150 字：他哪类词、哪类听音、哪类语法总出错，哪些已经稳了，下一步内容该怎么调（难度、句长、话题）。只输出观察本身。`, false); save(); } catch (e) { /* tracking is best effort */ }
+  try { st.profile = await ai(tutor(), `${learner()}\n【最近的学习记录】\n${st.notes.join('\n')}\n\n请更新对这位学生的观察，不超过 150 字：他哪类词、哪类听音、哪类语法总出错，哪些已经稳了，下一步内容该怎么调（难度、句长、话题）。只输出观察本身。`, false); save(); } catch (e) { /* tracking is best effort */ }
 }
 
 /* ---------- diff: what you wrote vs what was said ---------- */
@@ -167,29 +219,94 @@ function home() {
   const topics = [...new Set(texts().map(r => r.topic))], nm = Object.keys(st.miss).length;
   view.innerHTML = `<div class="head"><h1>听写</h1><span class="pill ${LOCAL.ok ? 'good' : 'plain'}">${LOCAL.ok ? `本地已连接${LOCAL.ai ? ' · AI' : ''}` : '纯网页模式'}</span><a class="back" href="#/settings" aria-label="设置">⚙</a></div>
   <p class="small muted" style="margin-bottom:12px">先听，不看字。听到什么写什么，写完马上对答案，没听出来的词一键记下。</p>
+  ${BOOT && BOOT.cid === C.id ? `<div class="card small" style="margin-bottom:12px">${BOOT.running ? '<span class="pill warn">进行中</span> ' : ''}${esc(BOOT.msg)}</div>` : ''}
   ${nm ? `<a class="card" href="#/retry" style="margin-bottom:12px"><b>重听上次没听出来的 ${nm} 句</b><br><span class="small muted">同一句话，看看现在能听出多少。</span></a>` : ''}
-  ${LOCAL.ai ? `<div class="card stack" style="margin-bottom:12px"><b>让 AI 按你的兴趣写一篇</b><input type="text" id="gen-topic" placeholder="想听什么？例如：一个墨西哥人第一次去成都的见闻" autocomplete="off"><div class="row"><select id="gen-level" style="width:auto"><option value="1">入门</option><option value="2" selected>进阶</option><option value="3">挑战</option></select><button class="btn primary grow" data-act="gen">生成并开始听写</button></div><p class="small muted" id="gen-msg">会参考你最近没听出来的词和 AI 对你的观察。</p></div>` : ''}
+  ${LOCAL.ai ? `<div class="card stack" style="margin-bottom:12px"><b>告诉 AI 你想听什么</b><textarea id="gen-topic" rows="2" placeholder="像提要求一样写：话题、角度、风格都可以。例如：一个外国人第一次坐成都地铁的观察，口语一点"></textarea><div class="row wrap"><select id="gen-n" style="width:auto" aria-label="篇数"><option value="1">1 篇</option><option value="3">3 篇</option><option value="5">5 篇</option></select><select id="gen-level" style="width:auto" aria-label="难度"><option value="1">入门</option><option value="2" selected>进阶</option><option value="3">挑战</option></select><button class="btn primary grow" data-act="gen">生成并开始听写</button></div><p class="small muted" id="gen-msg">会参考你最近没听出来的词和 AI 对你的观察。</p></div>` : ''}
   <div class="chips">${[['', '全部'], ...topics.map(t => [t, TOPICS[t] || t])].map(([k, v]) => `<button class="chip" data-act="filt" data-topic="${k}" aria-pressed="${filt.topic === k}">${v}</button>`).join('')}</div>
   <div class="chips" style="margin-top:6px">${[[0, '所有难度'], [1, LEVEL[1]], [2, LEVEL[2]], [3, LEVEL[3]]].map(([k, v]) => `<button class="chip" data-act="filt" data-level="${k}" aria-pressed="${filt.level === k}">${v}</button>`).join('')}</div>
+  ${texts().length ? '' : `<div class="card small muted" style="margin-top:14px">这门课程还没有听写材料。${LOCAL.ai ? '在上面告诉 AI 你想听什么。' : '在电脑上启动本地服务后，可以让本机 AI 按你的要求来写（见设置）。'}</div>`}
   <div class="stack" style="margin-top:14px">${list.map(r => { const d = st.dict[r.id]; return `<a class="card" href="#/d/${r.id}">
     <div class="row"><h3 class="grow">${d?.done ? '✓ ' : ''}${esc(r.title_zh)}</h3>${d?.done ? `<span class="pill good">一遍听对 ${d.first.filter(x => x >= .85).length}/${r.sentences.length} 句</span>` : d ? '<span class="pill warn">听到一半</span>' : ''}</div>
     <p class="small muted" style="margin:4px 0 8px">${esc(r.intro_zh || '')}</p>
     <span class="pill">${TOPICS[r.topic] || r.topic}</span> <span class="pill plain">${LEVEL[r.level] || ''}</span> <span class="pill plain">${r.type === 'dialogue' ? '对话' : '短文'} · ${r.sentences.length} 句</span></a>`; }).join('')}</div>`;
 }
-async function generate() {
-  const topic = $('#gen-topic').value.trim() || st.interests || '一个拉美旅行博主的见闻和思考', level = +$('#gen-level').value, msg = $('#gen-msg');
-  msg.textContent = 'AI 正在写，大约半分钟到一分钟…';
-  const weak = [...new Set(Object.values(st.miss).flatMap(m => m.w || []))].slice(-15);
-  try {
-    const j = await ai(TUTOR, `${learner()}\n\n请用自然的拉美西班牙语写一篇给这位学生做听写的短文。话题：${topic}。难度：${LEVEL[level]}（1=现在时、短句；2=加入过去时和宾语代词；3=虚拟式、长句）。要有真实细节和作者自己的观察与思考，不要空洞。10-12 句，每句不超过 ${[0, 12, 18, 24][level]} 个词。${weak.length ? `尽量自然地用上这些他最近没听出来的词：${weak.join('、')}。` : ''}
-只输出 JSON：{"title":"西语标题","title_zh":"中文标题","intro_zh":"一句中文引子","sentences":[{"es":"…","zh":"自然的中文翻译","note":"1-2 句中文讲解：最难的词、动词是哪个原形的哪个时态、习语"}],"phrases":{"文中原样出现的多词短语（小写）":"中文意思"},"gloss":{"文中每一个出现的词形（小写）":["原形（名词带冠词）","在此处的中文意思（动词注明时态人称）","english"]}}
+async function makeText(topic, level) { // one dictation text written by the local AI for this learner
+  const S0 = st, weak = [...new Set(Object.values(st.miss).flatMap(m => m.w || []))].slice(-15);
+  const j = await ai(tutor(), `${learner()}\n\n请用自然的${C.langName}（${C.variant}）写一篇给这位学生做听写的短文。话题或要求：${topic}。难度：${LEVEL[level]}（1=最常用的词、短句、最基本的时态；2=一般叙述，句子稍长；3=复杂句和更丰富的词汇）。要有真实细节和作者自己的观察与思考，不要空洞。10-12 句，每句不超过 ${[0, 12, 18, 24][level]} 个词。${weak.length ? `尽量自然地用上这些他最近没听出来的词：${weak.join('、')}。` : ''}
+只输出 JSON：{"title":"${C.langName}标题","title_zh":"中文标题","intro_zh":"一句中文引子","sentences":[{"t":"${C.langName}原句","zh":"自然的中文翻译","note":"1-2 句中文讲解：最难的词、词形变化（哪个原形的什么形式）、习语"}],"phrases":{"文中原样出现的多词短语（小写）":"中文意思"},"gloss":{"文中每一个出现的词形（小写）":["原形","在此处的中文意思（注明时态、人称或格）","english"]}}
 gloss 必须覆盖所有句子里出现的每一个词形。`);
-    if (!Array.isArray(j.sentences) || j.sentences.length < 4) throw new Error('AI 返回的内容不完整');
-    j.gloss ||= {}; j.phrases ||= {};
-    for (const s of j.sentences) for (const t of s.es.match(TOK) || []) if (!j.gloss[t.toLowerCase()]) j.gloss[t.toLowerCase()] = [t.toLowerCase(), '（这个词 AI 没给释义）', ''];
-    Object.assign(j, { id: 'ai-' + Date.now(), topic: 'ai', level, type: 'story' });
-    st.gen[j.id] = j; save(); location.hash = '#/d/' + j.id;
-  } catch (e) { msg.textContent = '生成失败：' + e.message; }
+  if (!Array.isArray(j.sentences) || j.sentences.length < 4) throw new Error('AI 返回的内容不完整');
+  j.gloss ||= {}; j.phrases ||= {};
+  for (const s of j.sentences) { s.es = s.es || s.t || ''; delete s.t; for (const t of s.es.match(TOK) || []) if (!j.gloss[t.toLowerCase()]) j.gloss[t.toLowerCase()] = [t.toLowerCase(), '（这个词 AI 没给释义）', '']; }
+  if (st !== S0) throw new Error('课程已经切换，这篇没有保存');
+  Object.assign(j, { id: 'ai-' + Date.now(), topic: 'ai', level, type: 'story' });
+  st.gen[j.id] = j; save(); return j;
+}
+async function generate() {
+  const topic = $('#gen-topic').value.trim() || st.interests || C.interests || '一段旅行见闻和思考', level = +$('#gen-level').value, n = +$('#gen-n').value || 1, msg = $('#gen-msg');
+  try {
+    let first;
+    for (let i = 0; i < n; i++) { if (msg.isConnected) msg.textContent = `AI 正在写${n > 1 ? `第 ${i + 1}/${n} 篇` : ''}，每篇大约半分钟到一分钟…`; const j = await makeText(n > 1 ? `${topic}（这是 ${n} 篇里的第 ${i + 1} 篇，每篇角度不同）` : topic, level); first ||= j; }
+    if (msg.isConnected) location.hash = '#/d/' + first.id; else toast('新的听写材料写好了');
+  } catch (e) { if (msg.isConnected) msg.textContent = '生成失败：' + e.message; else toast('生成失败：' + e.message); }
+}
+async function makeScenes(want) { // practice situations described in the learner's own words
+  const S0 = st, j = await ai(tutor(), `${learner()}\n学生想做${C.langName}的情景对话练习。他的要求：${want}\n请设计 3-5 个场景。每个场景里你之后要扮演对方，所以 persona 要写清：对方是谁、在哪里、想做什么、性格、会主动问什么，以及这个场景里可能出现的一个小麻烦。只输出 JSON：{"scenes":[{"title":"中文场景名（8 字以内）","desc":"一句中文说明","voice":"f 或 m（对方的性别）","persona":"用中文写的人设，2-3 句"}]}`);
+  if (!Array.isArray(j.scenes) || !j.scenes.length) throw new Error('AI 没有给出场景');
+  if (st !== S0) throw new Error('课程已经切换，没有保存');
+  j.scenes.slice(0, 6).forEach((s, i) => st.scenes.unshift([`u${Date.now()}${i}`, String(s.title || '场景'), String(s.desc || ''), s.voice === 'm' ? 'm' : 'f', String(s.persona || s.desc || '')]));
+  save(); return j.scenes.length;
+}
+async function makeDeck(want) { // a word bank group made to order: words, inflected forms and chunks all count as items
+  const S0 = st, j = await ai(tutor(), `${learner()}\n学生想要一组${C.langName}词库来复习。他的要求：${want}\n给 30 个条目。条目可以是单词、常用的变形（变位、变格后的形式）或整块的短语，三种都要有，优先真实交流里最常用的。只输出 JSON：{"title_zh":"这组词的中文名（10 字以内）","words":[{"t":"${C.langName}条目","zh":"中文意思","en":"english","lemma":"如果是变形，写原形；否则留空","ex":"一个自然的短例句，原样用到这个条目","ex_zh":"例句的中文"}]}`);
+  const words = (j.words || []).map(w => ({ es: String(w.t || w.es || '').trim(), zh: String(w.zh || ''), en: String(w.en || ''), lemma: w.lemma || undefined, pos: String(w.t || '').includes(' ') ? 'phrase' : '', ex: String(w.ex || ''), ex_zh: String(w.ex_zh || '') })).filter(w => w.es && w.zh && !W.has(w.es));
+  if (!words.length) throw new Error('AI 没有给出新的词');
+  if (st !== S0) throw new Error('课程已经切换，没有保存');
+  const id = 'u' + Date.now(); st.decks[id] = { id, title_zh: String(j.title_zh || want).slice(0, 20), icon: '✍️', words }; indexWords(); save(); return st.decks[id];
+}
+async function findVideos(want) { // turn a wish into YouTube searches, then let the AI pick; the result stays in this course's record until refreshed
+  const S0 = st, say = t => { const m = $('#yt-find-msg'); if (m) m.textContent = t; };
+  say('AI 正在想搜索词…');
+  const q = await ai(tutor(), `${learner()}\n学生想找${C.langName}的 YouTube 视频练听力。他的要求：${want}\n给出 5 个用${C.langName}写的 YouTube 搜索词，角度各不相同，目标是母语者自己在说话的视频（见闻、随笔、讲解、访谈）。除非他明确要求，不要语言教学类视频。只输出 JSON：{"queries":["…"]}`);
+  const qs = (q.queries || []).filter(x => typeof x === 'string').slice(0, 6); if (!qs.length) throw new Error('AI 没有给出搜索词');
+  say(`正在 YouTube 搜索：${qs.join(' / ')}`);
+  const lists = await Promise.all(qs.map(x => fetch('/api/ytsearch?n=8&q=' + encodeURIComponent(x)).then(r => r.json()).catch(e => ({ error: e.message }))));
+  const seen = new Set(), cand = [];
+  for (const l of lists) for (const v of l.items || []) if (!seen.has(v.id) && (!v.duration || (v.duration >= 150 && v.duration <= 3600))) { seen.add(v.id); cand.push(v); }
+  if (!cand.length) throw new Error(lists.find(l => l.error)?.error || '没有搜到视频');
+  say(`搜到 ${cand.length} 个，AI 正在按你的要求挑…`);
+  const pick = await ai(tutor(), `学生的要求：${want}\n候选视频（编号. 标题 | 频道 | 分钟）：\n${cand.map((v, i) => `${i}. ${v.title} | ${v.channel || ''} | ${v.duration ? Math.round(v.duration / 60) : '?'}`).join('\n')}\n\n挑出最符合要求的，最多 12 个。优先用${C.langName}讲的、有人在认真说话的；去掉明显不相关、纯音乐、短视频合集，以及他没要求的语言教学视频。只凭标题和频道判断，拿不准就不要选。只输出 JSON：{"items":[{"n":编号,"why_zh":"一句话：为什么可能适合他"}],"note_zh":"一句话说明这批的取向"}`);
+  const items = (pick.items || []).map(p => ({ v: cand[+p.n], why: p.why_zh })).filter(x => x.v).map(x => ({ yt: x.v.id, title: x.v.title, channel: x.v.channel || '', minutes: x.v.duration ? Math.round(x.v.duration / 60) : 0, why_zh: String(x.why || '') }));
+  if (!items.length) throw new Error('AI 觉得搜到的都不合适，换个说法再试');
+  if (st !== S0) throw new Error('课程已经切换，没有保存');
+  st.suggest = { prompt: want, at: dstr(), note: String(pick.note_zh || ''), items }; save();
+}
+/* a new course starts empty: the AI lays out a first set from what the learner said about themselves */
+let BOOT = null;
+async function bootstrap() {
+  const cid = C.id, step = m => { BOOT = { cid, msg: m, running: true }; if (C.id === cid && (location.hash === '#/home' || !location.hash)) home(); };
+  try {
+    step('AI 正在规划起步内容…');
+    const plan = await ai(tutor(), `${learner()}\n学生刚建了一门${C.langName}课程，里面还是空的。根据他的情况规划起步内容。只输出 JSON：{"texts":[{"topic":"一篇听写短文的话题和角度","level":1}],"scenes":"一句话：他最需要练的几类对话情景","deck":"一句话：第一组词该覆盖什么"}。texts 给 3 篇，level 是 1、2 或 3。`);
+    const texts = (plan.texts || []).slice(0, 3);
+    for (let i = 0; i < texts.length; i++) { if (C.id !== cid) return; step(`AI 正在写听写材料 ${i + 1}/${texts.length}…`); await makeText(String(texts[i].topic), [1, 2, 3].includes(+texts[i].level) ? +texts[i].level : 1); }
+    if (C.id !== cid) return; step('AI 正在设计实战场景…'); await makeScenes(String(plan.scenes || C.about));
+    if (C.id !== cid) return; step('AI 正在准备第一组词…'); await makeDeck(String(plan.deck || C.about));
+    BOOT = { cid, msg: '起步内容备好了：几篇听写、几个实战场景和一组词。之后在每个页面顶部继续提要求。', running: false };
+  } catch (e) { BOOT = { cid, msg: '起步内容没有全部备好：' + e.message, running: false }; }
+  if (C.id === cid && (location.hash === '#/home' || !location.hash)) home();
+}
+function newCourse() {
+  view.innerHTML = `<div class="head"><a class="back" href="#/home" aria-label="返回">‹</a><h1>新建课程</h1></div>
+  <p class="small muted" style="margin-bottom:12px">一门课程是一种语言加上你自己的学习内容和记录。新课程一开始是空的，内容由你在各个页面向本机 AI 提要求来生成。</p>
+  <div class="card stack">
+    <label class="small muted" for="nc-name">课程名</label><input type="text" id="nc-name" placeholder="例如：去克拉科夫前的波兰语" autocomplete="off">
+    <label class="small muted" for="nc-lang">学什么语言</label><select id="nc-lang">${Object.entries(LANGS).map(([k, l]) => `<option value="${k}">${l.zh}</option>`).join('')}</select>
+    <label class="small muted" for="nc-var">口音或风格（可不填）</label><input type="text" id="nc-var" placeholder="例如：巴西口语；柏林年轻人的说法" autocomplete="off">
+    <label class="small muted" for="nc-goal">你的情况和想学的内容</label><textarea id="nc-goal" rows="4" placeholder="像对老师说话一样写：现在的水平、为什么学、对什么话题感兴趣、想听懂什么场合。AI 之后出的所有内容都会参考这段话。"></textarea>
+    <div class="row wrap">${LOCAL.ai ? '<button class="btn primary grow" data-act="ncreate" data-boot="1">创建，并让 AI 先搭一套起步内容</button>' : ''}<button class="btn ${LOCAL.ai ? '' : 'primary grow'}" data-act="ncreate">只创建</button></div>
+    ${LOCAL.ai ? '' : '<p class="small muted">现在没有连上本机 AI，新课程建好后是空的。在电脑上启动本地服务后才能生成内容（见设置）。</p>'}
+  </div>`;
 }
 
 /* ---------- dictation ---------- */
@@ -240,7 +357,7 @@ function resultHtml(r, s, res) { // what you wrote against what was said, then t
   const g = glossFor(r, s), low = s.es.toLowerCase();
   const sugg = [...new Set(res.missed)].filter(k => !STOP.has(k) && k.length > 2);
   const phr = Object.entries(r.phrases || {}).filter(([p]) => low.includes(p.toLowerCase()));
-  const chips = [...sugg.map(k => ({ k, label: k, sub: g[k]?.[1] || '', on: true })), ...phr.map(([p, zh]) => ({ k: 'p:' + p, label: p, sub: zh, on: sugg.some(k => p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k)) }))].filter(c => !saved(c.k.replace(/^p:/, '')));
+  const chips = [...sugg.map(k => ({ k, label: k, sub: g[k]?.[1] || '', on: true })), ...phr.map(([p, zh]) => ({ k: 'p:' + p, label: p, sub: zh, on: sugg.some(k => (p.toLowerCase().match(TOK) || []).includes(k)) }))].filter(c => !saved(c.k.replace(/^p:/, '')));
   return `<div class="card"><div class="row"><b class="grow">${res.frac === 1 ? '全对' : res.frac >= .85 ? '基本听出来了' : res.frac >= .5 ? '听出了一部分' : '这句有点难'}</b><span class="pill ${res.frac >= .85 ? 'good' : res.frac >= .5 ? 'warn' : 'bad'}">${res.ok}/${res.total} 词</span></div>
     ${res.was !== undefined && res.frac > res.was ? `<p class="fb ok">上次这句听出 ${Math.round(res.was * 100)}%，这次 ${Math.round(res.frac * 100)}%。</p>` : ''}
     <p class="difline es">${diffHtml(res)}</p><p class="small muted"><span class="dk">绿</span> 听对 · <span class="da">黄</span> 只差重音 · <span class="dm">红</span> 没听出 · <span class="dx">划线</span> 多写的</p></div>
@@ -267,14 +384,14 @@ async function explainLine() { // AI: gloss a caption line that has no authored 
   box.innerHTML = '<p class="small muted">AI 正在看…</p>';
   try {
     if (!s.zh) {
-      const j = await ai(TUTOR, `这是一段西语视频自动字幕里的一句（可能有识别错误，没有标点）："${s.es}"\n学生听写的是："${res.typed}"\n只输出 JSON：{"zh":"这句的中文意思","note":"1-2 句：学生没听出来的地方为什么难（连读、吞音、生词）","w":{"句中每个词形（小写）":["原形","此处中文意思（动词注明时态人称）"]},"phrases":{"句中的多词短语":"意思"}}`);
+      const j = await ai(tutor(), `这是一段${C.langName}视频自动字幕里的一句（可能有识别错误，没有标点）："${s.es}"\n学生听写的是："${res.typed}"\n只输出 JSON：{"zh":"这句的中文意思","note":"1-2 句：学生没听出来的地方为什么难（连读、吞音、生词）","w":{"句中每个词形（小写）":["原形","此处中文意思（动词注明时态人称）"]},"phrases":{"句中的多词短语":"意思"}}`);
       const v = st.vids[r.id]; v.gloss ||= {}; v.phrases ||= {};
       for (const [k, g] of Object.entries(j.w || {})) v.gloss[k.toLowerCase()] = [g[0], g[1], ''];
       Object.assign(v.phrases, j.phrases || {}); v.segs[q.i].zh = j.zh; v.segs[q.i].note = j.note; save();
       if (D && cur().key === `${r.id}#${q.i}`) drawDictBody();
       return;
     }
-    const txt = await ai(TUTOR, `${learner()}\n原句：${s.es}\n学生听写：${res.typed || '（空）'}\n没听出来的词：${res.missed.join('、') || '无'}\n用 2-3 句中文告诉他：这次主要是听音问题（吞 s、连读、弱读）、生词问题还是变位没认出来，并给一个下次能用上的具体提示。不要重复翻译整句。`, false);
+    const txt = await ai(tutor(), `${learner()}\n原句：${s.es}\n学生听写：${res.typed || '（空）'}\n没听出来的词：${res.missed.join('、') || '无'}\n用 2-3 句中文告诉他：这次主要是听音问题（连读、弱读、吞音）、生词问题还是词形变化没认出来，并给一个下次能用上的具体提示。不要重复翻译整句。`, false);
     box.innerHTML = `<div class="note" style="border-color:var(--hot)">${esc(txt)}</div>`;
     st.notes.push(`${dstr()} 听写「${s.es}」写成「${res.typed}」：${txt.slice(0, 80)}`); st.notes = st.notes.slice(-25); save();
   } catch (e) { box.innerHTML = `<p class="small" style="color:var(--bad)">AI 没连上：${esc(e.message)}</p>`; }
@@ -312,7 +429,7 @@ function wordSheet(k, el) {
   const ctx = holder && R ? { r: R.r, s: R.r.sentences[+holder.dataset.i] } : KC; if (!ctx) return;
   const { r, s } = ctx, g = glossFor(r, s)[k], low = s.es.toLowerCase();
   el.classList.add('on');
-  const item = itemFor(r, k, s), phr = Object.entries(Object.assign({}, r.phrases, s.ph)).filter(([p]) => low.includes(p.toLowerCase()) && p.toLowerCase().split(/[^a-záéíóúüñ]+/).includes(k));
+  const item = itemFor(r, k, s), phr = Object.entries(Object.assign({}, r.phrases, s.ph)).filter(([p]) => low.includes(p.toLowerCase()) && (p.toLowerCase().match(TOK) || []).includes(k));
   const phrHtml = phr.map(([p, m]) => `<div class="phbox"><div class="row"><span class="grow"><span class="pill">在短语里</span> <b class="es" style="font-size:19px">${esc(p)}</b></span><button class="btn sm" data-act="keep1" data-k="p:${esc(p)}" ${saved(p) ? 'disabled' : ''}>${saved(p) ? '已记下' : '记下短语'}</button></div><div class="mean" style="margin-top:4px">${esc(m)}</div></div>`).join('');
   sheet(`<div class="row"><div class="grow"><div class="lemma">${esc(k)}</div>${g && bare(g[0]).toLowerCase() !== k ? `<div class="muted">原形：<span class="es">${esc(g[0])}</span></div>` : ''}</div><button class="btn sm ghost" data-act="close">关闭</button></div>
   ${phrHtml}${phr.length ? `<div class="small muted" style="margin-top:10px">单看 ${esc(k)} 这个词：</div>` : ''}
@@ -323,6 +440,16 @@ function wordSheet(k, el) {
 }
 
 /* ---------- simulation ---------- */
+const GENERIC_SCENES = [
+  ['g-taxi', '打车进城', '刚到，司机很健谈。', 'm', '你是当地的出租车司机，在机场接到这位学生，送他去市中心。你爱聊天：问他从哪来、来做什么，推荐值得去的地方，顺便抱怨一下堵车。'],
+  ['g-hotel', '入住和房间问题', '办入住，然后发现房间有问题。', 'f', '你是一家小旅馆的老板娘。先给这位学生办入住、介绍房子的规矩；之后他会发现房间里有东西坏了，你们要一起想办法解决。'],
+  ['g-food', '餐馆点菜', '服务员会追问细节。', 'm', '你是当地一家家常菜馆的服务员。介绍菜单，追问细节（喝什么、要不要辣、堂食还是打包），推荐招牌菜，最后结账。'],
+  ['g-way', '问路', '在老城里迷路了。', 'm', '你是一位在广场上散步的当地老人。这位学生向你问路；你用当地人的方式指路，还会顺口讲一点这个地方的故事。'],
+  ['g-shop', '小店买东西', '买水和零食，问价钱。', 'f', '你是街角小店的店员。学生来买东西；你报价、问还要不要别的、和他闲聊两句。'],
+  ['g-pharmacy', '药店', '感冒了，嗓子疼。', 'f', '你是药剂师。学生描述症状；你追问（多久了、有没有过敏），推荐买什么并说明怎么吃。'],
+  ['g-chat', '和当地人聊天', '对方好奇你怎么看这里。', 'f', '你是一位爱思考的当地人，在咖啡馆里和这位学生聊起来。问他从哪来、觉得这里怎么样，也说说你对自己国家和对中国的看法，请他讲讲中国是什么样。'],
+];
+const scenes = () => [...st.scenes, ...(C.id === 'spanish-example' ? SCENES : GENERIC_SCENES)];
 const SCENES = [
   ['uber', '机场打车', '刚落地，司机很健谈。', 'm', 'Eres Luis, chofer de Uber en San Juan. Recoges al estudiante en el aeropuerto SJU y lo llevas a Condado. Te gusta conversar: preguntas de dónde viene, recomiendas sitios, te quejas del tapón.'],
   ['hotel', '入住和房间问题', '办入住，然后发现空调坏了。', 'f', 'Eres Marisol, dueña de una casa de huéspedes en Ocean Park. Registras al estudiante, explicas la casa y luego hay un problema con el aire acondicionado que tienen que resolver.'],
@@ -343,7 +470,7 @@ function mic(el) { // dictate your own reply aloud; the recognised words land in
   if (rec) return rec.stop();
   const ta = $('#mtext'); if (!ta) return; stopAudio();
   const base = ta.value.trim() ? ta.value.trim() + ' ' : '';
-  rec = new SR(); rec.lang = 'es-US'; rec.interimResults = true; rec.continuous = true;
+  rec = new SR(); rec.lang = C.locale; rec.interimResults = true; rec.continuous = true;
   rec.onresult = e => { ta.value = base + [...e.results].map(r => r[0].transcript.trim()).join(' '); };
   rec.onerror = e => { if (e.error !== 'aborted') toast(e.error === 'not-allowed' ? '浏览器没有拿到麦克风权限' : '没识别出来：' + e.error); };
   rec.onend = () => { rec = null; if (el.isConnected) { el.textContent = '按一下说话'; el.classList.remove('rec'); } };
@@ -358,8 +485,8 @@ function simMenu() {
   const dialogs = DATA.readings.filter(r => r.type === 'dialogue');
   view.innerHTML = `<div class="head"><h1>实战模拟</h1><span class="pill plain">练过 ${st.sims.length} 次</span></div>
   <p class="small muted" style="margin-bottom:12px">对方开口，你只能听。先把听到的写下来、订正，再说出（或打字）你自己的回答。没有选项可以猜。</p>
-  ${LOCAL.ai ? `<h2 style="margin-top:0">自由对话（AI 即兴）</h2><div class="stack">${SCENES.map(s => `<a class="card" href="#/sim/a/${s[0]}"><b>${esc(s[1])}</b><br><span class="small muted">${esc(s[2])}</span></a>`).join('')}</div>` : `<div class="card small muted">自由对话需要在电脑上启动本地服务（见设置）。下面的固定剧本不需要 AI。</div>`}
-  <h2>固定剧本${LOCAL.ai ? '' : '（不需要 AI）'}</h2><div class="stack">${dialogs.map(r => `<a class="card" href="#/sim/s/${r.id}"><b>${esc(r.title_zh)}</b><br><span class="small muted">${esc(r.intro_zh)}</span></a>`).join('')}</div>`;
+  ${LOCAL.ai ? `<div class="card stack" style="margin-bottom:14px"><b>告诉 AI 你想练什么场景</b><textarea id="sc-want" rows="2" placeholder="例如：租车时被推销保险；和房东谈退押金；跟刚认识的人聊各自的城市"></textarea><button class="btn primary" data-act="scgen">设计场景</button><p class="small muted" id="sc-msg">设计好的场景会排在最前面，存在这门课程里。</p></div><h2 style="margin-top:0">自由对话（AI 即兴）</h2><div class="stack">${scenes().map(s => `<a class="card" href="#/sim/a/${s[0]}"><b>${esc(s[1])}</b><br><span class="small muted">${esc(s[2])}</span></a>`).join('')}</div>` : `<div class="card small muted">自由对话需要在电脑上启动本地服务（见设置）。下面的固定剧本不需要 AI。</div>`}
+  ${dialogs.length ? `<h2>固定剧本${LOCAL.ai ? '' : '（不需要 AI）'}</h2>` : ''}<div class="stack">${dialogs.map(r => `<a class="card" href="#/sim/s/${r.id}"><b>${esc(r.title_zh)}</b><br><span class="small muted">${esc(r.intro_zh)}</span></a>`).join('')}</div>`;
 }
 function simStart(kind, id) {
   stopAudio();
@@ -370,7 +497,7 @@ function simStart(kind, id) {
   } else {
     if (!LOCAL.ai) return simMenu();
     const t = kind === 't' ? findText(id) : null;
-    const sc = t ? ['t', '聊：' + (t.title_zh || t.title), '', 'f', `Eres una amiga boricua reflexiva. El estudiante acaba de escuchar un texto titulado «${t.title}» (${t.intro_zh || ''}). Conversa sobre ese tema: pregunta qué le pareció, comparte tu opinión y experiencias, pide comparaciones con China.`] : SCENES.find(s => s[0] === id);
+    const sc = t ? ['t', '聊：' + (t.title_zh || t.title), '', 'f', `你是一位爱思考的当地朋友。学生刚听完一篇题为《${t.title}》的短文（${t.intro_zh || ''}）。围绕这个话题聊：问他怎么看，说你自己的看法和经历，请他和中国做比较。`] : scenes().find(s => s[0] === id);
     if (!sc) return simMenu();
     M = { kind: 'a', sc, turns: [], busy: false, ph: 'listen', text: { id: 'sim', gloss: {}, phrases: {} } };
   }
@@ -389,7 +516,7 @@ function drawScript(auto) {
   <p class="small muted">${esc(r.title_zh)} · 你是 ${esc(me)}</p>
   ${M.open ? `<div class="card stack"><div class="sp">你先开口</div><p class="small muted">${esc(r.intro_zh || '')}</p><p>你想说：<b>${esc(reply.zh)}</b></p></div>` : `<div class="card stack"><div class="sp">${esc(s.sp)} 对你说</div><div class="row"><button class="btn primary grow" data-act="mplay">▶ 再听一遍</button><button class="btn" data-act="mplay" data-words="1">逐词</button></div>${speedBar()}${voiceNote()}</div>
   ${M.ph === 'listen' ? listenBox('mcheck') : resultHtml(r, s, M.res)}`}
-  ${M.ph === 'checked' ? (reply ? replyBox(M.open ? '用西语说出来。' : '你会怎么回？用西语。', '<button class="btn primary grow" data-act="mreplied">说完了，看剧本里怎么回</button>') : '<button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>') : ''}
+  ${M.ph === 'checked' ? (reply ? replyBox(M.open ? `用${C.langName}说出来。` : `你会怎么回？用${C.langName}。`, '<button class="btn primary grow" data-act="mreplied">说完了，看剧本里怎么回</button>') : '<button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>') : ''}
   ${M.ph === 'compare' ? `<div class="card stack" style="margin-top:12px">${M.mine ? `<div><div class="small muted">你说的</div><div class="es" style="font-size:18px">${esc(M.mine)}</div></div>` : ''}<div data-i="${ri}"><div class="small muted">剧本里 ${esc(me)} 的回答</div><div class="es" style="font-size:18px">${wordsHtml(reply.es, r.gloss)}</div><div class="zh muted">${esc(reply.zh)}</div></div><div class="row wrap"><button class="btn sm" data-act="mreply">▶ 听这个回答</button>${LOCAL.ai && M.mine ? '<button class="btn sm" data-act="mjudge">AI 看看我这句</button>' : ''}</div><div id="mj"></div></div><button class="btn primary block" style="margin-top:12px" data-act="mnext">下一句</button>` : ''}`;
   if (M.ph === 'listen') enterTo('#dtext', 'mcheck');
   if (auto && s) speak(s.es, voiceOf(r, M.i));
@@ -397,10 +524,11 @@ function drawScript(auto) {
 async function aiTurn(mine) {
   if (mine !== undefined) M.turns.push({ who: 'me', text: mine });
   M.busy = true; M.ph = 'listen'; M.err = null; drawAi();
-  const hist = M.turns.map(t => `${t.who === 'ai' ? 'TÚ' : 'ESTUDIANTE'}: ${t.who === 'ai' ? t.es : t.text}`).join('\n');
+  const hist = M.turns.map(t => `${t.who === 'ai' ? '你' : '学生'}: ${t.who === 'ai' ? t.es : t.text}`).join('\n');
   try {
-    const j = await ai(`${M.sc[4]}\nHablas español de Puerto Rico / Latinoamérica, natural. Una o dos frases por turno (máximo 25 palabras) y casi siempre terminas con una pregunta o algo que obligue a responder. El estudiante es chino, sabe gramática básica y tiene poco vocabulario: si no entiende o pide que repitas, dilo de otra forma más sencilla. No corrijas sus errores durante la conversación. Mantente en el personaje.\n${learner()}`,
-      `${hist ? 'Conversación hasta ahora:\n' + hist + '\n\n' : ''}Di tu siguiente intervención${hist ? '' : ' para abrir la escena'}. Solo JSON: {"es":"lo que dices","zh":"中文翻译","w":{"cada forma de palabra que usaste (minúscula)":["lema","在这里的中文意思（动词注明时态人称）"]},"phrases":{"frases hechas que usaste":"中文意思"},"end":false}. Pon "end":true solo si la escena ya terminó de forma natural (después de al menos 6 intercambios).`);
+    const j = await ai(`${M.sc[4]}\n你只用自然的${C.langName}（${C.variant}）说话。每轮一两句（最多 25 个词），几乎总是以一个问题或需要对方回应的话结尾。对方是中国学生：${C.about}如果他没听懂或请你重复，就换更简单的说法。对话中不要纠正他的错误。始终保持角色。\n${learner()}`,
+      `${hist ? '到目前为止的对话：\n' + hist + '\n\n' : ''}说出你的下一句${hist ? '' : '，为这个场景开个头'}。只输出 JSON：{"say":"你说的话（${C.langName}）","zh":"中文翻译","w":{"你用到的每一个词形（小写）":["原形","在这里的中文意思（注明时态、人称或格）"]},"phrases":{"你用到的固定搭配":"中文意思"},"end":false}。只有当这个场景已经自然结束（至少 6 个来回之后）才把 end 设为 true。`);
+    j.es = j.say || j.es; if (!j.es) throw new Error('AI 没有说话');
     for (const [k, g] of Object.entries(j.w || {})) if (Array.isArray(g)) M.text.gloss[k.toLowerCase()] = [g[0], g[1], ''];
     Object.assign(M.text.phrases, j.phrases || {});
     M.turns.push({ who: 'ai', es: j.es, zh: j.zh, end: !!j.end }); M.busy = false; drawAi(); speak(j.es, M.sc[3]);
@@ -412,7 +540,7 @@ function drawAi() {
   view.innerHTML = `<div class="head"><a class="back" href="#/sim" aria-label="退出">✕</a><h1 style="font-size:20px">${esc(M.sc[1])}</h1><span class="small muted">第 ${n} 轮</span></div>
   ${M.err ? `<p class="fb no">AI 没连上：${esc(M.err)}</p><button class="btn" style="margin-top:8px" data-act="aretry">再试一次</button>` : ''}
   ${M.busy ? '<div class="card muted">对方正在想…</div>' : waiting ? `<div class="card stack"><div class="sp">对方说</div><div class="row"><button class="btn primary grow" data-act="aplay">▶ 再听一遍</button><button class="btn" data-act="aplay" data-words="1">逐词</button></div>${speedBar()}${voiceNote()}</div>
-  ${M.ph === 'listen' ? listenBox('acheck') : resultHtml(M.text, last, last.res) + replyBox(last.end ? '对方已经收尾了，可以再回一句，或者直接复盘。' : '用西语回答。没听明白可以说 ¿Cómo? 或 Más despacio, por favor。', `<button class="btn" data-act="aend">结束并复盘</button>${last.end ? '' : '<button class="btn primary grow" data-act="asend">发送</button>'}`)}` : ''}
+  ${M.ph === 'listen' ? listenBox('acheck') : resultHtml(M.text, last, last.res) + replyBox(last.end ? '对方已经收尾了，可以再回一句，或者直接复盘。' : `用${C.langName}回答。没听明白就请对方再说一遍或说慢一点。`, `<button class="btn" data-act="aend">结束并复盘</button>${last.end ? '' : '<button class="btn primary grow" data-act="asend">发送</button>'}`)}` : ''}
   ${M.turns.some(t => t.who === 'me') ? `<h2>我说过的</h2>${M.turns.filter(t => t.who === 'me').map(t => `<p class="small es muted">· ${esc(t.text)}</p>`).join('')}` : ''}`;
   if (!M.busy && waiting) M.ph === 'listen' ? enterTo('#dtext', 'acheck') : enterTo('#mtext', last.end ? 'aend' : 'asend');
 }
@@ -425,7 +553,7 @@ async function aiDebrief() {
   st.sims.push({ d: dstr(), id: M.sc[0], got, n: heard.length }); save();
   if (!mine.length) return;
   try {
-    const j = await ai(TUTOR, `${learner()}\n下面是学生在“${M.sc[1]}”场景里的西语对话。他每一句都是先只听、写下听到的内容，再看原文订正，然后回答（口述或打字，口述是语音识别转的字）。\n${M.turns.map(t => t.who === 'ai' ? `对方: ${t.es}${t.res ? `\n  （学生听写成："${t.res.typed || ''}"，听出 ${Math.round(t.res.frac * 100)}%）` : ''}` : `学生: ${t.text}`).join('\n')}\n\n只输出 JSON：{"summary_zh":"2-3 句：他这次真实的交流效果怎样，哪里接得好，哪里卡住，听力上漏的是哪类词","fixes":[{"mine":"他的原话","better":"地道的说法","why_zh":"一句原因"}],"words":[{"es":"对话里值得记的词、变位形式或短语（原样）","zh":"意思"}]}。fixes 最多 4 条，只挑最影响交流的；words 5-8 个，优先短语和他没听出来的词。`);
+    const j = await ai(tutor(), `${learner()}\n下面是学生在“${M.sc[1]}”场景里的${C.langName}对话。他每一句都是先只听、写下听到的内容，再看原文订正，然后回答（口述或打字，口述是语音识别转的字）。\n${M.turns.map(t => t.who === 'ai' ? `对方: ${t.es}${t.res ? `\n  （学生听写成："${t.res.typed || ''}"，听出 ${Math.round(t.res.frac * 100)}%）` : ''}` : `学生: ${t.text}`).join('\n')}\n\n只输出 JSON：{"summary_zh":"2-3 句：他这次真实的交流效果怎样，哪里接得好，哪里卡住，听力上漏的是哪类词","fixes":[{"mine":"他的原话","better":"地道的说法","why_zh":"一句原因"}],"words":[{"es":"对话里值得记的词、变位形式或短语（原样）","zh":"意思"}]}。fixes 最多 4 条，只挑最影响交流的；words 5-8 个，优先短语和他没听出来的词。`);
     M.deb = j; const box = $('#deb'); if (!box) return;
     box.innerHTML = `<h2>复盘</h2><div class="card">${esc(j.summary_zh)}</div>
     ${(j.fixes || []).length ? `<h2>可以说得更好</h2>${j.fixes.map(f => `<div class="card" style="margin-bottom:8px"><p class="es dm" style="text-decoration:line-through">${esc(f.mine)}</p><p class="es dk" style="font-size:18px">${esc(f.better)}</p><p class="small muted">${esc(f.why_zh)}</p></div>`).join('')}` : ''}
@@ -444,18 +572,21 @@ async function ytMount(id, start = 0) {
 const ytRate = () => { try { ytp?.setPlaybackRate?.([.5, .75, 1, 1.25].reduce((a, b) => Math.abs(b - RATE()) < Math.abs(a - RATE()) ? b : a)); } catch (e) { /* player not ready */ } };
 function ytSegment(s) { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); clearInterval(ytStop); ytp.seekTo(s.t, true); ytRate(); ytp.playVideo(); ytStop = setInterval(() => { if (ytp.getCurrentTime && ytp.getCurrentTime() >= s.e + .15) { ytp.pauseVideo(); clearInterval(ytStop); } }, 120); }
 function realMenu() {
-  const vids = Object.values(st.vids), sug = (SUGGEST.items || []).filter(i => !st.vids[i.yt]), G = { viaje: '旅行见闻', china: '西语博主在中国', historia: '拉美历史与社会', ensayo: '想法与随笔' };
+  const vids = Object.values(st.vids), mineS = st.suggest, sug = (mineS ? mineS.items : SUGGEST.items || []).filter(i => !st.vids[i.yt]), G = mineS ? { '': '' } : { viaje: '旅行见闻', china: '西语博主在中国', historia: '拉美历史与社会', ensayo: '想法与随笔' };
+  const vcard = i => `<div class="card stack"><div><b>${esc(i.title)}</b><br><span class="small muted">${esc(i.channel)}${i.country ? ` · ${esc(i.country)}` : ''}${i.minutes ? ` · 约 ${i.minutes} 分钟` : ''}</span></div><p class="small">${esc(i.why_zh)}</p><div class="row wrap"><button class="btn sm primary" data-act="ytimport" data-url="https://www.youtube.com/watch?v=${esc(i.yt)}" ${LOCAL.yt ? '' : 'disabled'}>导入并学习</button><a class="btn sm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(i.yt)}">在 YouTube 看 ↗</a></div></div>`;
   view.innerHTML = `<div class="head"><h1>真实材料</h1></div>
   <p class="small muted" style="margin-bottom:12px">真人视频配逐句字幕：字幕跟着视频走，每个词都能点开、记下；也可以逐句听写。</p>
-  <div class="card stack"><b>导入一个 YouTube 视频</b><input type="text" id="yt-url" placeholder="粘贴视频链接" autocomplete="off" inputmode="url"><button class="btn primary" data-act="ytimport" ${LOCAL.yt ? '' : 'disabled'}>抓取字幕</button><p class="small muted" id="yt-msg">${LOCAL.yt ? '视频要带西班牙语字幕（自动生成的也行）。导入后 AI 会把整段字幕的词义和翻译一次备好。' : '抓字幕要在电脑上启动本地服务（见设置）。'}</p></div>
+  <div class="card stack"><b>导入一个 YouTube 视频</b><input type="text" id="yt-url" placeholder="粘贴视频链接" autocomplete="off" inputmode="url"><button class="btn primary" data-act="ytimport" ${LOCAL.yt ? '' : 'disabled'}>抓取字幕</button><p class="small muted" id="yt-msg">${LOCAL.yt ? '视频要带${C.langName}字幕（自动生成的也行）。导入后 AI 会把整段字幕的词义和翻译备好。' : '抓字幕要在电脑上启动本地服务（见设置）。'}</p></div>
   ${vids.length ? `<h2>我导入的</h2><div class="stack">${vids.map(v => `<a class="card" href="#/real/${v.id}"><b>${st.dict[v.id]?.done ? '✓ ' : ''}${esc(v.title)}</b><br><span class="small muted">${esc(v.channel || '')} · ${v.segs.length} 句${todoSegs(v).length ? ' · 词义没备完' : ''}${st.dict[v.id] ? ` · 听写过 ${st.dict[v.id].first.filter(x => x != null).length} 句` : ''}</span></a>`).join('')}</div>` : ''}
-  ${sug.length ? `<h2>按你的口味找的</h2>${SUGGEST.taste_note_zh ? `<p class="small muted" style="margin-bottom:10px">${esc(SUGGEST.taste_note_zh)}</p>` : ''}${Object.keys(G).map(g => { const l = sug.filter(i => i.group === g); return l.length ? `<h3 style="margin:16px 0 8px">${G[g]}</h3><div class="stack">${l.map(i => `<div class="card stack"><div><b>${esc(i.title)}</b><br><span class="small muted">${esc(i.channel)} · ${esc(i.country || '')}${i.minutes ? ` · 约 ${i.minutes} 分钟` : ''}</span></div><p class="small">${esc(i.why_zh)}</p><div class="row wrap"><button class="btn sm primary" data-act="ytimport" data-url="https://www.youtube.com/watch?v=${esc(i.yt)}" ${LOCAL.yt ? '' : 'disabled'}>导入并学习</button><a class="btn sm" target="_blank" rel="noopener" href="https://www.youtube.com/watch?v=${esc(i.yt)}">在 YouTube 看 ↗</a></div></div>`).join('')}</div>` : ''; }).join('')}` : ''}`;
+  <h2>让 AI 帮你找视频</h2><div class="card stack"><textarea id="yt-want" rows="3" placeholder="像提要求一样写：想看什么人讲什么。例如：安静、爱思考的旅行博主，一个人走小城市；或者认真讲本国历史的频道" ${LOCAL.ai && LOCAL.yt ? '' : 'disabled'}>${esc(mineS?.prompt || '')}</textarea><button class="btn primary" data-act="ytfind" ${LOCAL.ai && LOCAL.yt ? '' : 'disabled'}>${mineS ? '按这个要求重新找一批' : '找视频'}</button><p class="small muted" id="yt-find-msg">${LOCAL.ai && LOCAL.yt ? (mineS ? `现在这批是 ${esc(mineS.at)} 找的，存在这台设备上，每次打开直接显示；想换一批再点上面的按钮。` : '找到的视频会存在这台设备上，下次打开直接显示。') : '找视频要在电脑上启动本地服务，并且有本机 AI（见设置）。'}</p></div>
+  ${sug.length ? `<h2>${mineS ? '按你的要求找到的' : '按你的口味找的'}</h2>${(mineS?.note || SUGGEST.taste_note_zh) ? `<p class="small muted" style="margin-bottom:10px">${esc(mineS?.note || SUGGEST.taste_note_zh)}</p>` : ''}${Object.keys(G).map(g => { const l = mineS ? sug : sug.filter(i => i.group === g); return l.length ? `${G[g] ? `<h3 style="margin:16px 0 8px">${G[g]}</h3>` : ''}<div class="stack">${l.map(vcard).join('')}</div>` : ''; }).join('')}` : ''}
+  ${mineS && (SUGGEST.items || []).length ? '<p style="margin-top:14px"><button class="btn sm ghost" data-act="ytreset">换回这门课程自带的推荐</button></p>' : ''}`;
 }
 async function ytImport(url) {
   const msg = $('#yt-msg'); url = url || $('#yt-url').value.trim(); if (!url) return;
   msg.textContent = '正在抓取字幕…'; msg.scrollIntoView({ block: 'center' });
   try {
-    const v = await fetch('/api/yt?url=' + encodeURIComponent(url)).then(r => r.json()); if (v.error) throw new Error(v.error);
+    const v = await fetch(`/api/yt?lang=${C.lang}&url=` + encodeURIComponent(url)).then(r => r.json()); if (v.error) throw new Error(v.error);
     st.vids[v.id] = v; save(); glossVideo(v.id); location.hash = '#/real/' + v.id;
   } catch (e) { msg.textContent = '没抓到：' + e.message; }
 }
@@ -480,7 +611,7 @@ async function glossVideo(id, force) { // the local service does the work and ke
   try {
     let s = await call(); if (s.error) throw new Error(s.error); glossMerge(v, s.result);
     const todo = todoSegs(v);
-    if (s.status !== 'running' && todo.length && LOCAL.ai && (force || s.status === 'none')) s = await call({ id, title: v.title, manual: v.manual, lines: todo.map(i => [i, v.segs[i].text]), backend: backend() });
+    if (s.status !== 'running' && todo.length && LOCAL.ai && (force || s.status === 'none')) s = await call({ id, title: v.title, manual: v.manual, lines: todo.map(i => [i, v.segs[i].text]), backend: backend(), lang: C.langName, tutor: tutor() });
     if (s.error && !s.status) throw new Error(s.error);
     while (s.status === 'running') { Object.assign(job, { running: true, done: s.done, total: s.total, elapsed: s.elapsed, model: s.model }); paint(!!s.result); await wait(3000); s = await call(); glossMerge(v, s.result); }
     Object.assign(job, { running: false, err: s.status === 'error' ? s.error : null, elapsed: s.elapsed, model: s.model });
@@ -537,8 +668,9 @@ function wordsMenu() {
   view.innerHTML = `<div class="head"><h1>词库</h1><span class="pill plain">记下 ${mine.length}</span></div>
   <a class="btn primary block" href="#/study" style="margin-bottom:14px">复习记下的词（${due} 个到期）</a>
   ${recent.length ? `<h2 style="margin-top:0">最近记下的</h2><div>${recent.map(es => wl(W.get(es))).join('')}</div>` : '<p class="small muted">听写和实战里没听出来的词会记到这里。变位形式和短语各算一个词。</p>'}
+  ${LOCAL.ai ? `<h2>让 AI 出一组词</h2><div class="card stack"><textarea id="dk-want" rows="2" placeholder="例如：在餐馆从进门到结账会用到的话；最常用的 10 个动词和它们的常见变形"></textarea><button class="btn primary" data-act="dkgen">出一组</button><p class="small muted" id="dk-msg">词、变形和整块短语都算条目，出好后在下面的词库里。</p></div>` : ''}
   <h2>查词库</h2><div class="stack">${allDecks().map(d => `<a class="card row" href="#/words/${d.id}"><span style="font-size:22px">${d.icon}</span><b class="grow">${esc(d.title_zh)}</b><span class="small muted">${d.words.filter(w => saved(w.es)).length}/${d.words.length}</span></a>`).join('')}</div>
-  <h2>自己加一个</h2><div class="card stack"><input type="text" id="cw-es" autocapitalize="off" autocomplete="off" placeholder="西语：词、变位或短语"><input type="text" id="cw-zh" autocomplete="off" placeholder="意思"><button class="btn" data-act="addcustom">记下</button></div>`;
+  <h2>自己加一个</h2><div class="card stack"><input type="text" id="cw-es" autocapitalize="off" autocomplete="off" placeholder="${C.langName}：词、变形或短语"><input type="text" id="cw-zh" autocomplete="off" placeholder="意思"><button class="btn" data-act="addcustom">记下</button></div>`;
 }
 function deckView(id) {
   const d = allDecks().find(x => x.id === id); if (!d) return wordsMenu();
@@ -577,9 +709,10 @@ function settings() {
   <p class="small muted">在电脑上把仓库拉下来，装好依赖后运行，再用浏览器打开 <span class="es">http://localhost:8787</span>：</p>
   <pre class="small" style="overflow-x:auto;background:var(--bg);padding:10px;border-radius:8px;margin:0">pip install edge-tts yt-dlp
 python local/server.py</pre>
-  <p class="small muted">它用你电脑上已登录的 Claude Code 或 Gemini CLI 来批改和出题，不需要 API key。学习记录存在 local/state.json。</p></div>
-  ${LOCAL.ok ? `<h2>用哪个 AI</h2><div class="card stack"><div class="row wrap">${[['claude', 'Claude Code'], ['gemini', 'Gemini CLI']].map(([k, n]) => `<button class="chip" data-act="setbackend" data-k="${k}" aria-pressed="${backend() === k && LOCAL.ai}" ${LOCAL.backends?.[k] ? '' : 'disabled'}>${n}${LOCAL.backends?.[k] ? '' : '（没装）'}</button>`).join('')}</div><p class="small muted">都是调用这台电脑上已经登录的命令行客户端，现在用的模型：Claude · ${esc(LOCAL.models?.claude || 'haiku')}，Gemini · ${esc(LOCAL.models?.gemini || 'flash-lite')}（默认都是各自最便宜的）。</p></div>` : ''}
-  <h2>我感兴趣的话题</h2><div class="card stack"><textarea id="set-int" rows="3" placeholder="AI 出题和实战时会参考。例如：拉美旅行博主的见闻、西语博主看中国、拉美历史">${esc(st.interests)}</textarea><button class="btn" data-act="saveint">保存</button></div>
+  <p class="small muted">它用你电脑上已登录的 Claude Code、Codex 或 Gemini CLI 来批改和出题，不需要 API key。每门课程的学习记录各存一个文件，在 local/ 下。</p></div>
+  ${LOCAL.ok ? `<h2>用哪个 AI</h2><div class="card stack"><div class="row wrap">${[['claude', 'Claude Code'], ['codex', 'Codex'], ['gemini', 'Gemini CLI']].map(([k, n]) => `<button class="chip" data-act="setbackend" data-k="${k}" aria-pressed="${backend() === k && LOCAL.ai}" ${LOCAL.backends?.[k] ? '' : 'disabled'}>${n}${LOCAL.backends?.[k] ? '' : '（没装）'}</button>`).join('')}</div><p class="small muted">都是调用这台电脑上已经登录的命令行客户端，现在用的模型：Claude · ${esc(LOCAL.models?.claude || 'haiku')}，Codex · ${esc(LOCAL.models?.codex || '默认')}，Gemini · ${esc(LOCAL.models?.gemini || 'flash-lite')}。Claude 和 Gemini 默认用各自最便宜的模型，Codex 用你自己配置里的模型。</p></div>` : ''}
+  <h2>这门课程</h2><div class="card stack"><p class="small"><b>${esc(C.name)}</b> · ${esc(C.langName)}${C.builtin ? ' · 自带内容' : ' · 你新建的'}</p>${C.builtin ? '' : '<button class="btn" data-act="cdel" style="color:var(--bad)">删除这门课程</button>'}</div>
+  <h2>我的情况和感兴趣的话题</h2><div class="card stack"><textarea id="set-int" rows="3" placeholder="AI 出题、找视频和实战时都会参考这段话。">${esc(st.interests || C.interests || '')}</textarea><button class="btn" data-act="saveint">保存</button></div>
   ${st.profile ? `<h2>AI 对你的观察</h2><div class="card small">${esc(st.profile)}</div>` : ''}
   <h2>学习记录</h2><div class="card stack"><p class="small muted">手机和电脑各存各的，不会自动同步。</p><div class="row wrap"><button class="btn" data-act="export">导出</button><button class="btn" data-act="import">导入</button><button class="btn" data-act="reset" style="color:var(--bad)">清空</button></div><input type="file" id="imp" accept="application/json,.json" hidden></div>
   <p class="small muted" style="margin-top:16px">内容版本 ${esc(DATA.built || '')} · ${DATA.readings.length} 篇 · 词库 ${W.size} 项</p>`;
@@ -608,7 +741,7 @@ const ACT = {
   wsheet: d => vocabSheet(d.es),
   say: d => speak(d.text),
   rplay: d => speak(R.r.sentences[+d.i].es, voiceOf(R.r, +d.i)),
-  addcustom: () => { const es = $('#cw-es').value.trim(), zh = $('#cw-zh').value.trim(); if (!es || !zh) return toast('西语和意思都要填'); keep(W.get(es) || { es, zh, pos: es.includes(' ') ? 'phrase' : '' }); save(); toast(`记下了：${es}`); wordsMenu(); },
+  addcustom: () => { const es = $('#cw-es').value.trim(), zh = $('#cw-zh').value.trim(); if (!es || !zh) return toast('原文和意思都要填'); keep(W.get(es) || { es, zh, pos: es.includes(' ') ? 'phrase' : '' }); save(); toast(`记下了：${es}`); wordsMenu(); },
   flip: () => { S.shown = true; drawCard(); },
   grade: d => { const g = +d.g, c = S.queue[S.i]; grade(c.es, g); if (g === 0) S.queue.splice(Math.min(S.queue.length, S.i + 4), 0, { es: c.es }); S.i++; S.shown = false; drawCard(); },
   mic: (d, el) => mic(el),
@@ -619,7 +752,7 @@ const ACT = {
     M.res = res; M.ph = 'checked'; save(); drawScript(false); const m = $('#mtext'); if (m) m.focus({ preventScroll: true }); },
   mreplied: () => { if (rec) rec.stop(); M.mine = $('#mtext').value.trim(); M.ph = 'compare'; drawScript(false); },
   mjudge: async (d, el) => { const box = $('#mj'), s = M.open ? null : M.r.sentences[M.i], rp = M.r.sentences[M.ri]; el.disabled = true; box.innerHTML = '<p class="small muted">AI 正在看…</p>';
-    try { const t = await ai(TUTOR, `${learner()}\n场景：${M.r.title_zh}。${s ? `对方说：${s.es}` : `学生先开口，他想表达：${rp.zh}`}\n学生回答：${M.mine}\n剧本里的参考回答：${rp.es}\n用 2-3 句中文评一下学生这句：意思对不对、对方能不能听懂、有没有语法或用词问题，并给出一个更地道的说法（西语）。和参考回答意思不同没关系，只要在这个场景里说得通。`, false); box.innerHTML = `<div class="note" style="border-left:3px solid var(--hot);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:14.5px">${esc(t)}</div>`; st.notes.push(`${dstr()} 实战回答「${M.mine}」：${t.slice(0, 80)}`); st.notes = st.notes.slice(-25); save(); }
+    try { const t = await ai(tutor(), `${learner()}\n场景：${M.r.title_zh}。${s ? `对方说：${s.es}` : `学生先开口，他想表达：${rp.zh}`}\n学生回答：${M.mine}\n剧本里的参考回答：${rp.es}\n用 2-3 句中文评一下学生这句：意思对不对、对方能不能听懂、有没有语法或用词问题，并给出一个更地道的说法（西语）。和参考回答意思不同没关系，只要在这个场景里说得通。`, false); box.innerHTML = `<div class="note" style="border-left:3px solid var(--hot);padding:8px 12px;background:var(--accent-soft);border-radius:0 8px 8px 0;font-size:14.5px">${esc(t)}</div>`; st.notes.push(`${dstr()} 实战回答「${M.mine}」：${t.slice(0, 80)}`); st.notes = st.notes.slice(-25); save(); }
     catch (e) { box.innerHTML = `<p class="small" style="color:var(--bad)">AI 没连上：${esc(e.message)}</p>`; el.disabled = false; } },
   mnext: () => { if (M.open) { M.open = false; M.ph = 'listen'; M.mine = ''; drawScript(true); return scrollTo(0, 0); } const S2 = M.r.sentences; let j = M.i + 1; while (j < S2.length && S2[j].sp === M.me) j++; M.i = j; M.ph = 'listen'; M.res = null; M.mine = ''; drawScript(true); scrollTo(0, 0); },
   aplay: d => { const l = lastAi(); if (l) speak(l.es, M.sc[3], !!d.words); },
@@ -628,11 +761,19 @@ const ACT = {
   aretry: () => aiTurn(),
   aend: () => { if (rec) rec.stop(); const v = $('#mtext')?.value.trim(); if (v) M.turns.push({ who: 'me', text: v }); aiDebrief(); },
   ytimport: d => ytImport(d.url),
+  ytfind: async (d, el) => { const want = $('#yt-want').value.trim() || st.interests || C.interests; if (!want) return toast('先写一句你想看什么'); el.disabled = true; try { await findVideos(want); if (location.hash.startsWith('#/real') && !location.hash.slice(7)) realMenu(); else toast('视频找好了'); } catch (e) { const m = $('#yt-find-msg'); if (m) m.textContent = '没找成：' + e.message; else toast('没找成：' + e.message); el.disabled = false; } },
+  ytreset: () => { st.suggest = null; save(); realMenu(); },
+  scgen: async (d, el) => { const want = $('#sc-want').value.trim(); if (!want) return toast('先写一句你想练什么'); el.disabled = true; $('#sc-msg').textContent = 'AI 正在设计场景…'; try { await makeScenes(want); if (location.hash === '#/sim') simMenu(); else toast('场景设计好了'); } catch (e) { const m = $('#sc-msg'); if (m) m.textContent = '没设计成：' + e.message; else toast('没设计成：' + e.message); el.disabled = false; } },
+  dkgen: async (d, el) => { const want = $('#dk-want').value.trim(); if (!want) return toast('先写一句你想补什么词'); el.disabled = true; $('#dk-msg').textContent = 'AI 正在出词，大约半分钟…'; try { const dk = await makeDeck(want); if (location.hash === '#/words') location.hash = '#/words/' + dk.id; else toast('新的一组词出好了'); } catch (e) { const m = $('#dk-msg'); if (m) m.textContent = '没出成：' + e.message; else toast('没出成：' + e.message); el.disabled = false; } },
+  ncreate: async d => { const name = $('#nc-name').value.trim(), lang = $('#nc-lang').value, goal = $('#nc-goal').value.trim(); if (!name) return toast('给课程起个名字'); if (d.boot && !goal) return toast('写一下你的情况，AI 才知道搭什么内容');
+    const id = 'c' + Date.now(); META.courses[id] = { id, name, lang, variant: $('#nc-var').value.trim() || undefined, about: goal ? goal.replace(/[。.]?$/, '。') : undefined, interests: goal }; saveMeta();
+    await loadCourse(id); st.interests = goal; save(); location.hash = '#/home'; route(); if (d.boot) bootstrap(); },
+  cdel: async () => { if (C.builtin || !confirm(`确定删除课程「${C.name}」和它的全部学习记录吗？这个操作无法撤销。`)) return; try { localStorage.removeItem(stKey(C)); } catch (e) { /* nothing stored */ } delete META.courses[C.id]; saveMeta(); await loadCourse('spanish-example'); location.hash = '#/home'; route(); },
   vshow: (d, el) => { V.show = !V.show; el.textContent = V.show ? '隐藏字幕' : '显示字幕'; drawLines(); },
   vzh: (d, el) => { V.zh = !V.zh; el.textContent = V.zh ? '隐藏中文' : '显示中文'; drawLines(); },
   vseek: d => { if (!ytp?.ready) return toast('视频还在加载，稍等再点'); V.hold = 0; ytp.seekTo(V.v.segs[+d.i].t, true); ytp.playVideo(); },
   vgloss: () => glossVideo(V.v.id, true),
-  setbackend: d => { st.backend = d.k; save(); settings(); },
+  setbackend: d => { META.backend = d.k; saveMeta(); settings(); },
   saveint: () => { st.interests = $('#set-int').value.trim(); save(); toast('已保存'); },
   export: () => { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([JSON.stringify(st)], { type: 'application/json' })); a.download = `boricua-${dstr()}.json`; a.click(); },
   import: () => $('#imp').click(),
@@ -645,7 +786,7 @@ document.addEventListener('keydown', e => { if ((e.key === 'Enter' || e.key === 
 function route() {
   closeSheet(); stopAudio(); clearInterval(ytStop); clearInterval(vFollow); if (rec) rec.abort(); document.body.classList.remove('focus', 'wide'); D = null; KC = null; V = null;
   const [path, qs] = (location.hash.slice(2) || 'home').split('?'), p = path.split('/'), q = new URLSearchParams(qs || '');
-  const tab = { d: 'home', retry: 'home', read: 'home', settings: 'home', study: 'words' }[p[0]] || p[0];
+  const tab = { d: 'home', retry: 'home', read: 'home', settings: 'home', new: 'home', study: 'words' }[p[0]] || p[0];
   document.querySelectorAll('#tabs a').forEach(a => a.classList.toggle('on', a.dataset.tab === tab));
   if (p[0] === 'd') startDict(p[1], q);
   else if (p[0] === 'retry') startRetry();
@@ -655,18 +796,20 @@ function route() {
   else if (p[0] === 'words') p[1] ? deckView(p[1]) : wordsMenu();
   else if (p[0] === 'study') study();
   else if (p[0] === 'settings') settings();
+  else if (p[0] === 'new') newCourse();
   else home();
   scrollTo(0, 0);
 }
 window.addEventListener('hashchange', route);
-document.addEventListener('input', e => { if (e.target.id !== 'spd') return; st.rate = +e.target.value; $('#spdv').textContent = st.rate.toFixed(2) + '×'; player.playbackRate = st.rate; ytRate(); clearTimeout(pushT); save(); });
+document.addEventListener('input', e => { if (e.target.id !== 'spd') return; META.rate = +e.target.value; $('#spdv').textContent = META.rate.toFixed(2) + '×'; player.playbackRate = META.rate; ytRate(); try { localStorage.setItem(MKEY, JSON.stringify(META)); } catch (err) { /* keeps working without storage */ } });
+document.addEventListener('change', async e => { if (e.target.id !== 'course') return; const v = e.target.value; if (v === '__new') { drawTop(); location.hash = '#/new'; return; } await loadCourse(v); if (location.hash === '#/home') route(); else location.hash = '#/home'; });
 (async function init() {
-  const get = u => fetch(u).then(r => r.ok ? r.json() : null).catch(() => null);
   const isLocal = ['localhost', '127.0.0.1'].includes(location.hostname);
-  const [c, s, keys, ping] = await Promise.all([get('data/content.json'), get('data/suggest.json'), get('audio/index.json'), isLocal ? get('/api/ping') : null]);
-  if (!c) { view.innerHTML = '<p class="loading">内容加载失败。请检查网络后刷新页面。</p>'; return; }
-  DATA = c; if (s) SUGGEST = s; if (Array.isArray(keys)) AUDIOKEYS = new Set(keys); if (ping?.ok) LOCAL = ping;
-  if (LOCAL.ok) { const remote = await get('/api/state'); if (remote?.t > st.t) st = Object.assign(blank(), remote); }
-  indexWords(); route();
+  const [keys, ping] = await Promise.all([getJ('audio/index.json'), isLocal ? getJ('/api/ping') : null]);
+  if (Array.isArray(keys)) AUDIOKEYS = new Set(keys); if (ping?.ok) LOCAL = ping;
+  if (LOCAL.ok) { const remote = await getJ('/api/state?c=_meta'); if (remote?.t > META.t) Object.assign(META, remote); }
+  await loadCourse(META.cur);
+  if (C.dir && !DATA.readings.length && !DATA.decks.length) toast('这门课程的内容没加载出来，请检查网络后刷新');
+  route();
   if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
 })();

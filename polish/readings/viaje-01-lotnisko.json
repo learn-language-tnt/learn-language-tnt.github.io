@@ -1,0 +1,178 @@
+{
+  "id": "viaje-01-lotnisko",
+  "topic": "viaje",
+  "level": 1,
+  "type": "dialogue",
+  "title": "Moja walizka nie przyleciała",
+  "title_zh": "我的行李箱没到",
+  "intro_zh": "林刚落地克拉科夫，传送带转了一圈又一圈，就是不见他的箱子。他只好硬着头皮去行李查询柜台，说出人生第一段波兰语。",
+  "sentences": [
+    {
+      "sp": "Lin",
+      "es": "Dzień dobry. Moja walizka nie przyleciała.",
+      "zh": "您好。我的行李箱没到。",
+      "note": "Dzień dobry 白天通用的“您好”，进店、问路都先说这句。przyleciała 是 przylecieć（飞抵）的过去时，词尾 -ła 是因为主语 walizka 是阴性。否定只要在动词前加 nie。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Dzień dobry. Skąd pan przyleciał?",
+      "zh": "您好。您是从哪儿飞来的？",
+      "note": "波兰语对陌生人不说“你”，而是用 pan（先生）/ pani（女士）加动词第三人称，相当于“您”。przyleciał 词尾 -ł 是阳性，因为说的是林（男）。skąd = 从哪里。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Z Pekinu, z przesiadką we Frankfurcie.",
+      "zh": "从北京，在法兰克福转机。",
+      "note": "z 有两个意思：z + 第二格 =“从”（Pekin → z Pekinu）；z + 第五格 =“带着、和”（przesiadka → z przesiadką）。w 在 f、w 开头的辅音丛前变成 we，方便发音：we Frankfurcie（第六格，表地点）。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Poproszę kartę pokładową i kwit bagażowy.",
+      "zh": "请给我登机牌和行李票。",
+      "note": "Poproszę + 第四格 是“请给我…”的万能句型，点菜、买票都用它。阴性名词第四格 -a → -ę，形容词 -a → -ą：karta pokładowa → kartę pokładową。kwit bagażowy 是阳性非动物名词，第四格不变。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Proszę. Kwit jest tutaj, na karcie.",
+      "zh": "给您。行李票在这儿，贴在登机牌上。",
+      "note": "递东西时说 Proszę =“给您”。na + 第六格 表示“在…上”：karta → na karcie（t 变 c 是常见的辅音交替）。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Dziękuję. Jak wygląda pana walizka?",
+      "zh": "谢谢。您的箱子是什么样子的？",
+      "note": "Jak wygląda…? =“…长什么样？”，描述人和物都能用。pana 是 pan 的第二格，表示“您的”（对女士则说 pani walizka）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Jest duża, czarna i ma czerwoną wstążkę.",
+      "zh": "很大，黑色的，上面系着一条红丝带。",
+      "note": "duża、czarna 是阴性形式，跟着 walizka 走。ma 是 mieć（有）的第三人称，后面接第四格：czerwona wstążka → czerwoną wstążkę。ż 和 rz 都读类似汉语“日”的音。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Chwileczkę... Walizka jest jeszcze we Frankfurcie.",
+      "zh": "稍等……箱子还在法兰克福。",
+      "note": "Chwileczkę 是 chwila（片刻）的指小形式，意思是“稍等一下”，服务人员天天说。jeszcze = 还、仍然。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Naprawdę? Kiedy będzie w Krakowie?",
+      "zh": "真的吗？什么时候能到克拉科夫？",
+      "note": "będzie 是 być（是/在）的将来时第三人称 =“将会在”。w + 第六格 表地点：Kraków → w Krakowie（ó 变 o）。注意 Kraków 的 ó 读 u，w 在词尾读 f。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Jutro rano. Przywieziemy ją do pana hotelu.",
+      "zh": "明天早上。我们会把它送到您的酒店。",
+      "note": "przywieziemy 是完成体动词 przywieźć（用车运来）的“我们”形式；完成体的现在时形式其实表示将来。ją =“它”（阴性第四格，指 walizka）。do + 第二格 =“到…”：hotel → do hotelu。"
+    },
+    {
+      "sp": "Lin",
+      "es": "To dobrze. Mieszkam w hotelu na Kazimierzu.",
+      "zh": "那就好。我住在卡齐米日区的一家酒店。",
+      "note": "mieszkam = 我住（mieszkać，-am 是“我”的词尾）。Kazimierz 是克拉科夫的老犹太区，现在酒吧餐馆很多。城区名常用 na 而不是 w：na Kazimierzu。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Proszę wpisać tutaj adres i numer telefonu.",
+      "zh": "请在这里填上地址和电话号码。",
+      "note": "Proszę + 动词原形 是最礼貌也最简单的请求方式：“请（您）…”。numer telefonu 中 telefonu 是第二格，表示“电话的号码”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Gotowe. Czy muszę coś jeszcze zrobić?",
+      "zh": "填好了。我还需要做别的什么吗？",
+      "note": "Gotowe =“好了、弄完了”。Czy 放在句首把陈述句变成一般疑问句，本身不翻译。muszę（musieć，必须）+ 动词原形；coś jeszcze = 还有别的什么。"
+    },
+    {
+      "sp": "Pracownica",
+      "es": "Nie, to wszystko. Zadzwonimy do pana jutro.",
+      "zh": "不用，就这些。我们明天给您打电话。",
+      "note": "To wszystko =“就这些”，结账、点完菜时也常说。zadzwonimy 是完成体 zadzwonić 的“我们”形式，表将来；“给某人打电话”是 dzwonić do + 第二格。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dziękuję bardzo. Do widzenia!",
+      "zh": "非常感谢。再见！",
+      "note": "Do widzenia 字面是“直到再见面”，是正式场合的“再见”；朋友之间说 cześć 或 pa。dziękuję 的 ę 在词尾读得很轻，接近 e。"
+    }
+  ],
+  "phrases": {
+    "dzień dobry": "您好（白天的正式问候）",
+    "z przesiadką": "转机；中途换乘",
+    "kartę pokładową": "登机牌（第四格）",
+    "kwit bagażowy": "行李票；行李托运凭条",
+    "jak wygląda": "…长什么样",
+    "jutro rano": "明天早上",
+    "coś jeszcze": "还有别的什么",
+    "to wszystko": "就这些",
+    "do widzenia": "再见（正式）"
+  },
+  "gloss": {
+    "dzień": ["dzień", "白天；(dzień dobry) 您好", "day"],
+    "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
+    "moja": ["mój", "我的（阴性）", "my"],
+    "walizka": ["walizka", "行李箱（阴性，第一格）", "suitcase"],
+    "nie": ["nie", "不；没有", "no, not"],
+    "przyleciała": ["przylecieć", "飞到（过去时，她/它，阴性）", "arrived (by air)"],
+    "skąd": ["skąd", "从哪里", "from where"],
+    "pan": ["pan", "先生；您（对男性的尊称）", "sir, you (formal)"],
+    "przyleciał": ["przylecieć", "飞到（过去时，他/您，阳性）", "arrived (by air)"],
+    "z": ["z", "从（+第二格）；带着、和（+第五格）", "from; with"],
+    "pekinu": ["Pekin", "北京（第二格）", "Beijing"],
+    "przesiadką": ["przesiadka", "换乘、转机（第五格）", "transfer, layover"],
+    "we": ["w", "在…里（w 在辅音丛前的形式）", "in"],
+    "frankfurcie": ["Frankfurt", "法兰克福（第六格）", "Frankfurt"],
+    "poproszę": ["poprosić", "请给我…（将来时，我）", "I'd like, please"],
+    "kartę": ["karta", "卡；(karta pokładowa) 登机牌（第四格）", "card"],
+    "pokładową": ["pokładowy", "登机的、机上的（阴性第四格）", "boarding"],
+    "i": ["i", "和", "and"],
+    "kwit": ["kwit", "凭条、票据", "receipt, tag"],
+    "bagażowy": ["bagażowy", "行李的", "baggage (adj.)"],
+    "proszę": ["prosić", "给您；请（现在时，我）", "here you are; please"],
+    "jest": ["być", "是；在（现在时，他/她/它）", "is"],
+    "tutaj": ["tutaj", "这里", "here"],
+    "na": ["na", "在…上（+第六格）；在（某些城区）", "on, at"],
+    "karcie": ["karta", "卡（第六格）", "card"],
+    "dziękuję": ["dziękować", "谢谢（现在时，我）", "thank you"],
+    "jak": ["jak", "怎么样；如何", "how"],
+    "wygląda": ["wyglądać", "看起来（现在时，它）", "looks"],
+    "pana": ["pan", "您的；您（第二格）", "your, you (formal, masc.)"],
+    "duża": ["duży", "大的（阴性）", "big"],
+    "czarna": ["czarny", "黑色的（阴性）", "black"],
+    "ma": ["mieć", "有（现在时，它）", "has"],
+    "czerwoną": ["czerwony", "红色的（阴性第四格）", "red"],
+    "wstążkę": ["wstążka", "丝带（第四格）", "ribbon"],
+    "chwileczkę": ["chwileczka", "稍等一下（第四格）", "just a moment"],
+    "jeszcze": ["jeszcze", "还、仍然；另外", "still; else"],
+    "naprawdę": ["naprawdę", "真的", "really"],
+    "kiedy": ["kiedy", "什么时候", "when"],
+    "będzie": ["być", "将会在/是（将来时，它）", "will be"],
+    "w": ["w", "在…里（+第六格）", "in"],
+    "krakowie": ["Kraków", "克拉科夫（第六格）", "Kraków"],
+    "jutro": ["jutro", "明天", "tomorrow"],
+    "rano": ["rano", "早上", "in the morning"],
+    "przywieziemy": ["przywieźć", "（用车）送来（将来时，我们）", "we will bring"],
+    "ją": ["ona", "她/它（阴性第四格）", "her, it"],
+    "do": ["do", "到、去（+第二格）", "to"],
+    "hotelu": ["hotel", "酒店（第二格 / 第六格）", "hotel"],
+    "to": ["to", "这、那；那么", "this, that; then"],
+    "dobrze": ["dobrze", "好；很好", "good, fine"],
+    "mieszkam": ["mieszkać", "住（现在时，我）", "I am staying, I live"],
+    "kazimierzu": ["Kazimierz", "卡齐米日（克拉科夫的老犹太区，第六格）", "Kazimierz district"],
+    "wpisać": ["wpisać", "填写、写入（完成体原形）", "to write in, fill in"],
+    "adres": ["adres", "地址", "address"],
+    "numer": ["numer", "号码", "number"],
+    "telefonu": ["telefon", "电话（第二格）", "phone"],
+    "gotowe": ["gotowy", "好了、完成了", "done, ready"],
+    "czy": ["czy", "（一般疑问句的标志词）…吗", "(question particle)"],
+    "muszę": ["musieć", "必须（现在时，我）", "I must"],
+    "coś": ["coś", "某事、什么东西", "something"],
+    "zrobić": ["zrobić", "做（完成体原形）", "to do"],
+    "wszystko": ["wszystko", "一切、全部", "everything, all"],
+    "zadzwonimy": ["zadzwonić", "打电话（将来时，我们）", "we will call"],
+    "bardzo": ["bardzo", "非常", "very (much)"],
+    "widzenia": ["widzenie", "见面；(do widzenia) 再见（第二格）", "seeing; goodbye"]
+  }
+}

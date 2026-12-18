@@ -1,0 +1,327 @@
+{
+  "id": "podstawy-zwroty",
+  "title_zh": "最常用的话",
+  "icon": "👋",
+  "words": [
+    {
+      "es": "dzień dobry",
+      "zh": "你好（白天用，正式）",
+      "en": "good morning / hello",
+      "pos": "phrase",
+      "ex": "Pani Anno, dzień dobry!",
+      "ex_zh": "安娜女士，您好！"
+    },
+    {
+      "es": "cześć",
+      "zh": "嗨；拜拜（熟人之间）",
+      "en": "hi / bye",
+      "pos": "interj",
+      "ex": "No cześć, co słychać?",
+      "ex_zh": "嗨，最近怎么样？"
+    },
+    {
+      "es": "dziękuję",
+      "zh": "谢谢",
+      "en": "thank you",
+      "pos": "phrase",
+      "ex": "Bardzo dziękuję za pomoc.",
+      "ex_zh": "非常感谢你的帮助。"
+    },
+    {
+      "es": "proszę",
+      "zh": "请；给您；不客气",
+      "en": "please / here you are",
+      "pos": "interj",
+      "ex": "Tu jest klucz, proszę.",
+      "ex_zh": "钥匙在这儿，给您。"
+    },
+    {
+      "es": "przepraszam",
+      "zh": "对不起；打扰一下",
+      "en": "sorry / excuse me",
+      "pos": "phrase",
+      "ex": "Bardzo przepraszam za spóźnienie.",
+      "ex_zh": "非常抱歉我迟到了。"
+    },
+    {
+      "es": "tak",
+      "zh": "是；对",
+      "en": "yes",
+      "pos": "interj",
+      "ex": "Myślę, że tak.",
+      "ex_zh": "我想是的。"
+    },
+    {
+      "es": "nie",
+      "zh": "不；不是",
+      "en": "no / not",
+      "pos": "interj",
+      "ex": "To nie moja walizka.",
+      "ex_zh": "这不是我的行李箱。"
+    },
+    {
+      "es": "do widzenia",
+      "zh": "再见（正式）",
+      "en": "goodbye",
+      "pos": "phrase",
+      "ex": "Dziękuję i do widzenia.",
+      "ex_zh": "谢谢，再见。"
+    },
+    {
+      "es": "dobry wieczór",
+      "zh": "晚上好",
+      "en": "good evening",
+      "pos": "phrase",
+      "ex": "Państwu też dobry wieczór.",
+      "ex_zh": "也祝各位晚上好。"
+    },
+    {
+      "es": "dobranoc",
+      "zh": "晚安",
+      "en": "good night",
+      "pos": "interj",
+      "ex": "Idę spać, dobranoc.",
+      "ex_zh": "我去睡了，晚安。"
+    },
+    {
+      "es": "nie rozumiem",
+      "zh": "我不明白",
+      "en": "I don't understand",
+      "pos": "phrase",
+      "ex": "Przepraszam, nie rozumiem.",
+      "ex_zh": "对不起，我听不懂。"
+    },
+    {
+      "es": "nie mówię po polsku",
+      "zh": "我不会说波兰语",
+      "en": "I don't speak Polish",
+      "pos": "phrase",
+      "ex": "Przepraszam, nie mówię po polsku.",
+      "ex_zh": "对不起，我不会说波兰语。"
+    },
+    {
+      "es": "czy mówi pan po angielsku",
+      "zh": "您（先生）会说英语吗",
+      "en": "do you speak English (to a man)",
+      "pos": "phrase",
+      "ex": "Przepraszam, czy mówi pan po angielsku?",
+      "ex_zh": "打扰一下，您会说英语吗？"
+    },
+    {
+      "es": "jestem z Chin",
+      "zh": "我来自中国",
+      "en": "I am from China",
+      "pos": "phrase",
+      "ex": "Nazywam się Li, jestem z Chin.",
+      "ex_zh": "我姓李，我来自中国。"
+    },
+    {
+      "es": "mam na imię",
+      "zh": "我的名字叫……",
+      "en": "my name is",
+      "pos": "phrase",
+      "ex": "Cześć, mam na imię Wei.",
+      "ex_zh": "嗨，我叫伟。"
+    },
+    {
+      "es": "miło mi",
+      "zh": "很高兴认识你",
+      "en": "nice to meet you",
+      "pos": "phrase",
+      "ex": "Bardzo miło mi panią poznać.",
+      "ex_zh": "非常高兴认识您（女士）。"
+    },
+    {
+      "es": "jak się masz",
+      "zh": "你好吗（熟人之间）",
+      "en": "how are you (informal)",
+      "pos": "phrase",
+      "ex": "Hej, jak się masz?",
+      "ex_zh": "嘿，你好吗？"
+    },
+    {
+      "es": "dobrze",
+      "zh": "好；好的",
+      "en": "well / okay",
+      "pos": "adv",
+      "ex": "U mnie wszystko dobrze.",
+      "ex_zh": "我一切都好。"
+    },
+    {
+      "es": "nie wiem",
+      "zh": "我不知道",
+      "en": "I don't know",
+      "pos": "phrase",
+      "ex": "Niestety nie wiem, gdzie to jest.",
+      "ex_zh": "可惜我不知道那在哪儿。"
+    },
+    {
+      "es": "proszę powtórzyć",
+      "zh": "请再说一遍",
+      "en": "please repeat",
+      "pos": "phrase",
+      "ex": "Nie usłyszałem, proszę powtórzyć.",
+      "ex_zh": "我没听清，请再说一遍。"
+    },
+    {
+      "es": "proszę mówić wolniej",
+      "zh": "请说慢一点",
+      "en": "please speak more slowly",
+      "pos": "phrase",
+      "ex": "Słabo znam polski, proszę mówić wolniej.",
+      "ex_zh": "我波兰语不好，请说慢一点。"
+    },
+    {
+      "es": "co to znaczy",
+      "zh": "这是什么意思",
+      "en": "what does it mean",
+      "pos": "phrase",
+      "ex": "Przepraszam, co to znaczy?",
+      "ex_zh": "请问，这是什么意思？"
+    },
+    {
+      "es": "jak to się mówi po polsku",
+      "zh": "这个用波兰语怎么说",
+      "en": "how do you say it in Polish",
+      "pos": "phrase",
+      "ex": "A jak to się mówi po polsku?",
+      "ex_zh": "那这个用波兰语怎么说？"
+    },
+    {
+      "es": "gdzie jest toaleta",
+      "zh": "洗手间在哪儿",
+      "en": "where is the toilet",
+      "pos": "phrase",
+      "ex": "Przepraszam, gdzie jest toaleta?",
+      "ex_zh": "打扰一下，洗手间在哪儿？"
+    },
+    {
+      "es": "potrzebuję pomocy",
+      "zh": "我需要帮助",
+      "en": "I need help",
+      "pos": "phrase",
+      "ex": "Przepraszam, potrzebuję pomocy.",
+      "ex_zh": "打扰一下，我需要帮助。"
+    },
+    {
+      "es": "pomocy",
+      "zh": "救命",
+      "en": "help!",
+      "pos": "interj",
+      "ex": "Ratunku, pomocy!",
+      "ex_zh": "救命啊，来人啊！"
+    },
+    {
+      "es": "nie ma za co",
+      "zh": "不客气",
+      "en": "you're welcome",
+      "pos": "phrase",
+      "ex": "Naprawdę nie ma za co.",
+      "ex_zh": "真的不用客气。"
+    },
+    {
+      "es": "nic nie szkodzi",
+      "zh": "没关系",
+      "en": "no problem / never mind",
+      "pos": "phrase",
+      "ex": "Spokojnie, nic nie szkodzi.",
+      "ex_zh": "别担心，没关系。"
+    },
+    {
+      "es": "na zdrowie",
+      "zh": "干杯；（打喷嚏后）保重",
+      "en": "cheers / bless you",
+      "pos": "phrase",
+      "ex": "No to na zdrowie!",
+      "ex_zh": "那就干杯！"
+    },
+    {
+      "es": "smacznego",
+      "zh": "祝你好胃口",
+      "en": "enjoy your meal",
+      "pos": "interj",
+      "ex": "Proszę bardzo, smacznego!",
+      "ex_zh": "请慢用，祝好胃口！"
+    },
+    {
+      "es": "oczywiście",
+      "zh": "当然",
+      "en": "of course",
+      "pos": "adv",
+      "ex": "Tak, oczywiście.",
+      "ex_zh": "是的，当然。"
+    },
+    {
+      "es": "niestety",
+      "zh": "可惜；很遗憾",
+      "en": "unfortunately",
+      "pos": "adv",
+      "ex": "Ja niestety nie mam czasu.",
+      "ex_zh": "可惜我没有时间。"
+    },
+    {
+      "es": "bardzo",
+      "zh": "非常；很",
+      "en": "very",
+      "pos": "adv",
+      "ex": "Jest mi bardzo zimno.",
+      "ex_zh": "我觉得非常冷。"
+    },
+    {
+      "es": "trochę",
+      "zh": "一点儿",
+      "en": "a little",
+      "pos": "adv",
+      "ex": "Znam trochę polski.",
+      "ex_zh": "我懂一点波兰语。"
+    },
+    {
+      "es": "pan",
+      "zh": "先生；您（对男性的尊称）",
+      "en": "sir / you (formal, m.)",
+      "pos": "n",
+      "ex": "Czy pan tu mieszka?",
+      "ex_zh": "您（先生）住在这儿吗？"
+    },
+    {
+      "es": "pani",
+      "zh": "女士；您（对女性的尊称）",
+      "en": "madam / you (formal, f.)",
+      "pos": "n",
+      "ex": "Czy pani tu pracuje?",
+      "ex_zh": "您（女士）在这儿工作吗？"
+    },
+    {
+      "es": "dziś",
+      "zh": "今天",
+      "en": "today",
+      "pos": "adv",
+      "ex": "Co robisz dziś wieczorem?",
+      "ex_zh": "你今晚做什么？"
+    },
+    {
+      "es": "jutro",
+      "zh": "明天",
+      "en": "tomorrow",
+      "pos": "adv",
+      "ex": "Wyjeżdżam jutro rano.",
+      "ex_zh": "我明天早上出发。"
+    },
+    {
+      "es": "teraz",
+      "zh": "现在",
+      "en": "now",
+      "pos": "adv",
+      "ex": "Nie mam teraz czasu.",
+      "ex_zh": "我现在没时间。"
+    },
+    {
+      "es": "do zobaczenia",
+      "zh": "回头见",
+      "en": "see you",
+      "pos": "phrase",
+      "ex": "To do zobaczenia wieczorem!",
+      "ex_zh": "那晚上见！"
+    }
+  ]
+}

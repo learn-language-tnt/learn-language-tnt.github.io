@@ -1,0 +1,327 @@
+{
+  "id": "czasowniki-formy",
+  "title_zh": "常用动词和它们的变位",
+  "icon": "🔁",
+  "words": [
+    {
+      "es": "być",
+      "zh": "是；在（原形）",
+      "en": "to be",
+      "pos": "v",
+      "ex": "Chcę być w hotelu przed ósmą.",
+      "ex_zh": "我想八点前到酒店。"
+    },
+    {
+      "es": "jestem",
+      "zh": "我是；我在",
+      "en": "I am",
+      "pos": "v",
+      "ex": "Teraz jestem w Krakowie.",
+      "ex_zh": "我现在在克拉科夫。"
+    },
+    {
+      "es": "jest",
+      "zh": "他/她/它是；有；您是",
+      "en": "is / (formal) you are",
+      "pos": "v",
+      "ex": "Czy pan jest z Warszawy?",
+      "ex_zh": "您（先生）是华沙人吗？"
+    },
+    {
+      "es": "jesteśmy",
+      "zh": "我们是；我们在",
+      "en": "we are",
+      "pos": "v",
+      "ex": "Już jesteśmy na dworcu.",
+      "ex_zh": "我们已经在车站了。"
+    },
+    {
+      "es": "są",
+      "zh": "他们是；有（复数）",
+      "en": "they are / there are",
+      "pos": "v",
+      "ex": "Czy są wolne pokoje?",
+      "ex_zh": "有空房间吗？"
+    },
+    {
+      "es": "mieć",
+      "zh": "有（原形）",
+      "en": "to have",
+      "pos": "v",
+      "ex": "Trzeba mieć ważny bilet.",
+      "ex_zh": "必须持有有效车票。"
+    },
+    {
+      "es": "mam",
+      "zh": "我有",
+      "en": "I have",
+      "pos": "v",
+      "ex": "Już mam rezerwację.",
+      "ex_zh": "我已经有预订了。"
+    },
+    {
+      "es": "ma",
+      "zh": "他/她有；您有",
+      "en": "has / (formal) you have",
+      "pos": "v",
+      "ex": "Czy pani ma mapę miasta?",
+      "ex_zh": "您（女士）有城市地图吗？"
+    },
+    {
+      "es": "mamy",
+      "zh": "我们有",
+      "en": "we have",
+      "pos": "v",
+      "ex": "Nie mamy dużo czasu.",
+      "ex_zh": "我们时间不多。"
+    },
+    {
+      "es": "nie ma",
+      "zh": "没有",
+      "en": "there is no / doesn't have",
+      "pos": "v",
+      "ex": "Dziś nie ma pociągu do Gdańska.",
+      "ex_zh": "今天没有去格但斯克的火车。"
+    },
+    {
+      "es": "chcieć",
+      "zh": "想要（原形）",
+      "en": "to want",
+      "pos": "v",
+      "ex": "Wystarczy tylko chcieć.",
+      "ex_zh": "只要愿意就行。"
+    },
+    {
+      "es": "chcę",
+      "zh": "我想要",
+      "en": "I want",
+      "pos": "v",
+      "ex": "Dziś chcę zobaczyć Stare Miasto.",
+      "ex_zh": "今天我想去看老城。"
+    },
+    {
+      "es": "chcemy",
+      "zh": "我们想要",
+      "en": "we want",
+      "pos": "v",
+      "ex": "Jutro chcemy pojechać nad morze.",
+      "ex_zh": "明天我们想去海边。"
+    },
+    {
+      "es": "chciałbym",
+      "zh": "我想（男性说，客气）",
+      "en": "I would like (said by a man)",
+      "pos": "v",
+      "ex": "Dzień dobry, chciałbym kupić bilet.",
+      "ex_zh": "您好，我想买一张票。"
+    },
+    {
+      "es": "chciałabym",
+      "zh": "我想（女性说，客气）",
+      "en": "I would like (said by a woman)",
+      "pos": "v",
+      "ex": "Dzień dobry, chciałabym zarezerwować pokój.",
+      "ex_zh": "您好，我想订一个房间。"
+    },
+    {
+      "es": "móc",
+      "zh": "能；可以（原形）",
+      "en": "to be able to / can",
+      "pos": "v",
+      "ex": "Chciałbym móc zostać tu dłużej.",
+      "ex_zh": "我真希望能在这儿多待些日子。"
+    },
+    {
+      "es": "mogę",
+      "zh": "我能；我可以",
+      "en": "I can",
+      "pos": "v",
+      "ex": "Czy mogę tu usiąść?",
+      "ex_zh": "我可以坐这儿吗？"
+    },
+    {
+      "es": "może",
+      "zh": "他/她能；您能",
+      "en": "can / (formal) you can",
+      "pos": "v",
+      "ex": "Czy pan może mi pomóc?",
+      "ex_zh": "您（先生）能帮我一下吗？"
+    },
+    {
+      "es": "możemy",
+      "zh": "我们能；我们可以",
+      "en": "we can",
+      "pos": "v",
+      "ex": "Czy możemy zapłacić osobno?",
+      "ex_zh": "我们可以分开付吗？"
+    },
+    {
+      "es": "iść",
+      "zh": "走；去（步行，原形）",
+      "en": "to go (on foot)",
+      "pos": "v",
+      "ex": "Musimy już iść.",
+      "ex_zh": "我们得走了。"
+    },
+    {
+      "es": "idę",
+      "zh": "我去；我正走着去",
+      "en": "I am going (on foot)",
+      "pos": "v",
+      "ex": "Teraz idę do sklepu.",
+      "ex_zh": "我现在去商店。"
+    },
+    {
+      "es": "idziemy",
+      "zh": "我们去（步行）",
+      "en": "we are going (on foot)",
+      "pos": "v",
+      "ex": "Wieczorem idziemy na kolację.",
+      "ex_zh": "晚上我们去吃晚饭。"
+    },
+    {
+      "es": "jechać",
+      "zh": "去（乘车，原形）",
+      "en": "to go (by vehicle)",
+      "pos": "v",
+      "ex": "Czym najlepiej jechać do Gdańska?",
+      "ex_zh": "去格但斯克坐什么车最好？"
+    },
+    {
+      "es": "jadę",
+      "zh": "我（乘车）去",
+      "en": "I am going (by vehicle)",
+      "pos": "v",
+      "ex": "Jutro jadę do Wrocławia.",
+      "ex_zh": "明天我去弗罗茨瓦夫。"
+    },
+    {
+      "es": "jedziemy",
+      "zh": "我们（乘车）去",
+      "en": "we are going (by vehicle)",
+      "pos": "v",
+      "ex": "Na lotnisko jedziemy taksówką.",
+      "ex_zh": "我们坐出租车去机场。"
+    },
+    {
+      "es": "wiedzieć",
+      "zh": "知道（原形）",
+      "en": "to know (a fact)",
+      "pos": "v",
+      "ex": "Chcę wiedzieć, ile to kosztuje.",
+      "ex_zh": "我想知道这个多少钱。"
+    },
+    {
+      "es": "wiem",
+      "zh": "我知道",
+      "en": "I know",
+      "pos": "v",
+      "ex": "Tak, już wiem.",
+      "ex_zh": "嗯，我已经知道了。"
+    },
+    {
+      "es": "wie",
+      "zh": "他/她知道；您知道",
+      "en": "knows / (formal) you know",
+      "pos": "v",
+      "ex": "Czy pan wie, gdzie jest poczta?",
+      "ex_zh": "您（先生）知道邮局在哪儿吗？"
+    },
+    {
+      "es": "rozumieć",
+      "zh": "明白；理解（原形）",
+      "en": "to understand",
+      "pos": "v",
+      "ex": "Zaczynam rozumieć polski.",
+      "ex_zh": "我开始能听懂波兰语了。"
+    },
+    {
+      "es": "rozumiem",
+      "zh": "我明白",
+      "en": "I understand",
+      "pos": "v",
+      "ex": "Teraz wszystko rozumiem.",
+      "ex_zh": "现在我全明白了。"
+    },
+    {
+      "es": "mówić",
+      "zh": "说（原形）",
+      "en": "to speak / to say",
+      "pos": "v",
+      "ex": "Uczę się mówić po polsku.",
+      "ex_zh": "我在学说波兰语。"
+    },
+    {
+      "es": "mówię",
+      "zh": "我说",
+      "en": "I speak",
+      "pos": "v",
+      "ex": "Trochę mówię po angielsku.",
+      "ex_zh": "我会说一点英语。"
+    },
+    {
+      "es": "mówi",
+      "zh": "他/她说；您说",
+      "en": "speaks / (formal) you speak",
+      "pos": "v",
+      "ex": "Czy pani mówi po chińsku?",
+      "ex_zh": "您（女士）会说中文吗？"
+    },
+    {
+      "es": "lubić",
+      "zh": "喜欢（原形）",
+      "en": "to like",
+      "pos": "v",
+      "ex": "Trudno nie lubić pierogów.",
+      "ex_zh": "很难不喜欢波兰饺子。"
+    },
+    {
+      "es": "lubię",
+      "zh": "我喜欢",
+      "en": "I like",
+      "pos": "v",
+      "ex": "Bardzo lubię polską kuchnię.",
+      "ex_zh": "我很喜欢波兰菜。"
+    },
+    {
+      "es": "potrzebować",
+      "zh": "需要（原形）",
+      "en": "to need",
+      "pos": "v",
+      "ex": "Możemy potrzebować więcej czasu.",
+      "ex_zh": "我们可能需要更多时间。"
+    },
+    {
+      "es": "potrzebuję",
+      "zh": "我需要",
+      "en": "I need",
+      "pos": "v",
+      "ex": "Pilnie potrzebuję lekarza.",
+      "ex_zh": "我急需医生。"
+    },
+    {
+      "es": "szukać",
+      "zh": "寻找（原形）",
+      "en": "to look for",
+      "pos": "v",
+      "ex": "Nie musisz dalej szukać.",
+      "ex_zh": "你不用再找了。"
+    },
+    {
+      "es": "szukam",
+      "zh": "我在找",
+      "en": "I am looking for",
+      "pos": "v",
+      "ex": "Przepraszam, szukam dworca.",
+      "ex_zh": "打扰一下，我在找火车站。"
+    },
+    {
+      "es": "prosić",
+      "zh": "请求（原形）",
+      "en": "to ask for / to request",
+      "pos": "v",
+      "ex": "Czy mogę prosić o wodę?",
+      "ex_zh": "可以给我一杯水吗？"
+    }
+  ]
+}

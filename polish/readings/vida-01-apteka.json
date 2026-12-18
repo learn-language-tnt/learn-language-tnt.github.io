@@ -1,0 +1,212 @@
+{
+  "id": "vida-01-apteka",
+  "topic": "vida",
+  "level": 2,
+  "type": "dialogue",
+  "title": "W aptece",
+  "title_zh": "在药店",
+  "intro_zh": "克拉科夫的秋风把林吹感冒了，嗓子疼得咽口水都难受。他走进挂着绿色十字的药店——在波兰，小病先问药剂师，而药剂师的问题比他预想的多得多。",
+  "sentences": [
+    {
+      "sp": "Farmaceutka",
+      "es": "Dzień dobry, w czym mogę pomóc?",
+      "zh": "您好，有什么可以帮您的？",
+      "note": "W czym mogę pomóc? 是店员的标准开场白，字面是“我能在什么事上帮忙？”。czym 是 co（什么）的第六格，跟在 w 后面。mogę + 动词原形 = 我可以…。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dzień dobry. Jestem przeziębiony i bardzo boli mnie gardło.",
+      "zh": "您好。我感冒了，嗓子很疼。",
+      "note": "jestem przeziębiony = 我感冒了（女性说 przeziębiona）。说“我…疼”的结构是 boli mnie + 疼的部位（第一格）：疼的部位是主语，“我”用第四格 mnie。同理 boli mnie głowa（我头疼）。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Od kiedy ma pan te objawy?",
+      "zh": "您这些症状是从什么时候开始的？",
+      "note": "od kiedy = 从什么时候起。ma pan = 您有（第三人称 + pan）。objaw（症状）的复数是 objawy，te 是“这些”（非男性人称复数）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Od wczoraj. Dzisiaj rano zacząłem też kaszleć.",
+      "zh": "从昨天开始。今天早上我还开始咳嗽了。",
+      "note": "zacząłem 是完成体 zacząć（开始）的过去时，男性“我”（女性：zaczęłam，ą 变 ę）。zacząć 后面必须接未完成体原形：kaszleć（咳嗽）。zacząłem 里的 ą 在 ł 前读成 o，听起来像“扎乔韦姆”。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Ma pan gorączkę?",
+      "zh": "您发烧吗？",
+      "note": "mieć gorączkę = 发烧（字面：有热度）。gorączka 变第四格是 gorączkę。它和 gorący（烫的、热的）同根。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Chyba nie, ale mam katar i jestem zmęczony.",
+      "zh": "应该没有，不过我流鼻涕，还很累。",
+      "note": "chyba = 大概、应该；chyba nie =“我想没有”，不太确定时很好用。mieć katar = 流鼻涕、鼻塞。zmęczony = 累的（女性：zmęczona）。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Kaszel jest suchy czy mokry?",
+      "zh": "是干咳还是有痰的咳嗽？",
+      "note": "kaszel（咳嗽，名词）和动词 kaszleć 同根。suchy kaszel = 干咳，mokry kaszel = 湿咳（有痰）；两种咳嗽用的糖浆不一样，所以药剂师一定会问。czy 在这里是“还是”。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Suchy. Najgorzej jest w nocy.",
+      "zh": "干咳。夜里最严重。",
+      "note": "najgorzej 是 źle（坏）的最高级：źle → gorzej → najgorzej，不规则，要单独记。w nocy = 在夜里（noc 的第六格）。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Rozumiem. Jest pan na coś uczulony? Bierze pan jakieś leki?",
+      "zh": "明白了。您对什么东西过敏吗？平时在吃什么药吗？",
+      "note": "być uczulonym na + 第四格 = 对…过敏，例如 Jestem uczulony na penicylinę（我对青霉素过敏）。bierze 来自 brać（拿；服用），“吃药”在波兰语里是“拿药”：brać leki。jakieś = 某些、什么。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Nie, nie biorę żadnych leków.",
+      "zh": "没有，我什么药都不吃。",
+      "note": "波兰语用双重否定：nie + żaden（任何…都不）。否定句的直接宾语变第二格，所以是 żadnych leków（复数第二格），而不是 żadne leki。biorę 是 brać 的“我”形式，词干不规则：brać → biorę、bierze。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Polecam te tabletki do ssania na gardło i syrop na kaszel.",
+      "zh": "我推荐这种润喉含片，再配一瓶止咳糖浆。",
+      "note": "polecam = 我推荐（polecać）。tabletki do ssania 字面是“用来含着吸的药片”，do + 动名词第二格表示用途。药“治什么”用 na + 第四格：na gardło（治嗓子）、na kaszel（止咳）、na ból głowy（治头疼）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Jak często mam je brać?",
+      "zh": "我该多久吃一次？",
+      "note": "jak często = 多久一次、多频繁。mam + 动词原形 在这里不是“我有”，而是“我应该”：mam brać = 我该吃。je =“它们”（非男性人称复数第四格），指药片和糖浆。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Tabletki co trzy godziny, a syrop trzy razy dziennie po jednej łyżce, po jedzeniu.",
+      "zh": "含片每三小时一片，糖浆一天三次，每次一勺，饭后服用。",
+      "note": "这句里有两个不同的 po：po jednej łyżce 表示“每次一勺”（分配意义），po jedzeniu 表示“饭后”（饭前是 przed jedzeniem）。co trzy godziny = 每三小时；trzy razy dziennie = 一天三次，药盒说明书上都这么写。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Proszę dużo pić i odpoczywać. Jeśli za trzy dni nie będzie lepiej, proszę iść do lekarza.",
+      "zh": "请多喝水、多休息。如果三天后还不见好，请去看医生。",
+      "note": "za + 第四格 表示“…之后”：za trzy dni = 三天后。jeśli（如果）后面说将来的事直接用将来时：nie będzie lepiej。lepiej 是 dobrze 的比较级。“去看医生”是 iść do lekarza（do + 第二格）。"
+    },
+    {
+      "sp": "Lin",
+      "es": "Dobrze, tak zrobię. Ile płacę?",
+      "zh": "好的，我照做。多少钱？",
+      "note": "tak zrobię =“我会这么做”，zrobię 是完成体 zrobić 的“我”形式，表将来。Ile płacę? 字面是“我付多少？”，是问价钱最口语的说法。"
+    },
+    {
+      "sp": "Farmaceutka",
+      "es": "Trzydzieści dwa złote. Zdrowia życzę!",
+      "zh": "三十二兹罗提。祝您早日康复！",
+      "note": "数字以 2、3、4 结尾（12-14 除外）用 złote，其他用 złotych，所以 32 是 złote。życzyć（祝愿）要求第二格：zdrowie → zdrowia。Zdrowia życzę 是药剂师、医生告别时的客气话；更口语的说法是 Dużo zdrowia!"
+    }
+  ],
+  "phrases": {
+    "dzień dobry": "您好（白天的正式问候）",
+    "w czym mogę pomóc": "有什么可以帮您",
+    "boli mnie gardło": "我嗓子疼",
+    "od kiedy": "从什么时候起",
+    "chyba nie": "应该没有、大概不是",
+    "na coś uczulony": "对某种东西过敏",
+    "tabletki do ssania": "含片",
+    "jak często": "多久一次",
+    "trzy razy dziennie": "一天三次",
+    "po jedzeniu": "饭后",
+    "iść do lekarza": "去看医生",
+    "zdrowia życzę": "祝您健康、早日康复"
+  },
+  "gloss": {
+    "dzień": ["dzień", "白天；(dzień dobry) 您好", "day"],
+    "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
+    "w": ["w", "在…里、在…方面（+第六格）", "in"],
+    "czym": ["co", "什么（第六格）", "what"],
+    "mogę": ["móc", "能、可以（现在时，我）", "I can"],
+    "pomóc": ["pomóc", "帮助（完成体原形）", "to help"],
+    "jestem": ["być", "是（现在时，我）", "I am"],
+    "przeziębiony": ["przeziębiony", "感冒了的（阳性）", "having a cold"],
+    "i": ["i", "和", "and"],
+    "bardzo": ["bardzo", "非常", "very (much)"],
+    "boli": ["boleć", "疼（现在时，它）", "hurts"],
+    "mnie": ["ja", "我（第四格）", "me"],
+    "gardło": ["gardło", "喉咙、嗓子", "throat"],
+    "od": ["od", "从、自从（+第二格）", "since, from"],
+    "kiedy": ["kiedy", "什么时候", "when"],
+    "ma": ["mieć", "有（现在时，他/您）", "has, have"],
+    "pan": ["pan", "先生；您（对男性的尊称）", "sir, you (formal)"],
+    "te": ["ten", "这些（非男性人称复数）", "these"],
+    "objawy": ["objaw", "症状（复数）", "symptoms"],
+    "wczoraj": ["wczoraj", "昨天", "yesterday"],
+    "dzisiaj": ["dzisiaj", "今天", "today"],
+    "rano": ["rano", "早上", "in the morning"],
+    "zacząłem": ["zacząć", "开始（完成体过去时，我，男性）", "I started"],
+    "też": ["też", "也", "also"],
+    "kaszleć": ["kaszleć", "咳嗽（未完成体原形）", "to cough"],
+    "gorączkę": ["gorączka", "发烧、热度（第四格）", "fever"],
+    "chyba": ["chyba", "大概、应该", "probably, I think"],
+    "nie": ["nie", "不；没有", "no, not"],
+    "ale": ["ale", "但是", "but"],
+    "mam": ["mieć", "有；应该（+动词原形）（现在时，我）", "I have; I'm supposed to"],
+    "katar": ["katar", "流鼻涕、鼻塞", "runny nose"],
+    "zmęczony": ["zmęczony", "累的（阳性）", "tired"],
+    "kaszel": ["kaszel", "咳嗽（名词）", "cough"],
+    "jest": ["być", "是（现在时，他/它/您）", "is"],
+    "suchy": ["suchy", "干的", "dry"],
+    "czy": ["czy", "还是（二选一）", "or"],
+    "mokry": ["mokry", "湿的；（咳嗽）有痰的", "wet, chesty"],
+    "najgorzej": ["źle", "最糟、最严重（最高级）", "worst"],
+    "nocy": ["noc", "夜里（第六格）", "night"],
+    "rozumiem": ["rozumieć", "明白（现在时，我）", "I understand"],
+    "na": ["na", "对…（过敏）；治…的（+第四格）", "to; for"],
+    "coś": ["coś", "某种东西、什么", "something"],
+    "uczulony": ["uczulony", "过敏的（阳性）", "allergic"],
+    "bierze": ["brać", "服用、拿（现在时，他/您）", "takes"],
+    "jakieś": ["jakiś", "某些、什么（非男性人称复数）", "some, any"],
+    "leki": ["lek", "药（复数）", "medicines"],
+    "biorę": ["brać", "服用、拿（现在时，我）", "I take"],
+    "żadnych": ["żaden", "任何…都不（复数第二格）", "no, not any"],
+    "leków": ["lek", "药（复数第二格）", "medicines"],
+    "polecam": ["polecać", "推荐（现在时，我）", "I recommend"],
+    "tabletki": ["tabletka", "药片（复数）", "tablets"],
+    "do": ["do", "用于…的；到、去（+第二格）", "for; to"],
+    "ssania": ["ssanie", "含、吮吸（动名词，第二格）", "sucking"],
+    "syrop": ["syrop", "糖浆", "syrup"],
+    "jak": ["jak", "多么；怎么", "how"],
+    "często": ["często", "经常、频繁", "often"],
+    "je": ["one", "它们（非男性人称复数第四格）", "them"],
+    "brać": ["brać", "服用、拿（未完成体原形）", "to take"],
+    "co": ["co", "每（+时间）", "every"],
+    "trzy": ["trzy", "三", "three"],
+    "godziny": ["godzina", "小时（复数）", "hours"],
+    "a": ["a", "而", "and, while"],
+    "razy": ["raz", "次（复数）", "times"],
+    "dziennie": ["dziennie", "每天", "per day"],
+    "po": ["po", "每次…（分配）；在…之后（+第六格）", "each; after"],
+    "jednej": ["jeden", "一（阴性第六格）", "one"],
+    "łyżce": ["łyżka", "勺子、汤匙（第六格）", "spoon(ful)"],
+    "jedzeniu": ["jedzenie", "吃饭、食物（第六格）", "eating, food"],
+    "proszę": ["prosić", "请（+动词原形）", "please"],
+    "dużo": ["dużo", "多、大量", "a lot"],
+    "pić": ["pić", "喝（未完成体原形）", "to drink"],
+    "odpoczywać": ["odpoczywać", "休息（未完成体原形）", "to rest"],
+    "jeśli": ["jeśli", "如果", "if"],
+    "za": ["za", "…之后（+第四格，表时间）", "in (time)"],
+    "dni": ["dzień", "天（复数）", "days"],
+    "będzie": ["być", "将会（将来时，它）", "will be"],
+    "lepiej": ["dobrze", "更好（比较级）", "better"],
+    "iść": ["iść", "去、走（未完成体原形）", "to go"],
+    "lekarza": ["lekarz", "医生（第二格）", "doctor"],
+    "dobrze": ["dobrze", "好的", "okay, fine"],
+    "tak": ["tak", "这样；是的", "so, like that; yes"],
+    "zrobię": ["zrobić", "做（将来时，我）", "I will do"],
+    "ile": ["ile", "多少", "how much"],
+    "płacę": ["płacić", "付钱（现在时，我）", "I pay"],
+    "trzydzieści": ["trzydzieści", "三十", "thirty"],
+    "dwa": ["dwa", "二", "two"],
+    "złote": ["złoty", "兹罗提（波兰货币，复数）", "zlotys"],
+    "zdrowia": ["zdrowie", "健康（第二格）", "health"],
+    "życzę": ["życzyć", "祝愿（现在时，我）", "I wish"]
+  }
+}
