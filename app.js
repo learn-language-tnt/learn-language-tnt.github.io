@@ -35,7 +35,7 @@ const BUILTIN = {
   'spanish-example': { id: 'spanish-example', name: 'Spanish example · 西语示例', lang: 'es', dir: 'spanish-example', key: 'boricua.v2', builtin: true, variant: '波多黎各/拉美用法',
     about: '学生懂基础语法，词汇量小，母语中文，英语流利。', interests: '拉美旅行见闻、在中国旅行的西语博主、拉美历史与社会（分析型）、对人际关系和文化的思考' },
   polish: { id: 'polish', name: 'Polski · 波兰语', lang: 'pl', dir: 'polish', builtin: true, variant: '当代波兰口语',
-    about: '学生母语中文，英语流利，波兰语接近零基础，要去波兰旅行。', interests: '旅行见闻和观察、波兰历史与社会、人与人相处的方式' },
+    about: '学生是女性，母语中文，英语流利，波兰语接近零基础，要去波兰旅行。她自己说话、别人对她说话都用女性形式（pani、-łam、-łaś）。', interests: '旅行见闻和观察、波兰历史与社会、人与人相处的方式' },
 };
 const MKEY = 'boricua.meta';
 let META = { t: 0, cur: 'spanish-example', courses: {}, rate: 1, backend: '' }, C = BUILTIN['spanish-example'];
