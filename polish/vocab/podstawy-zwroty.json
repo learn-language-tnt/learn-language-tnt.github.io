@@ -120,8 +120,8 @@
       "zh": "我的名字叫……",
       "en": "my name is",
       "pos": "phrase",
-      "ex": "Cześć, mam na imię Wei.",
-      "ex_zh": "嗨，我叫伟。"
+      "ex": "Cześć, mam na imię Lin.",
+      "ex_zh": "嗨，我叫琳。"
     },
     {
       "es": "miło mi",
@@ -160,7 +160,7 @@
       "zh": "请再说一遍",
       "en": "please repeat",
       "pos": "phrase",
-      "ex": "Nie usłyszałem, proszę powtórzyć.",
+      "ex": "Nie usłyszałam, proszę powtórzyć.",
       "ex_zh": "我没听清，请再说一遍。"
     },
     {

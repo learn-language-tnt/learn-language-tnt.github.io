@@ -5,13 +5,13 @@
   "type": "dialogue",
   "title": "Teraz są korki",
   "title_zh": "现在堵车",
-  "intro_zh": "林叫了一辆 Bolt 进城。司机是个话痨，一路问东问西，最后还郑重其事地给他布置了一项任务：必须吃饺子。",
+  "intro_zh": "林叫了一辆 Bolt 进城。司机是个话痨，一路问东问西，最后还郑重其事地给她布置了一项任务：必须吃饺子。",
   "sentences": [
     {
       "sp": "Kierowca",
-      "es": "Dzień dobry! Pan Lin?",
-      "zh": "您好！是林先生吗？",
-      "note": "网约车司机上车先确认名字。pan + 名字/姓 =“…先生”。波兰语可以只靠升调提问，不需要任何疑问词。"
+      "es": "Dzień dobry! Pani Lin?",
+      "zh": "您好！是林女士吗？",
+      "note": "网约车司机上车先确认名字。pani + 名字/姓 =“…女士”（对男士用 pan =“…先生”）。波兰语可以只靠升调提问，不需要任何疑问词。"
     },
     {
       "sp": "Lin",
@@ -21,9 +21,9 @@
     },
     {
       "sp": "Kierowca",
-      "es": "Dobrze. Skąd pan jest?",
+      "es": "Dobrze. Skąd pani jest?",
       "zh": "好的。您是哪里人？",
-      "note": "Skąd pan jest? 是波兰人最爱问外国人的问题。对女士说 Skąd pani jest?，对朋友说 Skąd jesteś?"
+      "note": "Skąd pani jest? 是波兰人最爱问外国人的问题。对男士说 Skąd pan jest?，对朋友说 Skąd jesteś?"
     },
     {
       "sp": "Lin",
@@ -45,9 +45,9 @@
     },
     {
       "sp": "Kierowca",
-      "es": "Mówi pan bardzo dobrze! Polski jest trudny.",
+      "es": "Mówi pani bardzo dobrze! Polski jest trudny.",
       "zh": "您说得很好啊！波兰语很难的。",
-      "note": "mówi pan = 您说（第三人称 + pan）。波兰人深知自己的语言难，外国人随便说两句他们都会真心夸奖。trudny = 难的，反义词 łatwy。"
+      "note": "mówi pani = 您说（第三人称 + pani）。波兰人深知自己的语言难，外国人随便说两句他们都会真心夸奖。trudny = 难的，反义词 łatwy。"
     },
     {
       "sp": "Lin",
@@ -69,21 +69,21 @@
     },
     {
       "sp": "Kierowca",
-      "es": "Lubi pan pierogi?",
+      "es": "Lubi pani pierogi?",
       "zh": "您喜欢吃饺子吗？",
       "note": "lubić + 第四格 = 喜欢。pierogi 是波兰的国民美食，样子很像中国的饺子，一般是煮的，馅有土豆奶酪、肉、酸菜蘑菇，甚至水果。单数是 pieróg。"
     },
     {
       "sp": "Lin",
-      "es": "Nie wiem, jeszcze nie jadłem.",
+      "es": "Nie wiem, jeszcze nie jadłam.",
       "zh": "不知道，我还没吃过。",
-      "note": "nie wiem = 我不知道（wiedzieć）。jadłem 是 jeść（吃）的过去时，-łem 是男性“我”的词尾（女性说 jadłam）。jeszcze nie = 还没有。"
+      "note": "nie wiem = 我不知道（wiedzieć）。jadłam 是 jeść（吃）的过去时，-łam 是女性“我”的词尾（男性说 jadłem）。jeszcze nie = 还没有。"
     },
     {
       "sp": "Kierowca",
-      "es": "To musi pan spróbować! Najlepsze są ruskie, z ziemniakami i serem.",
+      "es": "To musi pani spróbować! Najlepsze są ruskie, z ziemniakami i serem.",
       "zh": "那您一定得尝尝！最好吃的是“鲁斯基”馅的，里面是土豆和奶酪。",
-      "note": "musi pan + 动词原形 = 您必须…。spróbować = 尝一尝。pierogi ruskie 的 ruskie 指历史上的“鲁塞尼亚”地区，不是俄罗斯。z + 第五格：ziemniaki → z ziemniakami，ser → serem。naj- 加在比较级前构成最高级：najlepsze = 最好的。"
+      "note": "musi pani + 动词原形 = 您必须…。spróbować = 尝一尝。pierogi ruskie 的 ruskie 指历史上的“鲁塞尼亚”地区，不是俄罗斯。z + 第五格：ziemniaki → z ziemniakami，ser → serem。naj- 加在比较级前构成最高级：najlepsze = 最好的。"
     },
     {
       "sp": "Lin",
@@ -106,7 +106,7 @@
   ],
   "phrases": {
     "dzień dobry": "您好（白天的正式问候）",
-    "skąd pan jest": "您是哪里人",
+    "skąd pani jest": "您是哪里人（对女士）",
     "pierwszy raz": "第一次",
     "uczę się": "我在学习…",
     "jak długo": "多长时间",
@@ -119,7 +119,7 @@
   "gloss": {
     "dzień": ["dzień", "白天；(dzień dobry) 您好", "day"],
     "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
-    "pan": ["pan", "先生；您（对男性的尊称）", "Mr., sir, you (formal)"],
+    "pani": ["pani", "女士；您（对女性的尊称）", "Ms., madam, you (formal)"],
     "lin": ["Lin", "林（人名）", "Lin (name)"],
     "tak": ["tak", "是的", "yes"],
     "to": ["to", "这（是）；那么", "this is; then"],
@@ -169,7 +169,7 @@
     "pierogi": ["pieróg", "波兰饺子（复数）", "pierogi, dumplings"],
     "wiem": ["wiedzieć", "知道（现在时，我）", "I know"],
     "jeszcze": ["jeszcze", "还；(jeszcze nie) 还没", "still, yet"],
-    "jadłem": ["jeść", "吃（过去时，我，男性）", "I ate, I have eaten"],
+    "jadłam": ["jeść", "吃（过去时，我，女性）", "I ate, I have eaten"],
     "musi": ["musieć", "必须（现在时，他/您）", "must"],
     "spróbować": ["spróbować", "尝一尝；试一试（完成体原形）", "to try, to taste"],
     "najlepsze": ["najlepszy", "最好的（复数，非男性人称）", "the best"],

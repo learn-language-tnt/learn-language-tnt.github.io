@@ -68,9 +68,9 @@
       "note": "przy jednym stole = 在同一张桌旁（方位格，stół → stole）。emerytka 是 emeryt 的阴性形式。turysta 虽以 -a 结尾，却是阳性名词。z plecakiem = 带着背包（工具格）。"
     },
     {
-      "es": "Kiedy pierwszy raz wszedłem do takiego baru, nie rozumiałem ani jednego słowa z tablicy z menu.",
+      "es": "Kiedy pierwszy raz weszłam do takiego baru, nie rozumiałam ani jednego słowa z tablicy z menu.",
       "zh": "我第一次走进这样一家店的时候，菜单板上的字一个也看不懂。",
-      "note": "wszedłem 是 wejść（走进）的过去时第一人称阳性；女性说 weszłam。do + 属格 = 进入：takiego baru。ani jednego słowa = 连一个词也不…（否定后用属格）。menu 是外来词，不变格。"
+      "note": "weszłam 是 wejść（走进）的过去时第一人称阴性（叙述者是女性）；男性说 wszedłem。rozumiałam 同理（男性：rozumiałem）。do + 属格 = 进入：takiego baru。ani jednego słowa = 连一个词也不…（否定后用属格）。menu 是外来词，不变格。"
     },
     {
       "es": "Starsza pani przede mną pokazała mi palcem: „ruskie”.",
@@ -78,9 +78,9 @@
       "note": "przede mną = 在我前面（przed + 工具格，在 mną 前加 e 方便发音）。palcem 是工具格，表示“用手指”。pierogi ruskie 是土豆加白奶酪馅的饺子，ruskie 指历史上的“罗斯”地区（今乌克兰西部一带），不是“俄罗斯的”。"
     },
     {
-      "es": "Dostałem talerz pierogów z twarogiem i ziemniakami.",
+      "es": "Dostałam talerz pierogów z twarogiem i ziemniakami.",
       "zh": "我拿到了一盘白奶酪土豆馅的饺子。",
-      "note": "dostać = 得到、拿到（完成体，一次完成的动作）。表示分量的名词后接属格：talerz pierogów（一盘饺子）。z + 工具格：twaróg → twarogiem，ziemniaki → ziemniakami。"
+      "note": "dostać = 得到、拿到（完成体，一次完成的动作）；dostałam 是第一人称阴性（男性：dostałem）。表示分量的名词后接属格：talerz pierogów（一盘饺子）。z + 工具格：twaróg → twarogiem，ziemniaki → ziemniakami。"
     },
     {
       "es": "Bar mleczny nie jest muzeum; to kawałek dawnej Polski, który nadal karmi ludzi.",
@@ -205,10 +205,10 @@
     "kiedy": ["kiedy", "当…的时候", "when"],
     "pierwszy": ["pierwszy", "第一；(pierwszy raz) 第一次", "first"],
     "raz": ["raz", "次", "time"],
-    "wszedłem": ["wejść", "走进（过去时，我，阳性）", "I walked in"],
+    "weszłam": ["wejść", "走进（过去时，我，女性）", "I walked in"],
     "takiego": ["taki", "这样的（属格）", "such"],
     "baru": ["bar", "饭馆（属格）", "bar, diner"],
-    "rozumiałem": ["rozumieć", "懂、理解（过去时，我，阳性）", "I understood"],
+    "rozumiałam": ["rozumieć", "懂、理解（过去时，我，女性）", "I understood"],
     "ani": ["ani", "连…也不", "not even"],
     "jednego": ["jeden", "一个（属格）", "one"],
     "słowa": ["słowo", "词（属格）", "word"],
@@ -221,7 +221,7 @@
     "mi": ["ja", "我（与格）", "to me"],
     "palcem": ["palec", "手指（工具格：用手指）", "with a finger"],
     "ruskie": ["pierogi ruskie", "“罗斯饺子”（土豆白奶酪馅）", "Ruthenian-style dumplings"],
-    "dostałem": ["dostać", "得到、拿到（过去时，我，阳性）", "I got"],
+    "dostałam": ["dostać", "得到、拿到（过去时，我，女性）", "I got"],
     "talerz": ["talerz", "盘子（宾格）", "plate"],
     "pierogów": ["pieróg", "波兰饺子（复数属格）", "of dumplings"],
     "twarogiem": ["twaróg", "白奶酪、凝乳（工具格）", "curd cheese"],

@@ -5,7 +5,7 @@
   "type": "dialogue",
   "title": "Kaloryfer nie działa",
   "title_zh": "暖气不热",
-  "intro_zh": "林在一家小旅馆办好了入住，钥匙到手，一切顺利。十分钟后他又下楼了：房间冷得像冰箱，网也连不上。",
+  "intro_zh": "林在一家小旅馆办好了入住，钥匙到手，一切顺利。十分钟后她又下楼了：房间冷得像冰箱，网也连不上。",
   "sentences": [
     {
       "sp": "Lin",
@@ -81,15 +81,15 @@
     },
     {
       "sp": "Recepcjonistka",
-      "es": "Bardzo pana przepraszam. Zaraz to sprawdzę.",
+      "es": "Bardzo panią przepraszam. Zaraz to sprawdzę.",
       "zh": "实在对不起。我马上去看看。",
-      "note": "przepraszać + 第四格（向谁道歉）：pana 是 pan 的第四格。zaraz = 马上。sprawdzę 是完成体 sprawdzić（检查）的“我”形式，表示将来。"
+      "note": "przepraszać + 第四格（向谁道歉）：panią 是 pani 的第四格（对男士说 pana）。zaraz = 马上。sprawdzę 是完成体 sprawdzić（检查）的“我”形式，表示将来。"
     },
     {
       "sp": "Recepcjonistka",
-      "es": "Mogę dać panu inny pokój, na pierwszym piętrze.",
+      "es": "Mogę dać pani inny pokój, na pierwszym piętrze.",
       "zh": "我可以给您换一间房，在二楼。",
-      "note": "mogę（móc，能）+ 动词原形。dać（给）要求“给谁”用第三格：pan → panu。这样 pan 的三个形式就凑齐了：pan（主语）、pana（第二/四格）、panu（第三格）。inny = 另一个。"
+      "note": "mogę（móc，能）+ 动词原形。dać（给）要求“给谁”用第三格：pani 的第三格还是 pani。pani 的变格很省事：第一、二、三格都是 pani，只有第四格是 panią。对男士则是 pan（主语）、pana（第二/四格）、panu（第三格）。inny = 另一个。"
     },
     {
       "sp": "Lin",
@@ -113,7 +113,7 @@
     "hasło do wifi": "无线网密码",
     "mam problem": "我有个问题",
     "nie działa": "坏了、不能用",
-    "bardzo pana przepraszam": "实在对不起您"
+    "bardzo panią przepraszam": "实在对不起您（对女士）"
   },
   "gloss": {
     "dobry": ["dobry", "好的；(dobry wieczór) 晚上好", "good"],
@@ -166,13 +166,13 @@
     "i": ["i", "和；而且", "and"],
     "internet": ["internet", "互联网、网络", "internet"],
     "też": ["też", "也", "also, either"],
-    "pana": ["pan", "您（第四格）", "you (formal, masc., acc.)"],
+    "panią": ["pani", "您（对女性，第四格）", "you (formal, fem., acc.)"],
     "zaraz": ["zaraz", "马上", "right away"],
     "to": ["to", "这、这件事", "this, it"],
     "sprawdzę": ["sprawdzić", "检查（将来时，我）", "I will check"],
     "mogę": ["móc", "能、可以（现在时，我）", "I can"],
     "dać": ["dać", "给（完成体原形）", "to give"],
-    "panu": ["pan", "（给）您（第三格）", "to you (formal, masc.)"],
+    "pani": ["pani", "（给）您（对女性，第三格，与第一格同形）", "to you (formal, fem.)"],
     "inny": ["inny", "另一个、别的", "another, different"],
     "pierwszym": ["pierwszy", "第一的（第六格）", "first"],
     "świetnie": ["świetnie", "太好了", "great"],

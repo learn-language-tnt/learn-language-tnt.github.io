@@ -5,7 +5,7 @@
   "type": "dialogue",
   "title": "Moja walizka nie przyleciała",
   "title_zh": "我的行李箱没到",
-  "intro_zh": "林刚落地克拉科夫，传送带转了一圈又一圈，就是不见他的箱子。他只好硬着头皮去行李查询柜台，说出人生第一段波兰语。",
+  "intro_zh": "林刚落地克拉科夫，传送带转了一圈又一圈，就是不见她的箱子。她只好硬着头皮去行李查询柜台，说出人生第一段波兰语。",
   "sentences": [
     {
       "sp": "Lin",
@@ -15,9 +15,9 @@
     },
     {
       "sp": "Pracownica",
-      "es": "Dzień dobry. Skąd pan przyleciał?",
+      "es": "Dzień dobry. Skąd pani przyleciała?",
       "zh": "您好。您是从哪儿飞来的？",
-      "note": "波兰语对陌生人不说“你”，而是用 pan（先生）/ pani（女士）加动词第三人称，相当于“您”。przyleciał 词尾 -ł 是阳性，因为说的是林（男）。skąd = 从哪里。"
+      "note": "波兰语对陌生人不说“你”，而是用 pani（女士）/ pan（先生）加动词第三人称，相当于“您”。przyleciała 词尾 -ła 是阴性，因为说的是林（女）；对男士则说 Skąd pan przyleciał?skąd = 从哪里。"
     },
     {
       "sp": "Lin",
@@ -39,9 +39,9 @@
     },
     {
       "sp": "Pracownica",
-      "es": "Dziękuję. Jak wygląda pana walizka?",
+      "es": "Dziękuję. Jak wygląda pani walizka?",
       "zh": "谢谢。您的箱子是什么样子的？",
-      "note": "Jak wygląda…? =“…长什么样？”，描述人和物都能用。pana 是 pan 的第二格，表示“您的”（对女士则说 pani walizka）。"
+      "note": "Jak wygląda…? =“…长什么样？”，描述人和物都能用。这里的 pani 是第二格（和第一格同形），表示“您的”（对男士则说 pana walizka）。"
     },
     {
       "sp": "Lin",
@@ -63,7 +63,7 @@
     },
     {
       "sp": "Pracownica",
-      "es": "Jutro rano. Przywieziemy ją do pana hotelu.",
+      "es": "Jutro rano. Przywieziemy ją do pani hotelu.",
       "zh": "明天早上。我们会把它送到您的酒店。",
       "note": "przywieziemy 是完成体动词 przywieźć（用车运来）的“我们”形式；完成体的现在时形式其实表示将来。ją =“它”（阴性第四格，指 walizka）。do + 第二格 =“到…”：hotel → do hotelu。"
     },
@@ -87,7 +87,7 @@
     },
     {
       "sp": "Pracownica",
-      "es": "Nie, to wszystko. Zadzwonimy do pana jutro.",
+      "es": "Nie, to wszystko. Zadzwonimy do pani jutro.",
       "zh": "不用，就这些。我们明天给您打电话。",
       "note": "To wszystko =“就这些”，结账、点完菜时也常说。zadzwonimy 是完成体 zadzwonić 的“我们”形式，表将来；“给某人打电话”是 dzwonić do + 第二格。"
     },
@@ -115,10 +115,9 @@
     "moja": ["mój", "我的（阴性）", "my"],
     "walizka": ["walizka", "行李箱（阴性，第一格）", "suitcase"],
     "nie": ["nie", "不；没有", "no, not"],
-    "przyleciała": ["przylecieć", "飞到（过去时，她/它，阴性）", "arrived (by air)"],
+    "przyleciała": ["przylecieć", "飞到（过去时，她/它/您，阴性）", "arrived (by air)"],
     "skąd": ["skąd", "从哪里", "from where"],
-    "pan": ["pan", "先生；您（对男性的尊称）", "sir, you (formal)"],
-    "przyleciał": ["przylecieć", "飞到（过去时，他/您，阳性）", "arrived (by air)"],
+    "pani": ["pani", "女士；您（对女性的尊称）；您的（第二格，与第一格同形）", "madam, you (formal); your"],
     "z": ["z", "从（+第二格）；带着、和（+第五格）", "from; with"],
     "pekinu": ["Pekin", "北京（第二格）", "Beijing"],
     "przesiadką": ["przesiadka", "换乘、转机（第五格）", "transfer, layover"],
@@ -138,7 +137,6 @@
     "dziękuję": ["dziękować", "谢谢（现在时，我）", "thank you"],
     "jak": ["jak", "怎么样；如何", "how"],
     "wygląda": ["wyglądać", "看起来（现在时，它）", "looks"],
-    "pana": ["pan", "您的；您（第二格）", "your, you (formal, masc.)"],
     "duża": ["duży", "大的（阴性）", "big"],
     "czarna": ["czarny", "黑色的（阴性）", "black"],
     "ma": ["mieć", "有（现在时，它）", "has"],

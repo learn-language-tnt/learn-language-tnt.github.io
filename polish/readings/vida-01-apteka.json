@@ -5,7 +5,7 @@
   "type": "dialogue",
   "title": "W aptece",
   "title_zh": "在药店",
-  "intro_zh": "克拉科夫的秋风把林吹感冒了，嗓子疼得咽口水都难受。他走进挂着绿色十字的药店——在波兰，小病先问药剂师，而药剂师的问题比他预想的多得多。",
+  "intro_zh": "克拉科夫的秋风把林吹感冒了，嗓子疼得咽口水都难受。她走进挂着绿色十字的药店——在波兰，小病先问药剂师，而药剂师的问题比她预想的多得多。",
   "sentences": [
     {
       "sp": "Farmaceutka",
@@ -15,33 +15,33 @@
     },
     {
       "sp": "Lin",
-      "es": "Dzień dobry. Jestem przeziębiony i bardzo boli mnie gardło.",
+      "es": "Dzień dobry. Jestem przeziębiona i bardzo boli mnie gardło.",
       "zh": "您好。我感冒了，嗓子很疼。",
-      "note": "jestem przeziębiony = 我感冒了（女性说 przeziębiona）。说“我…疼”的结构是 boli mnie + 疼的部位（第一格）：疼的部位是主语，“我”用第四格 mnie。同理 boli mnie głowa（我头疼）。"
+      "note": "jestem przeziębiona = 我感冒了（男性说 przeziębiony）。说“我…疼”的结构是 boli mnie + 疼的部位（第一格）：疼的部位是主语，“我”用第四格 mnie。同理 boli mnie głowa（我头疼）。"
     },
     {
       "sp": "Farmaceutka",
-      "es": "Od kiedy ma pan te objawy?",
+      "es": "Od kiedy ma pani te objawy?",
       "zh": "您这些症状是从什么时候开始的？",
-      "note": "od kiedy = 从什么时候起。ma pan = 您有（第三人称 + pan）。objaw（症状）的复数是 objawy，te 是“这些”（非男性人称复数）。"
+      "note": "od kiedy = 从什么时候起。ma pani = 您有（第三人称 + pani）。objaw（症状）的复数是 objawy，te 是“这些”（非男性人称复数）。"
     },
     {
       "sp": "Lin",
-      "es": "Od wczoraj. Dzisiaj rano zacząłem też kaszleć.",
+      "es": "Od wczoraj. Dzisiaj rano zaczęłam też kaszleć.",
       "zh": "从昨天开始。今天早上我还开始咳嗽了。",
-      "note": "zacząłem 是完成体 zacząć（开始）的过去时，男性“我”（女性：zaczęłam，ą 变 ę）。zacząć 后面必须接未完成体原形：kaszleć（咳嗽）。zacząłem 里的 ą 在 ł 前读成 o，听起来像“扎乔韦姆”。"
+      "note": "zaczęłam 是完成体 zacząć（开始）的过去时，女性“我”，词干里的 ą 变成了 ę（男性：zacząłem，保留 ą）。zacząć 后面必须接未完成体原形：kaszleć（咳嗽）。zaczęłam 里的 ę 在 ł 前读成 e，听起来像“扎切瓦姆”。"
     },
     {
       "sp": "Farmaceutka",
-      "es": "Ma pan gorączkę?",
+      "es": "Ma pani gorączkę?",
       "zh": "您发烧吗？",
       "note": "mieć gorączkę = 发烧（字面：有热度）。gorączka 变第四格是 gorączkę。它和 gorący（烫的、热的）同根。"
     },
     {
       "sp": "Lin",
-      "es": "Chyba nie, ale mam katar i jestem zmęczony.",
+      "es": "Chyba nie, ale mam katar i jestem zmęczona.",
       "zh": "应该没有，不过我流鼻涕，还很累。",
-      "note": "chyba = 大概、应该；chyba nie =“我想没有”，不太确定时很好用。mieć katar = 流鼻涕、鼻塞。zmęczony = 累的（女性：zmęczona）。"
+      "note": "chyba = 大概、应该；chyba nie =“我想没有”，不太确定时很好用。mieć katar = 流鼻涕、鼻塞。zmęczona = 累的（男性：zmęczony）。"
     },
     {
       "sp": "Farmaceutka",
@@ -57,9 +57,9 @@
     },
     {
       "sp": "Farmaceutka",
-      "es": "Rozumiem. Jest pan na coś uczulony? Bierze pan jakieś leki?",
+      "es": "Rozumiem. Jest pani na coś uczulona? Bierze pani jakieś leki?",
       "zh": "明白了。您对什么东西过敏吗？平时在吃什么药吗？",
-      "note": "być uczulonym na + 第四格 = 对…过敏，例如 Jestem uczulony na penicylinę（我对青霉素过敏）。bierze 来自 brać（拿；服用），“吃药”在波兰语里是“拿药”：brać leki。jakieś = 某些、什么。"
+      "note": "być uczulonym na + 第四格 = 对…过敏；形容词跟着人的性别变，对女士问 uczulona（对男士：Jest pan na coś uczulony?），例如 Jestem uczulona na penicylinę（我对青霉素过敏）。bierze 来自 brać（拿；服用），“吃药”在波兰语里是“拿药”：brać leki。jakieś = 某些、什么。"
     },
     {
       "sp": "Lin",
@@ -110,7 +110,7 @@
     "boli mnie gardło": "我嗓子疼",
     "od kiedy": "从什么时候起",
     "chyba nie": "应该没有、大概不是",
-    "na coś uczulony": "对某种东西过敏",
+    "na coś uczulona": "对某种东西过敏",
     "tabletki do ssania": "含片",
     "jak często": "多久一次",
     "trzy razy dziennie": "一天三次",
@@ -126,7 +126,7 @@
     "mogę": ["móc", "能、可以（现在时，我）", "I can"],
     "pomóc": ["pomóc", "帮助（完成体原形）", "to help"],
     "jestem": ["być", "是（现在时，我）", "I am"],
-    "przeziębiony": ["przeziębiony", "感冒了的（阳性）", "having a cold"],
+    "przeziębiona": ["przeziębiony", "感冒了的（阴性）", "having a cold"],
     "i": ["i", "和", "and"],
     "bardzo": ["bardzo", "非常", "very (much)"],
     "boli": ["boleć", "疼（现在时，它）", "hurts"],
@@ -135,13 +135,13 @@
     "od": ["od", "从、自从（+第二格）", "since, from"],
     "kiedy": ["kiedy", "什么时候", "when"],
     "ma": ["mieć", "有（现在时，他/您）", "has, have"],
-    "pan": ["pan", "先生；您（对男性的尊称）", "sir, you (formal)"],
+    "pani": ["pani", "女士；您（对女性的尊称）", "madam, you (formal)"],
     "te": ["ten", "这些（非男性人称复数）", "these"],
     "objawy": ["objaw", "症状（复数）", "symptoms"],
     "wczoraj": ["wczoraj", "昨天", "yesterday"],
     "dzisiaj": ["dzisiaj", "今天", "today"],
     "rano": ["rano", "早上", "in the morning"],
-    "zacząłem": ["zacząć", "开始（完成体过去时，我，男性）", "I started"],
+    "zaczęłam": ["zacząć", "开始（完成体过去时，我，女性）", "I started"],
     "też": ["też", "也", "also"],
     "kaszleć": ["kaszleć", "咳嗽（未完成体原形）", "to cough"],
     "gorączkę": ["gorączka", "发烧、热度（第四格）", "fever"],
@@ -150,7 +150,7 @@
     "ale": ["ale", "但是", "but"],
     "mam": ["mieć", "有；应该（+动词原形）（现在时，我）", "I have; I'm supposed to"],
     "katar": ["katar", "流鼻涕、鼻塞", "runny nose"],
-    "zmęczony": ["zmęczony", "累的（阳性）", "tired"],
+    "zmęczona": ["zmęczony", "累的（阴性）", "tired"],
     "kaszel": ["kaszel", "咳嗽（名词）", "cough"],
     "jest": ["być", "是（现在时，他/它/您）", "is"],
     "suchy": ["suchy", "干的", "dry"],
@@ -161,7 +161,7 @@
     "rozumiem": ["rozumieć", "明白（现在时，我）", "I understand"],
     "na": ["na", "对…（过敏）；治…的（+第四格）", "to; for"],
     "coś": ["coś", "某种东西、什么", "something"],
-    "uczulony": ["uczulony", "过敏的（阳性）", "allergic"],
+    "uczulona": ["uczulony", "过敏的（阴性）", "allergic"],
     "bierze": ["brać", "服用、拿（现在时，他/您）", "takes"],
     "jakieś": ["jakiś", "某些、什么（非男性人称复数）", "some, any"],
     "leki": ["lek", "药（复数）", "medicines"],

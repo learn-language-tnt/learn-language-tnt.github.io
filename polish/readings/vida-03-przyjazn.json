@@ -18,9 +18,9 @@
       "note": "znajomy 来自动词 znać（认识），形式是形容词，却当名词用，变格也按形容词变（阴性 znajoma）。po prostu = 仅仅、就是。z + 属格表示来源：z pracy，z imprezy。"
     },
     {
-      "es": "Kolega to osoba, z którą pracujesz albo chodziłeś do szkoły.",
+      "es": "Kolega to osoba, z którą pracujesz albo chodziłaś do szkoły.",
       "zh": "“kolega”是和你一起工作、或者一起上过学的人。",
-      "note": "kolega 以 -a 结尾却是阳性名词，女性说 koleżanka。z którą = 和她/它一起（工具格，指代阴性的 osoba）。chodzić do szkoły = 上学；chodziłeś 是过去时第二人称阳性（女性：chodziłaś）。"
+      "note": "kolega 以 -a 结尾却是阳性名词，女性说 koleżanka。z którą = 和她/它一起（工具格，指代阴性的 osoba）。chodzić do szkoły = 上学；chodziłaś 是过去时第二人称阴性（对女性说；对男性：chodziłeś）。"
     },
     {
       "es": "Przyjaciel to coś znacznie poważniejszego.",
@@ -38,9 +38,9 @@
       "note": "wielu + 复数属格作主语时，动词用第三人称单数：wielu Polaków mówi。dwóch、trzech 是指男性时数词的宾格形式，后接属格 przyjaciół——przyjaciel 的复数很不规则：przyjaciele, przyjaciół。"
     },
     {
-      "es": "Kiedy powiedziałem o nowym znajomym „mój przyjaciel”, moja nauczycielka się uśmiechnęła.",
+      "es": "Kiedy powiedziałam o nowym znajomym „mój przyjaciel”, moja nauczycielka się uśmiechnęła.",
       "zh": "当我把一个新认识的人说成“我的 przyjaciel”时，我的老师笑了。",
-      "note": "powiedzieć o + 方位格 = 说到某人：o nowym znajomym（按形容词变格）。uśmiechnąć się = 微笑一下（完成体，一次性动作），过去时阴性 uśmiechnęła się，się 可以移到动词前。"
+      "note": "powiedziałam 是过去时第一人称阴性（男性说 powiedziałem）。powiedzieć o + 方位格 = 说到某人：o nowym znajomym（按形容词变格）。uśmiechnąć się = 微笑一下（完成体，一次性动作），过去时阴性 uśmiechnęła się，się 可以移到动词前。"
     },
     {
       "es": "„Znasz go od tygodnia” – powiedziała. – „To jeszcze nie przyjaciel”.",
@@ -116,7 +116,7 @@
     "którą": ["który", "（关系代词）那个…（阴性工具格）", "whom, which"],
     "pracujesz": ["pracować", "工作（现在时，你）", "you work"],
     "albo": ["albo", "或者", "or"],
-    "chodziłeś": ["chodzić", "（经常）去、上（学）（过去时，你，阳性）", "you went"],
+    "chodziłaś": ["chodzić", "（经常）去、上（学）（过去时，你，女性）", "you went"],
     "do": ["do", "去、到；对（某人说）（+属格）", "to"],
     "szkoły": ["szkoła", "学校（属格）", "school"],
     "przyjaciel": ["przyjaciel", "挚友、知己", "close friend"],
@@ -144,7 +144,7 @@
     "trzech": ["trzy", "三个（男性人称，宾格）", "three"],
     "przyjaciół": ["przyjaciel", "挚友（复数属格）", "close friends"],
     "kiedy": ["kiedy", "当…的时候", "when"],
-    "powiedziałem": ["powiedzieć", "说（过去时，我，阳性）", "I said"],
+    "powiedziałam": ["powiedzieć", "说（过去时，我，女性）", "I said"],
     "o": ["o", "关于（+方位格）", "about"],
     "nowym": ["nowy", "新的（方位格）", "new"],
     "znajomym": ["znajomy", "熟人（方位格）", "acquaintance"],

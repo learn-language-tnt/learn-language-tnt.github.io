@@ -51,9 +51,9 @@
     },
     {
       "sp": "Lin",
-      "es": "Słyszałem o tym. Dlaczego melodia nagle się urywa?",
+      "es": "Słyszałam o tym. Dlaczego melodia nagle się urywa?",
       "zh": "我听说过这个。为什么旋律会突然中断？",
-      "note": "słyszałem 是 słyszeć（听见）的过去时，男性“我”（女性说 słyszałam）。o + 第六格 =“关于”：to → o tym。urywać się = 突然断掉，się 可以放在动词前面。"
+      "note": "słyszałam 是 słyszeć（听见）的过去时，女性“我”（男性说 słyszałem）。o + 第六格 =“关于”：to → o tym。urywać się = 突然断掉，się 可以放在动词前面。"
     },
     {
       "sp": "Starszy pan",
@@ -75,9 +75,9 @@
     },
     {
       "sp": "Starszy pan",
-      "es": "Od urodzenia, proszę pana. Kiedy byłem mały, po Rynku jeździły jeszcze tramwaje.",
-      "zh": "打出生起就住这儿，先生。我小时候，广场上还跑着有轨电车呢。",
-      "note": "proszę pana 是插在句子里的礼貌称呼，老一辈人常说。kiedy byłem mały = 我小的时候。jeździły 是 jeździć（往返行驶）的过去时复数，表示过去的习惯。po + 第六格 表示在某个范围内到处移动。广场上的电车线在二十世纪五十年代拆除了。"
+      "es": "Od urodzenia, proszę pani. Kiedy byłem mały, po Rynku jeździły jeszcze tramwaje.",
+      "zh": "打出生起就住这儿，女士。我小时候，广场上还跑着有轨电车呢。",
+      "note": "proszę pani 是插在句子里的礼貌称呼（对男士说 proszę pana），老一辈人常说。kiedy byłem mały = 我小的时候（说话的是老先生，所以用阳性）。jeździły 是 jeździć（往返行驶）的过去时复数，表示过去的习惯。po + 第六格 表示在某个范围内到处移动。广场上的电车线在二十世纪五十年代拆除了。"
     },
     {
       "sp": "Lin",
@@ -87,15 +87,15 @@
     },
     {
       "sp": "Starszy pan",
-      "es": "I dorożki! Niech pan nie karmi gołębi, bo nie dadzą panu spokoju.",
+      "es": "I dorożki! Niech pani nie karmi gołębi, bo nie dadzą pani spokoju.",
       "zh": "还有马车呢！您可别喂鸽子，不然它们会缠着您不放。",
-      "note": "niech pan + 动词第三人称 是对“您”的命令式：Niech pan nie karmi =“请您不要喂”。否定后宾语变第二格：gołębie → gołębi。nie dać komuś spokoju =“不让某人安宁”，是固定搭配，“某人”用第三格 panu。dorożka 是载游客的观光马车。"
+      "note": "niech pani + 动词第三人称 是对“您”的命令式（对男士用 niech pan）：Niech pani nie karmi =“请您不要喂”。否定后宾语变第二格：gołębie → gołębi。nie dać komuś spokoju =“不让某人安宁”，是固定搭配，“某人”用第三格：pani 的第三格还是 pani（对男士是 panu）。dorożka 是载游客的观光马车。"
     },
     {
       "sp": "Lin",
-      "es": "Będę pamiętał. Bardzo panu dziękuję za pomoc.",
+      "es": "Będę pamiętała. Bardzo panu dziękuję za pomoc.",
       "zh": "我会记住的。非常感谢您的帮助。",
-      "note": "未完成体动词的将来时 = będę + 过去时形式（或原形）：będę pamiętał（男性）。dziękować 要求“谢谁”用第三格（panu），“谢什么”用 za + 第四格：za pomoc。"
+      "note": "未完成体动词的将来时 = będę + 过去时形式（或原形）：będę pamiętała（女性；男性说 będę pamiętał）。dziękować 要求“谢谁”用第三格（对老先生是 panu），“谢什么”用 za + 第四格：za pomoc。"
     },
     {
       "sp": "Starszy pan",
@@ -112,8 +112,8 @@
     "według legendy": "根据传说",
     "dawno temu": "很久以前",
     "od dawna": "很久以来",
-    "proszę pana": "先生（礼貌称呼语）",
-    "nie dadzą panu spokoju": "不会让您安宁",
+    "proszę pani": "女士（礼貌称呼语）",
+    "nie dadzą pani spokoju": "不会让您安宁",
     "nie ma za co": "不客气",
     "miłego dnia": "祝您今天愉快"
   },
@@ -127,7 +127,7 @@
     "głównego": ["główny", "主要的（第二格）；(Rynek Główny) 中央广场", "main"],
     "to": ["to", "这、那", "this, that, it"],
     "niedaleko": ["niedaleko", "不远", "not far"],
-    "proszę": ["prosić", "请（+动词原形）；(proszę pana) 先生", "please"],
+    "proszę": ["prosić", "请（+动词原形）；(proszę pani) 女士", "please"],
     "iść": ["iść", "走、去（未完成体原形）", "to go (on foot)"],
     "prosto": ["prosto", "一直往前、直走", "straight"],
     "tą": ["ten", "这个（阴性第五格）", "this"],
@@ -170,7 +170,7 @@
     "z": ["z", "从（+第二格）", "from"],
     "wyższej": ["wyższy", "更高的（wysoki 的比较级，阴性第二格）", "taller"],
     "wieży": ["wieża", "塔楼（第二格）", "tower"],
-    "słyszałem": ["słyszeć", "听说、听见（过去时，我，男性）", "I heard"],
+    "słyszałam": ["słyszeć", "听说、听见（过去时，我，女性）", "I heard"],
     "o": ["o", "关于（+第六格）", "about"],
     "tym": ["to", "这个、这件事（第六格）", "this, that"],
     "dlaczego": ["dlaczego", "为什么", "why"],
@@ -196,6 +196,7 @@
     "historia": ["historia", "故事；历史", "story; history"],
     "mieszka": ["mieszkać", "居住（现在时，他/您）", "lives"],
     "pan": ["pan", "先生；您（对男性的尊称）", "sir, you (formal)"],
+    "pani": ["pani", "女士；您（对女性的尊称；第二、三格同形）", "madam, you (formal)"],
     "tu": ["tu", "这里", "here"],
     "od": ["od", "从、自从（+第二格）", "since, from"],
     "dawna": ["dawna", "(od dawna) 很久以来", "(for a long time)"],
@@ -223,7 +224,7 @@
     "panu": ["pan", "（给）您（第三格）", "to you (formal, masc.)"],
     "spokoju": ["spokój", "安宁、平静（第二格）", "peace"],
     "będę": ["być", "将（将来时，我；构成将来时）", "I will"],
-    "pamiętał": ["pamiętać", "记得（过去时形式，与 będę 构成将来时，男性）", "remember"],
+    "pamiętała": ["pamiętać", "记得（过去时形式，与 będę 构成将来时，女性）", "remember"],
     "bardzo": ["bardzo", "非常", "very much"],
     "za": ["za", "为了、感谢（+第四格）；(nie ma za co) 不客气", "for"],
     "pomoc": ["pomoc", "帮助（第四格）", "help"],

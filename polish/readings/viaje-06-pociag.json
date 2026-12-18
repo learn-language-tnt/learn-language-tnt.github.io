@@ -8,9 +8,9 @@
   "intro_zh": "从南到北穿过整个波兰的几个小时：一本没翻开的书，一位老太太，一个苹果，和一片没有遮挡的平原。",
   "sentences": [
     {
-      "es": "Wsiadłem do pociągu w Krakowie wcześnie rano.",
+      "es": "Wsiadłam do pociągu w Krakowie wcześnie rano.",
       "zh": "我一大早在克拉科夫上了火车。",
-      "note": "wsiąść do + 属格 = 上（车）：do pociągu。wsiadłem 是完成体过去时第一人称阳性，女性说 wsiadłam。wcześnie rano = 一大早。标题里的 pociągiem 是工具格，表示“乘火车”。"
+      "note": "wsiąść do + 属格 = 上（车）：do pociągu。wsiadłam 是完成体过去时第一人称阴性（叙述者是女性），男性说 wsiadłem。wcześnie rano = 一大早。标题里的 pociągiem 是工具格，表示“乘火车”。"
     },
     {
       "es": "Do Gdańska jedzie się kilka godzin, przez prawie całą Polskę, z południa na północ.",
@@ -18,12 +18,12 @@
       "note": "jedzie się 是无人称句：“（人们）要坐…”。przez + 宾格 = 穿过：całą Polskę。z południa na północ = 从南到北（z + 属格，na + 宾格）；południe 既是“南方”也是“中午”。"
     },
     {
-      "es": "Usiadłem przy oknie i wyjąłem książkę, ale wcale nie czytałem.",
+      "es": "Usiadłam przy oknie i wyjęłam książkę, ale wcale nie czytałam.",
       "zh": "我在窗边坐下，拿出一本书，可是根本没读。",
-      "note": "体的对比：usiadłem、wyjąłem 是完成体（一次完成的动作），czytałem 是未完成体（持续的过程）。przy oknie = 在窗边（方位格）。wcale nie = 根本不。"
+      "note": "体的对比：usiadłam、wyjęłam 是完成体（一次完成的动作），czytałam 是未完成体（持续的过程）。三个都是第一人称阴性（男性：usiadłem、wyjąłem、czytałem；注意 wyjąć 的 ą 在阴性里变成 ę）。przy oknie = 在窗边（方位格）。wcale nie = 根本不。"
     },
     {
-      "es": "Za oknem przesuwały się pola, brzozy i małe stacje o nazwach, których nie umiałem wymówić.",
+      "es": "Za oknem przesuwały się pola, brzozy i małe stacje o nazwach, których nie umiałam wymówić.",
       "zh": "窗外掠过田野、白桦树和一个个小站，站名我念都念不出来。",
       "note": "za oknem = 在窗外（za + 工具格）。przesuwały się 是未完成体过去时，描写持续的背景画面。stacje o nazwach = “有着…名字的车站”（o + 方位格表示特征）。których 是否定后的属格。"
     },
@@ -33,7 +33,7 @@
       "note": "naprzeciwko + 属格 = 在…对面：mnie。starsza pani 是对年长女性的礼貌说法，比直接说 stara 得体得多。z dużą torbą = 带着大包（工具格）。"
     },
     {
-      "es": "Zapytała, skąd jestem, a ja odpowiedziałem po polsku, powoli i z błędami.",
+      "es": "Zapytała, skąd jestem, a ja odpowiedziałam po polsku, powoli i z błędami.",
       "zh": "她问我是哪里人，我用波兰语回答，说得很慢，还带着错误。",
       "note": "skąd jestem 是间接疑问句，时态不变（波兰语没有英语那样的时态后移）。po polsku = 用波兰语。z błędami = 带着错误（błąd → błędami，ą→ę）。"
     },
@@ -63,14 +63,14 @@
       "note": "poczęstować + 宾格（请谁）+ 工具格（请吃什么）：mnie jabłkiem。ze swojego ogrodu = 从自己的园子里（属格）。在波兰的火车上，陌生人分给你吃的并不少见。"
     },
     {
-      "es": "Potem długo milczeliśmy i patrzyliśmy na płaski krajobraz.",
+      "es": "Potem długo milczałyśmy i patrzyłyśmy na płaski krajobraz.",
       "zh": "之后我们沉默了很久，看着平坦的风景。",
-      "note": "milczeć = 沉默不语（一个词表达“不说话”）。两个动词都是未完成体过去时第一人称复数（-liśmy）。patrzeć na + 宾格 = 看着。"
+      "note": "milczeć = 沉默不语（一个词表达“不说话”）。两个动词都是未完成体过去时第一人称复数；因为“我们”是两位女性，用非男性人称词尾 -łyśmy（只要有一位男性就用 -liśmy：milczeliśmy、patrzyliśmy）。patrzeć na + 宾格 = 看着。"
     },
     {
-      "es": "Pomyślałem, że ta równina jest otwarta ze wschodu i z zachodu, a góry są tylko na południu.",
+      "es": "Pomyślałam, że ta równina jest otwarta ze wschodu i z zachodu, a góry są tylko na południu.",
       "zh": "我想到，这片平原东西两面都是敞开的，山只在南边才有。",
-      "note": "pomyśleć（完成体）= 忽然想到。równina（平原）来自 równy（平的）；Polska 这个名字本身就和 pole（田野）同源。na południu = 在南方（方位格）；南部边境是喀尔巴阡山和苏台德山。"
+      "note": "pomyśleć（完成体）= 忽然想到；pomyślałam 是第一人称阴性（男性：pomyślałem）。równina（平原）来自 równy（平的）；Polska 这个名字本身就和 pole（田野）同源。na południu = 在南方（方位格）；南部边境是喀尔巴阡山和苏台德山。"
     },
     {
       "es": "Może dlatego obce wojska tyle razy przez nią przechodziły.",
@@ -83,9 +83,9 @@
       "note": "pojawić się = 出现（完成体）。ceglany 来自 cegła（砖）；红砖哥特式建筑是波罗的海沿岸城市的标志。już 在这里是“已经到了、这就是”的语气。"
     },
     {
-      "es": "Na peronie pożegnaliśmy się jak starzy znajomi.",
+      "es": "Na peronie pożegnałyśmy się jak stare znajome.",
       "zh": "在站台上，我们像老熟人一样道了别。",
-      "note": "pożegnać się = 互相道别（完成体，się 表示相互）。na peronie = 在站台上（方位格）。starzy znajomi 是 stary znajomy 的男性人称复数（r→rz 音变）。"
+      "note": "pożegnać się = 互相道别（完成体，się 表示相互）。na peronie = 在站台上（方位格）。两个人都是女性，所以用 pożegnałyśmy 和 stare znajome（znajoma 的复数）；有男性在内时说 pożegnaliśmy się jak starzy znajomi（r→rz 音变）。"
     }
   ],
   "phrases": {
@@ -96,10 +96,10 @@
     "po polsku": "用波兰语",
     "tuż po wojnie": "战争刚结束时",
     "leżało w gruzach": "（城市）沦为废墟",
-    "jak starzy znajomi": "像老熟人一样"
+    "jak stare znajome": "像老熟人一样（两位女性；含男性时说 jak starzy znajomi）"
   },
   "gloss": {
-    "wsiadłem": ["wsiąść", "上（车）（过去时，我，阳性）", "I got on"],
+    "wsiadłam": ["wsiąść", "上（车）（过去时，我，女性）", "I got on"],
     "do": ["do", "到、进入；(należeć do) 属于（+属格）", "to, into"],
     "pociągu": ["pociąg", "火车（属格）", "train"],
     "w": ["w", "在…里（+方位格）", "in"],
@@ -119,16 +119,16 @@
     "południa": ["południe", "南方（属格）", "south"],
     "na": ["na", "向（+宾格）；在…上（+方位格）", "to; on, at"],
     "północ": ["północ", "北方（宾格）", "north"],
-    "usiadłem": ["usiąść", "坐下（过去时，我，阳性）", "I sat down"],
+    "usiadłam": ["usiąść", "坐下（过去时，我，女性）", "I sat down"],
     "przy": ["przy", "在…旁边（+方位格）", "by, at"],
     "oknie": ["okno", "窗户（方位格）", "window"],
     "i": ["i", "和", "and"],
-    "wyjąłem": ["wyjąć", "拿出（过去时，我，阳性）", "I took out"],
+    "wyjęłam": ["wyjąć", "拿出（过去时，我，女性）", "I took out"],
     "książkę": ["książka", "书（宾格）", "book"],
     "ale": ["ale", "但是", "but"],
     "wcale": ["wcale", "(wcale nie) 根本不", "(not) at all"],
     "nie": ["nie", "不", "not"],
-    "czytałem": ["czytać", "读（过去时，我，阳性）", "I was reading"],
+    "czytałam": ["czytać", "读（过去时，我，女性）", "I was reading"],
     "za": ["za", "在…后面/外面（+工具格）", "behind, beyond"],
     "oknem": ["okno", "窗户（工具格）", "window"],
     "przesuwały": ["przesuwać się", "移动、掠过（过去时，它们）", "moved past"],
@@ -139,7 +139,7 @@
     "o": ["o", "有着…（特征，+方位格）", "with, of"],
     "nazwach": ["nazwa", "名称（复数方位格）", "names"],
     "których": ["który", "（关系代词）那些…（复数属格）", "which"],
-    "umiałem": ["umieć", "会、能够（过去时，我，阳性）", "I was able to"],
+    "umiałam": ["umieć", "会、能够（过去时，我，女性）", "I was able to"],
     "wymówić": ["wymówić", "发音、念出来（完成体）", "to pronounce"],
     "warszawie": ["Warszawa", "华沙（方位格）", "Warsaw"],
     "naprzeciwko": ["naprzeciwko", "在…对面（+属格）", "opposite"],
@@ -154,7 +154,7 @@
     "jestem": ["być", "是（现在时，我）", "I am"],
     "a": ["a", "而", "and, while"],
     "ja": ["ja", "我", "I"],
-    "odpowiedziałem": ["odpowiedzieć", "回答（过去时，我，阳性）", "I answered"],
+    "odpowiedziałam": ["odpowiedzieć", "回答（过去时，我，女性）", "I answered"],
     "po": ["po", "(po polsku) 用波兰语；在…之后（+方位格）", "in (a language); after"],
     "polsku": ["polski", "(po polsku) 用波兰语", "in Polish"],
     "powoli": ["powoli", "慢慢地", "slowly"],
@@ -195,11 +195,11 @@
     "ogrodu": ["ogród", "园子、花园（属格）", "garden"],
     "potem": ["potem", "之后、然后", "then, afterwards"],
     "długo": ["długo", "很久", "for a long time"],
-    "milczeliśmy": ["milczeć", "沉默（过去时，我们）", "we were silent"],
-    "patrzyliśmy": ["patrzeć", "看（过去时，我们）", "we looked"],
+    "milczałyśmy": ["milczeć", "沉默（过去时，我们，女性）", "we were silent"],
+    "patrzyłyśmy": ["patrzeć", "看（过去时，我们，女性）", "we looked"],
     "płaski": ["płaski", "平坦的", "flat"],
     "krajobraz": ["krajobraz", "风景、地貌", "landscape"],
-    "pomyślałem": ["pomyśleć", "想到（过去时，我，阳性）", "I thought"],
+    "pomyślałam": ["pomyśleć", "想到（过去时，我，女性）", "I thought"],
     "ta": ["ten", "这个（阴性）", "this"],
     "równina": ["równina", "平原", "plain"],
     "jest": ["być", "是（现在时，它）", "is"],
@@ -225,9 +225,9 @@
     "mój": ["mój", "我的（阳性）", "my"],
     "gdańsk": ["Gdańsk", "格但斯克", "Gdańsk"],
     "peronie": ["peron", "站台（方位格）", "platform"],
-    "pożegnaliśmy": ["pożegnać się", "道别（过去时，我们）", "we said goodbye"],
+    "pożegnałyśmy": ["pożegnać się", "道别（过去时，我们，女性）", "we said goodbye"],
     "jak": ["jak", "像", "like"],
-    "starzy": ["stary", "老的（男性人称复数）", "old"],
-    "znajomi": ["znajomy", "熟人（复数主格）", "acquaintances"]
+    "stare": ["stary", "老的（非男性人称复数）", "old"],
+    "znajome": ["znajoma", "（女性）熟人（复数主格）", "acquaintances (f.)"]
   }
 }

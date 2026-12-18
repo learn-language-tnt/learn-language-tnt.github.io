@@ -5,13 +5,13 @@
   "type": "dialogue",
   "title": "W barze mlecznym",
   "title_zh": "在“牛奶吧”",
-  "intro_zh": "“牛奶吧”不卖牛奶，卖的是便宜又扎实的波兰家常菜。林排到了窗口前，后面的队伍很长，阿姨语速很快，他只有几秒钟时间点菜。",
+  "intro_zh": "“牛奶吧”不卖牛奶，卖的是便宜又扎实的波兰家常菜。林排到了窗口前，后面的队伍很长，阿姨语速很快，她只有几秒钟时间点菜。",
   "sentences": [
     {
       "sp": "Pani",
-      "es": "Dzień dobry. Co dla pana?",
+      "es": "Dzień dobry. Co dla pani?",
       "zh": "您好。您要点什么？",
-      "note": "Co dla pana? 字面是“给您什么？”，是柜台最常听到的一句。dla + 第二格 =“给、为”：pan → dla pana，对女士说 dla pani。"
+      "note": "Co dla pani? 字面是“给您什么？”，是柜台最常听到的一句。dla + 第二格 =“给、为”：pani 的第二格还是 pani → dla pani，对男士说 dla pana。"
     },
     {
       "sp": "Lin",
@@ -27,9 +27,9 @@
     },
     {
       "sp": "Lin",
-      "es": "Dużą, jestem bardzo głodny.",
+      "es": "Dużą, jestem bardzo głodna.",
       "zh": "大份，我饿坏了。",
-      "note": "jestem głodny = 我饿了（女性说 głodna）。回答时形容词仍保持第四格 dużą，和问句一致。ł 读英语的 w：głodny 读作“格沃德内”。"
+      "note": "jestem głodna = 我饿了（男性说 głodny）。回答时形容词仍保持第四格 dużą，和问句一致。ł 读英语的 w：głodna 读作“格沃德娜”。"
     },
     {
       "sp": "Pani",
@@ -93,9 +93,9 @@
     },
     {
       "sp": "Pani",
-      "es": "Przy okienku. Zawołam pana. Smacznego!",
+      "es": "Przy okienku. Zawołam panią. Smacznego!",
       "zh": "在取餐窗口。我会叫您。祝您用餐愉快！",
-      "note": "przy + 第六格 = 在…旁边。okienko 是 okno（窗）的指小形式，指出餐的小窗口；牛奶吧一般是自己端盘子。zawołam 是完成体，表将来。Smacznego! 是饭前必说的“慢用”。"
+      "note": "przy + 第六格 = 在…旁边。okienko 是 okno（窗）的指小形式，指出餐的小窗口；牛奶吧一般是自己端盘子。zawołam 是完成体，表将来；wołać 要求第四格，所以是 panią（对男士说 pana）。Smacznego! 是饭前必说的“慢用”。"
     },
     {
       "sp": "Lin",
@@ -106,7 +106,7 @@
   ],
   "phrases": {
     "dzień dobry": "您好（白天的正式问候）",
-    "co dla pana": "您要点什么（对男士）",
+    "co dla pani": "您要点什么（对女士）",
     "pierogi ruskie": "土豆奶酪馅饺子",
     "tak, poproszę": "好的，要",
     "co to jest": "…是什么",
@@ -120,7 +120,8 @@
     "dobry": ["dobry", "好的；(dzień dobry) 您好", "good"],
     "co": ["co", "什么", "what"],
     "dla": ["dla", "给、为（+第二格）", "for"],
-    "pana": ["pan", "您（第二格 / 第四格）", "you (formal, masc.)"],
+    "pani": ["pani", "您（对女性，第二格，与第一格同形）", "you (formal, fem.)"],
+    "panią": ["pani", "您（对女性，第四格）", "you (formal, fem., acc.)"],
     "poproszę": ["poprosić", "请给我…（将来时，我）", "I'd like, please"],
     "pierogi": ["pieróg", "波兰饺子（复数）", "pierogi, dumplings"],
     "ruskie": ["ruski", "(pierogi ruskie) 土豆奶酪馅的；鲁塞尼亚式的", "Ruthenian-style (potato and cheese)"],
@@ -130,7 +131,7 @@
     "małą": ["mały", "小的（阴性第四格）", "small"],
     "jestem": ["być", "是（现在时，我）", "I am"],
     "bardzo": ["bardzo", "非常", "very"],
-    "głodny": ["głodny", "饿的（阳性）", "hungry"],
+    "głodna": ["głodny", "饿的（阴性）", "hungry"],
     "z": ["z", "配、加、和（+第五格）", "with"],
     "cebulką": ["cebulka", "炒洋葱碎（cebula 的指小形式，第五格）", "fried onion"],
     "tak": ["tak", "是的、好的", "yes"],

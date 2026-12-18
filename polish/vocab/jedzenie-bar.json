@@ -92,11 +92,11 @@
       "ex_zh": "有不含肉的菜吗？"
     },
     {
-      "es": "jestem głodny",
-      "zh": "我饿了（男性说）",
-      "en": "I'm hungry (said by a man)",
+      "es": "jestem głodna",
+      "zh": "我饿了（女性说；男性说 jestem głodny）",
+      "en": "I'm hungry (said by a woman)",
       "pos": "phrase",
-      "ex": "Chodźmy coś zjeść, jestem głodny.",
+      "ex": "Chodźmy coś zjeść, jestem głodna.",
       "ex_zh": "我们去吃点东西吧，我饿了。"
     },
     {
