@@ -88,7 +88,7 @@ function indexWords() {
 }
 function allDecks() {
   const by = id => [...W.values()].filter(w => w.deck === id);
-  const extra = [{ id: 'mis', title_zh: '我记下的其他词', icon: '📌', words: by('mis') }, { id: 'frases', title_zh: '课文里的短语', icon: '🧩', words: by('frases') }, { id: 'conj', title_zh: '动词变位（课文里出现的形式）', icon: '🔀', words: by('conj') }, { id: 'formas', title_zh: '其他词形（复数、阴阳性等）', icon: '🔤', words: by('formas') }];
+  const extra = [{ id: 'mis', title_zh: '我记下的其他词', icon: '📌', words: by('mis') }, { id: 'frases', title_zh: '课文里的短语', icon: '🧩', words: by('frases') }, { id: 'conj', title_zh: '动词变位（课文里出现的形式）', icon: '🔀', words: by('conj') }, { id: 'formas', title_zh: C.lang === 'es' ? '其他词形（复数、阴阳性等）' : '课文里出现的词形变化', icon: '🔤', words: by('formas') }];
   return [...extra.filter(d => d.words.length), ...Object.values(st.decks), ...DATA.decks];
 }
 const texts = () => [...Object.values(st.gen), ...DATA.readings];
